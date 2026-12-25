@@ -25,7 +25,7 @@ OUT = os.path.join(ROOT, 'site', 'pali')
 E = html.escape
 
 SEAL = '<path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14"/>'
-PITAKAS = {'vinaya': ('Tạng Luật', 'Vinaya Piṭaka'), 'sutta': ('Tạng Kinh', 'Sutta Piṭaka')}      # thứ tự Tạng; khoá cũng là tên thư mục trang và khoá k trong tree.json
+PITAKAS = {'vinaya': ('Tạng Luật', 'Vinaya Piṭaka'), 'sutta': ('Tạng Kinh', 'Sutta Piṭaka'), 'abhidhamma': ('Tạng Thắng Pháp', 'Abhidhamma Piṭaka')}      # thứ tự Tạng; khoá cũng là tên thư mục trang và khoá k trong tree.json
 PITAKA = PITAKAS['sutta']
 RULES = {'<hr/>', '------------'}      # vạch ngăn trình bày, đứng riêng một mục, không phải chữ (như bjt_extract.RULES)
 # Bảng khai báo các bộ được dựng trang, theo thứ tự sách. Khoá là chữ đầu mã bài ở cả hai ấn bản, cũng là tên thư mục data/pali/ms/sutta/<khoá>/.
@@ -66,6 +66,10 @@ NIKAYAS = {
            'own': ('mn', 'nc', 'ps', 'nett', 'petk')},      # plain: sách không chia phẩm, tựa cấp 2 là tên bài
     'vp': {'name': PITAKAS['vinaya'], 'pali': 'Vinayapiṭaka', 'last': 641, 'only': 'bjt', 'fold': 0, 'pitaka': 'vinaya',
            'books': ('prj', 'pct', 'mv', 'cv', 'pv')},
+    # Tạng Thắng Pháp, đợt 1: Dhammasaṅgaṇī, Vibhaṅga, Dhātukathā, Puggalapaññatti, 284 bài; đợt 2, 3 thêm yam, kvu, pat vào books.
+    # Thứ tự books là thứ tự truyền thống (Sư chốt 25/12/2026), không theo số tập in: tệp kê xếp kvu thứ ba.
+    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 284, 'only': 'bjt', 'fold': 0, 'pitaka': 'abhidhamma',
+           'books': ('dhs', 'vbh', 'dhk', 'pug')},
 }
 EDITIONS = {
     'bjt': {
@@ -373,6 +377,56 @@ def vinaya_parse(items):
     return title, ups, numbers[-1] if numbers else None
 
 
+# Dòng kết của một phần ("padabhājanīyaṃ niṭṭhitaṃ.", "tikamātikā samattā"): không phải tên bài
+CLOSED_LINE = re.compile(r'(?:niṭṭhit|samatt)')
+
+
+def abhidhamma_parse(items):
+    """Tựa và tầng trên của một bài Tạng Thắng Pháp, cùng kiểu trả về với vinaya_parse: (vị trí tựa hoặc None, [vị trí các tựa tầng trên], vị trí dòng số in hoặc None).
+    Nguồn đặt tựa lúc ở đầu bài, lúc ở cuối (Dhammasaṅgaṇī, Vibhaṅga phần lớn ở cuối), nên theo thứ tự:
+    1. bài có tựa chỉ là một số ("1.", Dhammahadayavibhaṅga): bài không có tên, số ấy là số của bài; các tựa ở đầu bài là tầng trên;
+    2. tựa đứng ở cuối bài, sau lời kinh và không có lời kinh nối theo, không phải dòng kết ("… niṭṭhitaṃ"): đó là tựa bài; các tựa ở đầu bài là tầng trên;
+    3. không có thì tựa cấp thấp nhất trong các tựa đứng trước đoạn văn đầu tiên là tựa bài, các tựa cao hơn đứng trước nó là tầng trên;
+    4. không có nữa thì lấy tựa đầu tiên không phải dòng kết; bài chỉ có dòng kết thì lấy dòng kết đầu tiên làm tựa (bỏ chữ niṭṭhita ở tên, xem abhidhamma_title).
+    Dòng canh giữa (centered) không là tựa bài ở ba trường hợp đầu, vì nguồn dùng chúng cho tên phần và dòng kết."""
+    def closing(i):
+        return bool(CLOSED_LINE.search(plain(items[i][2])))
+
+    def number_only(i):
+        return items[i][0] == 'hd' and bool(NUMBER_LINE.fullmatch(plain(items[i][2]).strip()))
+    first = next((i for i, x in enumerate(items) if x[0] not in ('hd', 'ct')), len(items))
+    heads = [i for i in range(first) if items[i][0] == 'hd' and not closing(i)]
+    alone = [i for i, x in enumerate(items) if number_only(i)]
+    if alone:
+        return None, [i for i in heads if i not in alone], alone[-1]
+    tail = [i for i, x in enumerate(items) if i > first and x[0] == 'hd' and not closing(i) and (i + 1 == len(items) or items[i + 1][0] in ('hd', 'ct'))]
+    if tail:
+        title, ups = tail[0], heads
+    elif heads:
+        low = min(items[i][1] for i in heads)
+        title = next(i for i in heads if items[i][1] == low)
+        ups = [i for i in heads if i < title and items[i][1] > low]
+    else:
+        title, ups = next((i for i, x in enumerate(items) if x[0] == 'hd' and not closing(i)), None), []
+        if title is None:
+            title = next((i for i, x in enumerate(items) if x[0] in ('hd', 'ct') and closing(i) and plain(x[2]).strip() != ''), None)
+    before = title if title is not None and title < first else first
+    numbers = [i for i in range(max(ups, default=-1) + 1, before) if items[i][0] == 'ct' and NUMBER_LINE.fullmatch(plain(items[i][2]).strip())]
+    return title, ups, numbers[-1] if numbers else None
+
+
+# Chữ kết đứng sau tên ("kusalavipākamūlakaṃ niṭṭhitaṃ.", "paṭiccasamuppādavibhaṅgo niṭṭhito chaṭṭho."), số đếm in trong ngoặc sau tên ("vatthudukaṃ. (25)") và ngoặc ôm cả tên
+CLOSING_TAIL = re.compile(r' (?:niṭṭhit\w*|samatt\w*)(?: \w+)?\.?$')
+COUNT_TAIL = re.compile(r'\.? \(\d+\)$')
+
+
+def abhidhamma_title(text):
+    """Tên ở mục lục từ dòng tựa Tạng Thắng Pháp: như vinaya_title, bỏ thêm chữ kết, số đếm trong ngoặc và ngoặc đơn ôm cả tên."""
+    text = ' '.join(plain(text).split())
+    text = COUNT_TAIL.sub('', CLOSING_TAIL.sub('', text))
+    return vinaya_title(re.sub(r'^\(([^()]*)\)\.?$', r'\1', text))
+
+
 def vinaya_items(entries):
     return [({'heading': 'hd', 'centered': 'ct'}.get(e['type'], 'p'), e.get('level'), e['text'].replace('\n', ' ')) for e in entries if e['text'].strip() and e['text'] not in RULES]
 
@@ -395,18 +449,18 @@ def bjt_tiers(units, key):
             continue
         if ident.split('-')[1] != book:
             stack, book = [], ident.split('-')[1]
-        if key == 'vp':
+        if key in ('vp', 'ap'):
             # sang chương mới của cùng một sách (Parivāra: Ekuttarikaṃ, Mahāvāra …) thì bỏ các tầng của chương trước, chỉ giữ tầng sách
             chapter = ident.split('-')[2]
             if chapter != above:
                 stack, above = stack[:1], chapter
             items = vinaya_items([e for _, entries, _ in bjt_sheets(units, ident) for e in entries])
-            title, ups, _ = vinaya_parse(items)
+            title, ups, _ = (vinaya_parse if key == 'vp' else abhidhamma_parse)(items)
             for i in ups + [title] * (title is not None):
                 while stack and stack[-1][0] <= items[i][1]:
                     stack.pop()
                 if i != title:
-                    stack.append((items[i][1], vinaya_title(items[i][2])))
+                    stack.append((items[i][1], (vinaya_title if key == 'vp' else abhidhamma_title)(items[i][2])))
             if stack:
                 out[ident] = tuple(t for _, t in stack)
             continue
@@ -468,6 +522,17 @@ def khuddaka_name(rows, ident=None):
 
 
 NUMBER_LINE = re.compile(r'[\d. ,\-–]*\d\.?')
+
+
+def abhidhamma_name(rows, ident):
+    """(số cuối, số in đủ, tên bài) của một bài Tạng Thắng Pháp, theo abhidhamma_parse; số chỉ hiện khi nguồn in cho chính bài (như vinaya_name), không sinh từ mã bài.
+    Số đoạn đầu mỗi đoạn văn ("1. katame dhammā kusalā?") là số của đoạn, không phải của bài."""
+    items = [(r.kind, r.level, ' '.join(r.lines)) for r in rows]
+    title, _, at = abhidhamma_parse(items)
+    text = items[title][2] if title is not None else ''
+    own = re.match(r'(\d+)\. ', plain(text))
+    printed = re.sub(r'\. +', '.', plain(items[at][2]).strip()).rstrip('.') if at is not None else own.group(1) if own else ''
+    return printed.split('.')[-1], printed.replace('-', '–'), bare_name(abhidhamma_title(text)) if text else ''
 
 
 def vinaya_name(rows, ident):
@@ -633,7 +698,7 @@ def pages(edition):
                 if part > 1 and ident in named:
                     label, printed, title = named[ident]
                 else:
-                    label, printed, title = named[ident] = (khuddaka_name(rows, ident) if key_of(ident) == 'kn' else vinaya_name(rows, ident) if key_of(ident) == 'vp' else bjt_name(rows, above[key_of(ident)]))
+                    label, printed, title = named[ident] = (khuddaka_name(rows, ident) if key_of(ident) == 'kn' else vinaya_name(rows, ident) if key_of(ident) == 'vp' else abhidhamma_name(rows, ident) if key_of(ident) == 'ap' else bjt_name(rows, above[key_of(ident)]))
                 texts.append({'unit': ident, 'number': int(ident.rsplit('-', 1)[1]), 'label': label, 'printed': printed, 'title': title, 'part': part, 'rows': rows})
                 continue
             if edition == 'bjt':
@@ -753,7 +818,7 @@ def pager(before, after, here=None):
         text = page['texts'][-1 if arrow == '‹' and 'heading' not in page else 0]      # bài liền trước là bài cuối của trang trước
         anchor = '#' + text['unit'] if text is not page['texts'][0] else ''
         names = page.get('heading') or part_name(text)
-        if page['key'] in ('kn', 'vp') and here and page['tiers'][0] != here['tiers'][0] and page['tiers'][0] != names[0]:
+        if page['key'] in ('kn', 'vp', 'ap') and here and page['tiers'][0] != here['tiers'][0] and page['tiers'][0] != names[0]:
             names = tuple('%s · %s' % (page['tiers'][0], n) for n in names)
         shown = both(names)
         name = '%s ' + shown if arrow == '‹' else shown + ' %s'
@@ -924,7 +989,7 @@ def tree_of(edition, items):
         return out
 
     def branch(key, nikaya):
-        if key == 'vp':      # Tạng Luật không có tầng bộ: các sách đứng thẳng dưới Tạng
+        if key in ('vp', 'ap'):      # Tạng Luật, Tạng Thắng Pháp không có tầng bộ: các sách đứng thẳng dưới Tạng
             return tiers([p for p in items if p['key'] == key], 0)
         if 'vaggas' not in nikaya:
             return node(*nikaya['name'], c=tiers([p for p in items if p['key'] == key], 0))

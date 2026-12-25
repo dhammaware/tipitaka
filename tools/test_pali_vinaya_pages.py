@@ -78,9 +78,9 @@ assert tiers['vp-prj-2-1-1'] == ('Pārājikapāḷi', 'Pārājikakaṇḍa', 'Pa
 assert tiers['vp-pv-5'] == ('Parivārapāḷi',) and tiers['vp-pv-6-1'] == ('Parivārapāḷi', 'Ekuttarikaṃ'), (tiers['vp-pv-5'], tiers['vp-pv-6-1'])
 assert [tiers[i][0] for i in ('vp-prj-1', 'vp-pct-1-1-1-1', 'vp-mv-1', 'vp-cv-1-1', 'vp-pv-2-1-1')] == ['Pārājikapāḷi', 'Pācittiyapāḷi', 'Mahāvaggapāḷi', 'Cullavaggapāḷi', 'Parivārapāḷi']
 
-# 5. cây thư mục: Tạng Luật đứng trước Tạng Kinh, khoá k trùng tên thư mục trang; mọi trang Luật có đúng một lá trỏ tới
+# 5. cây thư mục: Tạng Luật đứng trước Tạng Kinh, rồi Tạng Thắng Pháp, khoá k trùng tên thư mục trang; mọi trang Luật có đúng một lá trỏ tới
 tree = json.loads(P.read(os.path.join(P.OUT, 'bjt/tree.json')))
-assert [(n['k'], n['t']) for n in tree] == [('vinaya', 'Tạng Luật'), ('sutta', 'Tạng Kinh')]
+assert [(n['k'], n['t']) for n in tree] == [('vinaya', 'Tạng Luật'), ('sutta', 'Tạng Kinh'), ('abhidhamma', 'Tạng Thắng Pháp')]
 leaves = []
 
 
