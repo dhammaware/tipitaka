@@ -8,14 +8,16 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 't
 LINES = os.path.join(ROOT, 'source', 'pdf-lines')
 OUT = os.path.join(ROOT, 'vinaya')
 BASE = 'https://www.tamtangpaliviet.net/TTPV/'
-# tập -> tên sách, tiền tố mã bài (mv: Mahāvagga), ngày tải PDF, số trang tệp trừ số trang in
+# tập -> tên sách, tiền tố mã bài (mv: Mahāvagga, cv: Cullavagga), ngày tải PDF, số trang tệp trừ số trang in
 VOLUMES = {4: {'work': 'Đại Phẩm, tập I (Mahāvaggapāḷi)', 'prefix': 'mv', 'retrieved': '2026-12-25', 'offset': 42,
                'unmarked': {311: 1}},    # mục phụ chú có trong sách mà trong câu không có dấu [*] trỏ tới
            5: {'work': 'Đại Phẩm, tập II (Mahāvaggapāḷi)', 'prefix': 'mv', 'retrieved': '2026-12-25', 'offset': 40, 'unmarked': {},
-               'misprinted': {119: 219}}}    # phụ chú in "TRANG 79" nhưng dấu [*] và lời câu ở trang in 179: {trang tệp theo sách: trang thật}
+               'misprinted': {119: 219}},    # phụ chú in "TRANG 79" nhưng dấu [*] và lời câu ở trang in 179: {trang tệp theo sách: trang thật}
+           6: {'work': 'Tiểu Phẩm, tập I (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 42, 'unmarked': {}}}
 STARS = {'*****', '--ooOoo--'}
 CHAPTER = re.compile(r'^([IVX]+)\. CHƯƠNG ')
 CLOSING = re.compile(r'^(Dứt )?tụng phẩm ', re.I)
+SECTION = re.compile(r'^(\d+)\. ')    # tiêu đề mục có đánh số ở Tiểu Phẩm: "1. HÀNH SỰ KHIỂN TRÁCH:"
 PARA = re.compile(r'^(\d+)\.(?=\s|[^\d\s])')
 MARK = re.compile(r'\s*⟦(\[\*\])?(\d*)⟧')
 ROMAN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12}
@@ -70,13 +72,17 @@ def appendix(rows, offset, misprinted):
     return out
 
 
+def is_caps(t): t = plain(t); return t == t.upper() and t != t.lower()
+
+
 def paragraphs(rows, left, indent):
     """Ghép dòng thành khối theo lề: thụt vào là đoạn mới, sát lề là dòng nối, còn lại là dòng giữa trang (hoặc lời ký tên ở lề phải)."""
     units = []
     for r in rows:
         t, big = r['t'], r['size'] > 16
         if abs(r['x0'] - left) <= 1 and units and units[-1]['kind'] == 'body': units[-1]['t'] = join(units[-1]['t'], t); continue
-        if abs(r['x0'] - indent) <= 2.5: kind = 'body'    # tập 5 có bốn đoạn thụt vào thêm 2 điểm
+        centred = abs(r['x0'] + r['x1'] - 595.2) < 5 and (is_caps(t) or plain(t).startswith('Dứt '))    # dòng giữa trang dài vừa đúng bằng lề thụt vào
+        if abs(r['x0'] - indent) <= 2.5 and not centred: kind = 'body'    # tập 5 có bốn đoạn thụt vào thêm 2 điểm
         else:
             assert abs(r['x0'] + r['x1'] - 595.2) < 5 or r['part'] == 'intro' and r['x0'] > 250, ('dòng lạ', r)
             kind = 'heading' if big or plain(t).startswith('TÓM LƯỢC') else 'center'
@@ -135,12 +141,22 @@ def finish(units, notes):
     return out, foot
 
 
+def section_title(units, k):
+    """Tiêu đề của mục có đánh số bắt đầu ở khối k, nối các dòng in hoa kế tiếp cho tới dấu hai chấm; không phải tiêu đề mục thì trả None."""
+    if units[k]['kind'] != 'center' or not SECTION.match(plain(units[k]['t'])) or not is_caps(units[k]['t']): return None
+    title = plain(units[k]['t'])
+    while not title.endswith(':'): k += 1; assert is_caps(units[k]['t']), ('tiêu đề mục dở dang', title); title += ' ' + plain(units[k]['t'])
+    return title
+
+
 def parts(units):
-    """Chia bài: mỗi chương, trong chương mỗi tụng phẩm. PDF không có tiêu đề tụng phẩm, chỉ có câu kết ở cuối."""
+    """Chia bài: mỗi chương, trong chương mỗi tụng phẩm (Đại Phẩm) hoặc mỗi mục có đánh số (Tiểu Phẩm).
+    PDF không có tiêu đề tụng phẩm, chỉ có câu kết ở cuối; mục có đánh số thì có tiêu đề, chia ngay trước tiêu đề."""
     out = []; begin = True
     for k, u in enumerate(units):
         t = plain(u['t'])
-        if begin or CHAPTER.match(t): out.append([]); begin = False
+        section = section_title(units, k) and not (k and CHAPTER.match(plain(units[k - 1]['t'])))
+        if begin or section or CHAPTER.match(t): out.append([]); begin = False
         out[-1].append(u)
         # Câu kết tụng phẩm, rồi dấu sao, rồi còn chánh văn thì sang tụng phẩm kế; câu đếm sự việc và phần tóm lược vẫn thuộc bài cũ.
         after = units[k + 1] if k + 1 < len(units) else None
@@ -162,9 +178,9 @@ def front_units(rows):
     entry = None
     for r in pick('contents'):
         t = r['t']
-        if r['x0'] > 440 and re.match(r'\d+$', plain(t)): entry = None; continue            # số trang đứng riêng
+        if r['x0'] > 410 and re.match(r'(\d+ - )?\d+$', plain(t)): entry = None; continue    # số trang đứng riêng ("24" hoặc "24 - 39")
         if t.startswith('- ') and out[-1]['kind'] == 'heading': out[-1]['t'] = join(out[-1]['t'], t); continue
-        if abs(r['x0'] - 115) > 1 or re.match(r'^[IVX]+\. ', plain(t)):    # tên chương có khi nằm sát lề mục lục
+        if min(abs(r['x0'] - x) for x in (115, 133, 151)) > 1.5 or re.match(r'^[IVX]+\. ', plain(t)):    # 133, 151: mục con ở tập 6; tên chương có khi nằm sát lề mục lục
             out.append({'kind': 'heading' if r['size'] > 14 or re.match(r'^[IVX]+\. ', plain(t)) else 'center', 't': t, 'page': r['page']}); entry = None; continue
         done = re.search(r'\s(\d{2,3})$', plain(t)) if r['x1'] > 470 else None               # số trang dính cuối dòng
         if done: t = t[:-len(done[1])].rstrip()
@@ -205,7 +221,9 @@ def run(vol):
         no = ROMAN[CHAPTER.match(chapter)[1]]
         for k, p in enumerate(ps, 1):
             close = next((plain(u['t']) for u in reversed(p) if u['kind'] == 'center' and CLOSING.match(plain(u['t']))), None)
-            place = {'title_vi': chapter, 'chapter_no': no, 'chapter_vi': chapter, **({'part_no': k, 'closing_title_vi': close} if len(ps) > 1 else {})}
+            title = next((x for x in (section_title(p, j) for j in range(min(2, len(p)))) if x), None)
+            assert not title or int(SECTION.match(title)[1]) == k, ('số mục không liền', title)
+            place = {'title_vi': chapter, 'chapter_no': no, 'chapter_vi': chapter, **({'part_no': k, **({'part_title_vi': title} if title else {'closing_title_vi': close})} if len(ps) > 1 else {})}
             pieces.append(('%s-%d-%d' % (prefix, no, k) if len(ps) > 1 else '%s-%d' % (prefix, no), place, p))
     pieces.append(('%s-appendix-v%d' % (prefix, vol), {'title_vi': 'Phần phụ chú'}, appendix_units([r for r in rows if r['part'] == 'appendix'])))
     docs = []

@@ -58,12 +58,17 @@ for vol, meta in g.VOLUMES.items():
     # Đầu sách: trọn chữ của lời giới thiệu và chữ viết tắt; mục lục chỉ bỏ số trang.
     for part in ('intro', 'abbreviations', 'contents'):
         lines = [r for r in rows if r['part'] == part and r['y'] < 785 and r['size'] > 13]; inside = {r['page'] for r in lines}
-        a = sorted(squeeze(''.join(re.sub(r'(^|\s)\d{2,3}$', '', g.plain(r['t'])) if part == 'contents' else r['t'] for r in lines)))
+        a = sorted(squeeze(''.join(re.sub(r'(^|\s)(\d+ - )?\d{2,3}$', '', g.plain(r['t'])) if part == 'contents' else r['t'] for r in lines)))
         assert a == sorted(squeeze(''.join(u['vi'] for u in front['units'] if u['pdf_page'] in inside))), ('đầu sách khác PDF', part)
 
     # Mục lục và các chương đã nạp khớp nhau; mỗi bài kết đúng chỗ.
     toc = [u['vi'].split(' - ')[-1].rstrip(':') for u in front['units'] if u['pdf_page'] < pages[0] and re.match(r'[IVX]+\. ', u['vi'])]
-    loaded = {}
+    loaded, done = {}, []
+    sections = []    # số mục theo từng chương ở mục lục
+    for u in front['units']:
+        if u['pdf_page'] >= pages[0]: break
+        if re.match(r'[IVX]+\. ', u['vi']): sections.append([])
+        elif sections and re.match(r'\d+\. ', u['vi']): sections[-1].append(int(u['vi'].split('.')[0]))
     for d in docs:
         if 'chapter_no' in d: loaded.setdefault(d['chapter_vi'], []).append(d)
     assert toc == [re.sub(r'^[IVX]+\. ', '', c).rstrip(':') for c in loaded], ('chương ở mục lục khác bài đã nạp', toc)
@@ -71,8 +76,14 @@ for vol, meta in g.VOLUMES.items():
         assert [d.get('part_no', 1) for d in ds] == list(range(1, len(ds) + 1)), chapter
         for d in ds:
             last = [u for u in d['units'] if u['vi'] != 'ĐẠI PHẨM ĐƯỢC ĐẦY ĐỦ.'][-1]    # lời kết cả bộ đứng sau dấu kết chương X
-            assert last['vi'] == ('--ooOoo--' if d is ds[-1] else '*****') and d['units'][0]['kind'] == ('heading' if d is ds[0] else 'body'), d['id']
-        for d in ds[:-1]: assert d['closing_title_vi'] == d['units'][-2]['vi'], d['id']
+            assert last['vi'] == ('--ooOoo--' if d is ds[-1] or 'part_title_vi' in d else '*****') and d['units'][0]['kind'] == ('heading' if d is ds[0] else 'center' if 'part_title_vi' in d else 'body'), d['id']
+        # Tiểu Phẩm: mỗi bài một mục, tiêu đề mở đầu bài, số mục liền và khớp mục lục.
+        if any('part_title_vi' in d for d in ds):
+            for d in ds: assert ' '.join(u['vi'] for u in d['units'] if u['kind'] == 'center').startswith(d['part_title_vi']), d['id']
+            assert [int(d['part_title_vi'].split('.')[0]) for d in ds] == list(range(1, len(ds) + 1)) == sections[len(done)], ('số mục khác mục lục', chapter)
+        else:
+            for d in ds[:-1]: assert d['closing_title_vi'] == d['units'][-2]['vi'], d['id']
+        done.append(chapter)
     print('ĐẠT tập %d: %d tệp, %d khối, %d trang Việt liền nhau, chữ trùng PDF từng ký tự, mục lục %d chương khớp' % (vol, len(docs), sum(len(d['units']) for d in docs), len(pages), len(toc)))
 
 for prefix, ids in expected.items():
