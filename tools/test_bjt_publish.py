@@ -119,6 +119,7 @@ def scan(root):
     allowed = bjt_page.published(root)
     pali = {os.path.join('site', 'pali', 'bjt', 'sutta', unit + '.html') for unit in pali_build_pages.bjt_units()}
     pali |= {os.path.join('site', 'pali', 'bjt', 'vinaya', p['id'] + '.html') for p in pali_build_pages.load('pages-bjt.json')['pages'] if p['pitaka'] == 'vinaya'}      # trang Tạng Luật /pali/bjt/vinaya/
+    pali |= {os.path.join('site', 'pali', 'bjt', 'abhidhamma', p['id'] + '.html') for p in pali_build_pages.load('pages-bjt.json')['pages'] if p['pitaka'] == 'abhidhamma' and pali_build_pages.is_built(p['id'])}      # trang Tạng Thắng Pháp /pali/bjt/abhidhamma/ (chỉ các sách đã dựng)
     pali |= {os.path.normpath(f) for p in search_index.PARTS if search_index.edition_of(p) == 'bjt' for f in search_index.all_files(root, p)}      # chỉ mục tìm của chính các trang ấy, kể cả tệp con của chỉ mục đã chia
     out, count = [], 0
     for folder, _, names in os.walk(os.path.join(root, 'site')):

@@ -21,8 +21,9 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PITAKAS = ('vinaya', 'sutta', 'abhidhamma')      # khoá Tạng, đúng tên thư mục trang và khoá k trong tree.json
 EDITIONS = ('bjt', 'ms')                         # hai ấn bản Pāli
-NIKAYAS = ('dn', 'mn', 'sn', 'an', 'kn', 'vp')    # các bộ của ấn bản Pāli: chữ đầu mã bài (dn-1-1, dn16); vp là Tạng Luật (chỉ ấn bản bjt), trang ở thư mục vinaya
-PARTS = PITAKAS + tuple('%s/%s' % (e, n) for e in EDITIONS for n in NIKAYAS if (e, n) != ('ms', 'vp'))
+NIKAYAS = ('dn', 'mn', 'sn', 'an', 'kn', 'vp', 'ap')    # các bộ của ấn bản Pāli: chữ đầu mã bài (dn-1-1, dn16); vp là Tạng Luật, ap là Tạng Thắng Pháp (chỉ ấn bản bjt), trang ở thư mục vinaya, abhidhamma
+FOLDERS = {'vp': 'vinaya', 'ap': 'abhidhamma'}   # bộ không chia nikāya: thư mục trang của Tạng; các bộ khác ở sutta
+PARTS = PITAKAS + tuple('%s/%s' % (e, n) for e in EDITIONS for n in NIKAYAS if (e, n) not in (('ms', 'vp'), ('ms', 'ap')))
 PAGES = 'site/vi/vinaya'
 INDEX = PAGES + '/search.json'
 MANIFEST = 'site/assets/search-index.json'
@@ -103,7 +104,7 @@ def edition_of(part):
 
 
 def pages_dir(part):
-    return 'site/pali/%s/%s' % (edition_of(part), 'vinaya' if part.endswith('/vp') else 'sutta') if edition_of(part) else 'site/vi/' + part
+    return 'site/pali/%s/%s' % (edition_of(part), FOLDERS.get(part.split('/')[-1], 'sutta')) if edition_of(part) else 'site/vi/' + part
 
 
 def index_file(part):
@@ -139,7 +140,7 @@ def stray_pages(root):
     """Trang Pāli không thuộc bộ nào trong NIKAYAS: không có chỉ mục nào nhận nên người đọc sẽ không tìm thấy."""
     out = []
     for edition in EDITIONS:
-        for pitaka in ('sutta', 'vinaya'):
+        for pitaka in ('sutta', 'vinaya', 'abhidhamma'):
             folder = os.path.join(root, 'site/pali/%s/%s' % (edition, pitaka))
             names = sorted(os.listdir(folder)) if os.path.isdir(folder) else []
             out += ['%s/%s' % (edition, n[:-5]) for n in names if n.endswith('.html') and nikaya_of(n) not in NIKAYAS]

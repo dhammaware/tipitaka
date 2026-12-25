@@ -122,6 +122,13 @@ assert(S.search('mahākkhandhakaṃ', '', 'bjt/vp').flat().some(h => h.r.id === 
 assert(S.search('tena kho pana samayena aññataro māṇavako', '', 'bjt/vp').flat().some(h => h.r.id === 'bjt/vp-mv-1--2'));
 assert(!S.search('------------', '', 'bjt/vp').flat().length);
 
+// Tạng Thắng Pháp đợt 1 (bjt/ap, thư mục abhidhamma): một tệp chỉ mục, tìm thấy tựa cuối bài và chữ trong bài
+await S.load('bjt/ap');
+assert.equal(JSON.parse(read('site/pali/bjt/search/ap.json')).parts, undefined);
+assert(S.search('hetugocchakaṃ', '', 'bjt/ap').flat().some(h => h.r.id.startsWith('bjt/ap-dhs-1-1#')));
+assert(S.search('saṅgahāsaṅgaha pada niddeso', '', 'bjt/ap').flat().some(h => h.r.id === 'bjt/ap-dhk-2'));
+assert(!S.search('------------', '', 'bjt/ap').flat().length);
+
 // 7d. tiếng Việt khớp trọn từng tiếng, đúng dấu đã gõ (Sư dặn 24/12/2026); so với phép đếm riêng, không dùng mã của search.js
 const suttaRows = Object.values(JSON.parse(read('site/vi/sutta/search.json')).texts).flat().filter(r => r[1] === 'vi');
 const has = (text, phrase) => ` ${text.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ')} `.includes(` ${phrase} `);

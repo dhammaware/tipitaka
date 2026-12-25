@@ -21,6 +21,9 @@ Dung lượng là byte HTML ước lượng, chữ La-tinh, gồm khung trang.
 
 BJT có 8.355 bài, Mahāsaṅgīti có 8.448 bài. Cộng 705 tệp hiện có của trang: 4.002 tệp, 20.0% trần 20.000 tệp của Cloudflare Pages.
 
+## Tạng Thắng Pháp: dựng theo đợt
+Đã nạp đủ 7 bộ, trang dựng theo ba đợt (Sư chốt 25/12/2026): đợt 1 Dhammasaṅgaṇī, Vibhaṅga, Dhātukathā, Puggalapaññatti (94 trang, 284 bài, `books` của `ap` trong `pali_build_pages.py`); đợt 2 Kathāvatthu, Yamaka; đợt 3 Paṭṭhāna. Thứ tự sách ở mục lục là thứ tự truyền thống, khai ở `books`; tệp kê giữ nguyên.
+
 ## Địa chỉ
 - Trang: `/pali/<bjt|ms>/<vinaya|sutta|abhidhamma>/<mã trang>`. Mã trang là mã bài đầu của trang.
 - Neo: mỗi bài một neo bằng mã bài, ví dụ `/pali/ms/sutta/sn1.1#sn1.3`.

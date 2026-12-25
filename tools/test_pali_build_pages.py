@@ -108,7 +108,7 @@ for ed, rows in items.items():
             assert [t['unit'] for t in p['texts']] == p['units']
             continue
         assert [P.unit_of(ed, p['key'], t['number']) for t in p['texts']] == p['units']
-assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163], 'ms': [35, 149, 0, 0, 0, 0]}
+assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 94], 'ms': [35, 149, 0, 0, 0, 0, 0]}
 assert [p['title'] for p in items['bjt']][:3] == ['Brahmajālasutta', 'Sāmaññaphalasutta', 'Ambaṭṭhasutta']
 
 # 2. BJT: ghép mọi trang lại ra đúng từng mục và từng chú thích của dữ liệu; dựng ngược từng mẩu chữ ra đúng chữ Sinhala
@@ -131,7 +131,7 @@ source = [(f, s) for f in sorted((f for f in pali_load_bjt.read_scope() if P.is_
 assert used == [(f, s['pageNum'], e['text']) for f, s in source for e in s['entries'] if e['text'] and e['text'] not in P.RULES], 'mục BJT thiếu, thừa hoặc sai thứ tự'
 notes = collections.Counter((f, s['pageNum'], e['text']) for f, s in source for e in s['footnotes'])
 twice = collections.Counter(shown) - notes
-assert not notes - collections.Counter(shown) and sorted((f, n) for f, n, _ in twice.elements()) == [('an-1', 40), ('an-3-3', 512), ('an-3-3', 544), ('kn-ap-1-53', 374), ('kn-mn-6', 344), ('mn-1-5', 672), ('sn-2-2', 320), ('sn-4-1-12', 362)], sorted((f, n) for f, n, _ in twice.elements())
+assert not notes - collections.Counter(shown) and sorted((f, n) for f, n, _ in twice.elements()) == [('an-1', 40), ('an-3-3', 512), ('an-3-3', 544), ('ap-vbh-6', 322), ('kn-ap-1-53', 374), ('kn-mn-6', 344), ('mn-1-5', 672), ('sn-2-2', 320), ('sn-4-1-12', 362)], sorted((f, n) for f, n, _ in twice.elements())
 assert len(cells) == len(want), (len(cells), len(want))
 for cell, e in zip(cells, want):
     assert squeeze(''.join(cell['parts'])) == bare(e['text']), e['text'][:80]
@@ -253,7 +253,7 @@ for p in sn:
     assert ('<details class="txs ui" id="texts" open>' in raw) == (P.LIST_FROM <= many <= P.LIST_OPEN), p['id']
 index = parsed['bjt/index.html']
 toc = [h for h, _ in index.links if h.startswith('sutta/sn-')]
-assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 and 'sn-' not in parsed['ms/index.html'].raw
+assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 + 4 and 'sn-' not in parsed['ms/index.html'].raw
 
 
 def walk(nodes):

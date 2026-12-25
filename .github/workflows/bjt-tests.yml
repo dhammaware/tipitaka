@@ -66,6 +66,8 @@ jobs:
         run: python3 -I tools/test_pali_build_pages.py
       - name: Kiểm trang Tạng Luật BJT (bài cắt giữa chừng, tựa cuối bài, cây, chỉ mục)
         run: python3 -I tools/test_pali_vinaya_pages.py
+      - name: Kiểm trang Tạng Thắng Pháp BJT (đợt 1: tên bài, số in, cây, chỉ mục)
+        run: python3 -I tools/test_pali_abhidhamma_pages.py
       - name: Kiểm phần Mahāsaṅgīti đã nạp (đổi ngược ra đúng bản gốc)
         run: python3 -I tools/test_pali_load_ms.py
       - name: Kiểm phần BJT đã nạp cho /pali/ (dựng ngược ra đúng chữ Sinhala)
