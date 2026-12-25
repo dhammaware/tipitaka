@@ -1,0 +1,205 @@
+{
+ "schema": 2,
+ "id": "kn-thig-58",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "58.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Uttarā.",
+ "group_no": 7,
+ "group_title_vi": "7. NHÓM BẢY",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "7. NHÓM BẢY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "58.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "175. “‘Sau khi cầm lấy những cái chày, những người thanh niên giã thóc. Trong khi nuôi dưỡng các con và vợ, những người thanh niên tìm kiếm tài sản.[15]",
+   "verse_no": 175,
+   "footnotes": [
+    15
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "176. Cô hãy nỗ lực theo lời dạy của đức Phật, sau khi đã làm điều ấy, không phải ân hận. Hãy mau chóng rửa các bàn chân rồi ngồi xuống một bên.[16]",
+   "verse_no": 176,
+   "footnotes": [
+    16
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "177. Sau khi đã thiết lập tâm được chuyên nhất, khéo được định tĩnh, hãy quán xét các hành là vô ngã, và không phải là tự ngã.’",
+   "verse_no": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "178. Sau khi lắng nghe lời nói của vị ni ấy, lời chỉ dạy của vị ni Paṭācārā, tôi đã rửa sạch hai bàn chân rồi đã ngồi xuống ở một góc.",
+   "verse_no": 178,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "179. Vào canh thứ nhất của đêm, tôi đã nhớ lại đời sống trước đây. Vào canh giữa của đêm, tôi đã làm trong sạch Thiên nhãn.",
+   "verse_no": 179,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "180. Vào canh cuối của đêm, tôi đã phá tan khối đống tăm tối (vô minh).[17] Có được ba Minh, tôi đã đứng lên (sau đó đi đến gặp và đã thưa rằng): ‘Các lời chỉ dạy của ni sư đã được thực hành.",
+   "verse_no": 180,
+   "footnotes": [
+    17
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "181. Tôi sẽ tôn vinh và sống (với ni sư), tựa như chư Thiên cõi Ba Mươi đối với vị Trời Sakka không bị đánh bại ở chiến trường. Tôi có ba Minh, không còn lậu hoặc.’”[18]",
+   "verse_no": 181,
+   "footnotes": [
+    18
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Trưởng lão ni Uttarā đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Uttarā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 15,
+   "vi": "Câu kệ 175 giống câu kệ 117.",
+   "italic": []
+  },
+  {
+   "n": 16,
+   "vi": "Câu kệ 176 tương tự câu kệ 13.",
+   "italic": []
+  },
+  {
+   "n": 17,
+   "vi": "Câu kệ 179 và câu kệ 180ab tương tự câu kệ 120.",
+   "italic": []
+  },
+  {
+   "n": 18,
+   "vi": "Câu kệ 181 tương tự câu kệ 121.",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

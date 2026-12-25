@@ -1,0 +1,158 @@
+{
+ "schema": 2,
+ "id": "kn-thig-49",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "49.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Candā.",
+ "group_no": 5,
+ "group_title_vi": "5. NHÓM NĂM",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "49.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "122. “Trước đây, tôi đã bị lâm cảnh bất hạnh, góa phụ và không con cái, không có các bạn bè thân quyến, tôi đã không đạt được thức ăn và y phục.",
+   "verse_no": 122,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "123. Sau khi cầm lấy cái bình bát và cây gậy, trong khi xin ăn từ nhà này sang nhà khác, trong khi bị thiêu đốt bởi lạnh và nóng, tôi đã sống bảy năm.",
+   "verse_no": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "124. Về sau, tôi đã nhìn thấy vị tỳ khưu ni có sự nhận được cơm ăn và nước uống, tôi đã đi đến gần và đã nói rằng: ‘Hãy cho tôi xuất gia sống đời không nhà.’",
+   "verse_no": 124,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "125. Và vị ni Paṭācarā ấy, vì lòng bi mẫn, đã cho tôi xuất gia, sau đó đã giáo huấn và đã khuyến khích tôi về mục đích cao cả.",
+   "verse_no": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "126. Sau khi lắng nghe lời nói của vị ni ấy, tôi đã làm theo lời chỉ dạy. Lời giáo huấn của ni sư là không vô ích; tôi có ba Minh, không còn lậu hoặc.’”",
+   "verse_no": 126,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Trưởng lão ni Candā đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Candā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Nhóm Năm được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

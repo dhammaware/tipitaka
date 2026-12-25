@@ -1,0 +1,407 @@
+{
+ "schema": 2,
+ "id": "kn-thag-255",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "255.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Aṅgulimāla.",
+ "group_no": 16,
+ "group_title_vi": "16. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "255.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "866. “Này ông Sa-môn, trong khi ông đang đi, ông lại nói: ‘Ta đã đứng lại,’ còn tôi đã đứng lại thì ông lại nói: ‘Ngươi chưa đứng lại.’ Này ông Sa-môn, tôi hỏi ông về ý nghĩa này: ‘Tại sao ông đã đứng lại, còn tôi thì chưa đứng lại?’",
+   "verse_no": 866,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "867. ‘Này Aṅgulimāla, Ta luôn luôn đứng lại sau khi đã ngưng hẳn việc hành hạ đối với tất cả chúng sanh, còn ngươi thì không tự hạn chế đối với các sinh mạng, vì thế Ta đã đứng lại, còn ngươi thì chưa đứng lại.’",
+   "verse_no": 867,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "868. Quả thật, vị đại ẩn sĩ, bậc Sa-môn đã đi vào khu rừng lớn, lâu nay đã được con kính ngưỡng. Sau khi nghe Ngài nói câu kệ ngôn gắn liền với Giáo Pháp, con đây sẽ từ bỏ ngàn điều xấu xa.",
+   "verse_no": 868,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "869. Nói như vậy, kẻ cướp đã quăng bỏ thanh gươm và vũ khí vào hố, vào khe núi, vào vực thẳm. Kẻ cướp đã đảnh lễ các bàn chân của đấng Thiện Thệ, rồi ngay tại chỗ ấy đã cầu xin đức Phật việc xuất gia.",
+   "verse_no": 869,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "870. Và đức Phật, đấng Bi Mẫn, vị Đại Ẩn Sĩ, bậc Đạo Sư của thế gian luôn cả chư Thiên, khi ấy đã nói với vị ấy rằng: ‘Này tỳ khưu, hãy đến;’ chính điều này đã là trạng thái tỳ khưu đối với vị ấy.",
+   "verse_no": 870,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "871. Và vị nào trước đây đã bị xao lãng, về sau không bị xao lãng, vị ấy chiếu sáng thế gian này, tựa như mặt trăng được thoát khỏi đám mây.",
+   "verse_no": 871,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "872. Đối với vị nào, nghiệp ác đã tạo được chận đứng nhờ vào thiện pháp, vị ấy chiếu sáng thế gian này, tựa như mặt trăng được thoát khỏi đám mây.",
+   "verse_no": 872,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "873. Thật vậy, vị tỳ khưu trẻ tuổi nào gắn bó vào lời dạy của đức Phật, vị ấy chiếu sáng thế gian này, tựa như mặt trăng được thoát khỏi đám mây.",
+   "verse_no": 873,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "874. Mong rằng ngay cả những kẻ thù của tôi hãy lắng nghe lời giảng về Giáo Pháp. Mong rằng ngay cả những kẻ thù của tôi hãy gắn bó vào lời dạy của đức Phật. Mong rằng ngay cả những kẻ thù của tôi hãy kết giao với những người tốt, là những người giúp cho (người khác) hành theo Chánh Pháp.",
+   "verse_no": 874,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "875. Mong rằng chính những kẻ thù của tôi hãy lắng nghe Giáo Pháp của những vị thuyết giảng về nhẫn nại và ca ngợi về sự không chống đối vào lúc thích hợp, và mong rằng họ hãy thực hành đúng theo điều ấy.",
+   "verse_no": 875,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "876. Bởi vì con người ấy sẽ không hãm hại tôi hoặc bất cứ người nào khác, có thể đạt được sự an tịnh tuyệt đối, có thể bảo vệ các loài cử động hoặc không cử động.",
+   "verse_no": 876,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "877. Thật vậy, những người đào kênh dẫn nước, những người làm tên uốn thẳng cây tên, những người thợ mộc uốn nắn thanh gỗ, những vị sáng suốt huấn luyện bản thân.",
+   "verse_no": 877,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "878. Nhiều người thuần phục bằng gậy gộc, bằng các móc câu và các roi vọt. Tôi được thuần phục không bằng gậy, không bằng dao bởi vị như thế ấy.",
+   "verse_no": 878,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "879. ‘Người Vô Hại’ là tên của tôi, trước đây là kẻ hãm hại. Hôm nay, tôi có tên đúng đắn, tôi không hãm hại bất cứ người nào.",
+   "verse_no": 879,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "880. Trước đây, tôi đã là kẻ cướp, được biết tiếng là ‘Aṅgulimāla.’ Trong khi bị cuốn trôi bởi vòng nước lũ mạnh mẽ, tôi đã đi đến nương nhờ đức Phật.",
+   "verse_no": 880,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "881. Trước đây, tôi đã có bàn tay vấy máu, được biết tiếng là ‘Aṅgulimāla.’ Hãy nhìn xem việc đi đến nương nhờ, (nhờ vậy) lối dẫn đến hiện hữu đã được xóa sạch.",
+   "verse_no": 881,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "882. Sau khi tạo ra nhiều nghiệp như thế ấy, có sự đưa đến khổ cảnh, chịu tác động bởi quả thành tựu của nghiệp, tôi thọ dụng thức ăn không phải nợ nần.",
+   "verse_no": 882,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "883. Những kẻ ngu si, có trí tồi, bám víu vào sự xao lãng, còn những người thông minh bảo vệ sự không xao lãng, tựa như bảo vệ tài sản hạng nhất.",
+   "verse_no": 883,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "884. Ngươi chớ bám víu vào sự xao lãng, chớ bám víu vào sự thân thiết với niềm thích thú dục trần, bởi vì người không bị xao lãng, trong khi tham thiền, đạt được sự an lạc tối thượng.",
+   "verse_no": 884,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "885. Việc đi đến (gặp đức Phật) của tôi là tốt đẹp, không phải là việc tránh xa (Ngài), điều ấy đã được khuyên bảo một cách sái quấy đến tôi là không đúng; trong số các pháp được phân hạng, tôi đã đạt đến pháp cao nhất.",
+   "verse_no": 885,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "886. Việc đi đến (gặp đức Phật) của tôi là tốt đẹp, không phải là việc tránh xa (Ngài), điều ấy đã được khuyên bảo một cách sái quấy đến tôi là không đúng; ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.",
+   "verse_no": 886,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "887. Ở khu rừng hoặc ở gốc cây, ở những núi non hoặc ở những hang động, tại nơi ấy, ở ngay tại nơi ấy, vào lúc ấy, tôi đã đứng, với tâm tư chấn động.",
+   "verse_no": 887,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "888. Tôi nằm, tôi đứng một cách an lạc, tôi duy trì mạng sống một cách an lạc, không còn có bẫy sập của Ma Vương, tôi đã được bậc Đạo Sư thương xót.",
+   "verse_no": 888,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "889. Trước đây, tôi đã là dòng dõi Bà-la-môn, là cao quý từ hai tộc (cha và mẹ), hôm nay tôi đây là người con trai của đức Thiện Thệ, đấng Pháp Vương, bậc Đạo Sư.",
+   "verse_no": 889,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "890. Có tham ái đã được xa lìa, không còn chấp thủ, có cánh cửa (của các giác quan) đã được canh phòng, đã khéo được thu thúc, sau khi tiêu diệt gốc rễ của sầu khổ, tôi đã đạt được sự cạn kiệt của các lậu hoặc.",
+   "verse_no": 890,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "891. Bậc Đạo Sư đã được tôi hầu hạ, lời dạy của đức Phật đã được thực hành, vật mang nặng đã được đặt xuống, lối dẫn đến hiện hữu đã được xóa sạch.”",
+   "verse_no": 891,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Aṅgulimāla đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Aṅgulimāla.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

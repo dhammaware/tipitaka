@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-3-1",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   504
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "ඛම්භකතවග්ගො",
+   "latin": "khambhakatavaggo",
+   "content_hash": "94fd0167ee64b69e976fb78d172b87040136178a7474db929826f55960ef0804",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 3. 1.",
+   "latin": "8. 3. 1.",
+   "content_hash": "a573221462e72046b84d043fa4211621231c980f5ba5f9ae34b7467ea8e3bb4c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ ඛම්භකතා අන්තරඝරෙ ගච්ඡන්ති -පෙ-",
+   "latin": "tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena chabbaggiyā bhikkhū khambhakatā antaraghare gacchanti -pe-",
+   "content_hash": "a6a93cbaa59dcae8c6f2b326c4063b9a3ac11c73ad53a887d288c42e39521322",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      22,
+      31
+     ],
+     "latin": [
+      29,
+      40
+     ]
+    },
+    {
+     "native": [
+      39,
+      45
+     ],
+     "latin": [
+      50,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න ඛම්භකතො අන්තරඝරෙ ගමිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na khambhakato antaraghare gamissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "68083395cce9674221ffe841ceaee684548bf3eb7b7ae2fae010912622977605",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      45
+     ],
+     "latin": [
+      0,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න ඛම්භකතෙන අන්තරඝරෙ ගන්තබ්බං. යො අනාදරියං පටිච්ච එකතො වා උභතො වා ඛම්භං කත්වා අන්තරඝරෙ ගච්ඡති ආපත්ති දුක්කටස්ස.",
+   "latin": "na khambhakatena antaraghare gantabbaṃ. yo anādariyaṃ paṭicca ekato vā ubhato vā khambhaṃ katvā antaraghare gacchati āpatti dukkaṭassa.",
+   "content_hash": "7d9eaca3660c2688c07670eafa7f0e3fb0f7ce6ec0b69ef2d3653c6fce7e595f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති - අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti - asañcicca -pe- ādikammikassāti.",
+   "content_hash": "6d71d60b3e9c5f87120418e105fdd315f8a978c4141ba5fea6536bc9b1aab53f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 504,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "පඨමසික්ඛාපදං.",
+   "latin": "paṭhamasikkhāpadaṃ.",
+   "content_hash": "6f6884946470583ed1eec58b1c3c688eb67a4e34a45ddb0574fc2c17623ac6fe",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

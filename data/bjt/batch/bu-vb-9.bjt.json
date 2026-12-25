@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-9",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   558
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p558-1",
+   "marker": "1",
+   "page": 558,
+   "native": "තස්සපාපියසිකා – මඡසං",
+   "latin": "tassapāpiyasikā – machasaṃ"
+  },
+  {
+   "id": "p558-2",
+   "marker": "2",
+   "page": 558,
+   "native": "මහාවිභඞ්ගො – මඡසං",
+   "latin": "mahāvibhaṅgo – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො සත්ත අධිකරණසමථා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto satta adhikaraṇasamathā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "5d57ab54c8ae4c2b03c8373c40e69e9a0daf7a6a1a2177b90f2979e617cec724",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. උප්පන්නුප්පන්නානං අධිකරණානං සමථාය වූපසමාය සම්මුඛාවිනයො දාතබ්බො, සතිවිනයො දාතබ්බො, අමූළ්හවිනයො දාතබ්බො, පටිඤ්ඤාය කාරෙතබ්බං, යෙභුය්යසිකා, තස්සපාපිය්යසිකා, තිණවත්ථාරකොති.",
+   "latin": "1. uppannuppannānaṃ adhikaraṇānaṃ samathāya vūpasamāya sammukhāvinayo dātabbo, sativinayo dātabbo, amūḷhavinayo dātabbo, paṭiññāya kāretabbaṃ, yebhuyyasikā, tassapāpiyyasikā, tiṇavatthārakoti.",
+   "content_hash": "b3c95d6dccc13e2ec8f34c8d68bd472895e859b72fcb1476095427bb08b10d08",
+   "note_refs": [
+    {
+     "ref": "p558-1",
+     "native_offset": 154,
+     "latin_offset": 173
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. උද්දිට්ඨා ඛො ආයස්මන්තො සත්ත අධිකරණසමථා ධම්මා. තත්ථායස්මන්තෙ පුච්ඡාමි කච්චිත්ථ පරිසුද්ධා. දුතියම්පි පුච්ඡාමි කච්චිත්ථ පරිසුද්ධා. තතියම්පි පුච්ඡාමි කච්චිත්ථ පරිසුද්ධා. පරිසුද්ධෙත්ථායස්මන්තො තස්මා තුණ්හී එවමෙතං ධාරයාමීති.",
+   "latin": "2. uddiṭṭhā kho āyasmanto satta adhikaraṇasamathā dhammā. tatthāyasmante pucchāmi kaccittha parisuddhā. dutiyampi pucchāmi kaccittha parisuddhā. tatiyampi pucchāmi kaccittha parisuddhā. parisuddhetthāyasmanto tasmā tuṇhī evametaṃ dhārayāmīti.",
+   "content_hash": "0b99387684a195d59f5bda5d1e8b80794afca8898a19ed237247a0ab8eca0c4b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 3
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "අධිකරණසමථා.",
+   "latin": "adhikaraṇasamathā.",
+   "content_hash": "e95d0ca851a7eda9619eebcee66f9c63cedebae497e9eddaca9cbc4ba2818f7f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. උද්දිට්ඨං ඛො ආයස්මන්තො නිදානං, උද්දිට්ඨා චත්තාරො පාරාජිකා ධම්මා. උද්දිට්ඨා තෙරස සඞ්ඝාදිසෙසා ධම්මා. උද්දිට්ඨා ද්වෙ අනියතා ධම්මා. උද්දිට්ඨා තිංස නිස්සග්ගියා පාචිත්තියා ධම්මා. උද්දිට්ඨා ද්වෙ නවුති පාචිත්තියා ධම්මා. උද්දිට්ඨා චත්තාරො පාටිදෙසනීයා ධම්මා. උද්දිට්ඨා සෙඛියා ධම්මා. උද්දිට්ඨා සත්ත අධිකරණසමථා ධම්මා. එත්තකං තස්ස භගවතො සුත්තාගතං සුත්තපරියාපන්නං අන්වද්ධමාසං උද්දෙසං ආගච්ඡති, තත්ථ සබ්බෙහෙව සමග්ගෙහි සම්මොදමානෙහි අවිවදමානෙහි සික්ඛිතබ්බන්ති.",
+   "latin": "3. uddiṭṭhaṃ kho āyasmanto nidānaṃ, uddiṭṭhā cattāro pārājikā dhammā. uddiṭṭhā terasa saṅghādisesā dhammā. uddiṭṭhā dve aniyatā dhammā. uddiṭṭhā tiṃsa nissaggiyā pācittiyā dhammā. uddiṭṭhā dve navuti pācittiyā dhammā. uddiṭṭhā cattāro pāṭidesanīyā dhammā. uddiṭṭhā sekhiyā dhammā. uddiṭṭhā satta adhikaraṇasamathā dhammā. ettakaṃ tassa bhagavato suttāgataṃ suttapariyāpannaṃ anvaddhamāsaṃ uddesaṃ āgacchati, tattha sabbeheva samaggehi sammodamānehi avivadamānehi sikkhitabbanti.",
+   "content_hash": "2e2cb7374cb421c6abae559c76a73f4fd1098ab34cf37fa78cb03ce2b38b216b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 558,
+    "entry": 5
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "භික්ඛුවිභඞ්ගො නිට්ඨිතො.",
+   "latin": "bhikkhuvibhaṅgo niṭṭhito.",
+   "content_hash": "c59f4e8d540a468e8252bc24f1e920e47b83cc80711e2f60f1d065dad70437d0",
+   "note_refs": [
+    {
+     "ref": "p558-2",
+     "native_offset": 13,
+     "latin_offset": 15
+    }
+   ],
+   "bold": []
+  }
+ ]
+}

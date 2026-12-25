@@ -1,0 +1,350 @@
+{
+ "schema": 2,
+ "id": "kn-pv-2-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 5",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Maṭṭakuṇḍalī là thứ năm.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 5",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "186. “Ngươi đã được trang điểm, có bông tai đã được đánh bóng, có mang tràng hoa, có bôi xức trầm hương màu vàng, sau khi giơ hai cánh tay lên rồi than khóc ở giữa khu rừng, ngươi bị khổ đau điều gì?”[13]",
+   "verse_no": 186,
+   "footnotes": [
+    13
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "187. “Khung xe làm bằng vàng, rực rỡ, được phát sanh lên cho tôi. Tôi không tìm ra cặp bánh xe cho nó. Vì nỗi khổ đau ấy, tôi sẽ từ bỏ mạng sống.”",
+   "verse_no": 187,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "188. “Nó làm bằng vàng, làm bằng ngọc ma-ni, làm bằng hồng ngọc, hay làm bằng bạc? Này người thanh niên hiền thiện, ngươi hãy nói với ta. Ta sẽ giúp cho ngươi đạt được cặp bánh xe.”",
+   "verse_no": 188,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "189. Người thanh niên ấy đã nói với ông ấy rằng: “Ở đây, mặt trăng và mặt trời được nhìn thấy; cỗ xe của tôi, làm bằng vàng, được chói sáng với cặp bánh xe ấy.”",
+   "verse_no": 189,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "190. “Này người thanh niên, ngươi quả thật khờ dại, ngươi mong mỏi vật không thể mong mỏi. Ta nghĩ rằng ngươi sẽ chết bởi vì ngươi sẽ không đạt được mặt trăng và mặt trời.”",
+   "verse_no": 190,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "191. “Việc đi và đến (của mặt trăng và mặt trời) còn được nhìn thấy. Ở đây, màu sắc và bản chất của cả hai là theo trình tự. Trái lại, người chết, đã qua đời, không được nhìn thấy. Vậy ở đây, trong hai người đang khóc lóc, người nào khờ dại hơn?”",
+   "verse_no": 191,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "192. “Này người thanh niên, quả nhiên ngươi nói đúng sự thật. Trong hai người đang khóc lóc, chính ta là khờ dại hơn. Ta đang mong mỏi người chết, đã qua đời, ví như đứa bé trai đang khóc đòi mặt trăng.”",
+   "verse_no": 192,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "193. “Quả thật, trong khi tôi đang bị thiêu đốt tựa như ngọn lửa được rưới bơ lỏng, người ấy có thể dập tắt tất cả nỗi buồn bực như là đang rưới nước xuống.",
+   "verse_no": 193,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "194. Khi tôi bị sầu muộn chế ngự, người nào đã xua đi nỗi sầu muộn về người con trai của tôi, người ấy quả thật đã rút ra mũi tên sầu muộn đã cắm vào trái tim của tôi.",
+   "verse_no": 194,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "195. Chính tôi đây, có mũi tên đã được rút ra, có trạng thái mát lạnh, đã được an tịnh. Này người thanh niên, sau khi lắng nghe ngươi, tôi không sầu muộn, không khóc lóc.”[14]",
+   "verse_no": 195,
+   "footnotes": [
+    14
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "196. “Phải chăng ngươi là Thiên nhân, là nhạc sĩ Thiên đình, hay là (Chúa Trời) Sakka, người đã bố thí trước đây? Ngươi là ai, hay là con trai của ai, làm thế nào chúng tôi có thể nhận biết ngươi?”",
+   "verse_no": 196,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "197. “Đứa con trai nào mà ông đã tự mình thiêu đốt ở nơi hỏa táng rồi than vãn và khóc lóc, người ấy chính là tôi; sau khi làm việc thiện, tôi đã đạt đến sự cộng trú ở cõi Ba Mươi (Ba).”",
+   "verse_no": 197,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "198. “Chúng tôi đã không nhìn thấy vật thí ít hay nhiều của ngươi trong khi ngươi bố thí ở nhà mình, hay việc làm vào ngày trai giới tương tự như thế ấy; do nghiệp nào mà ngươi đã đi đến thế giới của chư Thiên?”",
+   "verse_no": 198,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "199. “Tôi là người có bệnh, bị khổ sở, là người bệnh, có dáng vóc bệnh hoạn ở trong căn nhà của mình. Tôi đã nhìn thấy đức Phật, bậc đã xa lìa ô nhiễm, vị đã vượt qua hoài nghi, đấng Thiện Thệ, có trí tuệ tuyệt vời.",
+   "verse_no": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "200. Chính tôi đây, với ý vui mừng, với tâm tịnh tín, đã thực hiện việc chắp tay đến đức Như Lai. Sau khi làm việc thiện ấy, tôi đã đạt đến sự cộng trú ở cõi Ba Mươi (Ba).”",
+   "verse_no": 200,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "201. “Thật là kỳ diệu, phi thường! Quả thành tựu này của việc chắp tay là như thế. Tôi cũng vậy, với ý vui mừng, với tâm tịnh tín, tôi đi đến nương nhờ đức Phật ngay ngày hôm nay.”",
+   "verse_no": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "202. “Ngay ngày hôm nay, với tâm tịnh tín ông hãy đi đến nương nhờ đức Phật, Giáo Pháp, và Hội Chúng. Tương tự y như thế, ông hãy thọ trì năm điều học không bị bể vỡ hay sứt mẻ.",
+   "verse_no": 202,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "203. Ông hãy lập tức kiêng chừa việc giết hại mạng sống, hãy xa lánh vật chưa được cho (việc trộm cắp) ở trên đời, chớ có việc uống chất say và nói lời dối trá, và hãy vui thích (chỉ) với người vợ của mình.”",
+   "verse_no": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "204. “Thưa vị Dạ-xoa, ngài là người mong mỏi sự tốt đẹp cho tôi. Thưa vị Thiên nhân, ngài là người mong mỏi sự lợi ích cho tôi. Tôi thực hành lời nói của ngài; ngài là thầy dạy học của tôi.",
+   "verse_no": 204,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "205. Tôi đi đến nương nhờ đức Phật, luôn cả Giáo Pháp vô thượng, và tôi đi đến nương nhờ Hội Chúng thuộc về vị Trời của nhân loại.",
+   "verse_no": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "206. Tôi lập tức kiêng chừa việc giết hại mạng sống, tôi xa lánh vật chưa được cho (việc trộm cắp) ở trên đời, không có việc uống chất say, và tôi không nói lời dối trá, và tôi vui thích (chỉ) với người vợ của mình.”",
+   "verse_no": 206,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Maṭṭakuṇḍalī là thứ năm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 13,
+   "vi": "Câu chuyện này giống như câu chuyện Thiên Cung của Maṭṭakuṇḍalī ở Vimānavatthupāḷi - Chuyện Thiên Cung (các trang 198-203).",
+   "italic": [
+    "Thiên Cung của Maṭṭakuṇḍalī",
+    "Vimānavatthupāḷi",
+    "Chuyện",
+    "Thiên Cung"
+   ]
+  },
+  {
+   "n": 14,
+   "vi": "Ba câu kệ 193-195 là lời vị Bà-la-môn ca ngợi người thanh niên (Sđd. 326).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

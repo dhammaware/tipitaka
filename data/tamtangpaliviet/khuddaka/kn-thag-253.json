@@ -1,0 +1,429 @@
+{
+ "schema": 2,
+ "id": "kn-thag-253",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "253.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Sela.",
+ "group_no": 16,
+ "group_title_vi": "16. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "253.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "818. “‘Bạch Thế Tôn, ngài có thân hình vẹn toàn, có ánh sáng rực rỡ, được thiện sanh, có vẻ đáng mến, có màu da như vàng, có răng trắng tinh, có sự tinh tấn.",
+   "verse_no": 818,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "819. Bởi vì những đặc điểm nào hiện hữu ở người được thiện sanh, tất cả các đặc điểm ấy, những tướng trạng của bậc đại nhân, đều có ở thân thể của Ngài.",
+   "verse_no": 819,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "820. Ngài có cặp mắt trong sáng, khuôn mặt đầy đặn, cao to, đứng ngay thẳng, oai vệ; ở giữa hội chúng Sa-môn, Ngài chói sáng tựa như mặt trời.",
+   "verse_no": 820,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "821. Là vị tỳ khưu có vóc dáng đẹp đẽ, có làn da giống như vàng, có màu da tối thượng như vậy, Ngài cần gì với bản thể Sa-môn?",
+   "verse_no": 821,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "822. Ngài xứng đáng để trở thành vị vua, đấng Chuyển Luân, người xa phu xuất sắc, bậc có sự chiến thắng khắp bốn phương, chúa tể của Jambusaṇḍa.",
+   "verse_no": 822,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "823. Các vị Sát-đế-lỵ, các tộc trưởng, các vị vua đều phục tùng ngài; ngài là vị vua đứng đầu các vị vua, là chúa của loài người. Thưa ngài Gotama, xin ngài hãy cai trị vương quốc.’",
+   "verse_no": 823,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "(Đức Thế Tôn nói với Sela:)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "824. ‘Này Sela, Ta là đức vua, đấng Pháp vương vô thượng. Ta chuyển vận bánh xe theo Giáo Pháp, là bánh xe không thể bị chuyển vận ngược lại.’",
+   "verse_no": 824,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "(Vị Bà-la-môn Sela nói rằng:)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "825. ‘Ngài tự xưng là bậc Toàn Giác, đấng Pháp vương vô thượng. Thưa ngài Gotama, Ngài nói rằng: - Ngài chuyển vận bánh xe theo Giáo Pháp.",
+   "verse_no": 825,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "826. Vậy vị nào là tướng quân của ngài, là đệ tử tiếp nối bậc Đạo Sư? Vị nào tiếp tục vận chuyển cho Ngài bánh xe Pháp đã được chuyển vận này?",
+   "verse_no": 826,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "(Đức Thế Tôn nói với Sela:)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "827. ‘Bánh xe đã được Ta chuyển vận là bánh xe Pháp vô thượng, Sāriputta, kế thừa đức Như Lai, tiếp tục vận chuyển.",
+   "verse_no": 827,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "828. Điều cần biết rõ đã được biết rõ, việc cần tu tập đã được tu tập, cái cần dứt bỏ đã được Ta dứt bỏ; này Bà-la-môn, vì thế Ta là đức Phật.",
+   "verse_no": 828,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "829. Này Bà-la-môn, ngươi hãy dẹp bỏ sự hoài nghi về Ta, ngươi hãy xác quyết; việc gặp gỡ các bậc Toàn Giác thường xuyên là điều khó đạt được.",
+   "verse_no": 829,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "830. Quả vậy, việc tái xuất hiện ở thế gian của những vị này là điều khó đạt được. Này Bà-la-môn, Ta đây là bậc Toàn Giác, phẫu thuật gia vô thượng.",
+   "verse_no": 830,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "831. Ta có tư cách Phạm Thiên, không thể so sánh, người có sự tiêu diệt các đạo binh của Ma Vương, sau khi chế ngự tất cả đối thủ, Ta hân hoan, không có sự sợ hãi từ bất cứ đâu.’",
+   "verse_no": 831,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "832. ‘Này các vị, các vị hãy lắng nghe lời mà bậc Hữu Nhãn, nhà phẫu thuật, đấng Đại Hùng phát biểu, tựa như con sư tử rống ở khu rừng.",
+   "verse_no": 832,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "833. Người nào, cho dầu là kẻ có dòng dõi thấp kém, sau khi nhìn thấy bậc có tư cách Phạm Thiên, không thể so sánh, người có sự tiêu diệt các đạo binh của Ma Vương, mà không tịnh tín?",
+   "verse_no": 833,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "834. Ai là người muốn theo ta, hoặc ai không muốn thì hãy đi đi. Tại đây, ta sẽ xuất gia trong sự chứng minh của bậc có trí tuệ cao quý.’",
+   "verse_no": 834,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "835. ‘Nếu Giáo Pháp này của đấng Chánh Đẳng Giác được thích thú đối với ngài, chúng tôi cũng sẽ xuất gia trong sự chứng minh của bậc có trí tuệ cao quý.’",
+   "verse_no": 835,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "836. Ba trăm vị Bà-la-môn này đã chắp tay thỉnh cầu: ‘Bạch đức Thế Tôn, chúng con sẽ sống Phạm hạnh trong sự hiện diện của Ngài.’",
+   "verse_no": 836,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "(Đức Thế Tôn nói với Sela:)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "837. ‘Phạm hạnh đã khéo được thuyết giảng, hoàn toàn hiển nhiên, không bị chi phối bởi thời gian, việc xuất gia trong Giáo Pháp ấy không phải là vô ích đối với người đang (ra sức) học tập, không bị xao lãng.’",
+   "verse_no": 837,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "838. ‘Bạch đấng Hữu Nhãn, việc chúng con đi đến nương tựa vào Ngài đến hôm nay là ngày thứ tám. Bạch đức Thế Tôn, chúng con đã được huấn luyện trong Giáo Pháp của Ngài bảy đêm.",
+   "verse_no": 838,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "839. Ngài là đức Phật, Ngài là bậc Đạo Sư, Ngài là bậc Hiền Trí có sự chế ngự Ma Vương, Ngài đã chặt đứt các pháp ngủ ngầm, đã được vượt qua, Ngài giúp cho loài người này vượt qua.",
+   "verse_no": 839,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "840. Các mầm tái sanh đã được Ngài hoàn toàn vượt lên trên, các lậu hoặc đã được Ngài phá tan, tựa như con sư tử, không còn chấp thủ, sự sợ hãi và khiếp đảm đã được dứt bỏ.",
+   "verse_no": 840,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "841. Ba trăm vị tỳ khưu này đứng yên, chắp tay. Bậc đấng Anh Hùng, xin Ngài hãy duỗi ra các bàn chân, hãy để cho các bậc long tượng đảnh lễ đấng Đạo Sư.”",
+   "verse_no": 841,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Sela đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Sela.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

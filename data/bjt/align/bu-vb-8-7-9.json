@@ -1,0 +1,60 @@
+{
+ "text_id": "bu-vb-8-7-9",
+ "bjt": "data/bjt/batch/bu-vb-8-7-9.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Sekhiya phẩm 7: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 137 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k12": [
+    "số đoạn: Việt 6, BJT không"
+   ],
+   "k5": [
+    "bản Việt: \"cá hai\", có lẽ là \"cả hai\"; giữ nguyên, chờ hỏi người dịch"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "b680106b313c28c8"]
+  ],
+  "k2": [
+   [1, 83, "5535fcef6b78d4ef"]
+  ],
+  "k3": [
+   [2, 53, "5272ed6f93e46403"]
+  ],
+  "k4": [
+   [3, 62, "a02882733d875bfd"]
+  ],
+  "k5": [
+   [4, 14, "2e7ee0c45a4d0449"]
+  ],
+  "k6": [
+   [5, 11, "777ec84b012c0153"]
+  ],
+  "k7": [
+   [6, 10, "b45307a637251515"]
+  ],
+  "k8": [
+   [7, 10, "ff5ae67ffcebe60c"]
+  ],
+  "k9": [
+   [8, 39, "5bf7798dee67b67b"]
+  ],
+  "k10": [
+   [9, 12, "22d3a523b7dd6f31"]
+  ],
+  "k11": [
+   [10, 25, "e2dacb40544bf8b6"]
+  ],
+  "k12": [
+   [11, 4, "cc579d59b739fe20"]
+  ],
+  "k13": [
+   [12, 1, "62736512b3b41356"]
+  ]
+ }
+}

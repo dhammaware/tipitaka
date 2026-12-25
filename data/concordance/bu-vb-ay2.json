@@ -1,0 +1,761 @@
+{
+ "schema_version": 1,
+ "text_id": "bu-vb-ay2",
+ "layers": {
+  "bjt": {
+   "file": "data/bjt/sample/bu-vb-ay2.bjt.json",
+   "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486"
+  },
+  "ms": {
+   "file": "data/tamtangpaliviet/pali/pli-tv-bu-vb-ay2.json",
+   "source_commit": "eedd97ee7a86c26d4a4ac6d5a3f670a48bc4c62e"
+  },
+  "vi": {
+   "file": "data/tamtangpaliviet/vinaya/bu-vb-ay2.json"
+  }
+ },
+ "rows": [
+  {
+   "k": 1,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 490,
+     "entry": 6,
+     "first_word": 0,
+     "words": 2,
+     "content_hash": "e929842a6b7003e62da0a55ef079fa1db35f7ba4621f146ce9392bf00745cfed"
+    },
+    {
+     "page": 490,
+     "entry": 7,
+     "first_word": 0,
+     "words": 1,
+     "content_hash": "eee1cdaff1d603d1b0e6b92a426b6b803d6164d5371d6e166ba4c3167215b5c0"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:0.4"
+   ],
+   "vi_unit": 1
+  },
+  {
+   "k": 2,
+   "para_no": 1,
+   "bjt": [
+    {
+     "page": 490,
+     "entry": 8,
+     "first_word": 0,
+     "words": 99,
+     "content_hash": "810e019521a7a2eef86504c90fec258bf7b9da060c024b4e7ba22689a1a92bb8"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:1.1",
+    "pli-tv-bu-vb-ay2:1.2",
+    "pli-tv-bu-vb-ay2:1.3",
+    "pli-tv-bu-vb-ay2:1.4",
+    "pli-tv-bu-vb-ay2:1.5",
+    "pli-tv-bu-vb-ay2:1.6",
+    "pli-tv-bu-vb-ay2:1.7",
+    "pli-tv-bu-vb-ay2:1.8"
+   ],
+   "vi_unit": 2
+  },
+  {
+   "k": 3,
+   "para_no": 2,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 0,
+     "first_word": 0,
+     "words": 77,
+     "content_hash": "e3d1fb29059d0d77d744f67318563fa74258367237ea8395c22cfc74103db2b1"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:1.9",
+    "pli-tv-bu-vb-ay2:1.10",
+    "pli-tv-bu-vb-ay2:1.11",
+    "pli-tv-bu-vb-ay2:1.12",
+    "pli-tv-bu-vb-ay2:1.13",
+    "pli-tv-bu-vb-ay2:1.14",
+    "pli-tv-bu-vb-ay2:1.15",
+    "pli-tv-bu-vb-ay2:1.16",
+    "pli-tv-bu-vb-ay2:1.17",
+    "pli-tv-bu-vb-ay2:1.18"
+   ],
+   "vi_unit": 3
+  },
+  {
+   "k": 4,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 1,
+     "first_word": 0,
+     "words": 62,
+     "content_hash": "28077f659ad6abffa775a459ca78a7e76b36848b9d6ae1cdfce96b136fa0c22d"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:1.19.1",
+    "pli-tv-bu-vb-ay2:1.20",
+    "pli-tv-bu-vb-ay2:1.21",
+    "pli-tv-bu-vb-ay2:1.22",
+    "pli-tv-bu-vb-ay2:1.23",
+    "pli-tv-bu-vb-ay2:1.24"
+   ],
+   "vi_unit": 4
+  },
+  {
+   "k": 5,
+   "para_no": 3,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 2,
+     "first_word": 0,
+     "words": 27,
+     "content_hash": "4059d87b65a45f4e3bef1603dc31b311e52f3bbc3ff9d158a89e3f09ec516032"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.1",
+    "pli-tv-bu-vb-ay2:2.1.2"
+   ],
+   "vi_unit": 5
+  },
+  {
+   "k": 6,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 3,
+     "first_word": 0,
+     "words": 7,
+     "content_hash": "017b19dc0b74eceac376a3bd284130f1c9c19057302c5f97fce5d49b05811f1d"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.3",
+    "pli-tv-bu-vb-ay2:2.1.4"
+   ],
+   "vi_unit": 6
+  },
+  {
+   "k": 7,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 4,
+     "first_word": 0,
+     "words": 13,
+     "content_hash": "94247658bf5a28627a1f176086223068f1272b7ddc6bf57c2a36f5ca71acd987"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.5",
+    "pli-tv-bu-vb-ay2:2.1.6"
+   ],
+   "vi_unit": 7
+  },
+  {
+   "k": 8,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 5,
+     "first_word": 0,
+     "words": 5,
+     "content_hash": "1c3ba112ba1fb47989d84adc4c9983074ebc4be4964e8f680da391afb1223a63"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.7",
+    "pli-tv-bu-vb-ay2:2.1.8"
+   ],
+   "vi_unit": 8
+  },
+  {
+   "k": 9,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 5,
+     "first_word": 5,
+     "words": 7,
+     "content_hash": "1c3ba112ba1fb47989d84adc4c9983074ebc4be4964e8f680da391afb1223a63"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.9",
+    "pli-tv-bu-vb-ay2:2.1.10"
+   ],
+   "vi_unit": 9
+  },
+  {
+   "k": 10,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 6,
+     "first_word": 0,
+     "words": 4,
+     "content_hash": "e8cacce6ec585ed35192afc9d80c1c70217f801c9c594384aa666b18186a1d4b"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.11",
+    "pli-tv-bu-vb-ay2:2.1.12"
+   ],
+   "vi_unit": 10
+  },
+  {
+   "k": 11,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 7,
+     "first_word": 0,
+     "words": 9,
+     "content_hash": "6e0657209e8960a2a9b454b4aec7972c9d7bec282dc58af092a051309eaa3cd7"
+    },
+    {
+     "page": 492,
+     "entry": 8,
+     "first_word": 0,
+     "words": 5,
+     "content_hash": "d1acc2e3112cda0cab35e6b7470213a7005f1018425e6bbca45485ebe06a47ac"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.13",
+    "pli-tv-bu-vb-ay2:2.1.14"
+   ],
+   "vi_unit": 11
+  },
+  {
+   "k": 12,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 9,
+     "first_word": 0,
+     "words": 2,
+     "content_hash": "6655aec3ca0e0995e7d61bf699e34e80dd2c46499b01c87e052097ddeb98c9db"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.15",
+    "pli-tv-bu-vb-ay2:2.1.16"
+   ],
+   "vi_unit": 12
+  },
+  {
+   "k": 13,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 10,
+     "first_word": 0,
+     "words": 7,
+     "content_hash": "b206d5571e057eda15624fed20e6f94e38406ce412657dfa209d204ee01b3b5e"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.17",
+    "pli-tv-bu-vb-ay2:2.1.18"
+   ],
+   "vi_unit": 13
+  },
+  {
+   "k": 14,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 492,
+     "entry": 11,
+     "first_word": 0,
+     "words": 30,
+     "content_hash": "690b7c79a6bd040e4f39f6540291a32d9547e3cb631bd4babf48763be2a94566"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.19",
+    "pli-tv-bu-vb-ay2:2.1.20",
+    "pli-tv-bu-vb-ay2:2.1.21",
+    "pli-tv-bu-vb-ay2:2.1.22",
+    "pli-tv-bu-vb-ay2:2.1.23",
+    "pli-tv-bu-vb-ay2:2.1.24"
+   ],
+   "vi_unit": 14
+  },
+  {
+   "k": 15,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 0,
+     "first_word": 0,
+     "words": 25,
+     "content_hash": "c09379b02d2ed9adc4251d7d4afbb4ee2a95df16eb2655be9f0ae0e8f0c2bd4a"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.25",
+    "pli-tv-bu-vb-ay2:2.1.26",
+    "pli-tv-bu-vb-ay2:2.1.27",
+    "pli-tv-bu-vb-ay2:2.1.28"
+   ],
+   "vi_unit": 15
+  },
+  {
+   "k": 16,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 1,
+     "first_word": 0,
+     "words": 5,
+     "content_hash": "1f705f69e88d16968af72b1f9abad75292f6d483034c0771f7736e3733037e9c"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.29",
+    "pli-tv-bu-vb-ay2:2.1.30"
+   ],
+   "vi_unit": 16
+  },
+  {
+   "k": 17,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 2,
+     "first_word": 0,
+     "words": 11,
+     "content_hash": "d6cf24f4bf40b782021f58fe90fd2a27972056aad644a7afd60b78585ade50b8"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.31",
+    "pli-tv-bu-vb-ay2:2.1.32"
+   ],
+   "vi_unit": 17
+  },
+  {
+   "k": 18,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 3,
+     "first_word": 0,
+     "words": 2,
+     "content_hash": "8353e6c8a52c71f90836135a815258371968ab5233fcc44d2b38d14e99171daf"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.1.33",
+    "pli-tv-bu-vb-ay2:2.1.34"
+   ],
+   "vi_unit": 18
+  },
+  {
+   "k": 19,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 4,
+     "first_word": 0,
+     "words": 29,
+     "content_hash": "11d30c0485c0c20c81048e409073098587ce535e1738bda99e2f3141be4de556"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.1",
+    "pli-tv-bu-vb-ay2:2.2.2",
+    "pli-tv-bu-vb-ay2:2.2.3"
+   ],
+   "vi_unit": 19
+  },
+  {
+   "k": 20,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 5,
+     "first_word": 0,
+     "words": 18,
+     "content_hash": "1183d35a1cb417127f9132c4073add3a49b4510bef647b8bc6377301d2398980"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.4",
+    "pli-tv-bu-vb-ay2:2.2.5",
+    "pli-tv-bu-vb-ay2:2.2.6"
+   ],
+   "vi_unit": 20
+  },
+  {
+   "k": 21,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 5,
+     "first_word": 18,
+     "words": 43,
+     "content_hash": "1183d35a1cb417127f9132c4073add3a49b4510bef647b8bc6377301d2398980"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.7",
+    "pli-tv-bu-vb-ay2:2.2.8",
+    "pli-tv-bu-vb-ay2:2.2.9",
+    "pli-tv-bu-vb-ay2:2.2.10",
+    "pli-tv-bu-vb-ay2:2.2.11",
+    "pli-tv-bu-vb-ay2:2.2.12",
+    "pli-tv-bu-vb-ay2:2.2.13",
+    "pli-tv-bu-vb-ay2:2.2.14",
+    "pli-tv-bu-vb-ay2:2.2.15"
+   ],
+   "vi_unit": 21
+  },
+  {
+   "k": 22,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 6,
+     "first_word": 0,
+     "words": 46,
+     "content_hash": "94166dc99fb0d506d6b12e33172f19f91ee747c11808e74fb64fb0b95f797d6b"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.16",
+    "pli-tv-bu-vb-ay2:2.2.17",
+    "pli-tv-bu-vb-ay2:2.2.18",
+    "pli-tv-bu-vb-ay2:2.2.19",
+    "pli-tv-bu-vb-ay2:2.2.20",
+    "pli-tv-bu-vb-ay2:2.2.21",
+    "pli-tv-bu-vb-ay2:2.2.22",
+    "pli-tv-bu-vb-ay2:2.2.23",
+    "pli-tv-bu-vb-ay2:2.2.24"
+   ],
+   "vi_unit": 22
+  },
+  {
+   "k": 23,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 494,
+     "entry": 7,
+     "first_word": 0,
+     "words": 47,
+     "content_hash": "c8263bd14908dda9741a7d211822f2ff4efaa4cee681ef7af49593a68bb8ced2"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.25",
+    "pli-tv-bu-vb-ay2:2.2.26",
+    "pli-tv-bu-vb-ay2:2.2.27",
+    "pli-tv-bu-vb-ay2:2.2.28",
+    "pli-tv-bu-vb-ay2:2.2.29",
+    "pli-tv-bu-vb-ay2:2.2.30",
+    "pli-tv-bu-vb-ay2:2.2.31",
+    "pli-tv-bu-vb-ay2:2.2.32",
+    "pli-tv-bu-vb-ay2:2.2.33",
+    "pli-tv-bu-vb-ay2:2.2.34",
+    "pli-tv-bu-vb-ay2:2.2.35",
+    "pli-tv-bu-vb-ay2:2.2.36"
+   ],
+   "vi_unit": 23
+  },
+  {
+   "k": 24,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 0,
+     "first_word": 0,
+     "words": 46,
+     "content_hash": "01be7b6d75b8d2e802b2065adff8db48b30aac0c171136ca266daae2d1fe081d"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.37",
+    "pli-tv-bu-vb-ay2:2.2.38",
+    "pli-tv-bu-vb-ay2:2.2.39",
+    "pli-tv-bu-vb-ay2:2.2.40",
+    "pli-tv-bu-vb-ay2:2.2.41",
+    "pli-tv-bu-vb-ay2:2.2.42",
+    "pli-tv-bu-vb-ay2:2.2.43",
+    "pli-tv-bu-vb-ay2:2.2.44",
+    "pli-tv-bu-vb-ay2:2.2.45"
+   ],
+   "vi_unit": 24
+  },
+  {
+   "k": 25,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 1,
+     "first_word": 0,
+     "words": 37,
+     "content_hash": "a98e85644da4c335b5e82ddfca75d250f082979ebd8ac3e8b6c3cde20a7802e8"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.46",
+    "pli-tv-bu-vb-ay2:2.2.47",
+    "pli-tv-bu-vb-ay2:2.2.48",
+    "pli-tv-bu-vb-ay2:2.2.49",
+    "pli-tv-bu-vb-ay2:2.2.50",
+    "pli-tv-bu-vb-ay2:2.2.51",
+    "pli-tv-bu-vb-ay2:2.2.52"
+   ],
+   "vi_unit": 25
+  },
+  {
+   "k": 26,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 2,
+     "first_word": 0,
+     "words": 37,
+     "content_hash": "9ee18bb54d2947c5f10d81f364b721e7c35c93981179d707b3948ade858cdf4c"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.53",
+    "pli-tv-bu-vb-ay2:2.2.54",
+    "pli-tv-bu-vb-ay2:2.2.55",
+    "pli-tv-bu-vb-ay2:2.2.56",
+    "pli-tv-bu-vb-ay2:2.2.57",
+    "pli-tv-bu-vb-ay2:2.2.58",
+    "pli-tv-bu-vb-ay2:2.2.59"
+   ],
+   "vi_unit": 26
+  },
+  {
+   "k": 27,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 3,
+     "first_word": 0,
+     "words": 4,
+     "content_hash": "e2674d37bdd0926e1b87a56bdd6a502c01c29ca4108041dd8fab7840b6a1a8d5"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.60",
+    "pli-tv-bu-vb-ay2:2.2.61"
+   ],
+   "vi_unit": 27
+  },
+  {
+   "k": 28,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 4,
+     "first_word": 0,
+     "words": 7,
+     "content_hash": "9d8d6e9fe0b62615a4367a5b16da74a870794be52e5fee799e401eb82f73eb56"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:2.2.62",
+    "pli-tv-bu-vb-ay2:2.2.63"
+   ],
+   "vi_unit": 28
+  },
+  {
+   "k": 29,
+   "para_no": 4,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 5,
+     "first_word": 0,
+     "words": 37,
+     "content_hash": "c6909816f31140311b076cf3dfbc130c2354899724ed019f87dce88c4958fdc7"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.1",
+    "pli-tv-bu-vb-ay2:3.2",
+    "pli-tv-bu-vb-ay2:3.3",
+    "pli-tv-bu-vb-ay2:3.4"
+   ],
+   "vi_unit": 29
+  },
+  {
+   "k": 30,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 5,
+     "first_word": 37,
+     "words": 40,
+     "content_hash": "c6909816f31140311b076cf3dfbc130c2354899724ed019f87dce88c4958fdc7"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.5",
+    "pli-tv-bu-vb-ay2:3.6",
+    "pli-tv-bu-vb-ay2:3.7",
+    "pli-tv-bu-vb-ay2:3.8"
+   ],
+   "vi_unit": 30
+  },
+  {
+   "k": 31,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 6,
+     "first_word": 0,
+     "words": 2,
+     "content_hash": "4dc72bb13814a3cc868c87428318fe695976fde8f4b1a78b8f8ae0dbfdd7587f"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.9"
+   ],
+   "vi_unit": 31
+  },
+  {
+   "k": 32,
+   "para_no": null,
+   "bjt": [],
+   "ms": [],
+   "vi_unit": 32
+  },
+  {
+   "k": 33,
+   "para_no": 5,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 7,
+     "first_word": 0,
+     "words": 24,
+     "content_hash": "4acfa232bf78e608ac838e1ab87d32c4b63d7e57b6b7e82da72d1fbdc65b9c18"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.10",
+    "pli-tv-bu-vb-ay2:3.11",
+    "pli-tv-bu-vb-ay2:3.12",
+    "pli-tv-bu-vb-ay2:3.13",
+    "pli-tv-bu-vb-ay2:3.14",
+    "pli-tv-bu-vb-ay2:3.15",
+    "pli-tv-bu-vb-ay2:3.16",
+    "pli-tv-bu-vb-ay2:3.17",
+    "pli-tv-bu-vb-ay2:3.18",
+    "pli-tv-bu-vb-ay2:3.19"
+   ],
+   "vi_unit": 33
+  },
+  {
+   "k": 34,
+   "para_no": null,
+   "bjt": [],
+   "ms": [],
+   "vi_unit": 34
+  },
+  {
+   "k": 35,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 8,
+     "first_word": 0,
+     "words": 1,
+     "content_hash": "a01f07a086c1853c819d6ef6eba4356b5af56060b640ab70f1147d73b2f14281"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.20"
+   ],
+   "vi_unit": 35
+  },
+  {
+   "k": 36,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 9,
+     "first_word": 0,
+     "words": 9,
+     "content_hash": "d2f194c0179d75cdaf9614b828cc2d1e2659c3b7a944d633d197ab43ead8a71b"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.21",
+    "pli-tv-bu-vb-ay2:3.22",
+    "pli-tv-bu-vb-ay2:3.23",
+    "pli-tv-bu-vb-ay2:3.24"
+   ],
+   "vi_unit": 36
+  },
+  {
+   "k": 37,
+   "para_no": null,
+   "bjt": [
+    {
+     "page": 496,
+     "entry": 10,
+     "first_word": 0,
+     "words": 2,
+     "content_hash": "ee09cb477d5456b1773a9c2867f1ec188286e0b23999d1bd5e2d559d91e67c69"
+    }
+   ],
+   "ms": [
+    "pli-tv-bu-vb-ay2:3.25"
+   ],
+   "vi_unit": 37
+  },
+  {
+   "k": 38,
+   "para_no": null,
+   "bjt": [],
+   "ms": [],
+   "vi_unit": 38
+  }
+ ]
+}

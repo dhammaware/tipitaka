@@ -1,0 +1,208 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-11",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "11. PHẨM GIÀ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "11",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "11. PHẨM GIÀ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[146] 1. Nụ cười gì đây, tại sao có niềm vui, khi thường xuyên bị đốt cháy? Bị bao trùm bởi bóng tối, phải chăng các ngươi sẽ không tìm kiếm ngọn đèn?",
+   "verse_no": 146,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[147] 2. Hãy nhìn xem hình bóng đã được tô điểm, tập hợp những vết thương, đã được dựng đứng lên (với những mảnh xương), bệnh hoạn, có nhiều suy tư, đối với nó không có sự bền vững, ổn định.",
+   "verse_no": 147,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[148] 3. Thể xác này là hoàn toàn tàn tạ, ổ bệnh tật, mỏng manh. Xác thân hôi thối (sẽ) bị tan rã bởi vì mạng sống có sự chết là điểm cuối cùng.",
+   "verse_no": 148,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[149] 4. Có sự thích thú gì sau khi nhìn thấy những mảnh xương có màu trắng xám này bị quăng bỏ tứ tán tựa như những trái bầu ở vào mùa thu?",
+   "verse_no": 149,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[150] 5. (Thân này) là thành trì được làm bằng những mảnh xương, có sự bôi trét bằng thịt và máu, là nơi mà sự già, sự chết, ngã mạn, và đố kỵ ẩn náu.",
+   "verse_no": 150,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[151] 6. Các cỗ xe của đức vua, khéo được trang điểm, đương nhiên (sẽ) trở thành tàn tạ, rồi thân xác cũng đi đến sự già nua, nhưng Giáo Pháp của các bậc Thánh không đi đến sự già nua. Đúng vậy, các bậc Thánh tuyên thuyết đến các người tốt lành.",
+   "verse_no": 151,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[152] 7. Người nam này, ít chịu học hỏi, trở thành già cỗi ví như con bò mộng, các bắp thịt của kẻ ấy tăng trưởng, trí tuệ của kẻ ấy không tăng trưởng.",
+   "verse_no": 152,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[153] 8. Ta đã trải qua luân hồi trong nhiều kiếp sống không ngừng nghỉ, trong khi tìm kiếm người thợ làm nhà; sự sanh tái diễn là khổ đau.",
+   "verse_no": 153,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[154] 9. Hỡi người thợ làm nhà, ngươi đã bị nhìn thấy. Ngươi sẽ không xây dựng nhà nữa. Tất cả các rường cột của ngươi đã bị gãy đổ, mái nhà đã bị phá tan. Tâm (của Ta) đã đi đến sự không còn tạo tác, Ta đã chứng đạt sự diệt tận của các tham ái.",
+   "verse_no": 154,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[155] 10. Những người đã không thực hành Phạm hạnh, đã không đạt được tài sản lúc còn trẻ, ví như những con cò già bị tàn tạ ở hồ nước cạn, không còn cá.",
+   "verse_no": 155,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[156] 11. Những người đã không thực hành Phạm hạnh, đã không thành tựu tài sản lúc còn trẻ, nằm dài thở than về các việc quá khứ, ví như những (mũi tên) hết đà bắn ra từ cây cung, rơi xuống đất.",
+   "verse_no": 156,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Phẩm Già là thứ mười một.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

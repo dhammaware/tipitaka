@@ -1,0 +1,172 @@
+{
+ "schema": 2,
+ "id": "kn-pv-2-11",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 11",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 2,
+    "footnote": 24,
+    "kind": "typo",
+    "before": "1 koṭi = 10000.000 (10 triệu).",
+    "after": "1 koṭi = 10.000.000 (10 triệu).",
+    "find": "10000.000",
+    "replace": "10.000.000",
+    "note": "Dấu chấm ngăn hàng nghìn đặt lệch; con số không đổi.",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Sợi Chỉ là thứ mười một.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 11",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "344. “Trước đây, thiếp đã dâng cúng chỉ sợi đến bậc xuất gia là vị tỳ khưu đã đi đến yêu cầu. Quả thành tựu của việc ấy là quả báo dồi dào được thành tựu, và nhiều koṭi[24] vải vóc được phát sanh đến thiếp.’",
+   "italic": [
+    "koṭi"
+   ],
+   "verse_no": 344,
+   "footnotes": [
+    24
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "345. Thiên cung được rải rắc bông hoa, được vui sướng, có nhiều tranh vẽ, được các người nam người nữ lai vãng. Thiếp đây hưởng thụ và choàng đắp (vải vóc); có nhiều của cải và còn chưa đến lúc bị cạn kiệt.",
+   "verse_no": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "346. Tiếp theo quả thành tựu của chính nghiệp ấy, có sự an lạc và thoải mái được thành tựu ở nơi đây. Thiếp đây, sau khi đi đến cõi nhân loại thêm lần nữa, sẽ làm các việc phước thiện. Thưa công tử, hãy đưa thiếp về.”",
+   "verse_no": 346,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "347. “Nàng đã đến đây được bảy trăm năm. Ở nơi ấy, nàng sẽ là người già nua và trưởng thượng, hết thảy tất cả thân quyến của nàng đã từ trần. Nàng sẽ làm gì sau khi từ đây đi đến nơi ấy?”",
+   "verse_no": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "348. “Thiếp đã đi đến nơi này chỉ mới bảy năm, thiếp đã có được sự an lạc của cõi Trời. Thiếp đây, sau khi đi đến cõi nhân loại thêm lần nữa, sẽ làm các việc phước thiện. Thưa công tử, hãy đưa thiếp về.”",
+   "verse_no": 348,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "349. Sau khi đã nắm lấy nàng một cách chắc chắn ở cánh tay, vị ấy đã đưa nàng, (nay là) bà lão vô cùng yếu ớt, trở về (dặn rằng): “Nàng hãy nói với những người khác nữa đã đi đến nơi này rằng: ‘Quý vị hãy làm các việc phước thiện, sự an lạc (sẽ) được thành tựu.",
+   "verse_no": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "350. Tôi đã nhìn thấy các ngạ quỷ bị sầu khổ do không làm việc tốt lành, loài người cũng tương tự như vậy. Và sau khi tạo nghiệp đưa đến cảm thọ an lạc, chư Thiên và nhân loại là dòng dõi trụ vững trong sự an lạc.’”",
+   "verse_no": 350,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Sợi Chỉ là thứ mười một.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 24,
+   "vi": "1 koṭi = 10.000.000 (10 triệu).",
+   "italic": [
+    "koṭi"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

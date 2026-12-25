@@ -1,0 +1,124 @@
+{
+ "schema": 2,
+ "id": "kn-iti-2-2-8",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 2. 8. KINH THIỀN TỊNH",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_06.htm",
+  "source_anchor": "2.2",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "9c2d19e9363d67575b8c01c379b90bbb80ca100991904acbf0597154c1a06b89",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "text_no": 45,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 2. 8. KINH THIỀN TỊNH",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[45]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. “Này các tỳ khưu, các ngươi hãy sống có sự ưa thích thiền tịnh, thích thú thiền tịnh, gắn bó với sự vắng lặng của tâm ở nội phần, không bỏ bê việc tham thiền, hội đủ pháp minh sát, là những người thường lai vãng các khu vực trống vắng. Này các tỳ khưu, đối với các vị sống có sự ưa thích thiền tịnh, thích thú thiền tịnh, gắn bó với sự vắng lặng của tâm ở nội phần, không bỏ bê việc tham thiền, hội đủ pháp minh sát, là những người thường lai vãng các khu vực trống vắng, một quả báu nào đó trong hai quả báu là điều chờ đợi: trí giải thoát ở đời hiện tại, hoặc nếu còn dư sót thì phẩm vị Bất Lai.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "2. “Những vị nào có tâm an tịnh, chín chắn, có niệm, và có thiền, thấy rõ pháp một cách đúng đắn, không có sự mong mỏi về các dục.",
+   "italic": [
+    "Những vị nào có tâm an tịnh, chín chắn, có niệm, và có thiền, thấy rõ pháp một cách đúng đắn, không có sự mong mỏi về các dục"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. Trong khi thích thú ở việc không xao lãng, có sự nhìn thấy nỗi sợ hãi ở việc xao lãng, không thể đi đến sự thấp kém, các vị ở gần Niết Bàn.”",
+   "italic": [
+    "Trong khi thích thú ở việc không xao lãng, có sự nhìn thấy nỗi sợ hãi ở việc xao lãng, không thể đi đến sự thấp kém, các vị ở gần Niết Bàn"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

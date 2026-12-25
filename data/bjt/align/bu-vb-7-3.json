@@ -1,0 +1,138 @@
+{
+ "text_id": "bu-vb-7-3",
+ "bjt": "data/bjt/batch/bu-vb-7-3.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô chương 7 Pāṭidesanīya: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 100 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k15": [
+    "số đoạn: Việt không, BJT 7",
+    "xếp tay",
+    "hai bản khác nhau: bản Việt không đánh số 7"
+   ],
+   "k16": [
+    "xếp tay"
+   ],
+   "k18": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k19": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k29": [
+    "độ dài lệch"
+   ],
+   "k3": [
+    "nghi lỗi chú thích nguồn BJT: chú thích 1 trang 472 ghi dị bản yaṃ kulaṃ, trùng với chính văn; giữ nguyên"
+   ],
+   "k26": [
+    "hai bản khác nhau: BJT có khādanīyaṃ vā bhojanīyaṃ vā, bản Việt không có \"vật thực cứng hoặc vật thực mềm\""
+   ],
+   "k30": [
+    "nghi lỗi nguồn BJT: paribhuñjati deti, có lẽ là paribhuñjāti deti (như điều 7. 1., hàng 16); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "18652def8c5c4162"],
+   [1, 3, "59ea79a393ea7eb0"]
+  ],
+  "k2": [
+   [2, 74, "914078f751517067"]
+  ],
+  "k3": [
+   [3, 37, "8bf7885d694bccb6"]
+  ],
+  "k4": [
+   [4, 21, "6fdc05abf5f8f7b5"]
+  ],
+  "k5": [
+   [5, 27, "39aa9d1fa82798a1"]
+  ],
+  "k6": [
+   [6, 11, "570a46ea3618fee3"]
+  ],
+  "k7": [
+   [7, 6, "4daac2a5f92ce9e3"]
+  ],
+  "k8": [
+   [8, 33, "70438d5da8e59a55"]
+  ],
+  "k9": [
+   [9, 6, "0d1dcf726c22807c"]
+  ],
+  "k10": [
+   [10, 60, "51c1e4b0bbb2b447"]
+  ],
+  "k11": [
+   [11, 31, "5f50c4d517d3345c"]
+  ],
+  "k12": [
+   [12, 35, "5971833fb31324ee"]
+  ],
+  "k13": [
+   [13, 6, "0d1dcf726c22807c"]
+  ],
+  "k14": [
+   [14, 82, "2b2b2a16a5a8c4fd"]
+  ],
+  "k15": [
+   [15, 27, "491b8e9f6cd391d2"],
+   [16, 6, "2ad25054e1b63d2c"]
+  ],
+  "k16": [
+   [17, 36, "f49626bad9dfaa35"]
+  ],
+  "k17": [
+   [18, 23, "662c091667c61b23"]
+  ],
+  "k18": [
+   [19, 5, "c6deff47902e31a9"]
+  ],
+  "k19": [
+   [19, 7, "c6deff47902e31a9"]
+  ],
+  "k20": [
+   [20, 6, "9e6d71679bd812a2"]
+  ],
+  "k21": [
+   [21, 13, "b79cf449b3adafeb"]
+  ],
+  "k22": [
+   [22, 13, "442d6d999b97886e"]
+  ],
+  "k23": [
+   [23, 5, "6e620b73c3082ac3"]
+  ],
+  "k24": [
+   [24, 6, "02753e55abaae709"]
+  ],
+  "k25": [
+   [25, 11, "bb76cca9e32ebbb2"]
+  ],
+  "k26": [
+   [26, 25, "c94e047a214824dd"]
+  ],
+  "k27": [
+   [27, 48, "7b4becb19ef89f27"]
+  ],
+  "k28": [
+   [28, 11, "bd0d62f189c5acc4"]
+  ],
+  "k29": [
+   [29, 11, "ae289d2f1a935a6a"]
+  ],
+  "k30": [
+   [30, 31, "e42b0bcb3ec78985"]
+  ],
+  "k31": [
+   [31, 2, "e5b6edc4c944f338"]
+  ]
+ }
+}

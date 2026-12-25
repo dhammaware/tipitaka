@@ -1,0 +1,160 @@
+{
+ "schema": 2,
+ "id": "kn-thag-226",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "226.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Bhadda.",
+ "group_no": 7,
+ "group_title_vi": "7. NHÓM BẢY",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "226.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "473. “Tôi đã là con trai độc nhất, được mẹ yêu, được cha yêu. Do nhiều sự thực hành về phận sự và nhiều lần cầu khấn mà tôi được sanh ra.",
+   "verse_no": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "474. Và họ, vì lòng thương tưởng đến tôi, có ước muốn về sự tốt đẹp, có sự tầm cầu về lợi ích, cả hai, người cha và người mẹ, đã đưa tôi đến đức Phật.",
+   "verse_no": 474,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "475. ‘Người con trai này được sanh ra một cách khó nhọc, mảnh mai, khéo được nuôi dưỡng. Thưa đấng Bảo Hộ, chúng tôi xin dâng đến ngài đứa bé này để làm người phục vụ cho đấng Chiến Thắng.’",
+   "verse_no": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "476. Và bậc Đạo Sư, sau khi tiếp nhận tôi, đã nói với vị Ānanda điều này: ‘Hãy mau chóng xuất gia cho đứa bé này. Trẻ này sẽ là thuần chủng.’",
+   "verse_no": 476,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "477. Sau khi đã cho tôi xuất gia, bậc Đạo Sư, đấng Chiến Thắng, đã đi vào trú xá. Sau đó, khi mặt trời còn chưa lặn xuống, tâm của tôi đã được giải thoát.",
+   "verse_no": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "478. Kế đó, đức Thế Tôn, sau khi hoàn tất (việc thể nhập), đã xuất khỏi thiền tịnh. Ngài đã nói với tôi rằng: ‘Này Bhadda, hãy đến;’ việc ấy đã là sự tu lên bậc trên của tôi.",
+   "verse_no": 478,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "479. Việc tu lên bậc trên đã đạt được bởi tôi vào năm bảy tuổi kể từ lúc sanh, ba Minh đã được thành tựu, ôi bản chất tốt đẹp của Giáo Pháp!”",
+   "verse_no": 479,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Bhadda đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Bhadda.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

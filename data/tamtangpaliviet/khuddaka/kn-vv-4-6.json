@@ -1,0 +1,414 @@
+{
+ "schema": 2,
+ "id": "kn-vv-4-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 6",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Trú Xá.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 6",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "730. “Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.",
+   "italic": [
+    "osadhī"
+   ],
+   "verse_no": 730,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "731. Trong khi nàng đây đang nhảy múa, các âm thanh thuộc cõi Trời, làm êm tai, làm thích ý, phát ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 731,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "732. Trong khi nàng đây đang nhảy múa, các hương thơm thuộc cõi Trời, là các hương thơm tinh khiết, làm thích ý, tỏa ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 732,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "733. Trong khi nàng đang xoay tròn cơ thể, tiếng ngân vang của các vật trang sức ở các bím tóc được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 733,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "734. Các vòng hoa đeo tai bị gió thổi, bị lay động bởi làn gió, tiếng ngân vang của chúng được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 734,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "735. Luôn cả những tràng hoa ở trên đầu của nàng là có hương thơm tinh khiết, làm thích ý; giống như cây mañjūsaka, hương thơm (của tràng hoa) thổi đi khắp các phương.",
+   "italic": [
+    "mañjūsaka"
+   ],
+   "verse_no": 735,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "736. Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 736,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "737. “Thưa ngài đại đức, ở thành Sāvatthī người bạn gái của tôi đã cho xây dựng ngôi trú xá lớn dành cho Hội Chúng. Tại nơi ấy, sau khi nhìn thấy tòa nhà, được tịnh tín, tôi đã tùy hỷ, và nó là yêu quý đối với tôi.",
+   "verse_no": 737,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "738. Bởi chính sự tùy hỷ trong sạch ấy của tôi mà tôi đã đạt được Thiên cung tuyệt vời, duyên dáng. Nó di chuyển ở không trung, xung quanh mười sáu do-tuần, nhờ vào thần lực của tôi.",
+   "verse_no": 738,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "739. Các chỗ ngụ của tôi là những ngôi nhà mái nhọn, được phân chia thành từng phần cân xứng. Trong lúc tỏa sáng rực rỡ, chúng chiếu sáng xung quanh một trăm do-tuần.",
+   "verse_no": 739,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "740. Và ở nơi đây, tôi có các hồ sen được loài cá puthuloma lai vãng, có nước trong sạch, được yên tĩnh, được trải cát bằng vàng.",
+   "italic": [
+    "puthuloma"
+   ],
+   "verse_no": 740,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "741. Được che phủ bởi nhiều loại sen khác nhau, được trải rộng với những cây sen trắng, (các hồ sen) làm hài lòng, được lay động bởi làn gió, tự tỏa ra các hương thơm.",
+   "verse_no": 741,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "742. Bên trong chỗ trú ngụ đã mọc lên nhiều loại cây khác nhau không được gieo trồng như các cây mận đỏ, các cây mít, các cây lá cọ, và các khu rừng dừa.",
+   "verse_no": 742,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "743. (Thiên cung) được vang vang nhiều loại nhạc cụ khác nhau, được vang động bởi đoàn tiên nữ. Thậm chí người đàn ông nào nhìn thấy tôi ở trong giấc mơ, người ấy cũng được phấn chấn.",
+   "verse_no": 743,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "744. Thiên cung như thế ấy, tuyệt vời, duyên dáng, đang tỏa sáng khắp mọi phía, được sanh lên từ các nghiệp của tôi; vậy là đủ để thực hiện các việc phước thiện.”",
+   "verse_no": 744,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "745. “Bởi chính sự tùy hỷ trong sạch ấy của nàng mà nàng đã đạt được Thiên cung tuyệt vời, duyên dáng. Và chính cô nàng nào là người phụ nữ đã dâng cúng vật thí, xin hãy nói về cảnh giới tái sanh của cô ấy. Cô ấy đã được sanh lên ở đâu?”",
+   "verse_no": 745,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "746. “Thưa ngài đại đức, cô ấy đã là người bạn gái của tôi, là người đã cho xây dựng trú xá lớn dành cho Hội Chúng. Đã nhận thức được Giáo Pháp, cô ấy đã dâng cúng vật thí, và đã được sanh lên ở giữa chư Thiên của cõi Trời Hóa Lạc.",
+   "verse_no": 746,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "747. (Cô ấy) là người vợ chánh của (Thiên Vương) Sunimmita ấy; quả thành tựu về nghiệp của cô ấy là không thể nghĩ bàn. Về điều mà ngài đã hỏi: ‘Cô ấy đã được sanh lên ở đâu?’ tôi đã trả lời ngài về điều ấy không có sai khác.",
+   "verse_no": 747,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "748. Chính vì thế, xin ngài hãy khuyến khích luôn cả những người khác rằng: ‘Được phấn chấn, các người hãy dâng cúng các vật thí đến Hội Chúng. Với tâm ý tịnh tín, các người hãy lắng nghe Giáo Pháp. Sự đạt được (trạng thái) con người, (mà các người) đã đạt được, là sự đạt được vô cùng khó khăn.",
+   "verse_no": 748,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "749. Đạo lộ nào mà bậc có giọng nói của Phạm Thiên, có làn da tựa như vàng, đã thuyết giảng là đứng đầu các đạo lộ. Được phấn chấn, các người hãy dâng cúng các vật thí đến Hội Chúng, là nơi các sự cúng dường có quả báo lớn lao.",
+   "verse_no": 749,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "750. Tám hạng người nào được các bậc thiện nhân ca ngợi, các vị này là bốn đôi, các vị ấy là các Thinh Văn của đấng Thiện Thệ, xứng đáng được cúng dường; các vật đã được bố thí đến các vị này là có các quả báo lớn lao.",
+   "verse_no": 750,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "751. Bốn hạng đang thực hành (bốn Đạo) và bốn hạng đã trụ ở Quả vị (bốn Quả), Hội Chúng ấy có bản thể chính trực, có Giới - Định - Tuệ.",
+   "verse_no": 751,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "752. Đối với những con người đang hiến cúng, đối với các chúng sinh mong mỏi phước báu đang thực hiện phước thiện có liên quan đến việc tái sanh, vật đã được dâng cúng (của họ) đến Hội Chúng là có quả báo lớn lao.",
+   "verse_no": 752,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "753. Bởi vì Hội Chúng ấy là bao la, đã đi đến sự vĩ đại. Hội Chúng ấy không thể đo lường, tựa như biển cả, đại dương. Chính những vị này là hạng nhất, là các đệ tử của bậc Anh Hùng trong số các nam nhân, là những đấng quang đăng tuyên thuyết Giáo Pháp.",
+   "verse_no": 753,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "754. Những người nào dâng cúng vật thí xác định dành cho Hội Chúng, sự bố thí của những người ấy là đã khéo được dâng cúng, khéo được hiến dâng, khéo được hiến cúng. Sự cúng dường ấy, đã đi đến Hội Chúng, đã được tạo lập, có quả báo lớn lao, đã được các đấng Hiểu Biết Thế Gian khen ngợi.",
+   "verse_no": 754,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "755. Những người nào đi lang thang ở thế gian với niềm vui đã được sanh khởi trong khi nhớ lại sự hiến cúng như thế ấy, (những người ấy) sau khi loại bỏ bợn nhơ của sự bỏn xẻn luôn cả gốc rễ, không bị quở trách, và đi đến địa vị cõi Trời.”",
+   "verse_no": 755,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "center",
+   "vi": "Thiên Cung Trú Xá.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "center",
+   "vi": "TỤNG PHẨM THỨ NHÌ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

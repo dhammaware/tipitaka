@@ -1,0 +1,43 @@
+{
+ "text_id": "bu-vb-8-7-1",
+ "bjt": "data/bjt/batch/bu-vb-8-7-1.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Sekhiya phẩm 7: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 137 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k5": [
+    "số đoạn: Việt 3, BJT không"
+   ],
+   "k2": [
+    "hai bản khác nhau: BJT ghi đủ câu mở đầu, bản Việt rút gọn \"Duyên khởi ở thành Sāvatthī\""
+   ],
+   "k3": [
+    "nghi lỗi nguồn BJT: sikkhākaraṇīyā (dính chữ), 80 chỗ khác là sikkhā karaṇīyā; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 1, "421d81d267f37ba7"],
+   [1, 3, "ed995e655924dfca"]
+  ],
+  "k2": [
+   [2, 20, "a5071bcb210ff3cd"]
+  ],
+  "k3": [
+   [3, 6, "2c3675b94e4157b7"]
+  ],
+  "k4": [
+   [4, 20, "dcebb6c0bea074a4"]
+  ],
+  "k5": [
+   [5, 4, "cc579d59b739fe20"]
+  ],
+  "k6": [
+   [6, 1, "6f6884946470583e"]
+  ]
+ }
+}

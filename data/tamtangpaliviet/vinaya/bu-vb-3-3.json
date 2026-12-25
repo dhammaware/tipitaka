@@ -1,0 +1,846 @@
+{
+ "schema": 2,
+ "id": "bu-vb-3-3",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "3. 3. ĐIỀU HỌC VỀ LỜI NÓI THÔ TỤC",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_04.htm",
+  "source_anchor": "03.3",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "e508945bfd032c50c0446d637584cfe0df515bd0ecc02675f30b19a07450663a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 10,
+    "kind": "repeated_word",
+    "before": "Lời nói thô tục nghĩa là là lời nói liên quan đến đường tiêu, đường tiểu, và việc đôi lứa.",
+    "after": "Lời nói thô tục nghĩa là lời nói liên quan đến đường tiêu, đường tiểu, và việc đôi lứa.",
+    "find": "là là",
+    "replace": "là",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-21"
+   },
+   {
+    "unit": 15,
+    "kind": "repeated_word",
+    "before": "Nói lời ca ngợi, nói lời chê bai, yêu cầu, nài nỉ, hỏi han, chất vấn, chỉ bảo, dạy dỗ, và khinh bỉ có liên hệ đến đến hai đường khiếu.[7]",
+    "after": "Nói lời ca ngợi, nói lời chê bai, yêu cầu, nài nỉ, hỏi han, chất vấn, chỉ bảo, dạy dỗ, và khinh bỉ có liên hệ đến hai đường khiếu.[7]",
+    "find": "đến đến",
+    "replace": "đến",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-21"
+   },
+   {
+    "unit": 19,
+    "kind": "repeated_word",
+    "before": "Khi nào tôi sẽ đạt được được việc đôi lứa với cô?’",
+    "after": "Khi nào tôi sẽ đạt được việc đôi lứa với cô?’",
+    "find": "được được",
+    "replace": "được",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 3. ĐIỀU HỌC VỀ LỜI NÓI THÔ TỤC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Udāyi cư ngụ ở trong rừng. Trú xá của đại đức ấy đẹp đẽ, đáng nhìn, xinh xắn. Vào lúc bấy giờ, có nhiều người nữ đã đi đến tu viện với ý định nhìn ngắm trú xá. Khi ấy, những người nữ ấy đã đi đến gặp đại đức Udāyi, sau khi đến đã nói với đại đức Udāyi điều này: - “Thưa ngài, chúng tôi muốn nhìn ngắm trú xá của ngài.” Khi ấy, đại đức Udāyi sau khi cho những người nữ ấy nhìn ngắm trú xá rồi đề cập đến đường tiêu, đường tiểu của những người nữ ấy, còn nói lời ca ngợi, nói lời chê bai, yêu cầu, nài nỉ, hỏi han, chất vấn, chỉ bảo, dạy dỗ, và khinh bỉ nữa. Những người nữ nào thuộc hạng táo tợn, ranh mãnh, trơ trẽn, những người ấy cùng với đại đức Udāyi cười cợt, khoe khoang, cười vang, trêu chọc. Trái lại, những người nữ nào có sự hổ thẹn, những người ấy đi ra bên ngoài và phàn nàn với các tỳ khưu rằng: - “Thưa các ngài, điều này là không đúng đắn, không thích hợp. Chúng tôi dầu được chồng nói như thế còn không thích, huống hồ là ngài Udāyi!” Các tỳ khưu nào ít ham muốn, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao đại đức Udāyi lại nói với người nữ bằng những lời thô tục?” Sau đó, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi đại đức Udāyi rằng: - “Này Udāyi, nghe nói ngươi nói với người nữ bằng những lời thô tục, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng: - “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, vì sao ngươi lại nói với người nữ bằng những lời thô tục? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, ―(như trên)― đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi nói với người nữ bằng những lời thô tục như là việc người trai trẻ nói với cô gái bằng những lời có tính chất đôi lứa thì tội saṅghādisesa.”",
+   "italic": [
+    "Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi nói với người nữ bằng những lời thô tục như là việc người trai trẻ nói với cô gái bằng những lời có tính chất đôi lứa thì tội saṅghādisesa."
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "3. Vị nào: là bất cứ vị nào ―(như trên)―",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Tỳ khưu ―(như trên)― Vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Bị khởi dục nghĩa là có bị nhiễm dục vọng, có sự khao khát, có tâm say đắm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Bị thay đổi: Tâm bị nhiễm dục vọng là (tâm) bị thay đổi, tâm giận hờn là (tâm) bị thay đổi, tâm mê muội là (tâm) bị thay đổi. Tâm bị nhiễm dục vọng là (tâm) ‘bị thay đổi’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Người nữ nghĩa là nữ nhân loại, không phải nữ Dạ-xoa, không phải ma nữ, không phải loài thú cái, có trí suy xét, có khả năng nhận biết lời nói tốt và lời nói xấu, là (lời nói) thô tục và không thô tục.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Lời nói thô tục nghĩa là lời nói liên quan đến đường tiêu, đường tiểu, và việc đôi lứa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Nói: là sự vi phạm được đề cập đến.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Như là việc người trai trẻ nói với cô gái: là trai tơ với gái tơ, thanh niên với thanh nữ, người nam hưởng dục với người nữ hưởng dục.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Có tính chất đôi lứa: có liên quan đến việc hành dâm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Tội saṅghādisesa: ―(như trên)― cũng vì thế được gọi là ‘tội saṅghādisesa.’",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "4. Nói lời ca ngợi, nói lời chê bai, yêu cầu, nài nỉ, hỏi han, chất vấn, chỉ bảo, dạy dỗ, và khinh bỉ có liên hệ đến hai đường khiếu.[7]",
+   "para_no": 4,
+   "footnotes": [
+    7
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Nói lời ca ngợi nghĩa là tán dương, khen ngợi, ca tụng về hai đường khiếu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Nói lời chê bai nghĩa là xỉ vả, khinh khi, chê bai về hai đường khiếu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Yêu cầu nghĩa là (nói rằng): ‘Hãy dâng hiến cho tôi, cô là thích hợp để dâng hiến cho tôi.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Nài nỉ nghĩa là (nói rằng): ‘Khi nào mẹ cô sẽ hoan hỷ? Khi nào cha cô sẽ hoan hỷ? Khi nào các Thiên nhân của cô sẽ hoan hỷ? Khi nào là thời khắc tốt, là thời giờ tốt, là thời điểm tốt? Khi nào tôi sẽ đạt được việc đôi lứa với cô?’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Hỏi han nghĩa là (nói rằng): ‘Cô dâng hiến cho chồng như thế nào? Cô dâng hiến cho tình nhân như thế nào?’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Chất vấn nghĩa là (nói rằng): ‘Nghe nói cô dâng hiến cho chồng như vầy, cô dâng hiến cho tình nhân như vầy.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Chỉ bảo nghĩa là khi được hỏi thì nói rằng: ‘Hãy dâng hiến như vầy, trong khi dâng hiến như vầy thì sẽ được chồng yêu quý và thương mến.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Dạy dỗ nghĩa là khi không được hỏi thì nói rằng: ‘Hãy dâng hiến như vầy, trong khi dâng hiến như vầy thì sẽ được chồng yêu quý và thương mến.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Khinh bỉ nghĩa là (nói rằng): ‘Cô không có hiện tướng (người nữ), cô không có đủ hiện tướng (người nữ), cô không có kinh nguyệt, cô bị băng huyết, cô thường xuyên mang vải lót, cô bị rong kinh, cô là người nữ có dị căn, cô là người nữ vô căn, cô là người bị lại đực, cô là người nữ tiêu tiểu chung một khiếu, cô là người nữ lưỡng căn.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "1. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, yêu cầu, nài nỉ, hỏi han, chất vấn, chỉ bảo, dạy dỗ, và khinh bỉ có đề cập đến đường tiêu, đường tiểu của người nữ ấy thì phạm tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "2. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến đường tiêu, đường tiểu của hai người nữ ấy của thì phạm hai tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "3. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)―,và khinh bỉ có đề cập đến đường tiêu, đường tiểu của hai người ấy thì phạm tội dukkaṭa với tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "4. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở xuống và từ đầu gối trở lên trừ ra đường tiêu và đường tiểu của người nữ ấy thì phạm tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "5. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở xuống và từ đầu gối trở lên trừ ra đường tiêu và đường tiểu của hai người nữ ấy thì phạm hai tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "6. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở xuống và từ đầu gối trở lên trừ ra đường tiêu và đường tiểu của hai người ấy thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "7. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở lên và từ đầu gối trở xuống của người nữ ấy thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "8. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở lên và từ đầu gối trở xuống của hai người nữ ấy thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "9. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến (phần cơ thể) từ xương đòn (ở cổ) trở lên và từ đầu gối trở xuống của hai người ấy thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "10. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến vật gắn liền với thân của người nữ ấy thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "11. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến vật gắn liền với thân của hai người nữ ấy thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "12. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu nói lời ca ngợi, nói lời chê bai, ―(như trên)― và khinh bỉ có đề cập đến vật gắn liền với thân của hai người ấy thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "13. Khi giảng giải về ý nghĩa của từ ngữ, khi đọc tụng Pháp, khi chỉ dạy Giáo Pháp,[8] vị bị điên, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 13,
+   "footnotes": [
+    8
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "heading",
+   "vi": "CHUYỆN DẪN GIẢI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "heading",
+   "vi": "KỆ NGÔN TÓM LƯỢC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "Màu đỏ, bị sần sùi, bị rối, thô dày, và lông dài, được gieo giống, phải chăng đạo lộ là thông suốt, đức tin, với vật thí, về công việc.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có người đàn bà nọ khoác tấm vải len được nhuộm mới. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị là màu đỏ.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Tấm vải len được nhuộm mới.” Vị ấy đã có nỗi nghi hoặc: “Phải chăng ta đã phạm tội saṅghādisesa?” Vị ấy đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (1)",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, có người đàn bà nọ khoác tấm vải len sần sùi (có lông rậm và ngắn). Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị là sần sùi.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Tấm vải len sần sùi.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (2)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "3. Vào lúc bấy giờ, có người đàn bà nọ khoác tấm vải len vừa mới dệt. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị có lông bị rối.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Tấm vải len vừa mới dệt.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (3)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, có người đàn bà nọ khoác tấm vải len thô dày. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị có lông rậm.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Tấm vải len thô dày.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (4)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "5. Vào lúc bấy giờ, có người đàn bà nọ khoác tấm áo choàng dài. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị có lông dài.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Là tấm áo choàng.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (5)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "6. Vào lúc bấy giờ, có người đàn bà nọ sau khi cho người gieo giống thửa ruộng rồi đi về. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này chị gái, của chị đã được gieo giống.” Cô ấy đã không hiểu được. - “Thưa ngài, đúng vậy. Vẫn còn chưa được lấp kín.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (6)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi nhìn thấy người nữ du sĩ ngoại đạo đi ngược chiều, bị khởi dục rồi đã nói với người nữ du sĩ ngoại đạo ấy điều này: - “Này chị gái, phải chăng đạo lộ của chị là thông suốt?” Cô ấy đã không hiểu được. - “Này tỳ khưu, đúng vậy. Rồi ngươi sẽ theo vào.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.”[9] (7)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 7,
+   "footnotes": [
+    9
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "8. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà nọ điều này: - “Này em gái, cô có đức tin. Tuy nhiên, cô không dâng cho chúng tôi việc cô đã dâng cho chồng.” - “Thưa ngài, việc gì vậy?” - “Việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (8)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "9. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà nọ điều này: - “Này em gái, cô có đức tin. Tuy nhiên, cô không dâng cho chúng tôi vật thí hạng nhất.” - “Thưa ngài, việc gì vậy?” - “Việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (9)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "10. Vào lúc bấy giờ, có người đàn bà nọ đang làm công việc. Có vị tỳ khưu nọ bị khởi dục rồi đã nói với người đàn bà ấy điều này: - “Này em gái, cô hãy đứng, tôi sẽ làm.” ―(như trên)― “Này em gái, cô hãy ngồi xuống, tôi sẽ làm.” Cô ấy đã không hiểu được. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (10-11-12)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "center",
+   "vi": "Dứt điều học về nói lời thô tục.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 7,
+   "vi": "Hai đường khiếu là đường tiêu và đường tiểu. Từ magga theo ý nghĩa thông thường là “đường đi, con đường.” Tuy nhiên, trong văn cảnh này từ dịch được ghi là “khiếu, đường khiếu” như đã được các vị tiền bối sử dụng. Ngoài ra, ở điều pārājika thứ nhất còn có đề cập đến một đường khiếu khác nữa là đường miệng.",
+   "italic": [
+    "magga",
+    "pārājika"
+   ]
+  },
+  {
+   "n": 8,
+   "vi": "Cả ba ý nghĩa được ghi lại căn cứ vào Chú Giải (Vin.A. iii, 549).",
+   "italic": []
+  },
+  {
+   "n": 9,
+   "vi": "Trường hợp này vị tỳ khưu bị phạm tội thullaccaya vì đã ám chỉ ‘chỗ kín’ khi sử dụng từ ‘magga’ nhưng người nữ du sĩ hiểu theo nghĩa thông thường là ‘con đường.’ Nếu cô ấy hiểu được ý thô tục thì vị tỳ khưu ấy đã phạm tội saṅghādisesa (ND).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

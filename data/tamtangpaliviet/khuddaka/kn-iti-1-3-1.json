@@ -1,0 +1,167 @@
+{
+ "schema": 2,
+ "id": "kn-iti-1-3-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 3. 1. KINH TÂM TỊNH TÍN",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_06.htm",
+  "source_anchor": "1.3",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "9c2d19e9363d67575b8c01c379b90bbb80ca100991904acbf0597154c1a06b89",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 8,
+    "kind": "typo",
+    "before": "Bởi vì d0 nhân tịnh tín ở tâm, các chúng sinh đi đến chốn an vui.”",
+    "after": "Bởi vì do nhân tịnh tín ở tâm, các chúng sinh đi đến chốn an vui.”",
+    "find": "d0 nhân",
+    "replace": "do nhân",
+    "note": "Nguồn gõ số 0 thay cho chữ o.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 338,
+     "text": "cetopasādahetū hi sattā gacchanti suggati"
+    }
+   }
+  ]
+ },
+ "text_no": 21,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "PHẨM THỨ BA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "1. 3. 1. KINH TÂM TỊNH TÍN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[21]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "1. “Này các tỳ khưu, ở đây sau khi biết được tâm bằng tâm ta nhận biết về một người nào đó có tâm tịnh tín rằng: Vào lúc này, người này có thể từ trần, được sanh vào ở cõi Trời như vậy, giống như là bị đưa đẩy. Điều ấy có nguyên nhân là gì? Này các tỳ khưu, bởi vì tâm của người này tịnh tín. Này các tỳ khưu, hơn nữa do nhân tịnh tín ở tâm, ở đây một số chúng sinh do sự hoại rã của thân, do sự chết đi, được sanh vào chốn an vui, cõi Trời.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "2. “Sau khi biết được người nào đó ở đây có tâm tịnh tín, đức Phật đã giải thích ý nghĩa này trong sự hiện diện của các vị tỳ khưu.",
+   "italic": [
+    "Sau khi biết được người nào đó ở đây có tâm tịnh tín, đức Phật đã giải thích ý nghĩa này trong sự hiện diện của các vị tỳ khưu"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "3. Và vào lúc này người này có thể từ trần, có thể sanh vào chốn an vui bởi vì tâm của người này tịnh tín.",
+   "italic": [
+    "Và vào lúc này người này có thể từ trần, có thể sanh vào chốn an vui bởi vì tâm của người này tịnh tín."
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "4. Giống như là được đưa đi, người này có thể đáp xuống tương tự y như vậy, theo cách thức như thế. Bởi vì do nhân tịnh tín ở tâm, các chúng sinh đi đến chốn an vui.”",
+   "italic": [
+    "Giống như là được đưa đi, người này có thể đáp xuống tương tự y như vậy, theo cách thức như thế. Bởi vì do nhân tịnh tín ở tâm, các chúng sinh đi đến chốn an vui."
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

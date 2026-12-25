@@ -1,0 +1,1429 @@
+{
+ "schema": 2,
+ "id": "bu-vb-6-1-2",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "6. 1. 2. ĐIỀU HỌC VỀ NÓI LỜI MẮNG NHIẾC",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập II",
+  "volume": 2,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/02/02_01.html",
+  "source_anchor": null,
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "4cc26a3126bcdd566ccfc12a0c7f05a4cfce6f9e9de23fe501c8a12cfe77c68a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 22,
+    "kind": "extra_space",
+    "before": "Sự sỉ vả thấp kém nghĩa là (nói rằng): “Ngươi là con lạc đà, ngươi là con cừu, ngươi là con bò , ngươi là con lừa, ngươi là loài thú, ngươi đi địa ngục, không có cõi trời cho ngươi, khổ cảnh",
+    "after": "Sự sỉ vả thấp kém nghĩa là (nói rằng): “Ngươi là con lạc đà, ngươi là con cừu, ngươi là con bò, ngươi là con lừa, ngươi là loài thú, ngươi đi địa ngục, không có cõi trời cho ngươi, khổ cảnh",
+    "find": "bò ,",
+    "replace": "bò,",
+    "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "6. 1. 2. ĐIỀU HỌC VỀ NÓI LỜI MẮNG NHIẾC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, các tỳ khưu nhóm Lục Sư trong khi cãi cọ với các tỳ khưu hiền thiện đã mắng nhiếc các tỳ khưu hiền thiện theo sự sanh ra, theo tên gọi, theo dòng họ, theo công việc, theo nghề nghiệp, theo bệnh tật, theo đặc điểm, theo phiền não, theo sự vi phạm, lại còn chửi rủa và khinh bỉ bằng sự sỉ vả hạ tiện. Các tỳ khưu ít ham muốn, ―(như trên)―, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao các tỳ khưu nhóm Lục Sư trong khi cãi cọ với các tỳ khưu hiền thiện lại mắng nhiếc các tỳ khưu hiền thiện theo sự sanh ra, theo tên gọi, theo dòng họ, theo công việc, theo nghề nghiệp, theo bệnh tật, theo đặc điểm, theo phiền não, theo sự vi phạm, lại còn chửi rủa và khinh bỉ bằng sự sỉ vả hạ tiện?”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Sau đó, khi đã khiển trách các tỳ khưu nhóm Lục Sư bằng nhiều phương thức, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này các tỳ khưu, nghe nói các ngươi trong khi cãi cọ với các tỳ khưu hiền thiện đã mắng nhiếc các tỳ khưu hiền thiện theo sự sanh ra, ―(như trên)―lại còn chửi rủa và khinh bỉ bằng sự sỉ vả hạ tiện, có đúng không vậy?”",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "- “Bạch Thế Tôn, đúng vậy.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Đức Phật Thế Tôn đã khiển trách rằng: ―(như trên)― Này những kẻ rồ dại, vì sao các ngươi trong khi cãi cọ với các tỳ khưu hiền thiện lại mắng nhiếc các tỳ khưu hiền thiện theo sự sanh ra, ―(như trên)― lại còn chửi rủa và khinh bỉ bằng sự sỉ vả hạ tiện? Này những kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin ―(như trên)― Sau khi khiển trách, ngài đã nói Pháp thoại rồi bảo các tỳ khưu rằng:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. - Này các tỳ khưu, vào thời trước đây ở thành Takkasilā có người Bà-la-môn nọ có con bò mộng tên là Nandivisāla. Này các tỳ khưu, khi ấy con bò mộng Nandivisāla đã nói với người Bà-la-môn ấy điều này: “Này Bà-la-môn, hãy đi và hãy đánh cá với nhà phú thương một ngàn (nói rằng): Con bò mộng của chúng tôi sẽ lôi đi một trăm xe kéo được nối liền với nhau.” Này các tỳ khưu, sau đó người Bà-la-môn ấy đã đánh cá với nhà phú thương một ngàn (nói rằng): “Con bò mộng của chúng tôi sẽ lôi đi một trăm xe kéo được nối liền với nhau.” Này các tỳ khưu, sau đó người Bà-la-môn ấy đã nối liền một trăm xe kéo lại với nhau rồi máng con bò mộng Nandivisāla vào và đã nói điều này: “Này đồ xạo, hãy kéo đi. Này đồ xạo, hãy lôi đi.” Này các tỳ khưu, khi ấy con bò mộng Nandivisāla đã đứng yên ngay tại chỗ ấy. Này các tỳ khưu, khi ấy người Bà-la-môn ấy bị thua một ngàn nên đã rầu rĩ.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "4. Này các tỳ khưu, khi ấy con bò mộng Nandivisāla đã nói với người Bà-la-môn ấy điều này: “Này Bà-la-môn, vì sao ngươi lại rầu rĩ vậy?” “Này ông bò, bởi vì do ông mà ta đã bị thua một ngàn như thế.” “Này Bà-la-môn, vì sao ngươi lại bôi xấu ta bằng cách nói đồ xạo (trong khi) ta là kẻ không xạo? Này Bà-la-môn, ngươi hãy đi và hãy đánh cá với nhà phú thương hai ngàn (nói rằng): ‘Con bò mộng của chúng tôi sẽ lôi đi một trăm xe kéo được nối liền với nhau.’ Và chớ có bôi xấu ta bằng cách nói đồ xạo (trong khi) ta là kẻ không xạo.” Này các tỳ khưu, sau đó người Bà-la-môn ấy đã đánh cá với nhà phú thương hai ngàn (nói rằng): “Con bò mộng của chúng tôi sẽ lôi đi một trăm xe kéo được nối liền với nhau.”",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "5. Này các tỳ khưu, sau đó người Bà-la-môn ấy sau khi nối liền một trăm xe kéo lại với nhau rồi đã máng con bò mộng Nandivisāla vào và đã nói điều này: “Này bạn hiền, hãy kéo đi. Này bạn hiền, hãy lôi đi.” Này các tỳ khưu, khi ấy con bò mộng Nandivisāla đã lôi đi một trăm xe kéo được nối liền với nhau.",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "6. Nên nói chỉ toàn lời hòa nhã, không nói lời không hòa nhã vào bất cứ lúc nào. (Con bò) đã lôi đi gánh hàng nặng cho người nói lời hòa nhã, và đã đạt được tài sản cho người ấy, và nhờ thế nó đã được hoan hỷ.",
+   "italic": [
+    "Nên nói chỉ toàn lời hòa nhã, không nói lời không hòa nhã vào bất cứ lúc nào. (Con bò) đã lôi đi gánh hàng nặng cho người nói lời hòa nhã, và đã đạt được tài sản cho người ấy, và nhờ thế nó đã được hoan hỷ"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, ngay từ thời ấy sự chửi rủa và sự khinh bỉ đã không làm ta hài lòng, thì hiện nay điều gì khiến cho sự chửi rủa và sự khinh bỉ sẽ làm ta hài lòng? Này các tỳ khưu, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "“Khi nói lời mắng nhiếc thì phạm tội pācittiya.”",
+   "italic": [
+    "Khi nói lời mắng nhiếc thì phạm tội pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "7. Lời mắng nhiếc nghĩa là mắng nhiếc theo mười biểu hiện: theo sự sanh ra, theo tên gọi, theo dòng họ, theo công việc, theo nghề nghiệp, theo bệnh tật, theo đặc điểm, theo phiền não, theo sự vi phạm, và bằng sự sỉ vả.",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "8. Sự sanh ra nghĩa là có hai sự sanh ra: sự sanh ra thấp kém và sự sanh ra cao quý. Sự sanh ra thấp kém nghĩa là sự sanh ra của hạng cùng đinh, sự sanh ra của hạng đan tre, sự sanh ra của hạng thợ săn, sự sanh ra của hạng làm xe, sự sanh ra của hạng hốt rác; sự sanh ra ấy gọi là sự sanh ra thấp kém. Sự sanh ra cao quý là sự sanh ra của hạng Sát-đế-lỵ và sự sanh ra của Bà-la-môn; sự sanh ra ấy gọi là sự sanh ra cao quý.",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "9. Tên gọi nghĩa là có hai loại tên gọi: tên gọi thấp kém và tên gọi cao quý. Tên gọi thấp kém nghĩa là tên Avakaṇṇaka, Javakaṇṇaka, Dhaniṭṭhaka, Saviṭṭhaka, Kulavaḍḍhaka, hoặc là (tên gọi) bị khinh bỉ, bị chê bai, bị ghê tởm, bị xem thường, không được tôn trọng ngay trong những xứ sở ấy; tên gọi ấy gọi là tên gọi thấp kém. Tên gọi cao quý nghĩa là được gắn liền với từ Buddha (đức Phật), được gắn liền với từ Dhamma (Giáo Pháp), được gắn liền với từ Saṅgha (Hội Chúng), hoặc là (tên gọi) không bị khinh bỉ, không bị chê bai, không bị ghê tởm, không bị xem thường, được tôn trọng ngay trong những xứ sở ấy; tên gọi ấy gọi là tên gọi cao quý.",
+   "italic": [
+    "Buddha",
+    "Dhamma",
+    "Saṅgha"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "10. Dòng họ nghĩa là có hai loại dòng họ: dòng họ thấp kém và dòng họ cao quý. Dòng họ thấp kém nghĩa là dòng họ Kosiya, dòng họ Bhāradvāja, hoặc là (dòng họ) bị khinh bỉ, bị chê bai, bị ghê tởm, bị xem thường, không được tôn trọng ngay trong những xứ sở ấy; dòng họ ấy gọi là dòng họ thấp kém. Dòng họ cao quý nghĩa là dòng họ Gotama, dòng họ Moggallāna, dòng họ Kaccāna, dòng họ Vāseṭṭha, hoặc là (dòng họ) không bị khinh bỉ, không bị chê bai, không bị ghê tởm, không bị xem thường, được tôn trọng ngay trong những xứ sở ấy; dòng họ ấy gọi là dòng họ cao quý.",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "11. Công việc nghĩa là có hai loại công việc: công việc thấp kém và công việc cao quý. Công việc thấp kém nghĩa là công việc của thợ mộc, công việc hốt dọn bông hoa, hoặc là (công việc) bị khinh bỉ, bị chê bai, bị ghê tởm, bị xem thường, không được tôn trọng ngay trong những xứ sở ấy; công việc ấy gọi là công việc thấp kém. Công việc cao quý nghĩa là việc đồng áng, việc thương buôn, việc chăn bò, hoặc là (công việc) không bị khinh bỉ, không bị chê bai, không bị ghê tởm, không bị xem thường, được tôn trọng trong những xứ sở ấy; công việc ấy gọi là công việc cao quý.",
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "12. Nghề nghiệp nghĩa là có hai loại nghề nghiệp: nghề nghiệp thấp kém và nghề nghiệp cao quý. Nghề nghiệp thấp kém nghĩa là nghề đan tre, nghề làm gốm, nghề thợ dệt, nghề thuộc da, nghề hớt tóc, hoặc là (nghề nghiệp) bị khinh bỉ, bị chê bai, bị ghê tởm, bị xem thường, không được tôn trọng ngay trong những xứ sở ấy; nghề nghiệp ấy gọi là nghề nghiệp thấp kém. Nghề nghiệp cao quý nghĩa là nghề quản lý, nghề kế toán, nghề thư ký, hoặc là (nghề nghiệp) không bị khinh bỉ, không bị chê bai, không bị ghê tởm, không bị xem thường, được tôn trọng trong những xứ sở ấy; nghề nghiệp ấy gọi là nghề nghiệp cao quý.",
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "13. Tất cả các bệnh tật là thấp kém, tuy nhiên bệnh tiểu đường là cao quý.",
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "14. Đặc điểm nghĩa là có hai đặc điểm: đặc điểm thấp kém và đặc điểm cao quý. Đặc điểm thấp kém nghĩa là quá cao, quá lùn, quá đen, quá trắng; đặc điểm ấy gọi là đặc điểm thấp kém. Đặc điểm cao quý nghĩa là không quá cao, không quá lùn, không quá đen, không quá trắng; đặc điểm ấy gọi là đặc điểm cao quý.",
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "15. Tất cả các phiền não là thấp kém.",
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "16. Tất cả các sự vi phạm (āpatti) là thấp kém. Tuy nhiên, sự vi phạm vào dòng Thánh (quả vị Nhập Lưu) và sự tự mình vi phạm (sự chứng đạt) là cao quý.[2]",
+   "italic": [
+    "āpatti",
+    "vi phạm",
+    "vi phạm"
+   ],
+   "para_no": 16,
+   "footnotes": [
+    2
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "17. Sự sỉ vả nghĩa là có hai sự sỉ vả: sự sỉ vả thấp kém và sự sỉ vả cao quý. Sự sỉ vả thấp kém nghĩa là (nói rằng): “Ngươi là con lạc đà, ngươi là con cừu, ngươi là con bò, ngươi là con lừa, ngươi là loài thú, ngươi đi địa ngục, không có cõi trời cho ngươi, khổ cảnh chờ đợi ngươi,” đệm vào tiếng ‘ya,’[3] hoặc đệm vào tiếng ‘bha,’ hoặc gọi là ‘kāṭa’ đối với người nam và ‘koṭacikā’ đối với người nữ; sự sỉ vả ấy gọi là sự sỉ vả thấp kém. Sự sỉ vả cao quý nghĩa là (nói rằng): “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” sự sỉ vả ấy gọi là sự sỉ vả cao quý.",
+   "italic": [
+    "ya",
+    "bha",
+    "kāṭa’",
+    "koṭacikā’"
+   ],
+   "para_no": 17,
+   "footnotes": [
+    3
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "18. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự sanh ra) thấp kém là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác rồi nói theo sự thấp kém rằng: “Ngươi là hạng cùng đinh, ngươi là hạng đan tre, ngươi là hạng thợ săn, ngươi là hạng làm xe, ngươi là hạng hốt rác;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "19. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự sanh ra) cao quý là hạng Sát-đế-lỵ, hạng Bà-la-môn rồi nói theo sự thấp kém rằng: “Ngươi là hạng cùng đinh, ngươi là hạng đan tre, ngươi là hạng thợ săn, ngươi là hạng làm xe, ngươi là hạng hốt rác;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "20. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự sanh ra) thấp kém là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác rồi nói theo sự cao quý rằng: “Ngươi là Sát-đế-lỵ, ngươi là Bà-la-môn;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "21. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự sanh ra) cao quý là hạng Sát-đế-lỵ, hạng Bà-la-môn rồi nói theo sự cao quý rằng: “Ngươi là Sát-đế-lỵ, ngươi là Bà-la-môn;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "22. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có tên gọi) thấp kém là Avakaṇṇaka, là Javakaṇṇaka, là Dhaniṭṭhaka, là Saviṭṭhaka, là Kulavaḍḍhaka rồi nói theo sự thấp kém rằng: “Ngươi là Avakaṇṇaka, ngươi là Javakaṇṇaka, ngươi là Dhaniṭṭhaka, ngươi là Saviṭṭhaka, ngươi là Kulavaḍḍhaka;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "23. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có tên gọi) cao quý là Buddharakkhita, là Dhammarakkhita, là Saṅgharakkhita rồi nói theo sự thấp kém rằng: “Ngươi là Avakaṇṇaka, ngươi là Javakaṇṇaka, ngươi là Dhaniṭṭhaka, ngươi là Saviṭṭhaka, ngươi là Kulavaḍḍhaka;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "24. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có tên gọi) thấp kém là Avakaṇṇaka, là Javakaṇṇaka, là Dhaniṭṭhaka, là Saviṭṭhaka, là Kulavaḍḍhaka rồi nói theo sự cao quý rằng: “Ngươi là Buddharakkhita, ngươi là Dhammarakkhita, ngươi là Saṅgharakkhita;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "25. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có tên gọi) cao quý là Buddharakkhita, là Dhammarakkhita, là Saṅgharakkhita, rồi nói theo sự cao quý rằng: “Ngươi là Buddharakkhita, ngươi là Dhammarakkhita, ngươi là Saṅgharakkhita;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "26. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có dòng họ) thấp kém là Kosiya, là Bhāradvāja rồi nói theo sự thấp kém rằng: “Ngươi là Kosiya, ngươi là Bhāradvāja;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "27. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có dòng họ) cao quý là Gotama, là Moggallāna, là Kaccāna, là Vāseṭṭha rồi nói theo sự thấp kém rằng: “Ngươi là Kosiya, ngươi là Bhāradvāja;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "28. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có dòng họ) thấp kém là Kosiya, là Bhāradvāja rồi nói theo sự cao quý rằng: “Ngươi là Gotama, ngươi là Moggallāna, ngươi là Kaccāna, ngươi là Vāseṭṭha;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "29. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có dòng họ) cao quý là Gotama, là Moggallāna, là Kaccāna, là Vāseṭṭha rồi nói theo sự cao quý rằng: “Ngươi là Gotama, ngươi là Moggallāna, ngươi là Kaccāna, ngươi là Vāseṭṭha;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "30. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có công việc) thấp kém là thợ mộc, người hốt dọn bông hoa rồi nói theo sự thấp kém rằng: “Ngươi là thợ mộc, ngươi là người hốt dọn bông hoa;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "31. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có công việc) cao quý là nông phu, thương buôn, người chăn bò rồi nói theo sự thấp kém rằng: “Ngươi là thợ mộc, ngươi là người hốt dọn bông hoa;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "32. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có công việc) thấp kém là thợ mộc, người hốt dọn bông hoa rồi nói theo sự cao quý rằng: “Ngươi là nông phu, ngươi là thương buôn, ngươi là người chăn bò;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 32,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "33. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có công việc) cao quý là nông phu, thương buôn, người chăn bò rồi nói theo sự cao quý rằng: “Ngươi là nông phu, ngươi là thương buôn, ngươi là người chăn bò;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "34. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nghề nghiệp) thấp kém là nghề đan tre, nghề làm gốm, nghề thợ dệt, nghề thuộc da, nghề hớt tóc rồi nói theo sự thấp kém rằng: “Ngươi là thợ đan tre, ngươi là thợ làm gốm, ngươi là thợ dệt, ngươi là thợ thuộc da, ngươi là thợ hớt tóc;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "35. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nghề nghiệp) cao quý là quản lý, kế toán, thư ký rồi nói theo sự thấp kém rằng: “Ngươi là thợ đan tre, ngươi là thợ làm gốm, ngươi là thợ dệt, ngươi là thợ thuộc da, ngươi là thợ hớt tóc;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "36. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nghề nghiệp) thấp kém là thợ đan tre, thợ làm gốm, thợ dệt, thợ thuộc da, thợ hớt tóc rồi nói theo sự cao quý rằng: “Ngươi là quản lý, ngươi là kế toán, ngươi là thư ký;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "37. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nghề nghiệp) cao quý là quản lý, kế toán, thư ký rồi nói theo sự cao quý rằng: “Ngươi là quản lý, ngươi là kế toán, ngươi là thư ký;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "38. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có bệnh tật) thấp kém là bệnh cùi, bệnh mụt nhọt, bệnh chàm, bệnh lao phổi, bệnh động kinh rồi nói theo sự thấp kém rằng: “Ngươi là người bệnh cùi, ngươi là người bệnh mụt nhọt, ngươi là người bệnh chàm, ngươi là người bệnh lao phổi, ngươi là người bệnh động kinh;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "39. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có bệnh tật) cao quý là bệnh tiểu đường rồi nói theo sự thấp kém rằng: “Ngươi là người bệnh cùi, ngươi là người bệnh mụt nhọt, ngươi là người bệnh chàm, ngươi là người bệnh lao phổi, ngươi là người bệnh động kinh;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "40. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có bệnh tật) thấp kém là bệnh cùi, bệnh mụt nhọt, bệnh chàm, bệnh lao phổi, bệnh động kinh rồi nói theo sự cao quý rằng: “Ngươi là người bệnh tiểu đường;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "41. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có bệnh tật) cao quý là bệnh tiểu đường rồi nói theo sự cao quý rằng: “Ngươi là người bệnh tiểu đường;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "42. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có đặc điểm) thấp kém là quá cao, quá lùn, quá đen, quá trắng rồi nói theo sự thấp kém rằng: “Ngươi là quá cao, ngươi là quá lùn, ngươi là quá đen, ngươi là quá trắng;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 42,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "43. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có đặc điểm) cao quý là không quá cao, không quá lùn, không quá đen, không quá trắng rồi nói theo sự thấp kém rằng: “Ngươi là quá cao, ngươi là quá lùn, ngươi là quá đen, ngươi là quá trắng;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 43,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "44. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có đặc điểm) thấp kém là quá cao, quá lùn, quá đen, quá trắng rồi nói theo sự cao quý rằng: “Ngươi là không quá cao, ngươi là không quá lùn, ngươi là không quá đen, ngươi là không quá trắng;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 44,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "45. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có đặc điểm) cao quý là không quá cao, không quá lùn, không quá đen, không quá trắng rồi nói theo sự cao quý rằng: “Ngươi là không quá cao, ngươi là không quá lùn, ngươi là không quá đen, ngươi là không quá trắng;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "46. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nội tâm) thấp kém bị tham khuấy nhiễu, bị sân khuấy nhiễu, bị si khuấy nhiễu rồi nói theo sự thấp kém rằng: “Ngươi bị tham khuấy nhiễu, ngươi bị sân khuấy nhiễu, ngươi bị si khuấy nhiễu;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "47. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nội tâm) cao quý là có tham đã lìa, có sân đã lìa, có si đã lìa rồi nói theo sự thấp kém rằng: “Ngươi bị tham khuấy nhiễu, ngươi bị sân khuấy nhiễu, ngươi bị si khuấy nhiễu;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "48. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nội tâm) thấp kém bị tham khuấy nhiễu, bị sân khuấy nhiễu, bị si khuấy nhiễu rồi nói theo sự cao quý rằng: “Ngươi có tham đã lìa, ngươi có sân đã lìa, ngươi có si đã lìa;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 48,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "49. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có nội tâm) cao quý là có tham đã lìa, có sân đã lìa, có si đã lìa rồi nói theo sự cao quý rằng: “Ngươi có tham đã lìa, ngươi có sân đã lìa, ngươi có si đã lìa;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 49,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "50. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự vi phạm) thấp kém là vi phạm tội pārājika, vi phạm tội saṅghādisesa, vi phạm tội thullaccaya, vi phạm tội pācittiya, vi phạm tội pāṭidesanīya, vi phạm tội dukkaṭa, vi phạm tội dubbhāsita rồi nói theo sự thấp kém rằng: “Ngươi đã vi phạm tội pārājika, ngươi đã vi phạm tội saṅghādisesa, ngươi đã vi phạm tội thullaccaya, ngươi đã vi phạm tội pācittiya, ngươi đã vi phạm tội pāṭidesanīya, ngươi đã vi phạm tội dukkaṭa, ngươi đã vi phạm tội dubbhāsita;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "pācittiya",
+    "pāṭidesanīya",
+    "dukkaṭa",
+    "dubbhāsita",
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "pācittiya",
+    "pāṭidesanīya",
+    "dukkaṭa",
+    "dubbhāsita",
+    "pācittiya"
+   ],
+   "para_no": 50,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "51. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự vi phạm) cao quý là vi phạm vào dòng Thánh (quả vị Nhập Lưu) rồi nói theo sự thấp kém rằng: “Ngươi đã vi phạm tội pārājika, ―(như trên)― ngươi đã vi phạm tội dubbhāsita;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pārājika",
+    "dubbhāsita",
+    "pācittiya"
+   ],
+   "para_no": 51,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "52. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự vi phạm) thấp kém là vi phạm tội pārājika, ―(như trên)― vi phạm tội dubbhāsita rồi nói theo sự cao quý rằng: “Ngươi đã vi phạm vào dòng Thánh (Ngươi là bậc Nhập Lưu);” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pārājika",
+    "dubbhāsita",
+    "pācittiya"
+   ],
+   "para_no": 52,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "53. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (có sự vi phạm) cao quý là vi phạm vào dòng Thánh (quả vị Nhập Lưu) rồi nói theo sự cao quý rằng: “Ngươi đã vi phạm vào dòng Thánh (Ngươi là bậc Nhập Lưu);” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 53,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "54. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (bằng sự sỉ vả) thấp kém là con lạc đà, con cừu, con bò, con lừa, loài thú, người địa ngục rồi nói theo sự thấp kém rằng: “Ngươi là con lạc đà, ngươi là con cừu, ngươi là con bò, ngươi là con lừa, ngươi là loài thú, ngươi đi địa ngục, không có cõi trời cho ngươi, khổ cảnh chờ đợi ngươi;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 54,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "55. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (bằng sự sỉ vả) cao quý là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư rồi nói theo sự thấp kém rằng: “Ngươi là con lạc đà, ngươi là con cừu, ngươi là con bò, ngươi là con lừa, ngươi là loài thú, ngươi đi địa ngục, không có cõi trời cho ngươi, khổ cảnh chờ đợi ngươi;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 55,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "56. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (bằng sự sỉ vả) thấp kém là con lạc đà, con cừu, con bò, con lừa, loài thú, người địa ngục rồi nói theo sự cao quý rằng: “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 56,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "57. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên (bằng sự sỉ vả) cao quý là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư rồi nói theo sự cao quý rằng: “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” vị nói thì phạm tội pācittiya theo từng lời nói.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 57,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "58. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 58,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "59. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là Sát-đế-lỵ, là Bà-la-môn;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 59,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "60. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị tên là Avakaṇṇaka, là Javakaṇṇaka, là Dhaniṭṭhaka, là Saviṭṭhaka, là Kulavaḍḍhaka;” vị nói thì ―(như trên)― “Ở đây, có một số vị tên là Buddharakkhita, là Dhammarakkhita, là Saṅgharakkhita;” vị nói thì ―(như trên)― “Ở đây, có một số vị dòng họ là Kosiya, là Bhāradvāja;” vị nói thì ―(như trên)― “Ở đây, có một số vị dòng họ là Gotama, là Moggallāna, là Kaccāna, là Vāseṭṭha;” vị nói thì ―(như trên)― “Ở đây, có một số vị là thợ mộc, người hốt dọn bông hoa;” vị nói thì ―(như trên)― “Ở đây, có một số vị là nông phu, thương buôn, người chăn bò;” vị nói thì ―(như trên)― “Ở đây, có một số vị là thợ đan tre, thợ làm gốm, thợ dệt, thợ thuộc da, thợ hớt tóc;” vị nói thì ―(như trên)― “Ở đây, có một số vị là quản lý, kế toán, thư ký;” vị nói thì ―(như trên)― “Ở đây, có một số vị là người bệnh cùi, người bệnh mụt nhọt, người bệnh chàm, người bệnh lao phổi, người bệnh động kinh;” vị nói thì ―(như trên)― “Ở đây, có một số vị là người bệnh tiểu đường;” vị nói thì ―(như trên)― “Ở đây, có một số vị là quá cao, quá lùn, quá đen, quá trắng;” vị nói thì ―(như trên)― “Ở đây, có một số vị là không quá cao, không quá lùn, không quá đen, không quá trắng;” vị nói thì ―(như trên)― “Ở đây, có một số vị bị tham khuấy nhiễu, bị sân khuấy nhiễu, bị si khuấy nhiễu;” vị nói thì ―(như trên)― “Ở đây, có một số vị có tham đã lìa, có sân đã lìa, có si đã lìa;” vị nói thì ―(như trên)― “Ở đây, có một số vị đã vi phạm tội pārājika,” vị nói thì ―(như trên)― đã vi phạm tội dubbhāsita;” vị nói thì ―(như trên)― “Ở đây, có một số vị đã vi phạm vào dòng Thánh (Ở đây, có một số vị là các bậc Nhập Lưu);” vị nói thì ―(như trên)― “Ở đây, có một số vị là con lạc đà, con cừu, con bò, con lừa, loài thú, người địa ngục, không có cõi trời cho những người ấy, khổ cảnh chờ đợi những người ấy;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "pārājika",
+    "dubbhāsita",
+    "dukkaṭa"
+   ],
+   "para_no": 60,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "61.Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "62. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Có lẽ những người này là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì phạm tội dukkaṭa theo từng lời nói. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 62,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "63. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Có lẽ những người này là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 63,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "64. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ vị đã tu lên bậc trên rồi nói như vầy: “Chúng tôi không phải là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Chúng tôi không phải là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho chúng tôi, cõi trời chờ đợi chúng tôi;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 64,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "65. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ người chưa tu lên bậc trên (bằng sự sỉ vả) thấp kém rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) cao quý rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) thấp kém rồi nói theo sự cao quý rằng ―(như trên)― (bằng sự sỉ vả) cao quý là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư rồi nói theo sự cao quý rằng: “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 65,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "66. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ người chưa tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Ở đây, có một số vị là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 66,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "67. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ người chưa tu lên bậc trên rồi nói như vầy: “Có lẽ những người này là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Có lẽ những người này là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 67,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "68. Vị đã tu lên bậc trên có ý định chửi rủa, có ý định khinh bỉ, có ý định làm xấu hổ người chưa tu lên bậc trên rồi nói như vầy: “Chúng tôi không phải là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Chúng tôi không phải là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho chúng tôi, cõi trời chờ đợi chúng tôi;” vị nói thì phạm tội dukkaṭa theo từng lời nói.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 68,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "69. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên (có sự sanh ra) thấp kém là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác rồi nói theo sự thấp kém rằng: “Ngươi là hạng cùng đinh, ngươi là hạng đan tre, ngươi là hạng thợ săn, ngươi là hạng làm xe, ngươi là hạng hốt rác;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 69,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "70. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên (có sự sanh ra) cao quý là hạng Sát-đế-lỵ, hạng Bà-la-môn rồi nói theo sự thấp kém rằng: “Ngươi là hạng cùng đinh, ngươi là hạng đan tre, ngươi là hạng thợ săn, ngươi là hạng làm xe, ngươi là hạng hốt rác;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 70,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "71. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên (có sự sanh ra) thấp kém là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác rồi nói theo sự cao quý rằng: “Ngươi là hạng Sát-đế-lỵ, ngươi là hạng Bà-la-môn;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 71,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "72. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên (có sự sanh ra) cao quý là hạng Sát-đế-lỵ, hạng Bà-la-môn rồi nói theo sự cao quý rằng: “Ngươi là hạng Sát-đế-lỵ, ngươi là hạng Bà-la-môn;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 72,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "73. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên (bằng sự sỉ vả) thấp kém rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) cao quý rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) thấp kém rồi nói theo sự cao quý rằng ―(như trên)― (bằng sự sỉ vả) cao quý rồi nói theo sự cao quý rằng: “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 73,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "74. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Ở đây, có một số vị là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 74,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "75. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên rồi nói như vầy: “Có lẽ những người này là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Có lẽ những người này là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 75,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "76. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn vị đã tu lên bậc trên rồi nói như vầy: “Chúng tôi không phải là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Chúng tôi không phải là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho chúng tôi, cõi trời chờ đợi chúng tôi;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 76,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "77. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn người chưa tu lên bậc trên (bằng sự sỉ vả) thấp kém rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) cao quý rồi nói theo sự thấp kém rằng ―(như trên)― (bằng sự sỉ vả) thấp kém rồi nói theo sự cao quý rằng ―(như trên)― (bằng sự sỉ vả) cao quý rồi nói theo sự cao quý rằng: “Ngươi là người thông thái, ngươi là người có kinh nghiệm, ngươi là người thông minh, ngươi là người học rộng, ngươi là vị Pháp sư, không có khổ cảnh cho ngươi, cõi trời chờ đợi ngươi;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "78. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn người chưa tu lên bậc trên rồi nói như vầy: “Ở đây, có một số vị là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Ở đây, có một số vị là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho những người ấy, cõi trời chờ đợi những người ấy;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 78,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "79. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn người chưa tu lên bậc trên rồi nói như vầy: “Có lẽ những người này là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Có lẽ những người này là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "80. Vị đã tu lên bậc trên không có ý định chửi rủa, không có ý định khinh bỉ, không có ý định hạ nhục, có ý muốn đùa giỡn người chưa tu lên bậc trên rồi nói như vầy: “Chúng tôi không phải là hạng cùng đinh, hạng đan tre, hạng thợ săn, hạng làm xe, hạng hốt rác;” vị nói thì ―(như trên)― “Chúng tôi không phải là thông thái, có kinh nghiệm, thông minh, học rộng, là Pháp sư, không có khổ cảnh cho chúng tôi, cõi trời chờ đợi chúng tôi;” vị nói thì phạm tội dubbhāsita theo từng lời nói.",
+   "italic": [
+    "dubbhāsita"
+   ],
+   "para_no": 80,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "81. Vị (nói để) đề cập đến ý nghĩa, vị (nói để) đề cập đến Pháp, vị (nói) nhắm đến sự giảng dạy, vị bị điên, vị có tâm bị rối loạn, vị bị thọ khổ hành hạ, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "center",
+   "vi": "Điều học về nói lời mắng nhiếc là thứ nhì.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 2,
+   "vi": "Đây là nghệ thuật chơi chữ: Nghĩa căn bản của từ āpatti là “sự đạt đến,” nghĩa thông dụng là “sự phạm tội, hay tội vi phạm” như được thấy ở trường hợp thấp kém. Còn trường hợp cao quý được nêu ra hai hợp từ là sotāpatti (sota-āpatti) và samāpatti (sam-āpatti) do được ghép với āpatti. Từ sotāpatti có ý nghĩa là sự đạt đến dòng chảy, sự tiến vào dòng Thánh, tức là quả vị Nhập Lưu; còn từ samāpatti có ý nghĩa là sự đạt đến trọn vẹn, sự tự mình đạt đến, dịch là sự chứng đạt. Khó có thể diễn đạt trọn vẹn sang tiếng Việt (ND).",
+   "italic": [
+    "samāpatti",
+    "sam-āpatti",
+    "āpatti.",
+    "samāpatti"
+   ]
+  },
+  {
+   "n": 3,
+   "vi": "Không rõ nghĩa của các từ đệm này, chỉ biết khi đệm vào các từ này thì có ý chê bai (ND).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

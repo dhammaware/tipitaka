@@ -1,0 +1,210 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-12",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "12. PHẨM TỰ NGÃ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "12",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "12. PHẨM TỰ NGÃ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[157] 1. Nếu biết bản thân là đáng yêu thì nên bảo vệ nó một cách cẩn thận. Người sáng suốt nên cảnh tỉnh (bản thân) vào một trong ba thời.[1]",
+   "verse_no": 157,
+   "para_no": 1,
+   "footnotes": [
+    1
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[158] 2. Trước tiên nên huân tập chính bản thân ở việc đúng đắn, rồi mới nên chỉ dạy người khác, (như thế) người sáng suốt không thể bị ô nhiễm.",
+   "verse_no": 158,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[159] 3. Nếu chỉ dạy người khác như thế nào thì nên thực hành đối với bản thân như vậy. Đúng vậy, người đã khéo được rèn luyện thì có thể rèn luyện (kẻ khác), bởi vì bản thân quả là khó rèn luyện.",
+   "verse_no": 159,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[160] 4. Chính ta là người bảo hộ cho ta, còn người nào khác nữa có thể là người bảo hộ (cho ta)? Khi chính ta đã khéo được rèn luyện, thì đạt được người bảo hộ là việc khó mà đạt được.",
+   "verse_no": 160,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[161] 5. Việc ác đã do chính ta làm, đã do ta gây ra, có nguồn sanh khởi từ nơi ta. Việc ác nghiền nát kẻ kém trí tuệ, ví như kim cương nghiền nát viên ngọc ma-ni làm bằng đá.",
+   "verse_no": 161,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[162] 6. Ví như dây leo māluva trùm lên cây sālā, người có giới tồi tệ quá mức tạo ra cho bản thân điều mà kẻ thù mong muốn gây ra cho người ấy.",
+   "italic": [
+    "māluva",
+    "sālā"
+   ],
+   "verse_no": 162,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[163] 7. Những việc không tốt đẹp và không có lợi ích cho bản thân là những việc dễ làm. Đúng vậy, việc gì có lợi ích và tốt đẹp, việc ấy hiển nhiên là việc vô cùng khó làm.",
+   "verse_no": 163,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[164] 8. Kẻ nào kém trí tuệ, nương tựa ác tà kiến, khinh miệt lời giảng dạy của các bậc A-la-hán, của các vị Thánh Nhân có đời sống đúng đắn, (kẻ ấy) gây nên hậu quả đưa đến sự tiêu hoại cho bản thân, ví như các trái của cây tre (khi trổ hoa kết trái thì hại chết cây tre).",
+   "verse_no": 164,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[165] 9. Việc ác đã được làm bởi chính bản thân, trở thành ô nhiễm bởi bản thân. Việc ác đã không được làm bởi bản thân, trở thành trong sạch bởi chính bản thân. Trong sạch (hay) không trong sạch tùy thuộc vào bản thân, không ai có thể làm cho người khác trở thành trong sạch.",
+   "verse_no": 165,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[166] 10. Không nên buông bỏ lợi ích của bản thân vì lợi ích của kẻ khác cho dầu là lớn lao. Sau khi biết rõ lợi ích của bản thân, nên quan tâm đến lợi ích của mình.",
+   "verse_no": 166,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "center",
+   "vi": "Phẩm Tự Ngã là thứ mười hai.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "tiṇṇamaññataraṃ yāmaṃ: Chú giải giải thích là một trong ba giai đoạn của cuộc đời, chứ không phải một trong ba canh của đêm (DhA. iii, 138).",
+   "italic": [
+    "tiṇṇamaññataraṃ",
+    "yāmaṃ"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,124 @@
+{
+ "schema": 2,
+ "id": "bu-vb-8-3-9",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "8. 3. 9.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập II",
+  "volume": 2,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/02/02_06.html",
+  "source_anchor": null,
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "0846b7b425be36ce3dbdd8696bb5f2ee827ac25c8b613ce5282b8be4ceeaccff",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "8. 3. 9.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Duyên khởi ở thành Sāvatthī: Vào lúc bấy giờ, các tỳ khưu nhóm Lục Sư, trong khi thọ lãnh đồ khất thực, thọ lãnh quá nhiều xúp. ―(như trên)―",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "“‘Ta sẽ thọ lãnh đồ khất thực với lượng xúp tương xứng’ là việc học tập nên được thực hành.”",
+   "italic": [
+    "Ta sẽ thọ lãnh đồ khất thực với lượng xúp tương xứng’ là việc học tập nên được thực hành"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "2. Xúp nghĩa là có hai loại xúp: xúp đậu mugga và xúp đậu māsa là nên được mang đi bằng tay. Nên thọ lãnh đồ khất thực với lượng xúp tương xứng. Vị nào thọ lãnh quá nhiều xúp do không có sự tôn trọng thì phạm tội dukkaṭa.",
+   "italic": [
+    "mugga",
+    "māsa",
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "3. Không cố ý, khi thất niệm, vị không biết, vị bị bệnh, khi (xúp) có thêm nhiều món khác nhau để tăng hương vị, của các thân quyến, của những người nói lời thỉnh cầu, vì nhu cầu của vị khác, do vật sở hữu của bản thân, trong những lúc có sự cố, vị bị điên, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "Điều học thứ chín.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

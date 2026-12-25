@@ -1,0 +1,324 @@
+{
+ "schema": 2,
+ "id": "kn-ud-2-8",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 8. KINH SUPPAVĀSĀ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_03.htm",
+  "source_anchor": "02",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "273bd6ec649d665eb974db84628b9afa9872e3f1ec0dba9384c0f6f829a130c5",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 8. KINH SUPPAVĀSĀ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Kuṇḍiyā, ở khu rừng Kuṇḍadhāna.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Vào lúc bấy giờ, Suppavāsā người con gái bộ tộc Koliya mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Bị tác động bởi các cảm thọ khổ đau, xót xa, nhức nhối, khốc liệt, nàng ấy chịu đựng nhờ vào ba điều suy tư rằng:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Quả thật, đức Thế Tôn bậc Chánh Đẳng Giác ấy thuyết giảng Giáo Pháp nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, hội chúng Thinh Văn của đức Thế Tôn ấy đã khéo thực hành, các ngài thực hành nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, Niết Bàn ấy là vô cùng an lạc, nơi ấy không biết đến khổ đau có hình thức như thế này.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "2. Khi ấy, Suppavāsā người con gái bộ tộc Koliya đã bảo người chồng rằng: “Tướng công ơi, chàng hãy lại đây. Chàng hãy đi đến gặp đức Thế Tôn, sau khi đến hãy đê đầu đảnh lễ hai bàn chân của đức Thế Tôn với lời nói của thiếp, hãy hỏi thăm về sự ít bệnh, ít mỏi mệt, trạng thái nhẹ nhàng, khỏe mạnh, sống thoải mái (của Ngài) rằng: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya xin đê đầu đảnh lễ hai bàn chân của đức Thế Tôn và hỏi thăm về sự ít bệnh, ít mỏi mệt, trạng thái nhẹ nhàng, khỏe mạnh, sống thoải mái (của Ngài).’ Và chàng hãy nói như vầy: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Bị tác động bởi các cảm thọ khổ đau, xót xa, nhức nhối, khốc liệt, nàng ấy chịu đựng nhờ vào ba điều suy tư rằng: Quả thật, đức Thế Tôn bậc Chánh Đẳng Giác ấy thuyết giảng Giáo Pháp nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, hội chúng Thinh Văn của đức Thế Tôn ấy đã khéo thực hành, các ngài thực hành nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, Niết Bàn ấy là vô cùng an lạc, nơi ấy không biết đến khổ đau có hình thức như thế này.’”",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. “Tốt lắm.” Người con trai bộ tộc Koliya ấy[4] nghe theo Suppavāsā người con gái bộ tộc Koliya đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, người con trai bộ tộc Koliya ấy đã nói với đức Thế Tôn điều này:",
+   "para_no": 3,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "“Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya xin đê đầu đảnh lễ hai bàn chân của đức Thế Tôn và hỏi thăm về sự ít bệnh, ít mỏi mệt, trạng thái nhẹ nhàng, khỏe mạnh, sống thoải mái (của Ngài). Và nàng nói như vầy: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Bị tác động bởi các cảm thọ khổ đau, xót xa, nhức nhối, khốc liệt, nàng ấy chịu đựng nhờ vào ba điều suy tư rằng: Quả thật, đức Thế Tôn bậc Chánh Đẳng Giác ấy thuyết giảng Giáo Pháp nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, hội chúng Thinh Văn của đức Thế Tôn ấy đã khéo thực hành, các ngài thực hành nhằm dứt bỏ khổ đau có hình thức như thế này. Quả thật, Niết Bàn ấy là vô cùng an lạc, nơi ấy không biết đến khổ đau có hình thức như thế này.’”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "“Mong rằng Suppavāsā người con gái bộ tộc Koliya có được sự an lạc, không có bệnh. Mong rằng đứa con trai được sanh ra không có bệnh.” Và chỉ với lời nói của đức Thế Tôn, Suppavāsā người con gái bộ tộc Koliya có được sự an lạc, không có bệnh đã sanh ra đứa con trai không có bệnh.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "“Bạch Ngài, xin vâng.” Người con trai bộ tộc Koliya ấy sau khi thỏa thích, tùy hỷ với lời nói của đức Thế Tôn, đã từ chỗ ngồi đứng dậy, đảnh lễ đức Thế Tôn, hướng vai phải nhiễu quanh, rồi đi về lại nhà của mình.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "4. Người con trai bộ tộc Koliya đã nhìn thấy Suppavāsā người con gái bộ tộc Koliya có được sự an lạc, không có bệnh và đã sanh ra đứa con trai không có bệnh. Sau khi nhìn thấy, vị ấy đã khởi ý điều này: “Thật là kỳ diệu! Thật là phi thường! Đức Như Lai có đại thần lực, có đại oai lực! Bởi vì Suppavāsā người con gái bộ tộc Koliya này, chỉ với lời nói của đức Thế Tôn, thì có được sự an lạc, không có bệnh, và sanh ra đứa con trai không có bệnh.” Vị ấy đã trở nên hoan hỷ, vui mừng, sanh tâm phỉ lạc.",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "5. Sau đó, Suppavāsā người con gái bộ tộc Koliya đã bảo người chồng rằng: “Tướng công ơi, chàng hãy lại đây. Chàng hãy đi đến gặp đức Thế Tôn, sau khi đến hãy đê đầu đảnh lễ hai bàn chân của đức Thế Tôn với lời nói của thiếp rằng: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya xin đê đầu đảnh lễ hai bàn chân của đức Thế Tôn.’ Và chàng hãy nói như vầy: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya đã mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Giờ đây, nàng ấy có được sự an lạc, không có bệnh, và đã sanh ra đứa con trai không có bệnh. Nàng ấy thỉnh mời hội chúng tỳ khưu có đức Phật đứng đầu với bữa thọ trai trong bảy ngày. Bạch Ngài, mong rằng đức Thế Tôn cùng với hội chúng tỳ khưu nhận lời về bảy bữa thọ trai của Suppavāsā người con gái bộ tộc Koliya.’”",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "6. “Tốt lắm.” Người con trai bộ tộc Koliya ấy nghe theo Suppavāsā người con gái bộ tộc Koliya đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, người con trai bộ tộc Koliya ấy đã nói với đức Thế Tôn điều này: “Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya xin đê đầu đảnh lễ hai bàn chân của đức Thế Tôn. Và nàng nói như vầy: ‘Bạch Ngài, Suppavāsā người con gái bộ tộc Koliya đã mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Giờ đây, nàng ấy có được sự an lạc, không có bệnh, và đã sanh ra đứa con trai không có bệnh. Nàng ấy thỉnh mời hội chúng tỳ khưu có đức Phật đứng đầu với bữa thọ trai trong bảy ngày. Bạch Ngài, mong rằng đức Thế Tôn cùng với hội chúng tỳ khưu nhận lời về bảy bữa thọ trai của Suppavāsā người con gái bộ tộc Koliya.’”",
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, hội chúng tỳ khưu có đức Phật đứng đầu đã được một nam cư sĩ thỉnh mời với bữa thọ trai ngày mai. Và nam cư sĩ ấy là người hộ độ của đại đức Mahāmoggallāna. Khi ấy, đức Thế Tôn đã bảo đại đức Mahāmoggallāna rằng: Này Moggallāna, hãy lại đây. Ngươi nên đi đến gặp nam cư sĩ ấy, sau khi đến hãy nói với nam cư sĩ ấy như vầy: ‘Này đạo hữu, Suppavāsā người con gái bộ tộc Koliya đã mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Giờ đây, nàng ấy có được sự an lạc, không có bệnh, và đã sanh ra đứa con trai không có bệnh. Nàng ấy thỉnh mời hội chúng tỳ khưu có đức Phật đứng đầu với bữa thọ trai trong bảy ngày. Hãy để cho Suppavāsā người con gái bộ tộc Koliya thực hiện bảy bữa thọ trai, đạo hữu sẽ làm sau.’ Vị ấy là người hộ độ của ngươi.”",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "8. “Bạch Ngài, xin vâng.” Đại đức Mahāmoggallāna nghe theo đức Thế Tôn đã đi đến gặp nam cư sĩ ấy, sau khi đến đã nói với nam cư sĩ ấy điều này: “Này đạo hữu, Suppavāsā người con gái bộ tộc Koliya đã mang thai bảy năm, có bào thai bị chuyển dạ bảy ngày. Giờ đây, nàng ấy có được sự an lạc, không có bệnh, và đã sanh ra đứa con trai không có bệnh. Nàng ấy thỉnh mời hội chúng tỳ khưu có đức Phật đứng đầu với bữa thọ trai trong bảy ngày. Hãy để cho Suppavāsā người con gái bộ tộc Koliya thực hiện bảy bữa thọ trai, đạo hữu sẽ làm sau.” “Thưa ngài, nếu ngài đại đức Mahāmoggallāna là người bảo đảm cho tôi về ba pháp: về của cải, về mạng sống, và về niềm tin, thì hãy để cho Suppavāsā người con gái bộ tộc Koliya thực hiện bảy bữa thọ trai, tôi sẽ làm sau.” “Này đạo hữu, ta là người bảo đảm cho đạo hữu về hai pháp: về của cải và về mạng sống. Trái lại, chính ngươi là người bảo đảm về niềm tin.” “Thưa ngài, nếu ngài đại đức Mahāmoggallāna là người bảo đảm cho tôi về hai pháp: về của cải và về mạng sống, thì hãy để cho Suppavāsā người con gái bộ tộc Koliya thực hiện bảy bữa thọ trai, tôi sẽ làm sau.”",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Khi ấy, đại đức Mahāmoggallāna sau khi thuyết phục nam cư sĩ ấy đã đi đến gặp đức Thế Tôn, sau khi đến đã nói với đức Thế Tôn điều này:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "“Bạch Ngài, nam cư sĩ ấy đã được con thuyết phục. Hãy để cho Suppavāsā người con gái bộ tộc Koliya thực hiện bảy bữa thọ trai, người ấy sẽ làm sau.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "9. Sau đó, Suppavāsā người con gái bộ tộc Koliya đã tự tay làm hài lòng và toại ý hội chúng tỳ khưu có đức Phật đứng đầu với thức ăn hảo hạng loại cứng loại mềm trong bảy ngày. Và nàng đã bảo đứa bé trai đảnh lễ đức Phật và toàn thể hội chúng tỳ khưu.",
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "10. Khi ấy, đại đức Sāriputta đã nói với đứa bé trai ấy điều này: “Này cậu bé, sức khoẻ của ngươi có khá không? Mọi việc có được tốt đẹp không? Không có khổ sở gì phải không?” “Thưa ngài Sāriputta, do đâu mà có sức khỏe khá? Do đâu mà mọi việc được tốt đẹp? Con đã sống ở trong cái chậu máu bảy năm.”",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "11. Khi ấy, Suppavāsā người con gái bộ tộc Koliya (nghĩ rằng): “Con trai ta chuyện trò với vị Tướng quân Chánh Pháp,” đã trở nên hoan hỷ, vui mừng, sanh tâm phỉ lạc.",
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "12. Khi ấy, đức Thế Tôn sau khi nhìn thấy Suppavāsā người con gái bộ tộc Koliya hoan hỷ, vui mừng, sanh tâm phỉ lạc đã nói với Suppavāsā người con gái bộ tộc Koliya điều này: “Này Suppavāsā, con có còn ước muốn một người con trai khác như thế này nữa không?” “Bạch đức Thế Tôn, con cũng còn ước muốn bảy người con trai khác như thế này nữa.”",
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "13. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "“Không khoái lạc dưới hình thức khoái lạc, không đáng yêu dưới hình thức đáng yêu, khổ đau dưới hình thức hạnh phúc chế ngự kẻ bị xao lãng.”",
+   "italic": [
+    "Không khoái lạc dưới hình thức khoái lạc, không đáng yêu dưới hình thức đáng yêu, khổ đau dưới hình thức hạnh phúc chế ngự kẻ bị xao lãng"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Koliyaputto không phải tên gọi của người chồng. Chánh Tạng chỉ đề cập người chồng là koliyaputto (con trai bộ tộc Koliya) và người vợ là koliyadhītā (con gái bộ tộc Koliya) với tên gọi là Suppavāsā. Chú Giải cho biết thêm hai người này là con của đức vua trị vì bộ tộc này, koliyarājaputtaṃ và koliyarājaputtī (UdA. 125).",
+   "italic": [
+    "koliyaputto",
+    "koliyadhītā",
+    "koliyarājaputtaṃ",
+    "koliyarājaputtī"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,233 @@
+{
+ "schema": 2,
+ "id": "kn-thig-62",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "62.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Vaḍḍhamātā.",
+ "group_no": 9,
+ "group_title_vi": "9. NHÓM CHÍN",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "9. NHÓM CHÍN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "62.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "204. “‘Này Vaḍḍha, con chớ có khao khát về thế gian vào bất cứ lúc nào. Này con trai bé bỏng, con chớ dự phần vào khổ đau lần này lần khác.",
+   "verse_no": 204,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "205. Này Vaḍḍha, các bậc hiền trí, không còn dục vọng, có các nghi ngờ đã được cắt đứt, có trạng thái mát mẻ, đã đạt đến sự thuần phục, sống một cách thật sự an lạc, không còn lậu hoặc.",
+   "verse_no": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "206. Này Vaḍḍha, con hãy đeo đuổi đạo lộ đã được các bậc ẩn sĩ ấy thực hành nhằm đạt đến sự nhận thức, nhằm thực hiện việc chấm dứt khổ đau.’",
+   "verse_no": 206,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "207. ‘Thưa đấng sanh thành, mẹ vô cùng tự tin khi nói điều này với con. Thưa mẹ, con nghĩ rằng tham ái chắc chắn không còn tìm thấy ở nơi mẹ.’",
+   "verse_no": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "208. ‘Này Vaḍḍha, bất cứ các hành nào là thấp thỏi, cao thượng, hay trung bình, tham ái dầu rất nhỏ, dầu có số lượng rất nhỏ, cũng không tìm thấy ở nơi mẹ.’",
+   "verse_no": 208,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "209. Trong khi đang tham thiền không bị xao lãng, tất cả các lậu hoặc của tôi đã được cạn kiệt. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.[26]",
+   "verse_no": 209,
+   "footnotes": [
+    26
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "210. Cũng giống như người có lòng bi mẫn, mẹ tôi quả thật đã vận dụng cây gậy thúc tuyệt vời, (đó là) những câu kệ ngôn gắn liền với mục đích tối hậu.",
+   "verse_no": 210,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "211. Sau khi lắng nghe lời nói của mẹ, lời nhắc nhở của đấng sanh thành, tôi đã đạt đến sự chấn động trong Giáo Pháp, đưa đến sự an toàn khỏi các ràng buộc.",
+   "verse_no": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "212. Tôi đây, có sự ra sức, có bản tánh cương quyết, ngày và đêm không biếng nhác, trong khi được người mẹ khích lệ, tôi đã chạm đến sự An Tịnh tối thượng.”",
+   "verse_no": 212,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Trưởng lão ni Vaḍḍhamātā (mẹ của Vaḍḍha) đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Vaḍḍhamātā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Nhóm Chín được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 26,
+   "vi": "Chú Giải ghi rằng câu kệ này là của người mẹ với lời giải thích văn phạm về sự thay đổi tánh ở nhóm từ “appamattassa jhāyato” (ThigA., 167).",
+   "italic": [
+    "appamattassa jhāyato"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

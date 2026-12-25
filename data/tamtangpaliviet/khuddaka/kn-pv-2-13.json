@@ -1,0 +1,407 @@
+{
+ "schema": 2,
+ "id": "kn-pv-2-13",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 13",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 18,
+    "kind": "repeated_word",
+    "before": "“Sau khi lắng nghe lời nói ấy của của vị ấy, lời đã được khéo nói của vị Sa-môn, nàng đã cầm lấy bình bát và y, rồi đã xuất gia sống đời không nhà.[28]",
+    "after": "“Sau khi lắng nghe lời nói ấy của vị ấy, lời đã được khéo nói của vị Sa-môn, nàng đã cầm lấy bình bát và y, rồi đã xuất gia sống đời không nhà.[28]",
+    "find": "của của",
+    "replace": "của",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 74,
+     "text": "tassa taṃ vacanaṃ sutvā samaṇassa subhāsitaṃ"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ của Ubbarī là thứ mười ba.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 13",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "372. Xưa có đức vua Brahmadatta, vị chúa của các kỵ sĩ thuộc xứ sở Pañcāla. Khi ấy, sau khi trải qua những ngày và đêm, đức vua đã từ trần.",
+   "verse_no": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "373. Người vợ Ubbarī đã đi đến nơi hỏa táng của vị ấy than khóc. Trong khi không nhìn thấy Brahmadatta, nàng than khóc rằng: “Ôi Brahmadatta!”",
+   "verse_no": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "374. Và vị ẩn sĩ ở nơi ấy, bậc hiền trí đầy đủ đức hạnh, đã đi đến. Và ở nơi ấy, vị ấy đã hỏi những người đã tụ tập ở nơi ấy rằng:",
+   "verse_no": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "375. “Đài hỏa táng này là của ai mà được tỏa ra với nhiều mùi thơm khác nhau? Nàng này là vợ của ai mà than khóc người chồng đã từ nơi này đi xa?",
+   "verse_no": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "376. Trong khi không nhìn thấy Brahmadatta, nàng than khóc rằng: ‘Ôi Brahmadatta!’” Và những người đã tụ tập ở nơi ấy, họ đã giải thích về việc ấy rằng:",
+   "verse_no": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "377. “Thưa ngài đại đức, là của (đức vua) Brahmadatta. Thưa tôn ông, là của (đức vua) Brahmadatta. Đài hỏa táng này là của vị ấy nên được tỏa ra với nhiều mùi thơm khác nhau.",
+   "verse_no": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "378. Nàng này là vợ của vị ấy nên than khóc chồng đã từ nơi này đi xa. Trong khi không nhìn thấy Brahmadatta, nàng than khóc rằng: ‘Ôi Brahmadatta!’”[27]",
+   "verse_no": 378,
+   "footnotes": [
+    27
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "379. “Tám mươi sáu ngàn người có tên là Brahmadatta đã được thiêu đốt ở đài hỏa táng này, nàng sầu muộn cho ai trong số những người ấy?”",
+   "verse_no": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "380. “Thưa ngài, vị nào là đức vua, con trai của Cūḷanī, vị chúa của các kỵ sĩ thuộc xứ sở Pañcāla, tôi sầu muộn cho vị ấy, người chồng đã ban cho mọi điều ước muốn.”",
+   "verse_no": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "381. “Toàn thể tất cả đã là các vị vua, đều có tên là Brahmadatta. Toàn thể tất cả đều là con trai của Cūḷanī, là những vị chúa của các kỵ sĩ thuộc xứ sở Pañcāla.",
+   "verse_no": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "382. Nàng đã làm chánh hậu của tất cả theo tuần tự, tại sao nàng lại từ bỏ những người trước kia mà chỉ sầu muộn cho người sau cùng?”",
+   "verse_no": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "383. “Thưa tôn ông, ngài nói về tôi đây đã là người nữ nhiều lần trong sự luân hồi, có phải bản thân tôi đã là người nữ trong thời gian dài?”",
+   "verse_no": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "384. “Nàng đã là người nữ, nàng đã là người nam, nàng cũng đã đi đến ở bào thai của loài thú, việc ấy là như vậy, (nhưng) không được xem là giới hạn của những kiếp quá khứ.”",
+   "verse_no": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "385. “Quả thật, trong khi tôi đang bị thiêu đốt tựa như ngọn lửa được rưới bơ lỏng, tôi có thể dập tắt tất cả nỗi buồn bực như là đang rưới nước xuống.",
+   "verse_no": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "386. Quả vậy, mũi tên sầu muộn cắm ở tim của tôi đã được nhổ lên, trong khi tôi bị ưu phiền vì nỗi sầu muộn, ngài đã xua tan nỗi sầu muộn về người chồng cho tôi.",
+   "verse_no": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "387. Tôi đây, với mũi tên đã được rút ra, có được trạng thái mát mẻ, được an tịnh. Thưa bậc đại hiền trí, sau khi lắng nghe ngài, tôi không sầu muộn, tôi không khóc than.”",
+   "verse_no": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "388. “Sau khi lắng nghe lời nói ấy của vị ấy, lời đã được khéo nói của vị Sa-môn, nàng đã cầm lấy bình bát và y, rồi đã xuất gia sống đời không nhà.[28]",
+   "verse_no": 388,
+   "footnotes": [
+    28
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "389. Và nàng ấy, trong khi đã được xuất gia, rời nhà sống không nhà, đã tu tập tâm từ nhằm đạt đến thế giới Phạm Thiên.",
+   "verse_no": 389,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "390. Trong khi lang thang từ làng này sang làng khác, đến các thị trấn, các kinh thành, nàng đã từ trần ở ngôi làng tên Uruvelā.",
+   "verse_no": 390,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "391. Sau khi phát triển tâm từ nhằm đạt đến thế giới Phạm Thiên, sau khi xa lìa tâm của người nữ, nàng đã đi đến thế giới Phạm Thiên.”",
+   "verse_no": 391,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ của Ubbarī là thứ mười ba.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Phẩm Ubbarī là thứ nhì.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẨM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "(Ngạ quỷ) vàng vọt, người mẹ, và người chồng, Nandā, Maṭṭakuṇḍalī, Ghaṭa (Kaṇha), hai người đại phú, người thợ may (Aṅkura), nghỉ trưa (Mẹ của Uttara), chỉ sợi, cầu thang (hồ Kaṇṇamuṇḍa), Ubbarī.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 27,
+   "vi": "Sáu câu kệ trên, 372-378, là của các vị tham gia cuộc Kết Tập (Sđd. 162). Từ câu 379 trở đi là lời đối thoại giữa vị ẩn sĩ và hoàng hậu Ubbarī (Sđd. 164).",
+   "italic": []
+  },
+  {
+   "n": 28,
+   "vi": "Bốn câu kệ sau cùng, 388-391, là lời của đức Phật (Sđd. 167).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

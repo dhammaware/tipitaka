@@ -1,0 +1,281 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. PHẨM KẺ NGU",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "05",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. PHẨM KẺ NGU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[60] 1. Đêm là dài đối với người đang thức, một do-tuần là dài đối với người bị mệt mỏi, luân hồi là dài đối với những kẻ ngu không nhận biết Diệu Pháp.",
+   "verse_no": 60,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[61] 2. Trong khi du hành, nếu không đạt được người giỏi hơn (hoặc) tương đương so với bản thân, nên vững chãi thực hiện việc du hành một mình; không có tình bạn hữu ở kẻ ngu.",
+   "verse_no": 61,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[62] 3. ‘Tôi có các con trai, tôi có tài sản,’ (nghĩ thế) kẻ ngu bị sầu khổ. Chính bản thân của mình còn không có, từ đâu mà có các con trai, từ đâu mà có tài sản?",
+   "verse_no": 62,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[63] 4. Người ngu nào biết được sự ngu dốt (của mình), do việc ấy người ấy cũng là sáng suốt. Còn kẻ ngu (nào) có sự tự hào là sáng suốt, chính kẻ ấy được gọi là ‘ngu.’",
+   "verse_no": 63,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[64] 5. Kẻ ngu nếu thân cận bậc trí cho đến trọn đời mà kẻ ấy không nhận thức được Giáo Pháp thì giống như cái muỗng (không biết được) vị của món xúp.",
+   "verse_no": 64,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[65] 6. Người hiểu biết nếu thân cận bậc trí dầu chỉ phút chốc mà mau chóng nhận thức được Giáo Pháp thì giống như cái lưỡi (biết được) vị của món xúp.",
+   "verse_no": 65,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[66] 7. Trong khi làm nghiệp ác là việc làm có quả báo đắng cay, những kẻ ngu có trí tồi cư xử đối với bản thân như là (cư xử đối với) kẻ thù.",
+   "verse_no": 66,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[67] 8. Việc gì sau khi làm mà bị hối hận, và nhận lãnh quả thành tựu của việc ấy với khuôn mặt đầy nước mắt, khóc lóc, thì việc làm ấy đã được làm một cách không tốt đẹp.",
+   "verse_no": 67,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[68] 9. Còn việc gì sau khi làm mà không bị hối hận, và nhận lãnh quả thành tựu của việc ấy được vừa lòng thích ý, thì việc làm ấy đã được làm một cách tốt đẹp.",
+   "verse_no": 68,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[69] 10. Cho đến khi nào điều ác chưa được chín muồi thì kẻ ngu còn nghĩ về nó như là mật ngọt, nhưng đến khi điều ác được chín muồi thì kẻ ngu đọa vào khổ đau.",
+   "verse_no": 69,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[70] 11. Kẻ ngu có thể thọ dụng vật thực bằng đầu ngọn cỏ kusa theo từng tháng một, kẻ ấy không giá trị bằng một phần mười sáu so với những người đã hiểu được Giáo Pháp.",
+   "italic": [
+    "kusa"
+   ],
+   "verse_no": 70,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[71] 12. Ví như sữa không trở chua ngay lập tức, nghiệp ác đã làm không trổ quả liền liền, nó theo đuổi kẻ ngu, đốt nóng, ví như ngọn lửa đã được phủ tro.",
+   "verse_no": 71,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[72] 13. Trạng thái được nổi tiếng sanh lên cho kẻ ngu cũng chỉ đem lại điều bất lợi, nó làm vỡ tan cái đầu (trí tuệ) và hủy hoại phần thánh thiện của kẻ ngu này.",
+   "verse_no": 72,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[73] 14. (Kẻ ngu) có thể ước ao sự tiến bộ không có thực, sự nổi bật trong số các vị tỳ khưu, quyền hành ở các trú xứ, và sự cúng dường ở các gia đình khác.",
+   "verse_no": 73,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "[74] 15. ‘Mong sao cả hai hàng tại gia và xuất gia đều nghĩ rằng việc đã được làm bởi chính ta, mong sao họ đều chịu sự điều khiển của chính ta trong mọi công việc lớn nhỏ,’ suy nghĩ của kẻ ngu là thế ấy, lòng ham muốn và ngã mạn của kẻ ấy tăng trưởng.",
+   "verse_no": 74,
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "[75] 16. Phương thức đưa đến lợi lộc là cái khác, còn đường lối đi đến Niết Bàn là cái khác, sau khi biết rõ điều này như thế, vị tỳ khưu đệ tử của đức Phật chớ nên thích thú sự tôn vinh, nên thực hành hạnh độc cư.",
+   "verse_no": 75,
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "center",
+   "vi": "Phẩm Kẻ Ngu là thứ năm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

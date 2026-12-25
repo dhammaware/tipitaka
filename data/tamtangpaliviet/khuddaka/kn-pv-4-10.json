@@ -1,0 +1,201 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-10",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 10",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Nhóm Ngạ Quỷ là thứ mười.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 10",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "791. Này các ông, các ông có vóc dáng xấu xí, ốm o, nổi đầy gân, lòi cả xương sườn, gầy guộc, các ông là những ai vậy?”",
+   "verse_no": 791,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "792. “Thưa ngài đại đức, chúng tôi là ngạ quỷ bị đọa đày, thuộc cõi Dạ-ma. Sau khi làm nghiệp ác, từ nơi đây chúng tôi đã đi đến thế giới ngạ quỷ.”",
+   "verse_no": 792,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "793. “Vậy ác hạnh gì đã được làm, bởi thân bởi khẩu bởi ý? Do quả thành tựu của nghiệp gì mà từ nơi đây các ông đã đi đến thế giới ngạ quỷ?”",
+   "verse_no": 793,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "794. “Ở những bến tắm không bị ngăn cấm, chúng tôi đã góp nhặt từng nửa đồng tiền māsaka. Trong khi các vật bố thí đang hiện hữu, chúng tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân.",
+   "italic": [
+    "māsaka"
+   ],
+   "verse_no": 794,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "795. Bị khát (nước), chúng tôi đi đến gần dòng sông thì dòng sông trở nên khô cạn. Vào những lúc nóng, chúng tôi đi đến gần bóng râm thì bóng râm trở thành ánh nắng mặt trời.",
+   "verse_no": 795,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "796. Và làn gió, có dáng vẻ của ngọn lửa, thổi đến đốt nóng chúng tôi. Và thưa ngài, chúng tôi xứng đáng với việc này và việc khác tồi tệ hơn thế ấy.",
+   "verse_no": 796,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "797. Chúng tôi còn đi nhiều do-tuần, bị đói ăn, có sự ham muốn về vật thực, lại chẳng được thọ lãnh, chúng tôi quay trở lại. Ôi, tình trạng phước báu ít ỏi của chúng tôi!",
+   "verse_no": 797,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "798. Bị đói, bị choáng váng, lảo đảo, quỵ xuống ở mặt đất, chúng tôi dã dượi nằm ngửa ra, chúng tôi té ngã sụm xuống.",
+   "verse_no": 798,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "799. Và ngay tại nơi ấy, bị té ngã, quỵ xuống ở mặt đất, chúng tôi đây đấm ngực và đầu. Ôi, tình trạng phước báu ít ỏi của chúng tôi!",
+   "verse_no": 799,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "800. Và thưa ngài, chúng tôi xứng đáng với việc này và việc khác tồi tệ hơn thế ấy. Trong khi các vật bố thí đang hiện hữu, chúng tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân.",
+   "verse_no": 800,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "801. Chắc chắn rằng chúng tôi đây, sau khi đi khỏi nơi này, sau khi đạt được sự xuất thân thuộc loài người, sẽ là những người nhân từ, đầy đủ giới hạnh, sẽ thực hiện nhiều điều tốt đẹp.”",
+   "verse_no": 801,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Chuyện Nhóm Ngạ Quỷ là thứ mười.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

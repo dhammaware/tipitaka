@@ -1,0 +1,173 @@
+{
+ "schema": 2,
+ "id": "kn-vv-5-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 5",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "720f31dd51993dbb280b5b22cef1216d80adfe1abea8dfdb7108e042d44b27e9",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Người Giữ Cửa.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. 5",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "919. “Thiên cung này cao, có cây trụ bằng ngọc ma-ni, ở xung quanh mười hai do-tuần, có bảy trăm ngôi nhà mái nhọn cao sang với các cây cột làm bằng ngọc bích, được trải lót bằng vàng, xinh đẹp.",
+   "verse_no": 919,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "920. Ở nơi ấy, ngươi trú ngụ, ngươi uống, và ngươi ăn. Có các cây đàn vīṇā thuộc cõi Trời phát ra âm thanh ngọt ngào, có các vị nếm thuộc cõi Trời, ở đây có năm loại dục lạc, và có các phụ nữ trang phục bằng vàng nhảy múa.",
+   "italic": [
+    "vīṇā"
+   ],
+   "verse_no": 920,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "921. Do điều gì ngươi có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho ngươi ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho ngươi?",
+   "verse_no": 921,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "922. Hỡi Thiên nhân có đại oai lực, ta hỏi ngươi: ‘Khi là con người, ngươi đã làm việc phước thiện gì? Do điều gì mà ngươi có oai lực được rực sáng như vầy, và màu da của ngươi chiếu sáng khắp các phương?’”",
+   "verse_no": 922,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "923. Vị Thiên tử ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Được hỏi câu hỏi, vị ấy đã giải thích quả báo này là của nghiệp nào:",
+   "verse_no": 923,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "924. Tuổi thọ một ngàn năm thuộc cõi Trời của tôi là (do) việc đã thưa gởi bằng lời, việc đã vận hành bởi ý;[6] chỉ với chừng ấy (việc làm) người có hành động phước thiện sẽ tồn tại, được thọ hưởng các dục ở cõi Trời.",
+   "verse_no": 924,
+   "footnotes": [
+    6
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "925. Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.",
+   "verse_no": 925,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "926. Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”",
+   "verse_no": 926,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Thiên Cung của Người Giữ Cửa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 6,
+   "vi": "Ở cõi Trời (Ba Mươi Ba), một ngày đêm tương đương 100 năm ở cõi người, một tháng có 30 ngày, một năm có 12 tháng. Như vậy, “một ngàn năm thuộc cõi Trời” này bằng 3 koṭi và 60 trăm ngàn năm ở cõi người; tổng cộng là 36 triệu năm. Người giữ cửa này được hưởng phước như thế chỉ nhờ vào việc đã chào đón, hỏi thăm sức khỏe, mời ngồi, v.v... đối với những người khách đi đến, đồng thời đã có những suy nghĩ tốt đẹp về họ (Sđd. 247).",
+   "italic": [
+    "koṭi"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

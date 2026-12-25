@@ -1,0 +1,121 @@
+{
+ "schema": 2,
+ "id": "kn-thag-191",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "191.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Senaka.",
+ "group_no": 4,
+ "group_title_vi": "4. NHÓM BỐN",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "191.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "287. “Quả thật đã có điều tốt lành cho tôi tại Gayā, vào kỳ lễ hội Phaggu ở Gayā, là việc tôi đã nhìn thấy đấng Toàn Giác đang thuyết giảng Giáo Pháp tối thượng.",
+   "verse_no": 287,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "288. Ngài là bậc Lãnh Đạo có hào quang vĩ đại, bậc thầy có đồ chúng, đã đạt đến vị thế tối cao, là đấng Chiến Thắng của thế gian luôn cả chư Thiên, có sự nhận thức không thể sánh bằng.",
+   "verse_no": 288,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "289. Là bậc Long Tượng, đấng Đại Hùng, có sự chói sáng vĩ đại, không còn lậu hoặc, có sự đoạn tận tất cả các lậu hoặc, bậc Đạo Sư, không có sự sợ hãi từ bất cứ đâu.",
+   "verse_no": 289,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "290. Quả vậy, đức Thế Tôn ấy đã giúp cho tôi, Senaka, kẻ bị ô nhiễm dài lâu, bị trói buộc bởi xiềng xích tà kiến, được thoát khỏi tất cả các mối buộc thắt.”",
+   "verse_no": 290,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Senaka đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Senaka.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

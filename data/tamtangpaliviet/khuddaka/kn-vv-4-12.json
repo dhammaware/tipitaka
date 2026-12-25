@@ -1,0 +1,536 @@
+{
+ "schema": 2,
+ "id": "kn-vv-4-12",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 12",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Rajjumālā.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 12",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "827. “Hỡi nàng tiên, nàng đứng, với màu da nổi bật. Nàng duỗi ra các bàn tay và các bàn chân, nàng nhảy múa ở phần trình tấu khéo léo.",
+   "verse_no": 827,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "828. Trong khi nàng đây đang nhảy múa, các âm thanh thuộc cõi Trời, làm êm tai, làm thích ý, phát ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 828,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "829. Trong khi nàng đây đang nhảy múa, các hương thơm thuộc cõi Trời, là các hương thơm tinh khiết, làm thích ý, tỏa ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 829,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "830. Trong khi nàng đang xoay tròn cơ thể, tiếng ngân vang của các vật trang sức ở các bím tóc được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 830,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "831. Các vòng hoa đeo tai bị gió thổi, bị lay động bởi làn gió, tiếng ngân vang của chúng được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 831,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "832. Luôn cả những tràng hoa ở trên đầu của nàng là có hương thơm tinh khiết, làm thích ý; giống như cây mañjūsaka, hương thơm (của tràng hoa) thổi đi khắp các phương.",
+   "italic": [
+    "mañjūsaka"
+   ],
+   "verse_no": 832,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "833. Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 833,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "834. “Trước đây, tôi đã là tỳ nữ của người Bà-la-môn ở Gayā. Tôi có phước báu ít ỏi, không được may mắn; mọi người đã biết tôi là ‘Rajjumālā’ (cô gái có tràng hoa là sợi dây thừng).",
+   "verse_no": 834,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "835. Bị đày đọa bởi sự dọa nạt và những sự mắng nhiếc, đánh đập, tôi đã cầm lấy bình nước, lìa khỏi, và đã đi vì việc mang nước.",
+   "verse_no": 835,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "836. Sau khi để xuống cái bình nước ở con đường rẽ, tôi đã tiến vào khu rừng rậm (nghĩ rằng): ‘Ta sẽ chết ở ngay tại đây. Có ích gì với mạng sống của ta?’",
+   "verse_no": 836,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "837. Sau khi làm cái thòng lọng chắc chắn rồi máng vào thân cây, sau đó tôi đã xem xét các hướng (nghĩ rằng): ‘Người nào hiện đang sống ở rừng?’",
+   "verse_no": 837,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "838. Tại nơi ấy, tôi đã nhìn thấy đấng Toàn Giác, đấng Phúc Lợi của tất cả thế gian, bậc Hiền Trí, ngồi ở gốc cây, đang tham thiền, không có sự sợ hãi từ bất cứ đâu.",
+   "verse_no": 838,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "839. Tôi đây đã có sự chấn động, có sự nổi da gà kỳ lạ (nghĩ rằng): ‘Người nào hiện đang sống ở rừng, loài người hay là Thiên nhân?’",
+   "verse_no": 839,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "840. Sau khi nhìn thấy vị tạo được niềm tin, đáng được tin tưởng, đã lìa khỏi khu rừng (phiền não) đến nơi không còn rừng (phiền não), tâm của tôi đã được tịnh tín (nghĩ rằng): ‘Người này không giống người bình thường.",
+   "verse_no": 840,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "841. Có các giác quan đã được canh phòng, được thích thú với việc tham thiền, có tâm ý không hướng ngoại, vị này đây sẽ là đức Phật, đấng Phúc Lợi của tất cả thế gian, ...",
+   "verse_no": 841,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "842. ... tựa như con sư tử nương náu ở hang động, gây ra nỗi sợ hãi và khiếp đảm, khó mà tiếp cận, khó được gặp, giống như bông hoa odumbara.’",
+   "italic": [
+    "odumbara"
+   ],
+   "verse_no": 842,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "843. Sau khi chuyện trò với tôi bằng những lời nói dịu dàng, đức Như Lai ấy đã nói với tôi rằng: ‘Này Rajjumālā, hãy đi đến nương nhờ đức Như Lai.’",
+   "verse_no": 843,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "844. Tôi đã lắng nghe lời nói không sai sót, có lợi ích, thanh tịnh, bặt thiệp, mềm mỏng, ngọt ngào, và có sự xua đi tất cả sầu muộn.",
+   "verse_no": 844,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "845. Sau khi biết được tôi có tâm đã sẵn sàng, được tịnh tín, có tâm ý trong sạch, đấng Phúc Lợi của tất cả thế gian, đức Như Lai đã chỉ dạy rằng:",
+   "verse_no": 845,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "846. ‘Đây là Khổ,’ Ngài đã nói với tôi như thế. ‘Đây là Nguồn Gốc của Khổ, đây là sự Tịch Diệt, và Đạo Lộ trực chỉ thâm nhập vào sự Bất Tử.’",
+   "verse_no": 846,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "847. Tôi đã trụ lại trong lời giáo huấn của bậc thiện xảo có lòng thương tưởng; tôi đã chứng đắc sự Bất Tử, an tịnh, Niết Bàn, vị thế vĩnh cửu.",
+   "verse_no": 847,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "848. Tôi đây đã đứng vững, có lòng yêu mến, không có sự dao động về quan điểm, với đức tin đã được sanh ra từ cội rễ, là người con gái chánh thống của đức Phật.",
+   "verse_no": 848,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "849. Tôi đây thích thú, đùa giỡn, vui sướng, không có sự sợ hãi từ bất cứ đâu, tôi mang tràng hoa của cõi Trời, tôi uống sự dịu ngọt của mật ong.",
+   "verse_no": 849,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "850. Có sáu mươi ngàn nhạc cụ làm công việc tiêu khiển cho tôi. (Các nhạc công nam) Āḷamba, Gaggara, Bhīma, Sādhuvādī, và Saṃsaya, ...",
+   "verse_no": 850,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "851. ... Pokkhara, Suphassa, còn các tiên nữ là Vīṇā, Mokkhā, Nandā, luôn cả Sunandā, Soṇadinnā, và Sucimhitā, ...",
+   "verse_no": 851,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "852. ... Aḷambusā, Missakesī và Puṇḍarīkā, Aticāruṇī, Eṇiphassā, Suphassā và Subhaddā, Muduvādinī.",
+   "verse_no": 852,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "853. Các cô này và các cô khác là những người làm công việc tiêu khiển giỏi hơn hết trong số các Thiên nhân. Vào thời điểm thích hợp, các Thiên nhân tự nguyện đi đến thưa rằng:",
+   "verse_no": 853,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "854. ‘Nào, hãy để chúng tôi múa, hãy để chúng tôi ca. Nào, hãy để chúng tôi làm cho nàng thích thú.’ (Khu vườn) Nandana không sầu muộn đáng yêu này, khu vườn lớn ở cõi Ba Mươi (Ba), là không dành cho những người không làm phước thiện, nơi này chỉ dành cho những người đã làm phước thiện.",
+   "verse_no": 854,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "855. Không có sự an lạc cho những người không làm phước thiện ở nơi này và nơi khác, nhưng có sự an lạc cho những người đã làm phước thiện ngay ở nơi này và nơi khác nữa.",
+   "verse_no": 855,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "856. Đối với những người mong mỏi sự cộng trú ấy thì nên làm nhiều việc tốt lành, bởi vì những người đã làm phước thiện là những người thành tựu tài sản, được vui sướng ở cõi Trời.",
+   "verse_no": 856,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "857. Thật vậy, các đức Như Lai hiện khởi vì lợi ích của số đông, các Ngài xứng đáng được cúng dường, là những nơi sản xuất các ruộng phước cho loài người; sau khi thể hiện sự phục vụ ở những nơi ấy, các thí chủ đi đến cõi Trời.”",
+   "verse_no": 857,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "center",
+   "vi": "Thiên Cung của Rajjumālā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "center",
+   "vi": "Phẩm Mañjeṭṭhaka là thứ tư.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẨM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "(Thiên cung) màu đỏ tía, rực rỡ, long tượng, Alomā, người nữ bố thí cháo chua, trú xá, bốn phụ nữ, vườn xoài, (Thiên cung) màu vàng, (chuyện) khúc mía, do sự đảnh lễ, (chuyện) Rajjumālā; bởi vậy phẩm được gọi tên thế ấy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "center",
+   "vi": "Thiên Cung Nữ Giới được đầy đủ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,415 @@
+{
+ "schema": 2,
+ "id": "kn-vv-3-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 6",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Tỏa Sáng Rực Rỡ.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 6",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "620. “Này cô nàng có danh tiếng, trong lúc tỏa sáng rực rỡ nhờ vào làn da và danh tiếng, nàng sáng chói vượt trội tất cả chư Thiên ở cõi Trời Ba Mươi Ba về phương diện sắc đẹp.",
+   "verse_no": 620,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "621. Tôi không biết rõ về việc gặp gỡ (trong quá khứ); đây là lần gặp gỡ đầu tiên. Từ tập thể nào nàng đã đi đến? Nàng hãy chuyện trò với tôi theo tên gọi (Bhaddā).”",
+   "verse_no": 621,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "622. “Này Bhaddā, trong thời quá khứ ở cảnh giới loài người, tôi đã là Subhaddā. Tôi đã là em gái, và là người vợ có chung chồng với chị.",
+   "verse_no": 622,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "623. Tôi đây, do sự tan rã của thân xác, đã chết từ nơi ấy, đã được giải thoát; tôi đã được sanh lên cộng trú với chư Thiên cõi Hóa Lạc.”",
+   "verse_no": 623,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "624. “Các chúng sinh đã tạo được nhiều việc tốt đẹp (có phước báu lớn lao) đi đến với chư Thiên ấy. Này Subhaddā, nàng hãy thuật lại việc sanh ra của bản thân ở nơi chư Thiên ấy.",
+   "verse_no": 624,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "625. Bằng cách nào, bởi lý do nào, hoặc đã được ai chỉ dạy, do sự bố thí thuộc loại thế nào, với sự thọ trì tốt lành nào mà nàng có được danh tiếng?",
+   "verse_no": 625,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "626. Nàng đã đạt được danh tiếng như thế này. Nàng đã đạt đến trạng thái đặc biệt, lớn lao. Này nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 626,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "627. “Được tịnh tín, trước đây tôi đã tự tay dâng cúng vật bố thí chỉ là tám phần đồ ăn khất thực đến hội chúng xứng đáng được cúng dường.",
+   "verse_no": 627,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "628. Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.",
+   "verse_no": 628,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "629. Thưa vị nữ Thiên nhân có đại oai lực, tôi trình bày cho chị về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”",
+   "verse_no": 629,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "630. “Được tịnh tín, tôi đã tự tay chuẩn bị cơm nước cho các vị tỳ khưu đã được thu thúc, có sự thực hành Phạm hạnh, nhiều hơn so với nàng. Sau khi dâng cúng nhiều hơn nàng, tôi đã đi đến tập thể thấp kém.",
+   "verse_no": 630,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "631. Sau khi dâng cúng ít hơn tôi, như thế nào mà nàng đã đạt đến trạng thái đặc biệt, lớn lao? Này nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 631,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "632. “Trước đây, tôi đã gặp vị tỳ khưu đáng được tôn kính. Tôi đã thỉnh mời vị Revata ấy về bữa thọ trai với bản thân vị ấy là người thứ tám.",
+   "verse_no": 632,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "633. Quan tâm đến lợi ích của tôi, vị Revata ấy, vì lòng thương tưởng, đã nói với tôi rằng: ‘Hãy dâng cúng ở Hội Chúng;’ tôi đã làm theo lời nói của vị ấy.",
+   "verse_no": 633,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "634. Việc cúng dường ấy được dâng đến Hội Chúng (sẽ) được thiết lập ở vô lượng; việc bố thí ấy (nếu) được dâng cúng ở các cá nhân thì (sẽ) không có quả báo lớn lao cho chị.”",
+   "verse_no": 634,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "635. “Ngay giờ đây, tôi biết rằng vật được dâng cúng ở Hội Chúng có quả báo lớn lao. Sau khi đi đến bản thể loài người, tôi đây, với sự ân cần, với sự bỏn xẻn đã được xa lìa, tôi sẽ dâng cúng các vật thí ở Hội Chúng lần này đến lần khác, không bị xao lãng.”",
+   "verse_no": 635,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "636. “Này Bhaddā, Thiên nhân ấy là ai mà trò chuyện với nàng, và sáng chói vượt trội tất cả chư Thiên ở cõi Trời Ba Mươi Ba về phương diện sắc đẹp?”[4]",
+   "verse_no": 636,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "637. “Thưa vị Chúa của chư Thiên, trong thời quá khứ khi là con người ở cảnh giới loài người, nàng đã là người vợ có chung chồng với thiếp và còn là người em gái của thiếp. Sau khi dâng cúng các vật thí ở Hội Chúng, nàng chói sáng với phước báu đã tạo.”",
+   "verse_no": 637,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "638. “Này Bhaddā, người em gái trong thời quá khứ chói sáng hơn nàng bởi lý do nàng ấy đã tạo lập sự cúng dường ở Hội Chúng vô lượng.",
+   "verse_no": 638,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "639. Bởi vì, ở núi Gijjhakūṭa, ta đã hỏi đức Phật về quả thành tựu của sự san sẻ, về vật được dâng cúng ở nơi nào thì có quả báo lớn lao.",
+   "verse_no": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "640. Đối với những con người đang hiến cúng, đối với các chúng sinh mong mỏi phước báu đang thực hiện phước thiện có liên quan đến việc tái sanh, vật được dâng cúng ở nơi nào thì có quả báo lớn lao.",
+   "verse_no": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "641. Đức Phật, biết về quả báo của nghiệp ở từng trường hợp, đã giải thích điều ấy cho ta về quả thành tựu của sự san sẻ, về vật được dâng cúng ở nơi nào thì có quả báo lớn lao.",
+   "verse_no": 641,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "642. Bốn hạng đã thực hành (bốn Đạo) và bốn hạng đã trụ ở Quả vị (bốn Quả), Hội Chúng ấy có bản thể chính trực, có Giới - Định - Tuệ.",
+   "verse_no": 642,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "643. Đối với những con người đang hiến cúng, đối với các chúng sinh mong mỏi phước báu đang thực hiện phước thiện có liên quan đến việc tái sanh, vật được dâng cúng ở Hội Chúng thì có quả báo lớn lao.",
+   "verse_no": 643,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "644. Bởi vì Hội Chúng ấy là bao la, đã đi đến sự vĩ đại. Hội Chúng ấy không thể đo lường, tựa như biển cả, đại dương. Chính những vị này là hạng nhất, là các đệ tử của bậc Anh Hùng trong số các nam nhân, là những đấng quang đăng tuyên thuyết Giáo Pháp.",
+   "verse_no": 644,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "645. Những người nào dâng cúng vật thí xác định dành cho Hội Chúng, sự bố thí của những người ấy là đã khéo được dâng cúng, khéo được hiến dâng, khéo được hiến cúng. Sự cúng dường ấy, đã đi đến Hội Chúng, đã được tạo lập, có quả báo lớn lao, đã được các đấng Hiểu Biết Thế Gian khen ngợi.",
+   "verse_no": 645,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "646. Những người nào đi lang thang ở thế gian với niềm vui đã được sanh khởi trong khi nhớ lại sự hiến cúng như thế ấy, (những người ấy) sau khi loại bỏ bợn nhơ của sự bỏn xẻn luôn cả gốc rễ, không bị quở trách, và đi đến địa vị cõi Trời.”",
+   "verse_no": 646,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "center",
+   "vi": "Thiên Cung Tỏa Sáng Rực Rỡ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Chúa Trời Sakka nhìn thấy ánh sáng vượt trội của Subhaddā nên đã hỏi Bhaddā về điều ấy (Sđd. 153).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

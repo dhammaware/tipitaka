@@ -1,0 +1,280 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-23",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "23. PHẨM VOI",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "23",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "23. PHẨM VOI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[320] 1. Ví như con voi ở chiến trường chịu đựng mũi tên bắn ra từ cây cung, Ta sẽ chịu đựng lời mắng nhiếc bởi vì kẻ ác giới là số đông.",
+   "verse_no": 320,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[321] 2. Người ta đưa (voi) đã được rèn luyện đến nơi tụ hội. Đức vua cỡi lên (voi) đã được rèn luyện. Người đã được rèn luyện chịu đựng lời mắng nhiếc là hạng nhất giữa đám người.",
+   "verse_no": 321,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[322] 3. Cao quý thay những con lừa đã được thuần hóa, những con ngựa Sindhu thuần chủng, và những con voi thuộc loài khổng tượng, người đã tự rèn luyện bản thân là cao quý hơn cả.",
+   "verse_no": 322,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[323] 4. Bởi vì chẳng phải nhờ vào những cỗ xe ấy mà có thể đi đến nơi chưa đi đến (Niết Bàn), như là nhờ vào bản thân đã khéo được rèn luyện. Do nhờ đã được rèn luyện mà người đã được rèn luyện đi đến (Niết Bàn).",
+   "verse_no": 323,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[324] 5. Con voi tên Dhanapālaka có cơn phát dục khó kiềm chế. Bị trói buộc, nó không ăn miếng nào, con voi tưởng nhớ đến khu rừng của loài voi.",
+   "verse_no": 324,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[325] 6. Lúc biếng nhác và ăn nhiều, mê ngủ, nằm trăn trở, ví như con heo bự được nuôi bằng cám thừa, kẻ ngu sanh vào bào thai lượt này đến lượt khác.",
+   "verse_no": 325,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "verse",
+   "vi": "[326] 7. Trước kia tâm này đã suy nghĩ vẩn vơ đến nơi nào theo ước muốn, theo như ý thích, thuận theo khoái lạc, hôm nay ta sẽ khuất phục nó đúng theo đường lối, ví như viên quản tượng khống chế sự phá quấy của con voi.",
+   "lines": [
+    "[326] 7. Trước kia tâm này đã suy nghĩ vẩn vơ",
+    "đến nơi nào theo ước muốn, theo như ý thích, thuận theo khoái lạc,",
+    "hôm nay ta sẽ khuất phục nó đúng theo đường lối,",
+    "ví như viên quản tượng khống chế sự phá quấy của con voi."
+   ],
+   "verse_no": 326,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[327] 8. Các ngươi hãy thỏa thích việc không xao lãng, hãy phòng hộ tâm của mình, hãy nâng bản thân vượt khỏi chốn hiểm nghèo, ví như con voi bị sa vào vũng bùn (cố gắng đem thân ra khỏi bãi lầy).",
+   "verse_no": 327,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "verse",
+   "vi": "[328] 9. Nếu có thể đạt được người bạn khôn ngoan, làm người đồng hành, có cách cư xử tốt đẹp, sáng trí, sau khi vượt qua mọi hiểm nạn nên đi với người ấy, hoan hỷ, có niệm.",
+   "lines": [
+    "[328] 9. Nếu có thể đạt được người bạn khôn ngoan,",
+    "làm người đồng hành, có cách cư xử tốt đẹp, sáng trí,",
+    "sau khi vượt qua mọi hiểm nạn",
+    "nên đi với người ấy, hoan hỷ, có niệm."
+   ],
+   "verse_no": 328,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "verse",
+   "vi": "[329] 10. Nếu không thể đạt được người bạn khôn ngoan, làm người đồng hành, có cách cư xử tốt đẹp, sáng trí, ví như vị vua đã từ bỏ vương quốc thâu phục được, nên sống một mình như là voi Mātaṅga ở trong rừng.",
+   "lines": [
+    "[329] 10. Nếu không thể đạt được người bạn khôn ngoan,",
+    "làm người đồng hành, có cách cư xử tốt đẹp, sáng trí,",
+    "ví như vị vua đã từ bỏ vương quốc thâu phục được,",
+    "nên sống một mình như là voi Mātaṅga ở trong rừng."
+   ],
+   "verse_no": 329,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "verse",
+   "vi": "[330] 11. Sống một mình là tốt hơn, không có tình bằng hữu ở kẻ ngu. Nên sống một mình và không nên làm các điều ác, ít ham muốn như là voi Mātaṅga ở trong rừng.",
+   "lines": [
+    "[330] 11. Sống một mình là tốt hơn,",
+    "không có tình bằng hữu ở kẻ ngu.",
+    "Nên sống một mình và không nên làm các điều ác,",
+    "ít ham muốn như là voi Mātaṅga ở trong rừng."
+   ],
+   "verse_no": 330,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "verse",
+   "vi": "[331] 12. Khi có nhu cầu sanh khởi, bạn bè là hạnh phúc, hoan hỷ với bất cứ vật nào (có được) là hạnh phúc, vào lúc chấm dứt mạng sống, phước báu là hạnh phúc, từ bỏ mọi khổ đau là hạnh phúc.",
+   "lines": [
+    "[331] 12. Khi có nhu cầu sanh khởi, bạn bè là hạnh phúc,",
+    "hoan hỷ với bất cứ vật nào (có được) là hạnh phúc,",
+    "vào lúc chấm dứt mạng sống, phước báu là hạnh phúc,",
+    "từ bỏ mọi khổ đau là hạnh phúc."
+   ],
+   "verse_no": 331,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[332] 13. Ở đời, phụng dưỡng mẹ là hạnh phúc, phụng dưỡng cha là hạnh phúc. Ở đời, phục vụ Sa-môn là hạnh phúc, phục vụ Bà-la-môn là hạnh phúc.",
+   "verse_no": 332,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[333] 14. Giới hạnh cho đến già là hạnh phúc. Niềm tin được thiết lập là hạnh phúc. Thành tựu trí tuệ là hạnh phúc. Không làm các điều ác là hạnh phúc.",
+   "verse_no": 333,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "Phẩm Voi là thứ hai mươi ba.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

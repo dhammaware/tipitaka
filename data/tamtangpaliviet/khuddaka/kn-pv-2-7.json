@@ -1,0 +1,291 @@
+{
+ "schema": 2,
+ "id": "kn-pv-2-7",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 7",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Dhanapāla là thứ bảy.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 7",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "227. “Ông lõa lồ, có vóc dáng xấu xí, ốm o, nổi đầy gân, lòi cả xương sườn, gầy guộc. Này ông, vậy thì ông là ai?”",
+   "verse_no": 227,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "228. “Thưa quý ngài, tôi là ngạ quỷ bị đọa đày, thuộc cõi Dạ-ma. Sau khi làm nghiệp ác, từ nơi đây tôi đã đi đến thế giới ngạ quỷ.”",
+   "verse_no": 228,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "229. “Vậy ác hạnh gì đã được làm, bởi thân bởi khẩu bởi ý? Do quả thành tựu của nghiệp gì mà từ nơi đây ông đã đi đến thế giới ngạ quỷ?”",
+   "verse_no": 229,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "230. “Có thành phố thuộc xứ sở Dasanna được biết tiếng là Erakaccha. Tại nơi ấy, trước đây tôi đã là nhà đại phú; mọi người đã biết tôi là ‘Dhanapāla.’",
+   "verse_no": 230,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "231. Tôi đã có tám mươi xe tải vàng thô; tôi có dồi dào vàng ròng, nhiều ngọc trai ngọc bích.",
+   "verse_no": 231,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "232. Cho dầu có tài sản lớn đến chừng ấy, sự yêu thích bố thí đã không có đối với tôi. Tôi đóng cửa lớn rồi mới ăn (nghĩ rằng): ‘Chớ để cho những kẻ ăn xin nhìn thấy ta.’",
+   "verse_no": 232,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "233. Tôi đã là người không có đức tin, bỏn xẻn, keo kiệt, là kẻ mắng nhiếc. Tôi đã cản ngăn nhiều người trong lúc họ đang bố thí, trong lúc họ đang thực hành (việc thu thúc, nói rằng):",
+   "verse_no": 233,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "234-235. ‘Không có quả thành tựu của việc bố thí, từ đâu có quả báo của việc thu thúc?’ Tôi đã phá hủy các hồ sen, các giếng nước, các khu vườn đã được trồng trọt, các trạm bố thí nước uống, và các lối vượt qua ở nơi hiểm trở. Tôi đây đã không làm việc tốt, đã làm việc ác, sau đó đã chết đi.",
+   "verse_no": 234,
+   "verse_to": 235,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "236-237. Tôi đã bị sanh vào cảnh giới ngạ quỷ, bị gánh chịu sự đói khát. Năm mươi lăm năm kể từ khi tôi đã qua đời, tôi không biết đến việc đã được ăn hay là đã được uống nước. Cái gì là sự đeo níu, cái ấy là sự hư hỏng; cái gì là sự hư hỏng, cái ấy là sự đeo níu.",
+   "verse_no": 236,
+   "verse_to": 237,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "238. Nghe nói chính các ngạ quỷ biết rằng: ‘Cái gì là sự đeo níu, cái ấy là sự hư hỏng.’ Trước đây, tôi đã đeo níu, tôi đã không bố thí trong khi có nhiều tài sản.",
+   "verse_no": 238,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "239. Trong khi các vật bố thí đang hiện hữu, tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân; về sau tôi đây hối tiếc, khi gánh lấy hậu quả của nghiệp thuộc về bản thân.",
+   "verse_no": 239,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "240. Bốn tháng nữa, tôi sẽ chết. Tôi sẽ rơi vào địa ngục vô cùng khổ sở, ghê rợn.",
+   "verse_no": 240,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "241. Địa ngục có bốn góc, có bốn cửa, được phân chia thành các phần cân xứng, được bao quanh bằng tường sắt, được đậy lại bằng tấm sắt.",
+   "verse_no": 241,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "242. Mặt nền của nó làm bằng sắt, cháy rực, có sức nóng, tỏa rộng ra xung quanh một trăm do-tuần, và luôn luôn tồn tại.",
+   "verse_no": 242,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "243. Tại nơi ấy, trong thời gian dài tôi sẽ cảm thọ khổ, quả báo của nghiệp ác; vì thế tôi vô cùng sầu muộn.",
+   "verse_no": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "244. Vì vậy, tôi nói với quý vị rằng: ‘Mong rằng điều tốt lành cho tất cả quý vị đã tụ hội ở đây. Quý vị chớ làm việc ác dầu là lộ liễu hay khuất lấp.",
+   "verse_no": 244,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "245. Bởi vì, nếu quý vị sẽ làm hoặc đang làm nghiệp ác, đối với quý vị sẽ không có sự thoát khỏi khổ đau, cho dầu quý vị bay lên trời chạy trốn.",
+   "verse_no": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "246. Quý vị hãy thể hiện sự phục vụ mẹ, sự phục vụ cha, sự tôn kính các bậc trưởng thượng trong gia tộc, hãy thể hiện sự tôn kính các Sa-môn, các Bà-la-môn, như vậy quý vị sẽ đi đến cõi Trời.”",
+   "verse_no": 246,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Dhanapāla là thứ bảy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

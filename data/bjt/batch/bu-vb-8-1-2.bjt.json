@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-1-2",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   490
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p490-1",
+   "marker": "1",
+   "page": 490,
+   "native": "පාරපන්තෙනාතිපදං මරම්මඡට්ඨසඞ්ගීතිපිටකෙ න දිස්සතෙ.",
+   "latin": "pārapantenātipadaṃ marammachaṭṭhasaṅgītipiṭake na dissate."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 1. 2.",
+   "latin": "8. 1. 2.",
+   "content_hash": "9878a1d0d6be4b025018fa570c80066a03d5ff99b9773ee73c145141bc2ecf9d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ පුරතොපි පච්ඡතොපි ඔලම්බෙන්තා පාරුපන්ති -පෙ-",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena chabbaggiyā bhikkhū puratopi pacchatopi olambentā pārupanti -pe-",
+   "content_hash": "008b384e4ab607cb6a732091f119b63677cdbc04d42ee4f81bad45db884c11e1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“පරිමණ්ඩලං පාරුපිස්සාමීති සික්ඛා කරණීයා”ති.",
+   "latin": "“parimaṇḍalaṃ pārupissāmīti sikkhā karaṇīyā”ti.",
+   "content_hash": "36f5e933ea4e3a49ac2a8fa673120e2863b3d7639228016b46db53d9c103ec7e",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      43
+     ],
+     "latin": [
+      0,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. පරිමණ්ඩලං පාරුපිතබ්බං උභො කණ්ණෙ සමං කත්වා පාරුපන්තෙන යො අනාදරියං පටිච්ච පුරතො වා පච්ඡතො වා ඔලම්බෙන්තො පාරුපති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. parimaṇḍalaṃ pārupitabbaṃ ubho kaṇṇe samaṃ katvā pārupantena yo anādariyaṃ paṭicca purato vā pacchato vā olambento pārupati āpatti dukkaṭassa.",
+   "content_hash": "98e701f8fadfc003c14138495f4ebe36f6f6e4a26c34adc74acdcea78c9a165c",
+   "note_refs": [
+    {
+     "ref": "p490-1",
+     "native_offset": 55,
+     "latin_offset": 63
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච අසතියා අජානන්තස්ස. ගිලානස්ස, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca asatiyā ajānantassa. gilānassa, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "a6120729892e0958f657773349eade713db72c633226c8073de42642b4552c2f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 490,
+    "entry": 5
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "දුතියසික්ඛාපදං.",
+   "latin": "dutiyasikkhāpadaṃ.",
+   "content_hash": "fc501e1103f54a4052de6b49dd7e51b4f6bfcf7229310bfa391c81cf3dbfea91",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

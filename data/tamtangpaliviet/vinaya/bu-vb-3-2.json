@@ -1,0 +1,2109 @@
+{
+ "schema": 2,
+ "id": "bu-vb-3-2",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "3. 2. ĐIỀU HỌC VỀ XÚC CHẠM THÂN THỂ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_04.htm",
+  "source_anchor": "03.2",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "e508945bfd032c50c0446d637584cfe0df515bd0ecc02675f30b19a07450663a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 82,
+    "kind": "repeated_word",
+    "before": "Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào vào vật ném ra của cả hai người ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+    "after": "Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của cả hai người ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+    "find": "vào vào",
+    "replace": "vào",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 2. ĐIỀU HỌC VỀ XÚC CHẠM THÂN THỂ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Udāyi cư ngụ ở trong rừng.[4] Trú xá của đại đức ấy đẹp đẽ, đáng nhìn, xinh xắn, có nội phòng ở giữa, có gian nhà vây tròn ở xung quanh. Giường, ghế, nệm, gối được khéo xếp đặt, nước uống, nước rửa được khéo bố trí, phòng ốc được quét dọn cẩn thận. Nhiều người đi đến có ý muốn nhìn ngắm trú xá của đại đức Udāyi.",
+   "para_no": 1,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Có người Bà-la-môn nọ cùng người vợ cũng đã đi đến gặp đại đức Udāyi, sau khi đến đã nói với đại đức Udāyi điều này: - “Chúng tôi muốn nhìn ngắm trú xá của ngài Udāyi.” - “Này Bà-la-môn, như thế thì ông hãy nhìn ngắm,” rồi đã cầm lấy chìa khóa, tháo chốt, mở cửa, và đi vào trong trú xá. Người Bà-la-môn ấy đã đi vào tiếp theo sau đại đức Udāyi. Rồi người nữ Bà-la-môn ấy đã đi vào tiếp theo sau người Bà-la-môn ấy. Khi ấy, trong khi mở ra một số cửa sổ, trong khi đóng lại một số cửa sổ, đại đức Udāyi đã đi vòng quanh nội phòng rồi đi đến ở phía sau và vuốt ve các phần thân thể của người nữ Bà-la-môn ấy. Sau đó, người Bà-la-môn ấy đã trao đổi lời xã giao thân thiện với đại đức Udāyi rồi ra đi.",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Khi ấy, người Bà-la-môn ấy được hoan hỷ đã thốt ra lời hoan hỷ rằng: - “Các vị Sa-môn Thích tử này thật là cao quý khi sống ở trong khu rừng như thế này! Ngài đại đức Udāyi thật là cao quý khi sống ở trong khu rừng như thế này!” Khi được nói như thế, người nữ Bà-la-môn ấy đã nói với người Bà-la-môn ấy điều này: - “Sự cao quý của vị ấy là do đâu? Ông đã vuốt ve các phần thân thể của tôi ra sao thì Sa-môn Udāyi cũng đã vuốt ve các phần thân thể của tôi y như thế.”",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Khi ấy, người Bà-la-môn ấy phàn nàn, phê phán, chê bai rằng: - “Các Sa-môn Thích tử này không biết hổ thẹn, giới hạnh xấu xa, nói láo. Chính các vị này làm ra vẻ là có sự thực hành Pháp, có thực hành sự an tịnh, có Phạm hạnh, nói lời chân thật, có giới hạnh, có thiện pháp! Các vị này không có Sa-môn hạnh, các vị này không có Phạm hạnh! Sa-môn hạnh của các vị này đã bị hư hỏng, Phạm hạnh của các vị này đã bị hư hỏng! Sa-môn hạnh của các vị này đâu rồi? Phạm hạnh của các vị này đâu rồi? Sa-môn hạnh của các vị này đã không còn! Phạm hạnh của các vị này đã không còn! Vì sao Sa-môn Udāyi lại vuốt ve các phần thân thể của vợ ta? Không thể để cho các người đàn bà gia đình danh giá, các tiểu thơ gia đình danh giá, các thiếu nữ gia đình danh giá, các cô dâu gia đình danh giá, các nữ tỳ gia đình danh giá đi đến tu viện hoặc trú xá. Nếu các người đàn bà gia đình danh giá, các tiểu thơ gia đình danh giá, các thiếu nữ gia đình danh giá, các cô dâu gia đình danh giá, các nữ tỳ gia đình danh giá đi đến tu viện hoặc trú xá, các Sa-môn Thích tử có thể làm nhục họ nữa!”",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "5. Các tỳ khưu đã nghe được người Bà-la-môn ấy phàn nàn, phê phán, chê bai. Các tỳ khưu nào ít ham muốn, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao đại đức Udāyi lại thực hiện việc xúc chạm thân thể với người nữ?”",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "6. Sau đó, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi đại đức Udāyi rằng: - “Này Udāyi, nghe nói ngươi thực hiện việc xúc chạm thân thể với người nữ, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng: - “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, vì sao ngươi lại thực hiện việc xúc chạm thân thể với người nữ vậy? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, ―(như trên)― đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi thực hiện việc xúc chạm thân thể với người nữ là sự nắm lấy tay, hoặc sự nắm lấy búi tóc, hoặc sự vuốt ve bất cứ bộ phận nào thì tội saṅghādisesa.”",
+   "italic": [
+    "Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi thực hiện việc xúc chạm thân thể với người nữ là sự nắm lấy tay, hoặc sự nắm lấy búi tóc, hoặc sự vuốt ve bất cứ bộ phận nào thì tội saṅghādisesa."
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "7. Vị nào: là bất cứ vị nào ―(như trên)―",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Tỳ khưu ―(như trên)― Vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Bị khởi dục nghĩa là có bị nhiễm dục vọng, có sự khao khát, có tâm say đắm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Bị thay đổi: Tâm bị nhiễm dục vọng là (tâm) bị thay đổi, tâm giận hờn là (tâm) bị thay đổi, tâm mê muội là (tâm) bị thay đổi. Tâm bị nhiễm dục vọng là (tâm) ‘bị thay đổi’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Người nữ nghĩa là nữ nhân loại, không phải nữ Dạ-xoa, không phải ma nữ, không phải loài thú cái, ngay cả đứa bé gái mới sanh ngày hôm ấy cho đến bà lão.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Với: cùng chung.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Thực hiện việc xúc chạm thân thể: được gọi là sự vi phạm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Tay nghĩa là tính từ cùi chỏ cho đến các đầu móng tay.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Búi tóc nghĩa là tóc thuần túy, hoặc là (tóc) có trộn lẫn chỉ sợi, hoặc là có trộn lẫn tràng hoa, hoặc là có trộn lẫn bạc, hoặc là có trộn lẫn vàng, hoặc có trộn lẫn ngọc trai, hoặc có trộn lẫn ngọc ma-ni.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Bộ phận nghĩa là ngoại trừ tay và búi tóc, phần còn lại gọi là bộ phận.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "8. Sự sờ vào, sự vuốt ve, sự vuốt xuống, sự vuốt lên, sự uốn xuống, sự nâng lên, sự kéo vào, sự đẩy ra, sự giữ lại, sự ôm chặt, sự nắm lấy, sự chạm vào.",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Sự sờ vào nghĩa là việc được cọ xát vào.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Sự vuốt ve nghĩa là sự vuốt ve từ chỗ này qua chỗ khác.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Sự vuốt xuống nghĩa là vuốt xuống phía dưới.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Sự vuốt lên nghĩa là vuốt lên phía trên.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Sự uốn xuống nghĩa là nghiêng về phía dưới.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Sự nâng lên nghĩa là hướng lên phía trên.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Sự kéo vào nghĩa là sự lôi tới.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "Sự đẩy ra nghĩa là sự đưa về lại.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Sự giữ lại nghĩa là sự siết chặt lại sau khi nắm lấy bộ phận (thân thể).",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Sự ôm chặt nghĩa là sự siết chặt lại cùng với bất cứ ai.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Sự nắm lấy nghĩa là việc được nắm lấy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Sự chạm vào nghĩa là việc được đụng vào.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "Tội saṅghādisesa: ―(như trên)― cũng vì thế được gọi là ‘tội saṅghādisesa.’",
+   "italic": [
+    "tội saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "1. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, vuốt xuống, vuốt lên, uốn xuống, nâng lên, kéo vào, đẩy ra, giữ lại, ôm chặt, nắm lấy, chạm vào thân thể của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "2. Là người nữ, có sự hoài nghi và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội thullaccaya. Là người nữ, (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội thullaccaya. Là người nữ, (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội thullaccaya. Là người nữ, (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội thullaccaya.",
+   "italic": [
+    "thullaccaya",
+    "thullaccaya",
+    "thullaccaya",
+    "thullaccaya"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "3. Là người vô căn, nhận biết là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người vô căn ấy bằng thân thể (của vị ấy) thì phạm tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "Là người vô căn, có sự hoài nghi và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người vô căn ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "Là người vô căn, (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người vô căn ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Là người vô căn, (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người vô căn ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Là người vô căn, (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người vô căn ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "4. Là người nam, nhận biết là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nam ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa. Là người nam, có sự hoài nghi ―(như trên)― Là người nam, (lầm) tưởng là loài thú ―(như trên)― Là người nam, (lầm) tưởng là người nữ ―(như trên)― Là người nam, (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nam ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa",
+    "dukkaṭa"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "5. Là loài thú, nhận biết là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của loài thú ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa. Là loài thú, có sự hoài nghi ―(như trên)― Là loài thú, (lầm) tưởng là người nữ ―(như trên)― Là loài thú, (lầm) tưởng là người vô căn ―(như trên)― Là loài thú, (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của loài thú ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa",
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "center",
+   "vi": "Phần một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "1. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nữ ấy bằng thân thể (của vị ấy) thì phạm hai tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "2. Hai người nữ, đối với hai người nữ có sự hoài nghi và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nữ ấy bằng thân thể (của vị ấy) thì phạm hai tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "3. Hai người nữ, đối với hai người nữ (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam, ―(như trên)― (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nữ ấy bằng thân thể (của vị ấy) thì phạm hai tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "4. Hai người vô căn, đối với hai người vô căn nhận biết là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người vô căn ấy bằng thân thể (của vị ấy) thì phạm hai tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "5. Hai người vô căn, đối với hai người vô căn có sự hoài nghi ―(như trên)― (lầm) tưởng là người nam ―(như trên)―(lầm) tưởng là loài thú ―(như trên)― (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người vô căn ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "6. Hai người nam, đối với hai người nam nhận biết là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nam ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "7. Hai người nam, đối với hai người nam có sự hoài nghi ―(như trên)― (lầm) tưởng là loài thú ―(như trên)― (lầm) tưởng là người nữ ―(như trên)― (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nam ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "8. Hai con thú, đối với hai con thú nhận biết là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai con thú ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "9. Hai con thú, đối với hai con thú có sự hoài nghi ―(như trên)― (lầm) tưởng là người nữ ―(như trên)― (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai con thú ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "10. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội saṅghādisesa.",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "11. Người nữ và người vô căn, đối với cả hai có sự hoài nghi và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "12. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm hai tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "13. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "14. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "15. Người nữ và người nam, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội saṅghādisesa.",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "16. Người nữ và người nam, đối với cả hai có sự hoài nghi ―(như trên)― (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "17. Người nữ và loài thú, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội saṅghādisesa.",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "18. Người nữ và loài thú, đối với cả hai có sự hoài nghi ―(như trên)― (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "19. Người vô căn và người nam, đối với cả hai (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "20. Người vô căn và người nam, đối với cả hai có sự hoài nghi ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú ―(như trên)― (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "21. Người vô căn và loài thú, đối với cả hai (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya.",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "22. Người vô căn và loài thú, đối với cả hai có sự hoài nghi ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú ―(như trên)― (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "23. Người nam và loài thú, đối với cả hai (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "24. Người nam và loài thú, đối với cả hai có sự hoài nghi và bị khởi dục, ―(như trên)― (lầm) tưởng là loài thú, ―(như trên)― (lầm) tưởng là người nữ, ―(như trên)― (lầm) tưởng là người vô căn và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai (người và thú) ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "center",
+   "vi": "Dứt phần hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "1. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "2. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của hai người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "3. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của cả hai người ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "4. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của người nữ ấy bằng thân thể (vị ấy) thì phạm tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "5. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của hai người nữ ấy bằng thân thể (của vị ấy) thì phạm hai tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "6. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của cả hai người ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa với tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "7. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "8. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của hai người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "9. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của cả hai người ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "10. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của người nữ ấy bằng thân thể (của vị ấy) thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "11. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của hai người nữ ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "12. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của cả hai người ấy bằng thân thể (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "13. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "14. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của hai người nữ ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "15. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của cả hai người ấy bằng vật được gắn liền với thân thể (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "16. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của người nữ ấy bằng vật ném ra (của vị ấy) thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "17. Hai người nữ, đối với hai người nữ (ấy) nhận biết là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của hai người nữ ấy bằng vật ném ra (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "18. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu sờ vào vật ném ra của cả hai người ấy bằng vật ném ra (của vị ấy) thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "center",
+   "vi": "Dứt phần giản lược về vị tỳ khưu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "1. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào, vuốt ve, vuốt xuống, vuốt lên, uốn xuống, nâng lên, kéo vào, đẩy ra, giữ lại, ôm chặt, nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân và biết được sự xúc chạm thì phạm tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "2. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào, vuốt ve, vuốt xuống, vuốt lên, uốn xuống, nâng lên, kéo vào, đẩy ra, giữ lại, ôm chặt, nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân và biết được sự xúc chạm thì phạm hai tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "3. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa với tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "4. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "5. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "6. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa với tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "7. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "8. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "9. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa với tội thullaccaya. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "10. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "11. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "12. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào, vuốt ve, ―(như trên)― nắm lấy, chạm vào vật được gắn liền với thân thể của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "13. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "14. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "15. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào vật ném ra của vị tỳ khưu ấy bằng thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "16. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "17. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "18. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào vật ném ra của vị tỳ khưu ấy bằng vật được gắn liền với thân thể (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "19. Là người nữ, nhận biết là người nữ và bị khởi dục, người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng vật ném ra (của cô ấy); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "20. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, hai người nữ sờ vào vật ném ra của vị tỳ khưu ấy bằng vật ném ra (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "21. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, cả hai sờ vào vật ném ra của vị tỳ khưu ấy bằng vật ném ra (của họ); (nếu) vị ấy có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm hai tội dukkaṭa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "22. Vị có ý muốn đáp ứng, rồi ra sức bằng thân, và biết được sự xúc chạm thì phạm tội saṅghādisesa. Vị có ý muốn đáp ứng, rồi ra sức bằng thân, (nhưng) không biết được sự xúc chạm thì phạm tội dukkaṭa. Vị có ý muốn đáp ứng, (nhưng) không ra sức bằng thân, và biết được sự xúc chạm thì vô tội. Vị có ý muốn đáp ứng, (nhưng) không ra sức bằng thân, và không biết được sự xúc chạm thì vô tội. Vị có ý muốn thoát ra, rồi ra sức bằng thân, và biết được sự xúc chạm thì vô tội. Vị có ý muốn thoát ra, rồi ra sức bằng thân, (nhưng) không biết được sự xúc chạm thì vô tội. Vị có ý muốn thoát ra, (nhưng) không ra sức bằng thân, và biết được sự xúc chạm thì vô tội. Vị có ý muốn thoát ra, (nhưng) không ra sức bằng thân, và không biết được sự xúc chạm thì vô tội.",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "23. Vị không cố ý, khi (tâm) không ghi nhận,[5] vị không biết, vị không thích thú, vị bị điên, vị có tâm bị rối loạn, vị bị thọ khổ hành hạ, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 23,
+   "footnotes": [
+    5
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "heading",
+   "vi": "CHUYỆN DẪN GIẢI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "heading",
+   "vi": "KỆ NGÔN TÓM LƯỢC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "Người mẹ, người con gái, chị (em) gái, và người vợ, nữ Dạ-xoa, người vô căn, người nữ đang ngủ, đã chết, thú cái, và con búp bê gỗ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "Khi bị áp bức, xe hàng, đường đi, thân cây, chiếc thuyền, và sợi dây, cây gậy, vị dùng bình bát đẩy, khi đảnh lễ, ra sức nhưng chưa đụng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có vị tỳ khưu nọ sờ vào người mẹ do lòng thương mến mẹ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― Phải chăng ta đã phạm tội saṅghādisesa?” Vị ấy đã trình sự việc ấy lên đức Thế Tôn. - “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (1)",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, có vị tỳ khưu nọ sờ vào người con gái ruột do lòng thương mến con gái. ―(như trên)― sờ vào người chị (em) gái do lòng thương mến chị (em) gái. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (2-3)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "3. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với người vợ cũ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (4)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với nữ Dạ-xoa. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (5)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "body",
+   "vi": "5. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với người vô căn. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (6)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "body",
+   "vi": "6. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với người nữ đang ngủ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (7)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với người nữ đã chết. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (8)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "8. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với loài thú cái. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (9)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "9. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc xúc chạm thân thể với con búp bê gỗ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (10)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "10. Vào lúc bấy giờ, có nhiều người đàn bà đã áp bức vị tỳ khưu nọ và tay nắm tay dẫn đi. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi có thích thú không?” - “Bạch Thế Tôn, con không thích thú.” - “Này tỳ khưu, vị không thích thú thì vô tội.” (11)",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "11. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục nên đã làm lay động chiếc xe hàng có người đàn bà đã leo lên. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (12)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "12. Vào lúc bấy giờ, có vị tỳ khưu nọ khi nhìn thấy người đàn bà ở lối đi ngược chiều đã bị khởi dục rồi dùng bả vai thúc vào (cô ấy). Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (13)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "13. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục nên đã làm lay động thân cây có người đàn bà đã leo lên. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (14)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "14. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục nên đã làm lay động chiếc thuyền có người đàn bà đã leo lên. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (15)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "15. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục và đã lôi sợi dây thừng đang được người đàn bà nắm lấy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (16)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "16. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục và đã lôi cây gậy đang được người đàn bà nắm lấy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (17)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "17. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục và đã dùng bình bát đẩy người đàn bà. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (18)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "18. Vào lúc bấy giờ, có vị tỳ khưu nọ trong khi người đàn bà đang đảnh lễ[6] bị khởi dục nên đã đưa bàn chân lên. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (19)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 18,
+   "footnotes": [
+    6
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "19. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Ta sẽ nắm lấy người đàn bà” rồi đã ra sức nhưng chưa chạm đến. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (20)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "center",
+   "vi": "Dứt điều học về việc xúc chạm thân thể.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Ngài Buddhaghosa giải thích rằng trú xá của đại đức Udāyi không phải ở trong một khu rừng riêng biệt mà ở trong Jetavana, thuộc về khu vực ở một bên, cuối cùng, sát ranh giới (VinA. iii, 532).",
+   "italic": []
+  },
+  {
+   "n": 5,
+   "vi": "Khi (tâm) không ghi nhận (asatiyā = bị thất niệm): Vị ấy bị bận rộn về việc khác nên không biết rằng: ‘Ta chạm vào người nữ.’ Trong lúc không biết như thế, như trong khi co duỗi tay chân, v.v... vị có sự đụng chạm thì vô tội (VinA. iii, 541).",
+   "italic": []
+  },
+  {
+   "n": 6,
+   "vi": "Trường hợp người nữ có ý muốn nắm lấy bàn chân rồi đảnh lễ thì vị tỳ khưu nên ngăn lại, hoặc hai bàn chân nên được che đậy, hoặc bất động. Vị không lay động, nếu tâm có ưng thuận thì cũng không phạm tội (VinA. iii, 546).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

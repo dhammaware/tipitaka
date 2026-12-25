@@ -1,0 +1,127 @@
+{
+ "text_id": "bu-vb-7-4",
+ "bjt": "data/bjt/batch/bu-vb-7-4.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô chương 7 Pāṭidesanīya: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 100 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k12": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k13": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k16": [
+    "số đoạn: Việt 6, BJT không",
+    "nghi lỗi nguồn BJT: thiếu số đoạn 6 (đoạn trước là 5, đoạn sau là 7); chú thích 2 trang 484 ghi ābharissantīti, có lẽ là āharissantīti; giữ nguyên"
+   ],
+   "k3": [
+    "hai bản khác nhau: bản Việt có \"nhằm đem lại sự an lạc cho hội chúng\", BJT đã lược từ sau saṅghasuṭṭhutāya"
+   ],
+   "k33": [
+    "nghi lỗi nguồn BJT: pāṭidesanīyā niṭṭhitaṃ, có lẽ là niṭṭhitā; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "3d820fc1d19adf20"],
+   [1, 1, "c3cf982b9b02e0f4"]
+  ],
+  "k2": [
+   [2, 81, "cc415539d13e7369"]
+  ],
+  "k3": [
+   [3, 32, "4b0555e9aa2b42f9"]
+  ],
+  "k4": [
+   [4, 38, "f585bd530f318cdc"]
+  ],
+  "k5": [
+   [5, 6, "0d1dcf726c22807c"]
+  ],
+  "k6": [
+   [6, 65, "c97899a6f103a789"]
+  ],
+  "k7": [
+   [7, 33, "ba5a9837ab34bf4d"]
+  ],
+  "k8": [
+   [8, 39, "a6bf6e313db47ec6"]
+  ],
+  "k9": [
+   [9, 12, "7b91af9753873cd3"]
+  ],
+  "k10": [
+   [10, 17, "b8c0aeaa92334e95"]
+  ],
+  "k11": [
+   [11, 14, "dbc83c36e14adce8"]
+  ],
+  "k12": [
+   [12, 5, "c6deff47902e31a9"]
+  ],
+  "k13": [
+   [12, 7, "c6deff47902e31a9"]
+  ],
+  "k14": [
+   [13, 4, "f517e51448cbdde7"]
+  ],
+  "k15": [
+   [14, 14, "207b4445ecc7a843"]
+  ],
+  "k16": [
+   [15, 106, "fc15d7b87daeed35"]
+  ],
+  "k17": [
+   [16, 12, "cdc8706d6adeeafb"]
+  ],
+  "k18": [
+   [17, 9, "93c3b31b72c52f03"]
+  ],
+  "k19": [
+   [18, 8, "da2f3573df88e3b9"]
+  ],
+  "k20": [
+   [19, 5, "6e620b73c3082ac3"]
+  ],
+  "k21": [
+   [20, 6, "02753e55abaae709"]
+  ],
+  "k22": [
+   [21, 11, "e1435b1fad5acaad"]
+  ],
+  "k23": [
+   [22, 48, "a92654a3bc19cf80"]
+  ],
+  "k24": [
+   [23, 11, "bd0d62f189c5acc4"]
+  ],
+  "k25": [
+   [24, 11, "8f0302a10460bef0"]
+  ],
+  "k26": [
+   [25, 35, "9092a81ceb9b3ccd"]
+  ],
+  "k27": [
+   [26, 1, "0d1b0ced6cc12d6e"]
+  ],
+  "k29": [
+   [27, 1, "3c9461182ad8147d"]
+  ],
+  "k30": [
+   [28, 11, "9c5bb839de695238"]
+  ],
+  "k32": [
+   [29, 23, "4dd73976ba3c98cb"]
+  ],
+  "k33": [
+   [30, 2, "1a0de8dbc1796fd6"]
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "schema": 2,
+ "id": "kn-thag-130",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "130.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_01.htm",
+  "source_anchor": "1.12",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "58b8c24031a98eaccbf191273918a3a89937c323970bf3aa85e7497aabf60744",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Vasabha.",
+ "group_no": 2,
+ "group_title_vi": "2. NHÓM HAI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "130.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "139. “Kẻ ấy trước tiên hại chết bản thân, sau đó hại chết những người khác. Gã hại chết bản thân bị chết hẳn, tựa như kẻ bẫy chim với con chim mồi.",
+   "verse_no": 139,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "140. Bà-la-môn không phải với sắc tướng bên ngoài, chính sắc tướng bên trong mới là Bà-la-môn. Các nghiệp ác ở nơi kẻ nào, kẻ ấy chính là đen, này (Chúa Trời) Sujampati.”",
+   "verse_no": 140,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Vasabha đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Vasabha.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "Phẩm thứ nhất.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẨM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "“Vị Uttara, và luôn cả vị Piṇḍola, vị Valliya, và vị ẩn sĩ Tīriya, vị Ajina và vị Melajina, vị Rādha, vị Surādha, vị Gotama, với vị Vasabha; các vị này là mười vị trưởng lão có đại thần lực.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

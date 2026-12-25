@@ -1,0 +1,240 @@
+{
+ "text_id": "bu-vb-3-9",
+ "bjt": "data/bjt/batch/bu-vb-3-9.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 8 đến 13: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k2": [
+    "khối chia 2 hàng"
+   ],
+   "k3": [
+    "khối chia 2 hàng"
+   ],
+   "k12": [
+    "độ dài lệch",
+    "nghi lỗi nguồn BJT: aññabhāgiyaṃ. sau câu hỏi kathaṃ, có lẽ là dấu hỏi như hàng 13; giữ nguyên"
+   ],
+   "k13": [
+    "độ dài lệch"
+   ],
+   "k14": [
+    "độ dài lệch",
+    "xếp tay",
+    "nghi lỗi nguồn BJT: uttarimanussadhamma-pārājikāpattiyā và methunadhamma-pārājikāpattiyā (còn gạch nối), chỗ khác viết liền; giữ nguyên"
+   ],
+   "k15": [
+    "độ dài lệch",
+    "xếp tay",
+    "nghi lỗi nguồn BJT: adinnādāna-pārājikāpattiyā và uttarimanussadhammapārājikā-pattiyā (còn gạch nối), chỗ khác viết liền; giữ nguyên"
+   ],
+   "k16": [
+    "xếp tay"
+   ],
+   "k17": [
+    "độ dài lệch",
+    "xếp tay",
+    "nghi lỗi nguồn BJT: leso nāma: dasalesā: (hai dấu hai chấm, dính chữ), có lẽ là leso nāma dasa lesā:; giữ nguyên"
+   ],
+   "k30": [
+    "độ dài lệch"
+   ],
+   "k1": [
+    "nghi lỗi nguồn BJT: dutiya duṭṭhadosa sikkhāpadaṃ (tách chữ), hàng 48 là dutiyaduṭṭhadosasikkhāpadaṃ; giữ nguyên"
+   ],
+   "k4": [
+    "nghi lỗi nguồn BJT: tena hi bhikkhuve, có lẽ là bhikkhave; giữ nguyên"
+   ],
+   "k5": [
+    "nghi lỗi nguồn BJT: thừa dấu đóng ngoặc kép ở cuối; “kiṃ pana … anuddhaṃsethā’ti (dấu mở kép, dấu đóng đơn); anuddhaṃsessatha netaṃ thiếu dấu ngắt; chú thích 1 trang 436 ghi dissane, có lẽ là dissante; giữ nguyên"
+   ],
+   "k6": [
+    "nghi lỗi nguồn BJT: samanuggāhīyamāno, ngay sau là asamanuggāhiyamāno; giữ nguyên"
+   ],
+   "k18": [
+    "nghi lỗi nguồn BJT: “khattiyo mayā diṭṭho … vāti thiếu dấu đóng; giữ nguyên"
+   ],
+   "k19": [
+    "nghi lỗi nguồn BJT: ajjhāpajjanto . (dấu chấm rời), các hàng bên là dấu phẩy; giữ nguyên"
+   ],
+   "k22": [
+    "nghi lỗi nguồn BJT: có dấu mở “assamaṇosi mà không có dấu đóng; giữ nguyên"
+   ],
+   "k24": [
+    "nghi lỗi nguồn BJT: có dấu mở “gahapaticīvaradharo mà không có dấu đóng; giữ nguyên"
+   ],
+   "k25": [
+    "nghi lỗi nguồn BJT: sau codeti: có lẽ sót itthannāmassa saddhivihāriko mayā diṭṭho (hàng 26 có câu tương ứng, bản Việt có); giữ nguyên"
+   ],
+   "k27": [
+    "nghi lỗi nguồn BJT: “itthannāmassa … vā’ti (dấu mở kép, dấu đóng đơn); giữ nguyên"
+   ],
+   "k38": [
+    "nghi lỗi nguồn BJT: “assamaṇosi … vāti thiếu dấu đóng; giữ nguyên"
+   ],
+   "k41": [
+    "nghi lỗi nguồn BJT: thullaccayapācittiyapāṭidesanīyadukkaṭa diṭṭhi (tách chữ); giữ nguyên"
+   ],
+   "k42": [
+    "nghi lỗi nguồn BJT: kātuna, có lẽ là kātūna; thiếu dấu chấm ở cuối; giữ nguyên"
+   ],
+   "k44": [
+    "nghi lỗi nguồn BJT: asakyaputtiyosi -pe-” (dấu đóng sau -pe-), hàng 45 là asakyaputtiyosi” -pe-; giữ nguyên"
+   ],
+   "k46": [
+    "nghi lỗi nguồn BJT: thullaccayadiṭṭhihoti (dính chữ); “assamaṇo’si … vā’ti (dấu mở kép, dấu đóng đơn); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "37b1e868fc4e91c3"],
+   [1, 3, "9a5d7d7fffc163ee"]
+  ],
+  "k2": [
+   [2, 70, "69f66a439115bc61"]
+  ],
+  "k3": [
+   [2, 29, "69f66a439115bc61"]
+  ],
+  "k4": [
+   [3, 101, "84d54eba9848b564"]
+  ],
+  "k5": [
+   [4, 103, "7141ae28b4540a2a"]
+  ],
+  "k6": [
+   [5, 41, "625c0f69d1328e66"]
+  ],
+  "k7": [
+   [6, 6, "93e88d8a8675825e"]
+  ],
+  "k8": [
+   [7, 7, "f68a15e5f6a5c783"]
+  ],
+  "k9": [
+   [8, 3, "1944c072de975dd8"]
+  ],
+  "k10": [
+   [9, 7, "15cfadd8802f6097"]
+  ],
+  "k11": [
+   [10, 15, "e431e37ecccbb042"]
+  ],
+  "k12": [
+   [11, 35, "c9e940697adf5994"]
+  ],
+  "k13": [
+   [12, 16, "33cb7fbbf132f5d0"]
+  ],
+  "k14": [
+   [13, 28, "1b5732221be434ee"]
+  ],
+  "k15": [
+   [14, 20, "6bab8d051f8a0cbb"]
+  ],
+  "k16": [
+   [15, 7, "a2152c4e4cd7fce4"]
+  ],
+  "k17": [
+   [16, 17, "20928a079a92bb96"]
+  ],
+  "k18": [
+   [17, 64, "e89025716bb16515"]
+  ],
+  "k19": [
+   [18, 34, "90dce5526aa2fe3f"]
+  ],
+  "k20": [
+   [19, 37, "7899dd291b85db1b"]
+  ],
+  "k21": [
+   [20, 37, "93a7ba0131f1f179"]
+  ],
+  "k22": [
+   [21, 17, "9a9843bbbfea9cae"]
+  ],
+  "k23": [
+   [22, 33, "e3b1e7cb07d703c1"]
+  ],
+  "k24": [
+   [23, 29, "bdfe0e0edcb6e24d"]
+  ],
+  "k25": [
+   [24, 24, "3113572f0d3a9da3"]
+  ],
+  "k26": [
+   [25, 28, "a79bee96c86f4d33"]
+  ],
+  "k27": [
+   [26, 36, "47712aa7c029c441"]
+  ],
+  "k28": [
+   [27, 4, "1ac2f34060deade7"]
+  ],
+  "k29": [
+   [28, 5, "bd57171191338bbe"]
+  ],
+  "k30": [
+   [29, 13, "94dd8113e6066c96"]
+  ],
+  "k31": [
+   [30, 14, "49a10dc711ab8b38"]
+  ],
+  "k32": [
+   [31, 8, "c18cf1e71228d34b"]
+  ],
+  "k33": [
+   [32, 4, "1517f3929dadef69"]
+  ],
+  "k34": [
+   [33, 8, "ab8b7dc25ed8ce90"]
+  ],
+  "k35": [
+   [34, 10, "cf6b5a06cc83c9d1"]
+  ],
+  "k36": [
+   [35, 16, "582dc34cc212f931"]
+  ],
+  "k37": [
+   [36, 5, "9dcd34ba1a9ee967"]
+  ],
+  "k38": [
+   [37, 33, "9a8e1138614a8923"]
+  ],
+  "k39": [
+   [38, 37, "0eccdf0c6c0b5421"]
+  ],
+  "k40": [
+   [39, 33, "4a33536b2ce8cdf3"]
+  ],
+  "k41": [
+   [40, 38, "ca030d714a27e5e2"]
+  ],
+  "k42": [
+   [41, 5, "65064603c38aa4f2"]
+  ],
+  "k43": [
+   [42, 33, "74db25c859d49bc3"]
+  ],
+  "k44": [
+   [43, 38, "3c2d7974176e5482"]
+  ],
+  "k45": [
+   [44, 40, "b21f42fe1a695107"]
+  ],
+  "k46": [
+   [45, 54, "5461a56fd217d363"]
+  ],
+  "k47": [
+   [46, 9, "a02c870ba9366e9c"]
+  ],
+  "k48": [
+   [47, 2, "1e1c0ed49ed639f4"]
+  ]
+ }
+}

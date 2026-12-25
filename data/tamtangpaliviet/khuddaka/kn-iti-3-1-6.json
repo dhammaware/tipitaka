@@ -1,0 +1,124 @@
+{
+ "schema": 2,
+ "id": "kn-iti-3-1-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 1. 6. KINH TẦM CẦU - THỨ NHÌ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_06.htm",
+  "source_anchor": "3.1",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "9c2d19e9363d67575b8c01c379b90bbb80ca100991904acbf0597154c1a06b89",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "text_no": 55,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 1. 6. KINH TẦM CẦU - THỨ NHÌ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[55]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. “Này các tỳ khưu, đây là ba sự tầm cầu. Ba sự tầm cầu nào? Sự tầm cầu về dục, sự tầm cầu về hữu, sự tầm cầu về Phạm hạnh.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "2. “Sự tầm cầu về dục, sự tầm cầu về hữu, cùng với sự tầm cầu về Phạm hạnh, sự bám víu vào ‘sự thật là thế ấy,’ chỗ đứng của tà kiến, (tất cả) là sự tích lũy (các ô nhiễm).",
+   "italic": [
+    "Sự tầm cầu về dục, sự tầm cầu về hữu, cùng với sự tầm cầu về Phạm hạnh, sự bám víu vào ‘sự thật là thế ấy,’ chỗ đứng của tà kiến, (tất cả) là sự tích lũy (các ô nhiễm)"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. Đối với vị đã xa lìa luyến ái ở mọi ái luyến, đối với vị có sự giải thoát do diệt trừ tham ái, các sự tầm cầu đã được xả bỏ, các chỗ đứng của tà kiến đã được nhổ bỏ; do sự diệt trừ các sự tầm cầu, vị tỳ khưu không còn mong mỏi, không còn hoài nghi.”",
+   "italic": [
+    "Đối với vị đã xa lìa luyến ái ở mọi ái luyến, đối với vị có sự giải thoát do diệt trừ tham ái, các sự tầm cầu đã được xả bỏ, các chỗ đứng của tà kiến đã được nhổ bỏ; do sự diệt trừ các sự tầm cầu, vị tỳ khưu không còn mong mỏi, không còn hoài nghi"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

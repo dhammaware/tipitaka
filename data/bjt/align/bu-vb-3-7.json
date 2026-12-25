@@ -1,0 +1,182 @@
+{
+ "text_id": "bu-vb-3-7",
+ "bjt": "data/bjt/batch/bu-vb-3-7.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 6 và 7: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k2": [
+    "nghi lỗi nguồn BJT: raṭṭhapūjita”nti thiếu dấu chấm cuối; giữ nguyên"
+   ],
+   "k3": [
+    "nghi lỗi nguồn BJT: raṭṭhapūjita”nti “saccaṃ thiếu dấu chấm; thừa dấu đóng ngoặc kép ở cuối; giữ nguyên"
+   ],
+   "k10": [
+    "nghi lỗi nguồn BJT: tatiyampi yācitabbā, có lẽ là yācitabbo; giữ nguyên"
+   ],
+   "k12": [
+    "nghi lỗi nguồn BJT: lặp dấu mở ngoặc kép trước suṇātu (lời tác bạch đã mở ở hàng 11); giữ nguyên"
+   ],
+   "k14": [
+    "nghi lỗi nguồn BJT: māyidha karīti thiếu dấu ngoặc; giữ nguyên"
+   ],
+   "k21": [
+    "nghi lỗi nguồn BJT: nisseṇiyā, ba chỗ khác là nisseniyā; giữ nguyên"
+   ],
+   "k25": [
+    "nghi lỗi nguồn BJT: payoge dukkaṭaṃ, điều 3. 6. ghi payoge payoge dukkaṭaṃ và bản Việt ghi \"mỗi thao tác\"; giữ nguyên"
+   ],
+   "k40": [
+    "nghi lỗi nguồn BJT: dấu ngoặc trong lời dặn thiếu hoặc lẫn kép với đơn; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "a752517adf8f0c98"],
+   [1, 1, "5738865612fd9d48"]
+  ],
+  "k2": [
+   [2, 86, "4273d778c8a49ca3"]
+  ],
+  "k3": [
+   [3, 57, "84d971f46fb3d691"]
+  ],
+  "k4": [
+   [4, 29, "4fb6cee9b8850919"]
+  ],
+  "k5": [
+   [5, 5, "87fdd8fbe86c30ba"]
+  ],
+  "k6": [
+   [6, 9, "d765f0a70dd8c1a1"]
+  ],
+  "k7": [
+   [7, 5, "b597f4526feef203"]
+  ],
+  "k8": [
+   [8, 13, "1344135a8746eee1"]
+  ],
+  "k9": [
+   [9, 3, "36009fc965fe911c"]
+  ],
+  "k10": [
+   [10, 78, "53d06b8839ead45e"]
+  ],
+  "k11": [
+   [11, 30, "723231685ba2c0d2"]
+  ],
+  "k12": [
+   [12, 43, "0e0ddc1d7f457d3b"]
+  ],
+  "k13": [
+   [13, 17, "1d1195b148524400"]
+  ],
+  "k14": [
+   [14, 67, "cdcca28a84a771ae"]
+  ],
+  "k15": [
+   [15, 26, "eae29343e6ccc2fb"]
+  ],
+  "k16": [
+   [16, 33, "e1c9df9f3007af84"]
+  ],
+  "k17": [
+   [17, 11, "900f334bd13b5bfa"]
+  ],
+  "k18": [
+   [18, 13, "6b70d3d3477bb693"]
+  ],
+  "k19": [
+   [19, 14, "689f7b770fc70be5"]
+  ],
+  "k20": [
+   [20, 15, "a681ec5b67dd5900"]
+  ],
+  "k21": [
+   [21, 13, "f20df3e6b111c16c"]
+  ],
+  "k22": [
+   [22, 5, "87fdd8fbe86c30ba"]
+  ],
+  "k23": [
+   [23, 9, "d765f0a70dd8c1a1"]
+  ],
+  "k24": [
+   [24, 5, "625e6ad88bae47e8"]
+  ],
+  "k25": [
+   [25, 25, "477a5f9d65fd0877"]
+  ],
+  "k26": [
+   [26, 5, "9dcd34ba1a9ee967"]
+  ],
+  "k27": [
+   [27, 11, "df63cc9d139dcb4b"]
+  ],
+  "k28": [
+   [28, 9, "d40096ccf92c5bbd"]
+  ],
+  "k29": [
+   [29, 9, "9e89a3569ead02b3"]
+  ],
+  "k30": [
+   [30, 8, "bdd29556ca300585"]
+  ],
+  "k31": [
+   [31, 9, "15fbfb15a31f3103"]
+  ],
+  "k32": [
+   [32, 8, "7fbd9d515ee8002a"]
+  ],
+  "k33": [
+   [33, 8, "07aacce36856ae6e"]
+  ],
+  "k34": [
+   [34, 7, "4da9114e774ccd55"]
+  ],
+  "k35": [
+   [35, 32, "599e9a41904b93e1"]
+  ],
+  "k36": [
+   [36, 29, "9dd122bba562c8b3"]
+  ],
+  "k37": [
+   [37, 45, "78962ae6612c384a"]
+  ],
+  "k38": [
+   [38, 41, "8e51f1ed8bd675c6"]
+  ],
+  "k39": [
+   [39, 82, "f103097a670c8a8a"]
+  ],
+  "k40": [
+   [40, 55, "06a18a9676040f34"]
+  ],
+  "k41": [
+   [41, 46, "ce6bf8f3b1f4872b"]
+  ],
+  "k42": [
+   [42, 42, "451761e693fcc891"]
+  ],
+  "k43": [
+   [43, 58, "5e183031db4f9429"]
+  ],
+  "k44": [
+   [44, 54, "dd7f108f180b98a1"]
+  ],
+  "k45": [
+   [45, 25, "8b8784375032094c"]
+  ],
+  "k46": [
+   [46, 12, "cccac631eb0dd88f"]
+  ],
+  "k47": [
+   [47, 2, "56c951cdee75e479"]
+  ]
+ }
+}

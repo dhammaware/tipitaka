@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-3-5",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   506
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 3. 5.",
+   "latin": "8. 3. 5.",
+   "content_hash": "fe822d520e3012f3c44e8aa6c961ffe46ea956152ea19625192517c96cd55482",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ උක්කුටිකාය අන්තරඝරෙ ගච්ඡන්ති -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū ukkuṭikāya antaraghare gacchanti -pe-",
+   "content_hash": "17a241e5540affc4e62fa688d02bf3fe3ce885c9dad27af6b3fa574b61c1b55a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“න උක්කුටිකාය අන්තරඝරෙ ගමිස්සාමීති සික්ඛා කරණීයා”ති.",
+   "latin": "“na ukkuṭikāya antaraghare gamissāmīti sikkhā karaṇīyā”ti.",
+   "content_hash": "84e443b2c45445fc67da0c923ed52dcb916992bbe4885039cc0bc8879dfaad95",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      49
+     ],
+     "latin": [
+      0,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න උක්කුටිකාය අන්තරඝරෙ ගන්තබ්බං. යො අනාදරියං පටිච්ච උක්කුටිකාය අන්තරඝරෙ ගච්ඡන්ති ආපත්ති දුක්කටස්ස.",
+   "latin": "na ukkuṭikāya antaraghare gantabbaṃ. yo anādariyaṃ paṭicca ukkuṭikāya antaraghare gacchanti āpatti dukkaṭassa.",
+   "content_hash": "c68ea73ed85441ea640e8a27c387a28e582274c6e71bb1b6398aa30b45e4563b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්ස.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassa.",
+   "content_hash": "04c6e007b1f06debe7fa13bd5fa30ae2b7fa72c5eb8b5686370083a24ae7cdf5",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 506,
+    "entry": 11
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "පඤ්චම සික්ඛාපදං.",
+   "latin": "pañcama sikkhāpadaṃ.",
+   "content_hash": "f2504f24c55230f81b0b1b5a9854a240ac09c41ad8a82d3c0cbe06db0b386b4c",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

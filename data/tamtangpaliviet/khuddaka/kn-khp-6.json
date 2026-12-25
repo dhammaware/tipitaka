@@ -1,0 +1,428 @@
+{
+ "schema": 2,
+ "id": "kn-khp-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "6. KINH CHÂU BÁU",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tiểu Tụng (Khuddakapāṭhapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_01.htm",
+  "source_anchor": "06",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "de2119993ac880ace7c54c071269b8c55dee8b8ce77ab063493ed35f39f30ce3",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "6. KINH CHÂU BÁU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "verse",
+   "vi": "1. Các hạng sanh linh[4] nào đã tụ hội nơi đây, là các hạng ở địa cầu, hoặc các hạng nào ở hư không, mong rằng toàn thể tất cả sanh linh đều được hoan hỷ, rồi xin hãy nghiêm trang lắng nghe lời nói này.",
+   "lines": [
+    "1. Các hạng sanh linh[4] nào đã tụ hội nơi đây,",
+    "là các hạng ở địa cầu, hoặc các hạng nào ở hư không,",
+    "mong rằng toàn thể tất cả sanh linh đều được hoan hỷ,",
+    "rồi xin hãy nghiêm trang lắng nghe lời nói này."
+   ],
+   "para_no": 1,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "verse",
+   "vi": "2. Chính vì thế, hỡi các sanh linh, mong rằng tất cả hãy lắng tai, xin các vị hãy thể hiện tâm từ đến dòng dõi nhân loại, là những người ngày và đêm mang lại vật phẩm cúng tế, chính vì thế xin các vị hãy hộ trì những người ấy, không xao lãng.",
+   "lines": [
+    "2. Chính vì thế, hỡi các sanh linh, mong rằng tất cả hãy lắng tai,",
+    "xin các vị hãy thể hiện tâm từ đến dòng dõi nhân loại,",
+    "là những người ngày và đêm mang lại vật phẩm cúng tế,",
+    "chính vì thế xin các vị hãy hộ trì những người ấy, không xao lãng."
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "verse",
+   "vi": "3. Bất cứ của cải nào ở đời này hoặc đời sau, hoặc loại châu báu hảo hạng nào ở các cõi Trời, thật vậy, không có gì sánh bằng đức Như Lai. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "3. Bất cứ của cải nào ở đời này hoặc đời sau,",
+    "hoặc loại châu báu hảo hạng nào ở các cõi Trời,",
+    "thật vậy, không có gì sánh bằng đức Như Lai.",
+    "Châu báu hảo hạng này cũng có ở đức Phật;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "verse",
+   "vi": "4. Sự diệt trừ, sự xa lìa tham ái, sự Bất Tử hảo hạng, bậc Hiền Trí dòng Sakya, (với tâm) định tĩnh, đã chứng đắc điều ấy, không có bất cứ cái gì sánh bằng Pháp ấy. Châu báu hảo hạng này cũng có ở Giáo Pháp; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "4. Sự diệt trừ, sự xa lìa tham ái, sự Bất Tử hảo hạng,",
+    "bậc Hiền Trí dòng Sakya, (với tâm) định tĩnh, đã chứng đắc điều ấy,",
+    "không có bất cứ cái gì sánh bằng Pháp ấy.",
+    "Châu báu hảo hạng này cũng có ở Giáo Pháp;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "verse",
+   "vi": "5. Điều mà đức Phật tối thắng đã ca ngợi là trong sạch, Ngài đã nói điều ấy là định cho quả không bị gián đoạn, pháp sánh bằng định ấy không được biết đến. Châu báu hảo hạng này cũng có ở Giáo Pháp; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "5. Điều mà đức Phật tối thắng đã ca ngợi là trong sạch,",
+    "Ngài đã nói điều ấy là định cho quả không bị gián đoạn,",
+    "pháp sánh bằng định ấy không được biết đến.",
+    "Châu báu hảo hạng này cũng có ở Giáo Pháp;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "verse",
+   "vi": "6. Tám hạng người nào đã được các bậc thiện nhân ca tụng, các vị này là bốn cặp;[5] họ là các đệ tử của đấng Thiện Thệ, xứng đáng cúng dường, các sự bố thí ở các vị này có quả báu lớn lao. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "6. Tám hạng người nào đã được các bậc thiện nhân ca tụng,",
+    "các vị này là bốn cặp;[5]",
+    "họ là các đệ tử của đấng Thiện Thệ, xứng đáng cúng dường,",
+    "các sự bố thí ở các vị này có quả báu lớn lao.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 6,
+   "footnotes": [
+    5
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "verse",
+   "vi": "7. Các vị nào đã khéo gắn bó với tâm ý vững chãi, không còn dục vọng, theo lời dạy của đức Gotama, các vị ấy đã đạt được sự chứng đạt, sau khi đã thể nhập Bất Tử, các vị đã đạt được không nhọc sức, đang thọ hưởng trạng thái Tịch Diệt. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "7. Các vị nào đã khéo gắn bó với tâm ý vững chãi,",
+    "không còn dục vọng, theo lời dạy của đức Gotama,",
+    "các vị ấy đã đạt được sự chứng đạt, sau khi đã thể nhập Bất Tử,",
+    "các vị đã đạt được không nhọc sức, đang thọ hưởng trạng thái Tịch Diệt.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "verse",
+   "vi": "8. Giống như cột trụ đá được nương vào lòng đất, sẽ không bị lay động bởi các cơn gió từ bốn phương, với sự so sánh như thế Ta nói về bậc chân nhân, là vị nào nhìn thấy rõ ràng bốn Chân Lý Cao Thượng. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "8. Giống như cột trụ đá được nương vào lòng đất,",
+    "sẽ không bị lay động bởi các cơn gió từ bốn phương,",
+    "với sự so sánh như thế Ta nói về bậc chân nhân,",
+    "là vị nào nhìn thấy rõ ràng bốn Chân Lý Cao Thượng.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "verse",
+   "vi": "9. Các vị nào hiểu rõ về bốn Chân Lý Cao Thượng đã khéo được thuyết giảng bởi tuệ thâm sâu, dầu cho các vị ấy thường xuyên bị xao lãng, các vị ấy cũng không nhận lấy kiếp sống thứ tám. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "9. Các vị nào hiểu rõ về bốn Chân Lý Cao Thượng",
+    "đã khéo được thuyết giảng bởi tuệ thâm sâu,",
+    "dầu cho các vị ấy thường xuyên bị xao lãng,",
+    "các vị ấy cũng không nhận lấy kiếp sống thứ tám.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "verse",
+   "vi": "10. Đối với vị này, nhờ thành tựu về nhận thức, có ba pháp được từ bỏ: sự nhận thức sai trái về thân, sự hoài nghi, giới và phận sự, hoặc thậm chí bất cứ điều gì có liên quan, và (vị này) được thoát khỏi bốn khổ cảnh,[6] không thể nào gây nên sáu tội nghiêm trọng.[7] Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "10. Đối với vị này, nhờ thành tựu về nhận thức,",
+    "có ba pháp được từ bỏ:",
+    "sự nhận thức sai trái về thân, sự hoài nghi,",
+    "giới và phận sự, hoặc thậm chí bất cứ điều gì có liên quan,",
+    "và (vị này) được thoát khỏi bốn khổ cảnh,[6]",
+    "không thể nào gây nên sáu tội nghiêm trọng.[7]",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 10,
+   "footnotes": [
+    6,
+    7
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "verse",
+   "vi": "11. Ngay cả khi vị ấy tạo nên bất cứ nghiệp gì ác xấu, bằng thân, bằng khẩu, hoặc bằng ý, vị ấy không thể nào che giấu điều ấy, tính chất không thể của vị chứng đạt Niết Bàn đã được nói đến. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "11. Ngay cả khi vị ấy tạo nên bất cứ nghiệp gì ác xấu,",
+    "bằng thân, bằng khẩu, hoặc bằng ý,",
+    "vị ấy không thể nào che giấu điều ấy,",
+    "tính chất không thể của vị chứng đạt Niết Bàn đã được nói đến.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "verse",
+   "vi": "12. Giống như cây cối ở trong rừng đã được trổ hoa ở ngọn trong cái nóng ở tháng đầu tiên của mùa hạ, với sự so sánh như thế, Ngài đã thuyết giảng về Giáo Pháp cao quý, có khả năng dẫn đến Niết Bàn, tối thắng về lợi ích. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "12. Giống như cây cối ở trong rừng đã được trổ hoa ở ngọn",
+    "trong cái nóng ở tháng đầu tiên của mùa hạ,",
+    "với sự so sánh như thế, Ngài đã thuyết giảng về Giáo Pháp cao quý,",
+    "có khả năng dẫn đến Niết Bàn, tối thắng về lợi ích.",
+    "Châu báu hảo hạng này cũng có ở đức Phật;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "verse",
+   "vi": "13. Bậc cao quý, biết pháp cao quý, thí pháp cao quý, đem lại pháp cao quý, đấng Vô Thượng đã thuyết giảng về Giáo Pháp cao quý. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "13. Bậc cao quý, biết pháp cao quý, thí pháp cao quý, đem lại pháp cao quý,",
+    "đấng Vô Thượng đã thuyết giảng về Giáo Pháp cao quý.",
+    "Châu báu hảo hạng này cũng có ở đức Phật;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "verse",
+   "vi": "14. Nghiệp cũ đã được cạn kiệt, nguồn sanh khởi mới không có, với tâm không còn luyến ái vào sự hiện hữu ở tương lai, các vị ấy có mầm giống đã cạn kiệt, mong muốn tăng trưởng không còn, các bậc sáng trí tịch diệt, giống như ngọn đèn này vậy. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.",
+   "lines": [
+    "14. Nghiệp cũ đã được cạn kiệt, nguồn sanh khởi mới không có,",
+    "với tâm không còn luyến ái vào sự hiện hữu ở tương lai,",
+    "các vị ấy có mầm giống đã cạn kiệt, mong muốn tăng trưởng không còn,",
+    "các bậc sáng trí tịch diệt, giống như ngọn đèn này vậy.",
+    "Châu báu hảo hạng này cũng có ở Tăng Chúng;",
+    "do sự chân thật này mong rằng hãy có sự hưng thịnh."
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "15. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái đức Phật đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.",
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Giáo Pháp đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Tăng Chúng đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "center",
+   "vi": "Kinh Châu Báu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Các hạng sanh linh (bhūtāni): nói đến các hàng chư Thiên (amanussesu) không có phân biệt (KhpA. 166).",
+   "italic": [
+    "bhūtāni",
+    "amanussesu"
+   ]
+  },
+  {
+   "n": 5,
+   "vi": "Tức là các bậc Thánh nhân, gồm có bốn Đạo và bốn Quả (ND).",
+   "italic": []
+  },
+  {
+   "n": 6,
+   "vi": "Bốn khổ cảnh (apāyā): địa ngục, súc sanh, quỷ đói, và A-tu-la (KhpA. 189).",
+   "italic": [
+    "apāyā"
+   ]
+  },
+  {
+   "n": 7,
+   "vi": "Sáu tội nghiêm trọng (abhiṭhānāni): gồm có: giết mẹ, giết cha, giết bậc Thánh A-la-hán, làm chảy máu thân Phật, chia rẽ Hội Chúng, tuyên bố vị khác là bậc đạo sư (Sđd.).",
+   "italic": [
+    "abhiṭhānāni"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-vinitavatthu-1",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "af9e7c27e4f8fa6a60ccb1413dd76c4cd90565a977d1639d861c5bf523e13019",
+  "pages": [
+   126
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p126-1",
+   "marker": "1",
+   "page": 126,
+   "native": "ජන්තාඝරෙන – ස්යා",
+   "latin": "jantāgharena – syā"
+  },
+  {
+   "id": "p126-2",
+   "marker": "2",
+   "page": 126,
+   "native": "ඡපරික්ඛාරථවිකා – මඡසං",
+   "latin": "chaparikkhārathavikā – machasaṃ"
+  },
+  {
+   "id": "p126-3",
+   "marker": "3",
+   "page": 126,
+   "native": "දාරූ – මඡසං",
+   "latin": "dārū – machasaṃ"
+  },
+  {
+   "id": "p126-4",
+   "marker": "4",
+   "page": 126,
+   "native": "දාරුදකා – මඡසං, ස්යා",
+   "latin": "dārudakā – machasaṃ, syā"
+  },
+  {
+   "id": "p126-5",
+   "marker": "5",
+   "page": 126,
+   "native": "අවහාසිසෙය්යං – මඡසං; අවභාසිසෙය්යං – හෙමු",
+   "latin": "avahāsiseyyaṃ – machasaṃ; avabhāsiseyyaṃ – hemu"
+  },
+  {
+   "id": "p126-6",
+   "marker": "6",
+   "page": 126,
+   "native": "භගවතා සික්ඛාපදං පඤ්ඤත්තං. කච්චි නු ඛො අහං...  – මඡසං",
+   "latin": "bhagavatā sikkhāpadaṃ paññattaṃ. kacci nu kho ahaṃ...  – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "විනීතවත්ථු",
+   "latin": "vinītavatthu",
+   "content_hash": "a8333acadbad53184d24a5213ae3de79d512cebf21700abe5d442c3dd9b4bc39",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 1
+   },
+   "type": "unindented",
+   "level": null,
+   "para_no": null,
+   "native": "උද්දානගාථා:",
+   "latin": "uddānagāthā:",
+   "content_hash": "52473c6ec72d9921132df9fa5f5fdb2763203546b63560daac3991e629982abd",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      11
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 2
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "රජකෙහි පඤ්ච අක්ඛාතා, චතුරො අත්ථරණෙහි ච,\nඅන්ධකාරෙන වෙ පඤ්ච, පඤ්චහාරණකෙන ඡ.",
+   "latin": "rajakehi pañca akkhātā, caturo attharaṇehi ca,\nandhakārena ve pañca, pañcahāraṇakena cha.",
+   "content_hash": "7b578ade4be6c355d8ca3c8928e8b3a878ec6624c07c4405c02036256275435a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 3
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "නිරුත්තියා පඤ්ච අක්ඛාතා වාතෙහි අපරෙ දුවෙ,\nඅසම්භින්නෙ කුසාපාතො ජන්තග්ගෙන සහා දස.",
+   "latin": "niruttiyā pañca akkhātā vātehi apare duve,\nasambhinne kusāpāto jantaggena sahā dasa.",
+   "content_hash": "0aa9386c6e6429efe4d93ae15b0697ba1e149a9f7eb2fa466dc1a363ecd866a1",
+   "note_refs": [
+    {
+     "ref": "p126-1",
+     "native_offset": 71,
+     "latin_offset": 73
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 4
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "විඝාසෙහි පඤ්ච අක්ඛාතා පඤ්ච චෙව අමූලකා\nදුබ්භික්ඛෙ කුරමංසඤ්ච පූවසක්ඛලිමොදකා.",
+   "latin": "vighāsehi pañca akkhātā pañca ceva amūlakā\ndubbhikkhe kuramaṃsañca pūvasakkhalimodakā.",
+   "content_hash": "f08902794ababee17483a5532ac44f99627309ceea2328a8dd0969eed78340a6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 5
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "සපරික්ඛාරථවිකං භිසිවංසා න නික්ඛමෙ,\nඛාදනීයඤ්ච විස්සාසං සසඤ්ඤායපරෙ දුවෙ.",
+   "latin": "saparikkhārathavikaṃ bhisivaṃsā na nikkhame,\nkhādanīyañca vissāsaṃ sasaññāyapare duve.",
+   "content_hash": "243f0d51316ca1b6cb9b8a7cded6cd46d5a9b8b608d7368328390c5da7dc91d9",
+   "note_refs": [
+    {
+     "ref": "p126-2",
+     "native_offset": 14,
+     "latin_offset": 20
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 6
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "සත්ත නාවහරාමාති, සත්තචෙව අවාහරුං,\nසඞ්ඝස්ස අවහරුං සත්ත පුප්ඵෙහි අපරෙ දුවෙ.",
+   "latin": "satta nāvaharāmāti, sattaceva avāharuṃ,\nsaṅghassa avaharuṃ satta pupphehi apare duve.",
+   "content_hash": "ecfa03d666ad68f8c0cabf9f675bf7a749d3e07aa2de885d87962366c7e2e618",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 7
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "තයො ච වුත්තවාදිනො මණි තීණි අතික්කමෙ,\nසූකරා ච මිගා මච්ඡා යානඤ්චාපි පවට්ටයී.",
+   "latin": "tayo ca vuttavādino maṇi tīṇi atikkame,\nsūkarā ca migā macchā yānañcāpi pavaṭṭayī.",
+   "content_hash": "216a28b04b2191ccfa892e6b4686b1fde83bb6ac2cf3d756782f425e73c71a40",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 8
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "දුවෙ පෙසී දුවෙ දාරු, පංසුකූලං දුවෙ දකා,\nඅනුපුබ්බවිධානෙන තදඤ්ඤො න පරිපූරයි.",
+   "latin": "duve pesī duve dāru, paṃsukūlaṃ duve dakā,\nanupubbavidhānena tadañño na paripūrayi.",
+   "content_hash": "24fc2155ec22b74911b4d14c0b0786f721eda987fe1c1f3f304f91053d797a5f",
+   "note_refs": [
+    {
+     "ref": "p126-3",
+     "native_offset": 19,
+     "latin_offset": 19
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 9
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "සාවත්ථියා චතුරො මුට්ඨී ද්වෙ විඝාසා දුවෙ තිණා,\nසඞ්ඝස්ස භාජයුං සත්ත සත්ත චෙව අසාමිකා.",
+   "latin": "sāvatthiyā caturo muṭṭhī dve vighāsā duve tiṇā,\nsaṅghassa bhājayuṃ satta satta ceva asāmikā.",
+   "content_hash": "8638b8c097a0a0f40a649e45e64b4e9fabe1ba1edb0cc0bf12b88cea2d6a7246",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 10
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "දාරුදකං මත්තිකා ද්වෙ තිණානි සඞ්ඝස්ස සත්ත අවභාසිසෙය්යුං\nසස්සාමිකං න චාපි නීහරෙය්ය හරෙය්ය සස්සාමිකං තාවකාලිකං.",
+   "latin": "dārudakaṃ mattikā dve tiṇāni saṅghassa satta avabhāsiseyyuṃ\nsassāmikaṃ na cāpi nīhareyya hareyya sassāmikaṃ tāvakālikaṃ.",
+   "content_hash": "234ddd5401ed79a78da96f8476612fea8c7d864a890fbfa9c90e3a3ce118cc4d",
+   "note_refs": [
+    {
+     "ref": "p126-4",
+     "native_offset": 7,
+     "latin_offset": 9
+    },
+    {
+     "ref": "p126-5",
+     "native_offset": 54,
+     "latin_offset": 59
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 11
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "චම්පා රාජගහෙ චෙව වෙසාලියා ච අජ්ජුකො,\nබාරාණසී ච කොසම්බී සාගලා දළ්හිකෙන චාති.",
+   "latin": "campā rājagahe ceva vesāliyā ca ajjuko,\nbārāṇasī ca kosambī sāgalā daḷhikena cāti.",
+   "content_hash": "3bcefa3847901de562a10e80483f1ff0a535740de0425bc25124e2a90d6cba70",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      61,
+      69
+     ],
+     "latin": [
+      67,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 12
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ රජකත්ථරණං ගන්ත්වා රජකභණ්ඩිකං අවහරිංසු. තෙසං කුක්කුච්චං අහොසි: භගවතා සික්ඛාපදං පඤ්ඤත්තං. කච්චි නු ඛො මයං පාරාජිකං ආපත්තිං ආපන්නා’ති . භගවතො එතමත්ථං ආරොචෙසුං. -පෙ- ආපත්තිං තුම්හෙ භික්ඛවෙ ආපන්නා පාරාජිකන්ති. (1)",
+   "latin": "1. tena kho pana samayena chabbaggiyā bhikkhū rajakattharaṇaṃ gantvā rajakabhaṇḍikaṃ avahariṃsu. tesaṃ kukkuccaṃ ahosi: bhagavatā sikkhāpadaṃ paññattaṃ. kacci nu kho mayaṃ pārājikaṃ āpattiṃ āpannā’ti . bhagavato etamatthaṃ ārocesuṃ. -pe- āpattiṃ tumhe bhikkhave āpannā pārājikanti. (1)",
+   "content_hash": "cd05a2a3a8689c084d88e7fa0352992a0260db1b1e068bc00bf6a97fa7bac140",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 126,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. තෙන ඛො පන සමයෙන අඤ්ඤතරො භික්ඛු රජකත්ථරණං ගන්ත්වා මහග්ඝං දුස්සං පස්සිත්වා ථෙය්යචිත්තං උප්පාදෙසි. තස්ස කුක්කුච්චං අහොසි: කච්චි නු ඛො අහං පාරාජිකං ආපත්තිං ආපන්නො’ති. භගවතො එතමත්ථං ආරොචෙසි: අනාපත්ති භික්ඛු චිත්තුප්පාදෙ’ති. (2)",
+   "latin": "2. tena kho pana samayena aññataro bhikkhu rajakattharaṇaṃ gantvā mahagghaṃ dussaṃ passitvā theyyacittaṃ uppādesi. tassa kukkuccaṃ ahosi: kacci nu kho ahaṃ pārājikaṃ āpattiṃ āpanno’ti. bhagavato etamatthaṃ ārocesi: anāpatti bhikkhu cittuppāde’ti. (2)",
+   "content_hash": "b26fcd17d31b6d88dff9e0c91e6806fe09266a1226a8fd6a959df3cb4469e791",
+   "note_refs": [
+    {
+     "ref": "p126-6",
+     "native_offset": 165,
+     "latin_offset": 184
+    }
+   ],
+   "bold": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "text_id": "bu-vb-3",
+ "bjt": "data/bjt/batch/bu-vb-3.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 1 đến 3: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {}
+ },
+ "rows": {
+  "k1": [
+   [0, 1, "6212ef18e68dc0cb"]
+  ],
+  "k2": [
+   [1, 1, "267c23695b6e8fc2"],
+   [2, 1, "369a65d8156d8083"]
+  ],
+  "k3": [
+   [3, 8, "f2114c07f17993e3"]
+  ]
+ }
+}

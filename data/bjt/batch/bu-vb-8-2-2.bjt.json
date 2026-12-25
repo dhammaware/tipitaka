@@ -1,0 +1,131 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-2-2",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   496
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 7
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 2. 2.",
+   "latin": "8. 2. 2.",
+   "content_hash": "15552a80164270c277c8f11decb4c8159cd5dc42ec7a39841113e4adba1f1950",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං - තෙන සමයෙන ඡබ්බග්ගියා භික්ඛූ මහාහසිතං හසන්තා අන්තරඝරෙ නිසීදන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ - tena samayena chabbaggiyā bhikkhū mahāhasitaṃ hasantā antaraghare nisīdanti -pe-",
+   "content_hash": "a79a9e3be92ff31445cd95b62240cdaeb0a5f5d19122444dbd380ebf011354ff",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“න උජ්ජග්ඝිකාය අන්තරඝරෙ නිසීදිස්සාමීති සික්ඛා කරණීයා”ති.",
+   "latin": "“na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā”ti.",
+   "content_hash": "b48b3efdd5222c1adc03f4b903340227849b13bd62355012f1f3e9526cfd381e",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      53
+     ],
+     "latin": [
+      0,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න උජ්ජග්ඝිකාය අන්තරඝරෙ නිසීදිතබ්බං. යො අනාදරියං පටිච්ච මහාහසිතං හසන්තො අන්තරඝරෙ නිසීදති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na ujjagghikāya antaraghare nisīditabbaṃ. yo anādariyaṃ paṭicca mahāhasitaṃ hasanto antaraghare nisīdati āpatti dukkaṭassa.",
+   "content_hash": "abd16153988393831eeed06d4416bb6ad27d115493a9bb93ada3cc4b3e7d29ae",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, හසනීයස්මිං වත්ථුස්මිං මිහිතමත්තං කරොති, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, hasanīyasmiṃ vatthusmiṃ mihitamattaṃ karoti, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "e8c4b76dd8ac303c8a70b615f1b2463f1787c17003a74f8ef06bd8eaa1875078",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 496,
+    "entry": 12
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "දුතිය සික්ඛාපදං.",
+   "latin": "dutiya sikkhāpadaṃ.",
+   "content_hash": "90f33a8ed587aabd094aae22fa4fc3f0d8d7ed6f269c704e3f29f9a12bbff660",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

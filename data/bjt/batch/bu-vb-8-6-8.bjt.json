@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-6-8",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   538
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p538-1",
+   "marker": "1",
+   "page": 538,
+   "native": "කුක්කුච්චායන්ති – මඡසං",
+   "latin": "kukkuccāyanti – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 8
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 6. 8.",
+   "latin": "8. 6. 8.",
+   "content_hash": "804910c01cd1b6f800df5bce39a24967e5abea6d105587ac7ee3eeb3866577ff",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ දණ්ඩපාණිස්ස ධම්මං දෙසෙන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū daṇḍapāṇissa dhammaṃ desenti -pe-",
+   "content_hash": "044781a760a1ed8a611cc6cf9bc2a1f8c0c6b9725b828c78e5d56af70971a2a3",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න දණ්ඩපාණිස්ස අගිලානස්ස ධම්මං දෙසිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na daṇḍapāṇissa agilānassa dhammaṃ desissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "827e7e3204402fd91676a25de84f0b5ba8e8fc69765ffce1c4f60308c571091d",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      57
+     ],
+     "latin": [
+      0,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. දණ්ඩො නාම: මජ්ඣිමස්ස පුරිසස්ස චතුහත්ථො දණ්ඩො. තතො උක්කට්ඨො අදණ්ඩො, ඔමකො අදණ්ඩො.",
+   "latin": "2. daṇḍo nāma: majjhimassa purisassa catuhattho daṇḍo. tato ukkaṭṭho adaṇḍo, omako adaṇḍo.",
+   "content_hash": "fee5eec4dd2d169d1fcd0632757bf4fa87a54a03f4d1815723d9a02a5c9cf6e1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      1,
+      8
+     ],
+     "latin": [
+      1,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 12
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න දණ්ඩපාණිස්ස අගිලානස්ස ධම්මො දෙසෙතබ්බො. යො අනාදරියං පටිච්ච දණ්ඩපාණිස්ස අගිලානස්ස ධම්මං දෙසෙති ආපත්ති දුක්කටස්ස.",
+   "latin": "na daṇḍapāṇissa agilānassa dhammo desetabbo. yo anādariyaṃ paṭicca daṇḍapāṇissa agilānassa dhammaṃ deseti āpatti dukkaṭassa.",
+   "content_hash": "4f076ff5287216f4ffd498ef44b4e362c587d8c869c345a6e0296e8a7ef58649",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 538,
+    "entry": 14
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "අට්ඨමසික්ඛාපදං.",
+   "latin": "aṭṭhamasikkhāpadaṃ.",
+   "content_hash": "156d7fa4e9b9b9a39a73804e1ed24d2c0a6c4e38048b1e2f054438a84a0a7ed6",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

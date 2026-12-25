@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-2-5",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   498
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 2. 5.",
+   "latin": "8. 2. 5.",
+   "content_hash": "8f0afb05ac479d14b5f8e55f221536985647c9df324fd68ae1d94e5041cbf83c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ කායප්පචාලකං අන්තරඝරෙ ගච්ඡන්ති කායං ඔලම්බෙන්තා -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū kāyappacālakaṃ antaraghare gacchanti kāyaṃ olambentā -pe-",
+   "content_hash": "e5708dd21380db4d36126f5853368064be8e0ed7e9675b9db34c10807e5a3752",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න කායප්පචාලකං අන්තරඝරෙ ගමිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na kāyappacālakaṃ antaraghare gamissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "bd07d9657ffc877cabf49d0834b8e79b05333d63b7c9640d4eaf62e1313a8db7",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      49
+     ],
+     "latin": [
+      0,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න කායප්පචාලකං අන්තරඝරෙ ගන්තබ්බං. කායං පග්ගහෙත්වා ගන්තබ්බං. යො අනාදරියං පටිච්ච කායප්පචාලකං අන්තරඝරෙ ගච්ඡති කායං ඔලම්බෙන්තො, ආපත්ති දුක්කටස්ස.",
+   "latin": "na kāyappacālakaṃ antaraghare gantabbaṃ. kāyaṃ paggahetvā gantabbaṃ. yo anādariyaṃ paṭicca kāyappacālakaṃ antaraghare gacchati kāyaṃ olambento, āpatti dukkaṭassa.",
+   "content_hash": "405a2a40eab653b36c9b9d47f8f1c6d9233983e06763675311dbd53481aa49cc",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 11
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "පඤ්චම සික්ඛාපදං.",
+   "latin": "pañcama sikkhāpadaṃ.",
+   "content_hash": "f2504f24c55230f81b0b1b5a9854a240ac09c41ad8a82d3c0cbe06db0b386b4c",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

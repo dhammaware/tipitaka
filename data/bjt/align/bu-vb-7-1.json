@@ -1,0 +1,78 @@
+{
+ "text_id": "bu-vb-7-1",
+ "bjt": "data/bjt/batch/bu-vb-7-1.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô chương 7 Pāṭidesanīya: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 100 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k7": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k16": [
+    "nghi lỗi nguồn BJT: bhikkhu nūpassaye (tách chữ), 21 chỗ khác là bhikkhunūpassaye; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "841a395e38676d0d"],
+   [1, 3, "1de422ddb2d64d69"]
+  ],
+  "k2": [
+   [2, 71, "27a33897c42d96ec"]
+  ],
+  "k3": [
+   [3, 72, "def9bad0b7e8643f"]
+  ],
+  "k4": [
+   [4, 79, "c7a787ffbe05a44d"]
+  ],
+  "k5": [
+   [5, 29, "383f4ca4f6d477d6"]
+  ],
+  "k6": [
+   [6, 6, "ac169f8eec3ebd69"]
+  ],
+  "k7": [
+   [6, 7, "ac169f8eec3ebd69"]
+  ],
+  "k8": [
+   [7, 10, "0484f5620d01f68c"]
+  ],
+  "k9": [
+   [8, 5, "c453b531f5f52e65"]
+  ],
+  "k10": [
+   [9, 6, "85306786611e78fe"]
+  ],
+  "k11": [
+   [10, 11, "bb76cca9e32ebbb2"]
+  ],
+  "k12": [
+   [11, 18, "d8206a218d760b33"]
+  ],
+  "k13": [
+   [12, 51, "db5eb350448b9d67"]
+  ],
+  "k14": [
+   [13, 27, "bed6face1e77ec47"]
+  ],
+  "k15": [
+   [14, 11, "3cdc4cff1e549a19"]
+  ],
+  "k16": [
+   [15, 26, "c6eaee5387b7acaa"]
+  ],
+  "k17": [
+   [16, 2, "a3a75fcdde4281ac"]
+  ]
+ }
+}

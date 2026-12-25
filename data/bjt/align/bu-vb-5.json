@@ -1,0 +1,22 @@
+{
+ "text_id": "bu-vb-5",
+ "bjt": "data/bjt/batch/bu-vb-5.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Nissaggiya phẩm 1: máy xếp, TK1 đọc từng hàng, Sư và Gemini rà 13 hàng xếp tay (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "scope": "13 hàng xếp tay",
+  "flags": {}
+ },
+ "rows": {
+  "k1": [
+   [0, 1, "540dd397b2d380dc"],
+   [1, 1, "515d600fe1f3b028"]
+  ],
+  "k2": [
+   [2, 9, "41db85a5e1161668"]
+  ]
+ }
+}

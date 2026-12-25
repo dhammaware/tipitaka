@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-5-2",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   522
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 7
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 5. 2.",
+   "latin": "8. 5. 2.",
+   "content_hash": "160d111ac31b776a25de4cb4ba664a87654785d54e193779eedba6eb8219872a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ භුඤ්ජමානා සබ්බං හත්ථං මුඛෙ පක්ඛිපන්ති -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū bhuñjamānā sabbaṃ hatthaṃ mukhe pakkhipanti -pe-",
+   "content_hash": "415b9342851c12be25457f399bad04977b8197cf23bbd7d77253ec5d82281259",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න භුඤ්ජමානො සබ්බං හත්ථං මුඛෙ පක්ඛිපිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na bhuñjamāno sabbaṃ hatthaṃ mukhe pakkhipissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "292a462849af407f52add12389f61b92634a041a92aaca1cb598a94eb4d7d7f5",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      59
+     ],
+     "latin": [
+      0,
+      67
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න භුඤ්ජමානෙන සබ්බො හත්ථො මුඛෙ පක්ඛිපිතබ්බො. යො අනාදරියං පටිච්ච භුඤ්ජමානො සබ්බං හත්ථං මුඛෙ පක්ඛිපති ආපත්ති දුක්කටස්ස.",
+   "latin": "na bhuñjamānena sabbo hattho mukhe pakkhipitabbo. yo anādariyaṃ paṭicca bhuñjamāno sabbaṃ hatthaṃ mukhe pakkhipati āpatti dukkaṭassa.",
+   "content_hash": "498901d44cf3fad6b9b30954e8650543e162b8e381e0ebea9a863a5354f06041",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 12
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "දුතියසික්ඛාපදං.",
+   "latin": "dutiyasikkhāpadaṃ.",
+   "content_hash": "fc501e1103f54a4052de6b49dd7e51b4f6bfcf7229310bfa391c81cf3dbfea91",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

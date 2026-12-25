@@ -1,0 +1,479 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-24",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "24. PHẨM THAM ÁI",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "24",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 6,
+    "kind": "repeated_word",
+    "before": "Giống như khi bộ rễ vẫn chưa bị tổn hại và còn vững chắc, cội cây, mặc dầu đã bị đốn ngã, cũng vẫn đâm chồi trở lại, cũng như vậy, khi sự tiềm ẩn của tham ái chưa bị tận diệt, khổ đau này còn sanh lên đợt này này đến đợt khác.",
+    "after": "Giống như khi bộ rễ vẫn chưa bị tổn hại và còn vững chắc, cội cây, mặc dầu đã bị đốn ngã, cũng vẫn đâm chồi trở lại, cũng như vậy, khi sự tiềm ẩn của tham ái chưa bị tận diệt, khổ đau này còn sanh lên đợt này đến đợt khác.",
+    "find": "này này",
+    "replace": "này",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 108,
+     "text": "nibbattati dukkhamidaṃ punappunaṃ"
+    }
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "24. PHẨM THAM ÁI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[334] 1. Tham ái của kẻ sống xao lãng tăng trưởng giống như dây leo. Kẻ ấy lao từ kiếp sống này sang kiếp sống khác, ví như loài khỉ đang mong muốn trái cây trong rừng (chuyền từ cành cây này sang cành cây khác).",
+   "verse_no": 334,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[335] 2. Tham ái thấp hèn, sự vướng mắc vào thế gian, chế ngự kẻ nào, các sầu muộn của kẻ ấy tăng trưởng, ví như cỏ bīraṇa được trời mưa.",
+   "italic": [
+    "bīraṇa"
+   ],
+   "verse_no": 335,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[336] 3. Nếu ai chế ngự được tham ái thấp hèn ấy, điều khó dứt bỏ ở thế gian, các sầu muộn rời khỏi người ấy, ví như giọt nước lìa khỏi (lá) sen.",
+   "verse_no": 336,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[337] 4. Ta nói với các con điều này: -Mong sao điều tốt đẹp sẽ đến với hết thảy các con đã tụ hội tại đây. Các con hãy đào xới gốc rễ của tham ái, ví, như người có sự cần dùng rễ ngọt usīra (đào xới) cỏ bīraṇa. Chớ để Ma Vương đốn ngã các con đợt này đến đợt khác, ví như dòng nước bẻ gãy cây cỏ sậy.",
+   "italic": [
+    "usīra",
+    "bīraṇa"
+   ],
+   "verse_no": 337,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "verse",
+   "vi": "[338] 5. Giống như khi bộ rễ vẫn chưa bị tổn hại và còn vững chắc, cội cây, mặc dầu đã bị đốn ngã, cũng vẫn đâm chồi trở lại, cũng như vậy, khi sự tiềm ẩn của tham ái chưa bị tận diệt, khổ đau này còn sanh lên đợt này đến đợt khác.",
+   "lines": [
+    "[338] 5. Giống như khi bộ rễ vẫn chưa bị tổn hại và còn vững chắc,",
+    "cội cây, mặc dầu đã bị đốn ngã, cũng vẫn đâm chồi trở lại,",
+    "cũng như vậy, khi sự tiềm ẩn của tham ái chưa bị tận diệt,",
+    "khổ đau này còn sanh lên đợt này đến đợt khác."
+   ],
+   "verse_no": 338,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[339] 6. Người nào có ba mươi sáu dòng chảy[5] hướng đến sự hài lòng thích ý là mạnh mẽ, thì các suy tầm chiều theo luyến ái là luồng chuyển vận cuốn trôi kẻ có quan điểm sái quấy (ấy).",
+   "verse_no": 339,
+   "para_no": 6,
+   "footnotes": [
+    5
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[340] 7. Các dòng chảy trôi đi khắp mọi nơi, loại dây leo tồn tại sau khi đâm chồi. Và sau khi nhìn thấy loại dây leo ấy sanh ra, các ngươi hãy chặt đứt gốc rễ bằng trí tuệ.",
+   "verse_no": 340,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[341] 8. Các nỗi niềm yêu thương được tuôn trào và các tâm khoan khoái hiện hữu ở chúng sanh. Những kẻ ấy chiều theo lạc thú, tầm cầu sung sướng, thật vậy những kẻ ấy đi đến sanh và già.",
+   "verse_no": 341,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[342] 9. Bị vây hãm bởi tham ái chúng sanh di chuyển loanh quanh, ví như con thỏ bị trói buộc bò vòng quanh. Bị dính mắc bởi các sự trói buộc và quyến luyến, chúng đi đến khổ đau lượt này đến lượt khác trong thời gian lâu dài.",
+   "verse_no": 342,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[343] 10. Bị vây hãm bởi tham ái chúng sanh di chuyển loanh quanh, ví như con thỏ bị trói buộc bò vòng quanh. Vì thế, vị tỳ khưu có sự mong muốn xa lìa luyến ái cho bản thân nên tiêu diệt tham ái.",
+   "verse_no": 343,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[344] 11. Hãy đến nhìn xem cá nhân kẻ đứng bên ngoài rừng lại bị ám ảnh bởi rừng, đã được thoát ra khỏi rừng lại chạy vào trong rừng, đã được tự do lại chạy đến với sự giam cầm.",
+   "verse_no": 344,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[345] 12. Các bậc sáng trí đã nói rằng sự trói buộc làm bằng sắt, bằng gỗ, và bằng dây gai là không chắc chắn. Sự mong muốn, bị luyến ái dính mắc ở các bông tai gắn ngọc ma-ni, ở những người con, và ở những người vợ, ...",
+   "verse_no": 345,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "verse",
+   "vi": "[346] 13. ... các bậc sáng trí đã nói rằng sự trói buộc này là chắc chắn, có sự trì xuống, dẻo dai, khó tháo gỡ. Sau khi cắt đứt luôn cả sự trói buộc này, các vị xuất gia, không có mong cầu, sau khi đã dứt bỏ khoái lạc của các dục.",
+   "lines": [
+    "[346] 13. ... các bậc sáng trí đã nói rằng sự trói buộc này là chắc chắn,",
+    "có sự trì xuống, dẻo dai, khó tháo gỡ.",
+    "Sau khi cắt đứt luôn cả sự trói buộc này, các vị xuất gia,",
+    "không có mong cầu, sau khi đã dứt bỏ khoái lạc của các dục."
+   ],
+   "verse_no": 346,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "verse",
+   "vi": "[347] 14. Những người nào, bị luyến ái dục tình, rơi theo dòng chảy, được tạo ra bởi bản thân, ví như con nhện rơi vào cái lưới do nó tạo ra. Sau khi cắt đứt luôn cả điều này, các vị ra đi, không có mong cầu, sau khi đã dứt bỏ tất cả khổ đau.",
+   "lines": [
+    "[347] 14. Những người nào, bị luyến ái dục tình, rơi theo dòng chảy,",
+    "được tạo ra bởi bản thân, ví như con nhện rơi vào cái lưới do nó tạo ra.",
+    "Sau khi cắt đứt luôn cả điều này, các vị ra đi,",
+    "không có mong cầu, sau khi đã dứt bỏ tất cả khổ đau."
+   ],
+   "verse_no": 347,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "[348] 15. Hãy buông phía trước (quá khứ), hãy buông phía sau (vị lai), hãy buông phần giữa (hiện tại), sau khi đã đi đến bờ kia của hiện hữu, có tâm đã được giải thoát về mọi phương diện, ngươi sẽ không đi đến sanh và già nữa.",
+   "verse_no": 348,
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "[349] 16. Tham ái gia tăng nhiều hơn nữa đối với kẻ bị suy tư khuấy động, có luyến ái mãnh liệt, thường xem xét về cái đẹp; kẻ ấy quả nhiên làm cho sự trói buộc trở nên bền chắc.",
+   "verse_no": 349,
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "[350] 17. Còn người nào thích thú ở sự tịnh lặng của suy tư, tu tập về bất tịnh (đề mục tử thi), luôn luôn có niệm, người ấy quả nhiên sẽ làm chấm dứt (ái dục), người ấy sẽ cắt đứt sự trói buộc của Ma Vương.",
+   "verse_no": 350,
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "[351] 18. Người đã đạt đến sự hoàn thành, không sợ hãi, tham ái đã lìa, không vết nhơ, đã cắt đứt những mũi tên của hiện hữu; thân này là cuối cùng.",
+   "verse_no": 351,
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "[352] 19. Người có tham ái đã lìa, không nắm giữ, thông thạo về từ ngữ, biết sự kết hợp của các mẫu tự và các thứ tự trước sau; vị ấy quả nhiên có xác thân cuối cùng, có đại trí tuệ, được gọi là ‘đại nhân.’",
+   "verse_no": 352,
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "verse",
+   "vi": "[353] 20. Ta là vị khuất phục tất cả, vị biết rõ tất cả, không bị nhiễm ô trong tất cả các pháp. Từ bỏ tất cả, được giải thoát trong sự diệt tận về tham ái, sau khi tự mình biết rõ, Ta có thể chỉ định ai (là thầy)?",
+   "lines": [
+    "[353] 20. Ta là vị khuất phục tất cả, vị biết rõ tất cả,",
+    "không bị nhiễm ô trong tất cả các pháp.",
+    "Từ bỏ tất cả, được giải thoát trong sự diệt tận về tham ái,",
+    "sau khi tự mình biết rõ, Ta có thể chỉ định ai (là thầy)?"
+   ],
+   "verse_no": 353,
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "verse",
+   "vi": "[354] 21. Bố thí pháp thắng mọi sự bố thí, hương vị của pháp thắng mọi hương vị, sự thích thú trong pháp thắng mọi sự thích thú, sự diệt trừ tham ái thắng mọi khổ đau.",
+   "lines": [
+    "[354] 21. Bố thí pháp thắng mọi sự bố thí,",
+    "hương vị của pháp thắng mọi hương vị,",
+    "sự thích thú trong pháp thắng mọi sự thích thú,",
+    "sự diệt trừ tham ái thắng mọi khổ đau."
+   ],
+   "verse_no": 354,
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "[355] 22. Các của cải giết hại kẻ ngu si, nhưng không (giết hại) những vị tầm cầu đến bờ kia (Niết Bàn). Do tham đắm của cải, kẻ ngu si giết hại bản thân ví như (giết hại) những người khác.",
+   "verse_no": 355,
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "[356] 23. Những thửa ruộng có các cỏ dại là khuyết điểm. Con người này có luyến ái là khuyết điểm. Chính vì điều ấy, vật đã được bố thí ở các vị đã xa lìa luyến ái là có quả báu lớn lao.",
+   "verse_no": 356,
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "[357] 24. Những thửa ruộng có các cỏ dại là khuyết điểm. Con người này có sân hận là khuyết điểm. Chính vì điều ấy, vật đã được bố thí ở các vị đã xa lìa sân hận là có quả báu lớn lao.",
+   "verse_no": 357,
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "[358] 25. Những thửa ruộng có các cỏ dại là khuyết điểm. Con người này có si mê là khuyết điểm. Chính vì điều ấy, vật đã được bố thí ở các vị đã xa lìa si mê là có quả báu lớn lao.",
+   "verse_no": 358,
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "[359] 26. Những thửa ruộng có các cỏ dại là khuyết điểm. Con người này có ước muốn là khuyết điểm. Chính vì điều ấy, vật đã được bố thí ở các vị đã xa lìa ước muốn là có quả báu lớn lao.",
+   "verse_no": 359,
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "center",
+   "vi": "Phẩm Tham Ái là thứ hai mươi bốn.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 5,
+   "vi": "Ba mươi sáu dòng chảy: nói đến sáu ái liên quan nội phần và sáu ái liên quan ngoại phần, ở vào ba thời quá khứ, hiện tại, vị lai (DhA. iv, 48).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

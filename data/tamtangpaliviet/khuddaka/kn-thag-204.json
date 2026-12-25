@@ -1,0 +1,134 @@
+{
+ "schema": 2,
+ "id": "kn-thag-204",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "204.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Gayākassapa.",
+ "group_no": 5,
+ "group_title_vi": "5. NHÓM NĂM",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "204.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "345. “Ba lần trong ngày, buổi sáng, giữa trưa, chiều tối, tôi đây đã lội xuống nước ở tại Gayā, vào kỳ lễ hội Phaggu ở Gayā.",
+   "verse_no": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "346. Việc xấu xa nào đã được tôi làm ở những kiếp sống khác trong quá khứ, giờ đây tôi gột sạch nó ở kiếp này; trước đây tôi đã có tà kiến như vậy.",
+   "verse_no": 346,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "347. Sau khi lắng nghe lời nói và từ ngữ liên quan đến Giáo Pháp và mục đích đã khéo được thuyết giảng, tôi đã quán xét ý nghĩa thật sự đúng theo bản thể, theo đúng đường lối.",
+   "verse_no": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "348. Tôi có mọi điều xấu xa đã được tắm rửa, không còn vết nhơ, được thanh lọc, tinh khiết, là người thừa tự trong sạch của bậc trong sạch, là người con trai chính thống của đức Phật.",
+   "verse_no": 348,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "349. Sau khi đã lặn sâu vào dòng nước tám ngành, tôi đã gột sạch mọi điều xấu xa, tôi đã chứng đắc ba Minh; lời dạy của đức Phật đã được thực hành.”",
+   "verse_no": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Gayākassapa đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Gayākassapa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

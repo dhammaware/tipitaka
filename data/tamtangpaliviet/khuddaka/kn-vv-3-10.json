@@ -1,0 +1,239 @@
+{
+ "schema": 2,
+ "id": "kn-vv-3-10",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 10",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Pāricchattaka.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 10",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "681. “Nàng khởi tâm hân hoan trong khi vừa kết buộc tràng hoa thuộc cõi Trời với các bông hoa pāricchattaka và koviḷāra xinh xắn, làm thích ý, trong khi vừa ca hát.",
+   "italic": [
+    "pāricchattaka",
+    "koviḷāra"
+   ],
+   "verse_no": 681,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "682. Trong khi nàng đây đang nhảy múa, các âm thanh thuộc cõi Trời, làm êm tai, làm thích ý, phát ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 682,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "683. Trong khi nàng đây đang nhảy múa, các hương thơm thuộc cõi Trời, là các hương thơm tinh khiết, làm thích ý, tỏa ra từ toàn bộ các bộ phận của cơ thể.",
+   "verse_no": 683,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "684. Trong khi nàng đang xoay tròn cơ thể, tiếng ngân vang của các vật trang sức ở các bím tóc được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 684,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "685. Các vòng hoa đeo tai bị gió thổi, bị lay động bởi làn gió, tiếng ngân vang của chúng được nghe giống như từ năm loại nhạc cụ.",
+   "verse_no": 685,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "686. Luôn cả những tràng hoa ở trên đầu của nàng là có hương thơm tinh khiết, làm thích ý; giống như cây mañjūsaka, hương thơm (của tràng hoa) thổi đi khắp các phương.",
+   "italic": [
+    "mañjūsaka"
+   ],
+   "verse_no": 686,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "687. Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 687,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "688. “Tôi đã hiến dâng đến đức Phật tràng hoa làm bằng hoa vô ưu, rực rỡ, lấp lánh, được kết hợp với màu sắc và hương thơm.",
+   "verse_no": 688,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "689. Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh.”",
+   "verse_no": 689,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "Thiên Cung Pāricchattaka.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "center",
+   "vi": "Phẩm Pāricchattaka là thứ ba.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẨM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "(Thiên cung) cao sang, (bố thí) mía, ghế dài, (chuyện) Latā, với Guttila, (Thiên cung) tỏa sáng rực rỡ, Sesavatī, Mallikā, Visālakkhī, (Thiên cung) Pāricchattaka; bởi vậy phẩm được gọi tên thế ấy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

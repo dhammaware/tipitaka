@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-7-1",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   542
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "පාදුකවග්ගො",
+   "latin": "pādukavaggo",
+   "content_hash": "421d81d267f37ba7ae8dc7043fc75747e6b640c10fcb036085ca62145b2f9404",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 7. 1.",
+   "latin": "8. 7. 1.",
+   "content_hash": "ed995e655924dfca732a75ad44aa415b5e5644bf296ac241ccbf83cb81f64984",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ පාදුකාරූළ්හස්ස ධම්මං දෙසෙන්ති. -පෙ-",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena chabbaggiyā bhikkhū pādukārūḷhassa dhammaṃ desenti. -pe-",
+   "content_hash": "a5071bcb210ff3cd4bd923ffcdd39c4a52ea29b395329b9edbcf3abbb6ec8aa5",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න පාදුකාරූළ්හස්ස අගිලානස්ස ධම්මං දෙසිස්සාමීති සික්ඛාකරණීයා”ති.",
+   "latin": "na pādukārūḷhassa agilānassa dhammaṃ desissāmīti sikkhākaraṇīyā”ti.",
+   "content_hash": "2c3675b94e4157b7d0683df2f5c605e3f507b956b917c8d808128a07398139f4",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      59
+     ],
+     "latin": [
+      0,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න පාදුකාරූළ්හස්ස අගිලානස්ස ධම්මො දෙසෙතබ්බො, යො අනාදරියං පටිච්ච අක්කන්තස්ස වා පටිමුක්කස්ස වා ඔමුක්කස්ස වා අගිලානස්ස ධම්මං දෙසෙති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na pādukārūḷhassa agilānassa dhammo desetabbo, yo anādariyaṃ paṭicca akkantassa vā paṭimukkassa vā omukkassa vā agilānassa dhammaṃ deseti āpatti dukkaṭassa.",
+   "content_hash": "dcebb6c0bea074a4391b106d7fb6f5e2e471f4abdb876a2bb79998d704616634",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "පඨමසික්ඛාපදං.",
+   "latin": "paṭhamasikkhāpadaṃ.",
+   "content_hash": "6f6884946470583ed1eec58b1c3c688eb67a4e34a45ddb0574fc2c17623ac6fe",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

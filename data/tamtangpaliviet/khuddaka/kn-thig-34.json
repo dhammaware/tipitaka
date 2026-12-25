@@ -1,0 +1,108 @@
+{
+ "schema": 2,
+ "id": "kn-thig-34",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "34.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Sukkā.",
+ "group_no": 3,
+ "group_title_vi": "3. NHÓM BA",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "34.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "54. “Những người dân này ở Rājagaha đã làm gì? Họ ngồi yên như là đã uống (say) mật ong, họ không đi đến vị ni Sukkā đang thuyết giảng về Giáo Pháp của đức Phật.",
+   "verse_no": 54,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "55. Và Giáo Pháp ấy là không thể cưỡng lại, không bị trộn lẫn, có dưỡng chất. Tôi nghĩ rằng những người có trí tuệ uống (Giáo Pháp ấy) tựa như những người lữ hành uống (nước từ) đám mây mưa.",
+   "verse_no": 55,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "56. Với các pháp (siêu thế) trong sạch, có sự luyến ái đã được xa lìa, được định tĩnh, Sukkā mang thân mạng cuối cùng, sau khi chiến thắng Ma Vương cùng với đạo quân binh.”",
+   "verse_no": 56,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Trưởng lão ni Sukkā đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Sukkā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,109 @@
+{
+ "schema": 2,
+ "id": "kn-ud-3-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 6. KINH PILINDIVACCHA",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_03.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "273bd6ec649d665eb974db84628b9afa9872e3f1ec0dba9384c0f6f829a130c5",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 6. KINH PILINDIVACCHA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Rājagaha, ở Veḷuvana, nơi nuôi dưỡng các con sóc. Vào lúc bấy giờ, đại đức Pilindivaccha đối xử với các vị tỳ khưu bằng tiếng xưng hô kẻ hạ tiện. Sau đó, nhiều vị tỳ khưu đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, các vị tỳ khưu ấy đã nói với đức Thế Tôn điều này: “Bạch Ngài, đại đức Pilindivaccha đối xử với các vị tỳ khưu bằng tiếng xưng hô kẻ hạ tiện.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Khi ấy, đức Thế Tôn đã bảo một vị tỳ khưu khác rằng: “Này tỳ khưu, hãy lại đây. Ngươi hãy bảo tỳ khưu Pilindivaccha với lời nói của Ta rằng: ‘Này đại đức Pilindivaccha, bậc Đạo Sư gọi đại đức.’” “Bạch Ngài, xin vâng.” Vị tỳ khưu ấy nghe theo đức Thế Tôn đã đi đến gặp đại đức Pilindivaccha, sau khi đến đã nói với đại đức Pilindivaccha điều này: “Này đại đức, bậc Đạo Sư gọi đại đức.” “Này đại đức, xin vâng.” Đại đức Pilindivaccha nghe theo vị tỳ khưu ấy đã đi đến gặp đức Thế tôn, sau khi đến đã đảnh lễ đức Thế tôn rồi ngồi xuống ở một bên. Khi vị ấy đã ngồi xuống ở một bên, đức Thế Tôn đã nói với đại đức Pilindivaccha điều này: “Này Pilindivaccha, nghe nói ngươi đối xử với các vị tỳ khưu bằng tiếng xưng hô kẻ hạ tiện, có đúng không vậy?” “Bạch Ngài, đúng vậy.”",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Khi ấy, đức Thế Tôn sau khi tác ý đến đời sống trước đây của đại đức Pilindivaccha rồi đã bảo các vị tỳ khưu rằng: “Này các vị tỳ khưu, các ngươi chớ có phàn nàn tỳ khưu Vaccha. Này các tỳ khưu, không phải Vaccha có nội tâm sân hận mà đối xử với các vị tỳ khưu bằng tiếng xưng hô kẻ hạ tiện. Này các tỳ khưu, tỳ khưu Vaccha có năm trăm kiếp sống không gián đoạn đã được tái sanh ở gia tộc Bà-la-môn. Đối với vị ấy, tiếng xưng hô kẻ hạ tiện ấy đã bị tập nhiễm lâu dài. Vì thế, Vaccha này đối xử với các vị tỳ khưu bằng tiếng xưng hô kẻ hạ tiện.”",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "“Ở người nào không có xảo quyệt trú ngụ, không có ngã mạn, người nào có tham đã lìa, không sở hữu, không mong mỏi, có sự giận dữ đã được xua đi, có bản thân đã được tịch tịnh, người ấy là Bà-la-môn, người ấy là Sa-môn, người ấy là tỳ khưu.”",
+   "italic": [
+    "Ở người nào không có xảo quyệt trú ngụ, không có ngã mạn, người nào có tham đã lìa, không sở hữu, không mong mỏi, có sự giận dữ đã được xua đi, có bản thân đã được tịch tịnh, người ấy là Bà-la-môn, người ấy là Sa-môn, người ấy là tỳ khưu"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

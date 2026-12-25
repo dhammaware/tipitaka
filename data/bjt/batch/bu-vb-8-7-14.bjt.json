@@ -1,0 +1,131 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-7-14",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   552
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 7. 14.",
+   "latin": "8. 7. 14.",
+   "content_hash": "da31cab0287074094677e2e0bedc6b49c2594bfd765700de024efd027e6b5346",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ හරිතෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරොන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū harite uccārampi passāvampi kheḷampi karonti -pe-",
+   "content_hash": "acf1411034954125798630e6ccaf509135d056829a0e7e1d6742e5be6356410b",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න හරිතෙ අගිලානො උච්චාරං වා පස්සාවං වා ඛෙළං වා කරිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na harite agilāno uccāraṃ vā passāvaṃ vā kheḷaṃ vā karissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "586af2de4d27ad3632317213db7e06d22893e0525c43a2d0876f0a0632741b0a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      75
+     ],
+     "latin": [
+      0,
+      82
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න හරිතෙ අගිලානෙන උච්චාරො වා පස්සාවො වා ඛෙළො වා කාතබ්බො. යො අනාදරියං පටිච්ච හරිතෙ අගිලානො උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na harite agilānena uccāro vā passāvo vā kheḷo vā kātabbo. yo anādariyaṃ paṭicca harite agilāno uccāraṃ vā passāvaṃ vā kheḷaṃ vā karoti āpatti dukkaṭassa.",
+   "content_hash": "d918a3ff222258e2e78db0baf867fc02058fd1c71e86472d61d7bd099f299d58",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, අප්පහරිතෙ කතො හරිතං ඔත්ථරති, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "3. anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, appaharite kato haritaṃ ottharati, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "666948013471a806327d501d0d40f49f8837618ae81a529c4e04cf0a4083806e",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 11
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "චුද්දසමසික්ඛාපදං.",
+   "latin": "cuddasamasikkhāpadaṃ.",
+   "content_hash": "1920226bc4ef6805a0a224a163f76fc1235006827670f0fc2a13fa5a9020ece6",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

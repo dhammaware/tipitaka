@@ -1,0 +1,214 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-3",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. PHẨM TÂM",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. PHẨM TÂM",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[33] 1. Tâm chao đảo, thay đổi, khó hộ trì, khó ngăn chặn, người thông minh làm cho tâm được ngay thẳng, ví như thợ làm tên uốn thẳng cây tên.",
+   "verse_no": 33,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[34] 2. Ví như con cá bị vớt ra khỏi nước và bị ném ở trên đất liền, tâm này giãy giụa hầu thoát khỏi tầm khống chế của Ma Vương.",
+   "verse_no": 34,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[35] 3. Tâm khó kiểm soát, nhanh nhạy, có sự lao theo cảnh nó muốn. Tốt đẹp thay sự rèn luyện của tâm! Tâm đã được rèn luyện là nguồn đem lại niềm an lạc.",
+   "verse_no": 35,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[36] 4. Tâm rất khó nhận biết, vô cùng vi tế, có sự lao theo cảnh nó muốn, người thông minh nên bảo vệ tâm. Tâm đã được hộ trì là nguồn đem lại niềm an lạc.",
+   "verse_no": 36,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[37] 5. Tâm có sự di chuyển đến nơi xa xôi, độc hành, không có thân xác, có chỗ trú ẩn là hang sâu (trái tim). Những ai sẽ thu thúc tâm thì (sẽ) được thoát khỏi sự trói buộc của Ma Vương.",
+   "verse_no": 37,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[38] 6. Đối với kẻ có tâm không được ổn định, không nhận thức được Chánh Pháp, có niềm tin bị dao động, thì tuệ không hoàn hảo.",
+   "verse_no": 38,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[39] 7. Đối với người đang tỉnh thức, có tâm không bị nhiễm (bởi dục), có ý không bị công kích (bởi sân), đã dứt bỏ thiện và ác, thì không có sự sợ hãi.",
+   "verse_no": 39,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "verse",
+   "vi": "[40] 8. Sau khi biết được thân này tương tợ chậu đất nung, sau khi thiết lập tâm này tương tợ thành trì, nên tấn công Ma Vương bằng vũ khí trí tuệ, và nên bảo vệ điều đã chiến thắng, nên có sự không ngơi nghỉ.",
+   "lines": [
+    "[40] 8. Sau khi biết được thân này tương tợ chậu đất nung,",
+    "sau khi thiết lập tâm này tương tợ thành trì,",
+    "nên tấn công Ma Vương bằng vũ khí trí tuệ,",
+    "và nên bảo vệ điều đã chiến thắng, nên có sự không ngơi nghỉ."
+   ],
+   "verse_no": 40,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[41] 9. Không bao lâu nữa, thân này quả nhiên sẽ nằm dài ở trên đất, bị liệng bỏ đi, tâm thức đã xa lìa, ví như khúc gỗ mục không còn sự lợi ích.",
+   "verse_no": 41,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[42] 10. Tâm hướng đến sự sai trái có thể gây nên cho người ấy điều còn tồi tệ hơn so với việc mà kẻ địch có thể làm đối với kẻ địch, hoặc kẻ thù hằn đối với kẻ thù hằn.",
+   "verse_no": 42,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[43] 11. Tâm hướng đến sự chân chánh có thể tạo ra cho người ấy điều còn tốt đẹp hơn so với việc mà mẹ cha hoặc luôn cả các thân quyến khác có thể làm cho người ấy.",
+   "verse_no": 43,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Phẩm Tâm là thứ ba.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,78 @@
+{
+ "schema": 2,
+ "id": "kn-khp-3",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. BA MƯƠI HAI THỂ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tiểu Tụng (Khuddakapāṭhapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_01.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "de2119993ac880ace7c54c071269b8c55dee8b8ce77ab063493ed35f39f30ce3",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. BA MƯƠI HAI THỂ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "Ở thân này có tóc, lông, móng, răng, da, thịt, gân, xương, tủy xương, thận, tim, gan, cơ hoành, lá lách, phổi, ruột, màng ruột, thực phẩm chưa tiêu, phân, mật, đàm, mủ, máu, mồ hôi, mỡ, nước mắt, nước mỡ (huyết tương), nước miếng, nước mũi, nước ở khớp xương, nước tiểu, não bộ ở đầu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "center",
+   "vi": "Ba Mươi Hai Thể.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

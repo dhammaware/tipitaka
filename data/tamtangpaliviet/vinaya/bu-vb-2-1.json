@@ -1,0 +1,3400 @@
+{
+ "schema": 2,
+ "id": "bu-vb-2-1",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "2. 1. ĐIỀU PĀRĀJIKA THỨ NHẤT",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_01.htm",
+  "source_anchor": "01.1",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "0806485c1d1965913eed6841feac9c19bcb4965c3d1a16bc4e99ba215fd3be4a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 186,
+    "kind": "repeated_word",
+    "before": "Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy cái đầu bị đứt lìa rồi đã đưa dương vật vào vào cái miệng đã được banh ra và có va chạm.",
+    "after": "Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy cái đầu bị đứt lìa rồi đã đưa dương vật vào cái miệng đã được banh ra và có va chạm.",
+    "find": "vào vào",
+    "replace": "vào",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-21"
+   },
+   {
+    "unit": 142,
+    "kind": "joined_words",
+    "before": "đang say sưa ...bị điên ...",
+    "after": "đang say sưa ... bị điên ...",
+    "find": "...bị điên",
+    "replace": "... bị điên",
+    "note": "Dính chữ sau dấu ba chấm (PDF tr. 79 cũng vậy; ba câu cùng dạng ở các đoạn 124, 133, 139 có dấu cách). Thêm một dấu cách, không đổi chữ nào, theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+    "date": "2026-12-24"
+   }
+  ],
+  "pdf_text": [
+   {
+    "row": "A1",
+    "unit": 16,
+    "page": 35,
+    "before": "Khi đã được tu lên bậc trên không bao lâu, đại đức Sudinna đã thọ trì và thực hành các đức hạnh từ khước có hình thức như vầy: là vị ngụ ở rừng, là vị chuyên khất thực, là vị mặc y may bằng vải bị quăng bỏ,[17] là vị đi khất thực theo tuần tự từng nhà.",
+    "after": "Khi đã được tu lên bậc trên không bao lâu, đại đức Sudinna đã thọ trì và thực hành các đức hạnh đầu đà có hình thức như vầy: là vị ngụ ở rừng, là vị chuyên khất thực, là vị mặc y may bằng vải bị quăng bỏ,[17] là vị đi khất thực theo tuần tự từng nhà.",
+    "find": "các đức hạnh từ khước",
+    "replace": "các đức hạnh đầu đà"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 1. ĐIỀU PĀRĀJIKA THỨ NHẤT",
+   "italic": [
+    "PĀRĀJIKA"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, ở không xa thành Vesālī có ngôi làng tên là Kalanda. Ở nơi ấy, có người con trai nhà đại phú tên là Sudinna Kalandaputta. Khi ấy, Sudinna Kalandaputta đã đi đến Vesālī cùng với nhiều người bạn vì công việc cần làm nào đó. Vào lúc bấy giờ, đức Thế Tôn, được vây quanh bởi hội chúng đông đảo, đang ngồi thuyết giảng Giáo Pháp.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Sudinna Kalandaputta đã nhìn thấy đức Thế Tôn được vây quanh bởi hội chúng đông đảo đang ngồi thuyết giảng Giáo Pháp. Sau khi nhìn thấy, anh ta đã khởi ý điều này:[16] “Hay là ta cũng nên nghe Pháp?” Khi ấy, Sudinna Kalandaputta đã đi đến gần hội chúng ấy, sau khi đến đã ngồi xuống ở một bên. Khi đã ngồi xuống một bên, Sudinna Kalandaputta đã khởi ý điều này: “Theo như ta hiểu về Pháp đã được đức Thế Tôn thuyết giảng thì việc này không phải là dễ làm đối với người đang sống ở gia đình để thực hành Phạm hạnh một cách đầy đủ trọn vẹn, hoàn toàn thanh tịnh như vỏ ốc được cạo sạch. Hay là ta nên cạo bỏ râu tóc, khoác lên các y màu ca-sa, rời nhà xuất gia sống không nhà?”",
+   "para_no": 2,
+   "footnotes": [
+    16
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Sau đó, khi đã được đức Thế Tôn chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi bằng bài Pháp thoại, hội chúng ấy đã từ chỗ ngồi đứng dậy, đảnh lễ đức Thế Tôn, hướng vai phải nhiễu quanh, và ra đi.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Sau đó, khi hội chúng đã đứng dậy không bao lâu, Sudinna Kalandaputta đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống một bên, Sudinna Kalandaputta đã nói với đức Thế Tôn điều này: - “Bạch Ngài, theo như con hiểu về Pháp đã được đức Thế Tôn thuyết giảng thì việc này không phải là việc dễ làm đối với người đang sống ở gia đình để thực hành Phạm hạnh một cách đầy đủ trọn vẹn, hoàn toàn thanh tịnh như vỏ ốc được cạo sạch. Bạch Ngài, con muốn cạo bỏ râu tóc, khoác lên các y màu ca-sa, rời nhà xuất gia sống không nhà. Xin đức Thế Tôn hãy (làm lễ) xuất gia cho con.”",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "- “Này Sudinna, vậy ngươi đã được mẹ và cha cho phép về việc rời nhà xuất gia sống không nhà chưa?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "- “Bạch Ngài, con chưa được mẹ và cha cho phép về việc rời nhà xuất gia sống không nhà.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "- “Này Sudinna, các đức Như Lai không (làm lễ) xuất gia cho người con trai chưa được mẹ và cha cho phép.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "- “Bạch Ngài, bằng cách nào khiến mẹ và cha sẽ cho phép con về việc rời nhà xuất gia sống không nhà thì con đây sẽ làm theo cách ấy.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "5. Sau đó, khi đã hoàn tất công việc cần làm ấy ở Vesālī, Sudinna Kalandaputta đã đi về lại làng Kalanda đến gặp mẹ và cha, sau khi đến đã nói với mẹ và cha điều này: - “Mẹ và cha à, theo như con hiểu về Pháp đã được đức Thế Tôn thuyết giảng thì việc này không phải là việc dễ làm đối với người đang sống ở gia đình để thực hành Phạm hạnh một cách đầy đủ trọn vẹn, hoàn toàn thanh tịnh như vỏ ốc được cạo sạch. Con muốn cạo bỏ râu tóc, khoác lên các y màu ca-sa, rời nhà xuất gia sống không nhà. Hãy cho phép con về việc rời nhà xuất gia sống không nhà.” Khi được nói như thế, mẹ và cha của Sudinna Kalandaputta đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna thương, con chính là con trai một, yêu dấu, quý mến của mẹ và cha, được lớn lên trong sung sướng, và được chăm sóc cẩn thận. Này Sudinna thương, con không biết bất cứ điều gì về khổ đau. Chỉ có sự chết thì mẹ và cha đành phải xa con một cách miễn cưỡng; làm sao trong lúc con đang còn sống mẹ và cha lại cho phép con về việc rời nhà xuất gia sống không nhà được?”",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "6. Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, Sudinna Kalandaputta đã nói với mẹ và cha điều này: - “Mẹ và cha à, theo như con hiểu về Pháp đã được đức Thế Tôn thuyết giảng thì việc này không phải là việc dễ làm đối với người đang sống ở gia đình để thực hành Phạm hạnh một cách đầy đủ trọn vẹn, hoàn toàn thanh tịnh như vỏ ốc được cạo sạch. Con muốn cạo bỏ râu tóc, khoác lên các y màu ca-sa, rời nhà xuất gia sống không nhà. Hãy cho phép con về việc rời nhà xuất gia sống không nhà.” Đến lần thứ ba, mẹ và cha của Sudinna Kalandaputta đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna thương, con chính là con trai một, yêu dấu, quý mến của mẹ và cha, được lớn lên trong sung sướng, và được chăm sóc cẩn thận. Này Sudinna thương, con không biết bất cứ điều gì về khổ đau. Chỉ có sự chết thì mẹ và cha đành phải xa con một cách miễn cưỡng; làm sao trong lúc con đang còn sống mẹ và cha lại cho phép con về việc rời nhà xuất gia sống không nhà được?”",
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "7. Khi ấy, Sudinna Kalandaputta (nghĩ rằng): “Mẹ và cha không cho phép ta về việc rời nhà xuất gia sống không nhà!” rồi đã nằm xuống ngay tại chỗ ấy, ở trên nền đất không có trải lót (nói rằng): - “Đối với tôi, hoặc là sẽ xảy ra cái chết ngay tại nơi đây, hoặc là sự xuất gia.” Sau đó, Sudinna Kalandaputta đã không ăn một bữa, đã không ăn hai bữa, đã không ăn ba bữa, đã không ăn bốn bữa, đã không ăn năm bữa, đã không ăn sáu bữa, đã không ăn bảy bữa.",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "8. Khi ấy, mẹ và cha của Sudinna Kalandaputta đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna thương, con chính là con trai một, yêu dấu, quý mến của mẹ và cha, được lớn lên trong sung sướng, và được chăm sóc cẩn thận. Này Sudinna thương, con không biết bất cứ điều gì về khổ đau. Chỉ có sự chết thì mẹ và cha đành phải xa con một cách miễn cưỡng; làm sao trong lúc con đang còn sống mẹ và cha lại cho phép con về việc rời nhà xuất gia sống không nhà được? Này Sudinna thương, con hãy đứng dậy, hãy ăn, hãy uống, và hãy chơi đùa. Trong khi ăn, trong khi uống, trong khi chơi đùa, trong khi thọ hưởng các dục, trong khi làm các điều phước thiện, con có thể thỏa thích, chớ mẹ và cha không cho phép con về việc rời nhà xuất gia sống không nhà.” Khi được nói như vậy, Sudinna Kalandaputta đã im lặng. Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, mẹ và cha của Sudinna Kalandaputta đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna thương, con chính là con trai một, yêu dấu, quý mến của mẹ và cha, được lớn lên trong sung sướng, và được chăm sóc cẩn thận. Này Sudinna thương, con không biết bất cứ điều gì về khổ đau. Chỉ có sự chết thì mẹ và cha đành phải xa con một cách miễn cưỡng; làm sao trong lúc con đang còn sống mẹ và cha lại cho phép con về việc rời nhà xuất gia sống không nhà được? Này Sudinna thương, con hãy đứng dậy, hãy ăn, hãy uống, và hãy chơi đùa. Trong khi ăn, trong khi uống, trong khi chơi đùa, trong khi thọ hưởng các dục, trong khi làm các điều phước thiện, con có thể thỏa thích, chớ mẹ và cha không cho phép con về việc rời nhà xuất gia sống không nhà.” Đến lần thứ ba, Sudinna Kalandaputta đã im lặng.",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "9. Sau đó, những người bạn của Sudinna Kalandaputta đã đi đến gặp Sudinna Kalandaputta, sau khi đến đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna mến, bạn chính là con trai một, yêu dấu, quý mến của mẹ và cha, được lớn lên trong sung sướng, và được chăm sóc cẩn thận. Này Sudinna mến, bạn không biết bất cứ điều gì về khổ đau. Chỉ có sự chết thì mẹ và cha đành phải xa bạn một cách miễn cưỡng; làm sao trong lúc bạn đang còn sống mẹ và cha lại cho phép bạn về việc rời nhà xuất gia sống không nhà được? Này Sudinna mến, bạn hãy đứng dậy, hãy ăn, hãy uống, và hãy chơi đùa. Trong khi ăn, trong khi uống, trong khi chơi đùa, trong khi thọ hưởng các dục, trong khi làm các điều phước thiện, bạn có thể thỏa thích, chớ mẹ và cha không cho phép bạn về việc rời nhà xuất gia sống không nhà.” Khi được nói như vậy, Sudinna Kalandaputta đã im lặng. Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, những người bạn của Sudinna Kalandaputta đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna thương, bạn chính là ―(như trên)― Đến lần thứ ba, Sudinna Kalandaputta đã im lặng.",
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "10. Khi ấy, những người bạn của Sudinna Kalandaputta đã đi đến gặp mẹ và cha của Sudinna Kalandaputta, sau khi đến đã nói với mẹ và cha của Sudinna Kalandaputta điều này: - “Mẹ và cha à, Sudinna này nằm trên nền đất không có trải lót (nói rằng): ‘Đối với tôi, hoặc là sẽ xảy ra cái chết ngay tại đây, hoặc là sự xuất gia.’ Nếu mẹ và cha không cho phép Sudinna về việc rời nhà xuất gia sống không nhà, anh ta sẽ đi đến cái chết ngay tại chỗ ấy. Vả lại, nếu mẹ và cha cho phép Sudinna về việc rời nhà xuất gia sống không nhà, mẹ và cha sẽ còn nhìn thấy anh ta cho dù đã xuất gia. Nếu Sudinna không thỏa thích trong việc rời nhà xuất gia sống không nhà, thì còn chốn nào khác cho anh ta đây? Anh ta sẽ quay trở về ngay tại chỗ này. Mẹ và cha hãy cho phép Sudinna về việc rời nhà xuất gia sống không nhà đi.” - “Các con thương, mẹ và cha cho phép Sudinna về việc rời nhà xuất gia sống không nhà.” Sau đó, những người bạn của Sudinna Kalandaputta đã đi đến gặp Sudinna Kalandaputta, sau khi đến đã nói với Sudinna Kalandaputta điều này: - “Này Sudinna mến, hãy đứng dậy đi. Bạn đã được mẹ và cha cho phép về việc rời nhà xuất gia sống không nhà.”",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "11. Khi ấy, Sudinna Kalandaputta (nghĩ rằng): “Nghe nói ta đã được mẹ và cha cho phép về việc rời nhà xuất gia sống không nhà” nên mừng rỡ phấn chấn, vừa đứng dậy vừa dùng bàn tay phủi khắp mình mẩy. Sau đó nhiều ngày, Sudinna Kalandaputta đã phục hồi lại sức khoẻ và đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống một bên, Sudinna Kalandaputta đã nói với đức Thế Tôn điều này: - “Bạch Ngài, con đã được mẹ và cha cho phép về việc rời nhà xuất gia sống không nhà. Bạch Ngài, xin đức Thế Tôn hãy (làm lễ) xuất gia cho con.” Rồi Sudinna Kalandaputta đã đạt được sự xuất gia trong sự hiện diện của đức Thế Tôn, đã đạt được sự tu lên bậc trên. Khi đã được tu lên bậc trên không bao lâu, đại đức Sudinna đã thọ trì và thực hành các đức hạnh đầu đà có hình thức như vầy: là vị ngụ ở rừng, là vị chuyên khất thực, là vị mặc y may bằng vải bị quăng bỏ,[17] là vị đi khất thực theo tuần tự từng nhà. Đại đức sống nương tựa vào ngôi làng nọ thuộc xứ Vajjī.",
+   "para_no": 11,
+   "footnotes": [
+    17
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "12. Vào lúc bấy giờ, xứ Vajjī có sự khan hiếm về vật thực, khó kiếm ăn, có dịch bệnh, thẻ vật thực được phân phối, không dễ sinh sống bằng sự ra sức khất thực. Khi ấy, đại đức Sudinna đã khởi ý điều này: “Hiện nay, xứ Vajjī có sự khan hiếm về vật thực, khó kiếm ăn, có dịch bệnh, thẻ vật thực được phân phối, không dễ sinh sống bằng sự ra sức khất thực. Vả lại, nhiều quyến thuộc của ta ở trong thành Vesālī thì giàu sang, có nhiều của cải, nhiều tài sản, có vô số vàng bạc, vô số vật dụng, và dồi dào lúa gạo, hay là ta nên sống nương tựa vào quyến thuộc vậy? Do có liên quan đến ta, quyến thuộc sẽ ban phát các vật thí. Họ sẽ làm các điều phước thiện và các tỳ khưu sẽ nhận được lợi lộc, còn ta sẽ không bị khó nhọc về đồ ăn khất thực.”",
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "13. Sau đó, đại đức Sudinna đã thu xếp chỗ nằm ngồi, cầm y bát, và ra đi về phía thành Vesālī. Theo tuần tự, đại đức đã đến được thành Vesālī. Tại nơi ấy trong thành Vesālī, đại đức Sudinna trú ở Mahāvana. Quyến thuộc của đại đức Sudinna đã nghe được rằng: “Nghe nói Sudinna con trai của Kalanda đã đến thành Vesālī.” Họ đã đem lại biếu cho đại đức Sudinna bữa ăn gồm sáu mươi nồi cơm. Khi ấy, đại đức Sudinna đã phân chia sáu mươi nồi cơm ấy cho các tỳ khưu, rồi vào buổi sáng đã mặc y, cầm y bát, đi vào làng Kalanda để khất thực. Trong khi đi tuần tự từng nhà để khất thực, đại đức đã đi đến nhà của cha mình.",
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "14. Vào lúc bấy giờ, người nữ tỳ của quyến thuộc của đại đức Sudinna có ý định đổ đi món cháo chua đã để cách đêm. Khi ấy, đại đức Sudinna đã nói với người nữ tỳ của quyến thuộc ấy điều này: - “Này chị gái, nếu vật ấy cần phải đổ bỏ thì hãy trút vào đây trong bình bát của tôi.” Khi ấy, trong lúc đang trút món cháo chua đã để cách đêm ấy vào bình bát của đại đức Sudinna, người nữ tỳ của quyến thuộc của đại đức Sudinna đã nhận ra đặc điểm của các cánh tay, của các bàn chân, và của giọng nói (của đại đức Sudinna).[18] Sau đó, người nữ tỳ của quyến thuộc của đại đức Sudinna đã đi đến gặp mẹ của đại đức Sudinna, sau khi đến đã nói với mẹ của đại đức Sudinna điều này: - “Bẩm bà, bà nên biết là công tử Sudinna đã trở về.” - “Này nô tỳ, nếu ngươi nói đúng, ta sẽ ban cho ngươi khỏi phận tôi tớ.”",
+   "para_no": 14,
+   "footnotes": [
+    18
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "15. Vào lúc bấy giờ, đại đức Sudinna (ngồi) tựa vào chân của vách tường nọ rồi thọ thực món cháo chua đã để cách đêm ấy. Và người cha của đại đức Sudinna trong lúc đi công chuyện đã nhìn thấy đại đức Sudinna (ngồi) tựa vào chân của vách tường nọ đang thọ thực món cháo chua đã để cách đêm ấy, sau khi nhìn thấy đã đi đến gần đại đức Sudinna, sau khi đến đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, lẽ nào con lại ăn món cháo chua đã để cách đêm? Này Sudinna thương, hay là con nên đi về nhà mình đi?” - “Này gia chủ, tôi đã đi đến nhà của ông rồi. Từ nơi đó mà có được món cháo chua đã để cách đêm này.” Khi ấy, người cha của đại đức Sudinna đã nắm lấy cánh tay của đại đức Sudinna và nói với đại đức Sudinna điều này: - “Này Sudinna thương, hãy đi. Chúng ta sẽ đi về nhà.” Sau đó, đại đức Sudinna đã đi đến nhà của cha mình, sau khi đến đã ngồi xuống trên chỗ ngồi được sắp đặt sẵn. Khi ấy, người cha của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, con hãy ăn đi.” - “Này gia chủ, thôi đi. Việc thọ thực ngày hôm nay của tôi đã hoàn tất.” - “Này Sudinna thương, vậy con hãy nhận lời bữa ăn vào ngày mai.” Đại đức Sudinna đã nhận lời bằng thái độ im lặng. Sau đó, đại đức Sudinna đã từ chỗ ngồi đứng dậy và ra đi.",
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "16. Sau đó, khi tàn đêm ấy mẹ của đại đức Sudinna đã cho phủ lên mặt đất bằng phân bò tươi rồi bảo người chất hai đống gồm một vàng, một bạc. Các đống ấy đã lớn đến mức khiến người đứng ở phía bên này không nhìn thấy người đứng ở phía bên kia, và người đứng ở phía bên kia không nhìn thấy người đứng ở phía bên này. Sau khi đã cho che lại các đống ấy bằng những tấm thảm, cho sắp đặt chỗ ngồi ở giữa, và cho che màn xung quanh, mẹ của đại đức Sudinna đã bảo người vợ cũ của đại đức Sudinna rằng: - “Này con dâu, như thế thì khi trang điểm với đồ trang sức nào mà con đã được con trai Sudinna yêu thương quý mến thì con hãy trang điểm với đồ trang sức ấy.” - “Thưa mẹ, xin vâng,” người vợ cũ của đại đức Sudinna đã trả lời mẹ của đại đức Sudinna.",
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "17. Sau đó vào buổi sáng, đại đức Sudinna đã mặc y, cầm y bát, rồi đi đến nhà của cha mình, sau khi đến đã ngồi xuống ở chỗ ngồi được sắp đặt sẵn. Khi ấy, cha của đại đức Sudinna đã đi đến gặp đại đức Sudinna, sau khi đến đã cho mở hai đống ấy ra rồi đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, phần này là vật hồi môn thuộc người nữ là của mẹ con, phần kia là của cha, phần kia là của ông nội. Này Sudinna thương, con có thể quay trở lại cuộc sống tại gia tầm thường để thọ hưởng của cải và làm các điều phước thiện được mà. Này Sudinna thương, hãy quay về đi con. Hãy quay trở lại cuộc sống tại gia tầm thường, hãy thọ hưởng của cải và làm các điều phước thiện đi.” - “Cha à, tôi không thể nào, tôi không dám. Tôi đang thỏa thích thực hành Phạm hạnh.” Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, cha của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, phần này là vật hồi môn thuộc người nữ là của mẹ con, phần kia là của cha, phần kia là của ông nội. Này Sudinna thương, con có thể quay trở lại cuộc sống tại gia tầm thường để thọ hưởng của cải và làm các điều phước thiện được mà. Này Sudinna thương, hãy quay về đi con. Hãy quay trở lại cuộc sống tại gia tầm thường, hãy thọ hưởng của cải và làm các điều phước thiện đi.” - “Này gia chủ, nếu gia chủ không quá căng thẳng thì chúng ta nên bàn về điều ấy.” - “Này Sudinna thương, hãy nói đi.” - “Này gia chủ, nếu vậy thì hãy bảo làm những bao tải thật lớn, cho đổ đầy vàng bạc vào, cho đưa lên các xe kéo hàng, rồi nhận chìm ở giữa sông Gaṅgā. Điều ấy có lý do là gì? Này gia chủ, bởi vì từ đó sẽ là nguyên nhân khiến ông có sự sợ hãi, hoặc có sự kinh hoàng, hoặc có lông dựng đứng, hoặc là sự gìn giữ; điều ấy sẽ không có cho ông nữa.” Khi được nói như thế, người cha của đại đức Sudinna đã tỏ ra không hài lòng: - “Tại sao con trai Sudinna lại nói như thế?”",
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Sau đó, cha của đại đức Sudinna đã bảo người vợ cũ của đại đức Sudinna rằng: - “Này con dâu, nếu vậy thì con cũng hãy nài nỉ. Có lẽ con trai Sudinna sẽ làm theo lời con.” Khi ấy, người vợ cũ của đại đức Sudinna đã ôm lấy hai bàn chân của đại đức Sudinna và đã nói với đại đức Sudinna điều này: - “Công tử ơi, các nàng tiên nữ ấy như thế nào khiến chàng thực hành Phạm hạnh vì các nàng ấy vậy?” - “Này chị gái, tôi thực hành Phạm hạnh không phải vì các nàng tiên nữ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "19. Khi ấy, người vợ cũ của đại đức Sudinna (nghĩ rằng): “Từ nay, công tử Sudinna xưng hô với ta bằng tiếng chị gái,” nên đã ngất đi rồi ngã xuống ngay tại chỗ ấy. Sau đó, đại đức Sudinna đã nói với cha điều này: - “Này gia chủ, nếu vật thực sẽ được bố thí thì hãy bố thí đi. Ông chớ có quấy rầy chúng ta nữa.” - “Này Sudinna thương, hãy ăn đi.” Khi ấy, mẹ và cha của đại đức Sudinna đã tự tay làm hài lòng và toại ý đại đức Sudinna với thức ăn thượng hạng loại cứng loại mềm. Sau đó, khi đại đức Sudinna đã thọ thực xong bàn tay đã rời bình bát, mẹ của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, gia đình này thì giàu sang, có nhiều của cải, nhiều tài sản, có vô số vàng bạc, vô số vật dụng, và dồi dào lúa gạo. Này Sudinna thương, con có thể quay trở lại cuộc sống tại gia tầm thường để thọ hưởng của cải và làm các điều phước thiện được mà. Này Sudinna thương, hãy quay về đi con. Hãy quay trở lại cuộc sống tại gia tầm thường, hãy thọ hưởng của cải và làm các điều phước thiện đi.” - “Mẹ à, tôi không thể nào, tôi không dám. Tôi đang thỏa thích thực hành Phạm hạnh.” Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, mẹ của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, gia đình này thì giàu sang, có nhiều của cải, nhiều tài sản, có vô số vàng bạc, vô số vật dụng, và dồi dào lúa gạo. Này Sudinna thương, chính vì điều ấy con hãy để lại chủng tử. Chớ để các Licchavi đoạt lấy tài sản không người thừa tự của chúng ta.” - “Mẹ à, điều này tôi có thể làm được.” - “Này Sudinna thương, hiện nay con ngụ ở đâu vậy?” - “Mẹ à, ở Mahāvana.” Sau đó, đại đức Sudinna đã từ chỗ ngồi đứng dậy và ra đi.",
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "20. Sau đó, mẹ của đại đức Sudinna đã bảo người vợ cũ của đại đức Sudinna rằng: - “Này con dâu, nếu vậy thì khi nào đến thời kỳ, kinh nguyệt của con xuất hiện, khi ấy con hãy cho mẹ hay.” - “Thưa mẹ, xin vâng,” người vợ cũ của đại đức Sudinna đã trả lời mẹ của đại đức Sudinna. Sau đó chẳng bao lâu, người vợ cũ của đại đức Sudinna đã đến thời kỳ, nàng đã có kinh nguyệt. Khi ấy, người vợ cũ của đại đức Sudinna đã nói với mẹ của đại đức Sudinna điều này: - “Thưa mẹ, con đã đến thời kỳ, kinh nguyệt của con đã xuất hiện.” - “Này con dâu, như thế thì khi trang điểm với đồ trang sức nào mà con đã được con trai Sudinna yêu thương quý mến thì con hãy trang điểm với đồ trang sức ấy.” - “Thưa mẹ, xin vâng,” người vợ cũ của đại đức Sudinna đã trả lời mẹ của đại đức Sudinna. Sau đó, mẹ của đại đức Sudinna đã đưa người vợ cũ của đại đức Sudinna đi đến Mahāvana gặp đại đức Sudinna, sau khi đến đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, gia đình này thì giàu sang, có nhiều của cải, nhiều tài sản, có vô số vàng bạc, vô số vật dụng, và dồi dào lúa gạo. Này Sudinna thương, con có thể quay trở lại cuộc sống tại gia tầm thường để thọ hưởng của cải và làm các điều phước thiện được mà. Này Sudinna thương, hãy quay về đi con. Hãy quay trở lại cuộc sống tại gia tầm thường, hãy thọ hưởng của cải và làm các điều phước thiện đi.” - “Mẹ à, tôi không thể nào, tôi không dám. Tôi đang thỏa thích thực hành Phạm hạnh.”",
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Đến lần thứ nhì, ―(như trên)― Đến lần thứ ba, mẹ của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này Sudinna thương, gia đình này thì giàu sang, có nhiều của cải, nhiều tài sản, có vô số vàng bạc, vô số vật dụng, và dồi dào lúa gạo. Này Sudinna thương, chính vì điều ấy con hãy để lại chủng tử. Chớ để các Licchavi đoạt lấy tài sản không người thừa tự của chúng ta.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "21. - “Mẹ à, điều này tôi có thể làm được,” rồi vị ấy đã nắm lấy cánh tay của người vợ cũ đi vào Mahāvana. Trong khi điều học chưa được quy định, vị ấy không nhận thức được điều nguy hại nên đã tiến hành việc đôi lứa với người vợ cũ ba lần. Do việc ấy, nàng ta đã mang thai.",
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Chư Thiên ở địa cầu đã đồn đãi lời rằng: - “Ngài ơi, hội chúng tỳ khưu quả thật không có sự ô uế, không bị điều tai họa, nay Udinna Kalandaputta đã gây nên sự ô uế, đã gây nên điều tai họa!” Sau khi nghe được tiếng đồn của chư Thiên ở địa cầu, chư Thiên ở cõi Tứ Đại Thiên Vương đã đồn đãi lời rằng: ―(như trên)― chư Thiên ở cõi Đạo Lợi ―(như trên)― chư Thiên ở cõi Dạ Ma ―(như trên)― chư Thiên ở cõi Đẩu Suất ―(như trên)― chư Thiên ở cõi Hóa Lạc Thiên ―(như trên)― chư Thiên ở cõi Tha Hóa Tự Tại ―(như trên)― chư Thiên thuộc hàng Phạm Thiên đã đồn đãi lời rằng: - “Ngài ơi, hội chúng tỳ khưu quả thật không có sự ô uế, không bị điều tai họa, nay Udinna Kalandaputta đã gây nên sự ô uế, đã gây nên điều tai họa!” Vào thời khắc ấy vào giây phút ấy, lời đồn đãi như thế ấy đã đi đến các cõi trời Phạm Thiên.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "22. Sau đó, khi bào thai ấy đã được phát triển đầy đủ, người vợ cũ của đại đức Sudinna đã sanh con trai. Khi ấy, những người bạn của đại đức Sudinna đã đặt tên cho đứa bé trai là “Chủng Tử,” đã đặt tên cho người vợ cũ của đại đức Sudinna là “Mẹ của Chủng Tử,” và đã đặt tên cho đại đức Sudinna là “Cha của Chủng Tử.” Thời gian sau, cả hai mẹ con ấy đã rời nhà xuất gia sống không nhà và đã chứng đắc phẩm vị A-la-hán.[19]",
+   "para_no": 22,
+   "footnotes": [
+    19
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "23. Sau đó, đại đức Sudinna đã có sự ăn năn, đã có nỗi ân hận: “Thật là điều không lợi ích đã có cho ta! Thật là điều lợi ích đã không có cho ta! Ta đã đạt được điều xấu! Ta đã không đạt được điều tốt! Bởi vì ta đây đã xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời!” Do chính sự ăn năn ấy và do nỗi ân hận ấy, vị ấy đã trở nên ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân, tâm trở nên lãnh đạm, trì trệ, khổ sở, buồn bã, ăn năn, và có vẻ thờ thẩn.",
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "24. Khi ấy, những vị tỳ khưu bạn của đại đức Sudinna đã nói với đại đức Sudinna điều này: - “Này đại đức Sudinna, trước đây đại đức có sắc tướng, các căn rạng rỡ, sắc diện an tịnh, màu da trong sáng. Hiện nay, trong lúc này đại đức đây lại trở nên ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân, tâm trở nên lãnh đạm, trì trệ, khổ sở, buồn bã, ăn năn, và có vẻ thờ thẩn. Này đại đức Sudinna, không lẽ đại đức không thỏa thích thực hành Phạm hành hay sao?”",
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "- “Này các đại đức, không phải tôi không thỏa thích thực hành Phạm hạnh mà tôi đã tạo nên ác nghiệp, tôi đã thực hiện việc đôi lứa với người vợ cũ. Này các đại đức, tôi đây đã có sự ăn năn, đã có nỗi ân hận: ‘Thật là điều không lợi ích đã có cho ta! Thật là điều lợi ích đã không có cho ta! Ta đã đạt được điều xấu! Ta đã không đạt được điều tốt! Bởi vì ta đây đã xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời!’”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "25. - “Này đại đức Sudinna, đại đức có sự ăn năn là phải lẽ, có nỗi ân hận là phải lẽ. Bởi vì đại đức đã xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời.",
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "26. Này đại đức, chẳng phải đức Thế Tôn bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, đã thuyết giảng Pháp để đưa đến sự không còn ràng buộc chứ không phải để đưa đến sự ràng buộc, đã thuyết giảng Pháp để đưa đến sự không còn chấp thủ chứ không phải để đưa đến sự chấp thủ hay sao?",
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "27. Này đại đức, ở đây trong khi đức Thế Tôn thuyết giảng Pháp để đưa đến sự không còn tham ái thì đại đức lại nghĩ đến tham ái, thuyết giảng Pháp để đưa đến sự không còn ràng buộc thì đại đức lại nghĩ đến sự ràng buộc, thuyết giảng Pháp để đưa đến sự không còn chấp thủ thì đại đức lại nghĩ đến sự chấp thủ.",
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "28. Này đại đức, chẳng phải đức Thế Tôn bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái trong các ái, để đưa đến sự không còn đam mê trong các nỗi đam mê, để kềm chế các sự khao khát, để trừ diệt các sự vướng mắc, để cắt đứt vòng tái sanh, để diệt tận ái, để ly tham, để đưa đến sự tịch diệt, để đưa đến Niết Bàn hay sao?",
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "29. Này đại đức, chẳng phải đức Thế Tôn bằng nhiều phương thức đã đề cập đến sự từ bỏ các dục, đã đề cập đến sự hiểu rõ về các dục tưởng, đã đề cập đến sự kềm chế các nỗi khao khát về dục, đã đề cập đến sự trừ diệt các dục tầm, đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao?",
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "30. Này đại đức, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, hay làm tăng thêm niềm tin của những người đã có đức tin. Này đại đức, hơn nữa chính sự việc này đem lại sự không có niềm tin ở những kẻ chưa có đức tin và làm thay đổi (niềm tin) của một số người đã có đức tin.”",
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "31. Sau đó, khi đã khiển trách đại đức Sudinna bằng nhiều phương thức, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi đại đức Sudinna rằng: - “Này Sudinna, nghe nói ngươi thực hiện việc đôi lứa với người vợ cũ, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng:",
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "32. - “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, tại sao ngươi đã xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời?",
+   "para_no": 32,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "33. Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, đã thuyết giảng Pháp để đưa đến sự không còn ràng buộc chứ không phải để đưa đến sự ràng buộc, đã thuyết giảng Pháp để đưa đến sự không còn chấp thủ chứ không phải để đưa đến sự chấp thủ hay sao?",
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "34. Này kẻ rồ dại, thế mà ở đây trong khi Ta thuyết giảng Pháp để đưa đến sự không còn tham ái thì ngươi lại nghĩ đến tham ái, thuyết giảng Pháp để đưa đến sự không còn ràng buộc thì ngươi lại nghĩ đến sự ràng buộc, thuyết giảng Pháp để đưa đến sự không còn chấp thủ thì ngươi lại nghĩ đến sự chấp thủ.",
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "35. Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái trong các ái, để đưa đến sự không còn đam mê trong các nỗi đam mê, để kềm chế sự khao khát, để trừ diệt sự vướng mắc, để cắt đứt vòng tái sanh, để diệt tận ái, để ly tham, để đưa đến sự tịch diệt, để đưa đến Niết Bàn hay sao?",
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "36. Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã đề cập đến sự từ bỏ các dục, đã đề cập đến sự hiểu rõ về các dục tưởng, đã đề cập đến sự kềm chế các nỗi khao khát về dục, đã đề cập đến sự trừ diệt các dục tầm, đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao?",
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "37. Này kẻ rồ dại, thà ngươi đặt dương vật vào trong miệng của con rắn có nọc độc khủng khiếp còn là điều cao thượng, nhưng đặt dương vật vào trong âm vật của người nữ là không (cao thượng). Này kẻ rồ dại, thà ngươi đặt dương vật vào trong miệng của con hắc xà còn là điều cao thượng, nhưng đặt dương vật vào trong âm vật của người nữ là không (cao thượng). Này kẻ rồ dại, thà ngươi đặt dương vật vào trong hố than được đốt cháy có ngọn lửa sáng rực còn là điều cao thượng, chớ đặt dương vật vào trong âm vật của người nữ là không (cao thượng). Điều ấy có lý do như thế nào? Này kẻ rồ dại, bởi vì do nguyên nhân kia[20] ngươi có thể đi đến cái chết hoặc khổ gần như chết, nhưng không vì nguyên nhân kia, khi tan rã thân xác và chết đi ngươi lại có thể bị sanh vào bất hạnh, cõi khổ, đọa xứ, địa ngục. Này kẻ rồ dại, quả thật do nguyên nhân này,[21] khi tan rã thân xác và chết đi, ngươi có thể bị sanh vào bất hạnh, cõi khổ, đọa xứ, địa ngục.",
+   "para_no": 37,
+   "footnotes": [
+    20,
+    21
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "38. Này kẻ rồ dại, thế mà ở đây lại là ngươi, tức là việc ngươi bị vướng vào việc kết hợp của hai người, theo từng cặp, ở nơi kín đáo, là việc làm không tốt đẹp, là việc làm của các dân làng, là việc làm của những người thấp kém, là xấu xa, kết cuộc phải dùng nước tẩy rửa. Này kẻ rồ dại, đối với nhiều pháp bất thiện ngươi là người vi phạm đầu tiên, trước tất cả. Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, hay làm tăng thêm niềm tin của những người đã có đức tin. Này kẻ rồ dại, hơn nữa chính sự việc này đem lại sự không có niềm tin ở những kẻ chưa có đức tin và làm thay đổi (niềm tin) của một số người đã có đức tin.”",
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "39. Sau đó, khi đã khiển trách đại đức Sudinna bằng nhiều phương thức, đức Thế Tôn đã chê bai về sự khó khăn trong việc cấp dưỡng, sự khó khăn trong việc ăn uống, sự tầm cầu quá nhiều, sự không biết đủ, sự kết phe nhóm, sự biếng nhác; và bằng nhiều phương thức Ngài đã ngợi khen về sự dễ dàng trong việc cấp dưỡng, sự dễ dàng trong việc ăn uống, sự ít tầm cầu, sự biết đủ, sự từ khước, sự tiết chế, sự hài hòa, sự đoạn giảm, sự ra sức nỗ lực. Ngài đã nói Pháp thoại thích đáng và phù hợp cho các tỳ khưu rồi đã bảo các tỳ khưu rằng:",
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "40. - “Này các tỳ khưu, như thế thì Ta sẽ quy định điều học cho các tỳ khưu vì mười điều lợi ích: Nhằm sự tốt đẹp cho hội chúng, nhằm sự an lạc cho hội chúng, nhằm việc trấn áp những nhân vật ác xấu, nhằm sự lạc trú của các tỳ khưu hiền thiện, nhằm ngăn ngừa các lậu hoặc trong hiện tại, nhằm sự trừ diệt các lậu hoặc trong tương lai, nhằm đem lại niềm tin cho những kẻ chưa có đức tin, nhằm tăng thêm niềm tin của những người đã có đức tin, nhằm sự tồn tại của Chánh Pháp,[22] và nhằm sự hỗ trợ Luật. Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 40,
+   "footnotes": [
+    22
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào thực hiện việc đôi lứa là vị phạm tội pārājika, không được cộng trú.”[23]",
+   "italic": [
+    "Vị tỳ khưu nào thực hiện việc đôi lứa là vị phạm tội pārājika, không được cộng trú."
+   ],
+   "footnotes": [
+    23
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "Và điều học này đã được đức Thế Tôn quy định cho các tỳ khưu như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "center",
+   "vi": "[Sự quy định căn bản]",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "center",
+   "vi": "Dứt tụng phẩm về Sudinna.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "heading",
+   "vi": "CHUYỆN CON KHỈ CÁI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, tại Mahāvana ở Vesālī, có vị tỳ khưu nọ dùng thức ăn dụ dỗ con khỉ cái rồi thực hiện việc đôi lứa với nó. Khi ấy vào buổi sáng, vị tỳ khưu ấy đã mặc y, cầm y bát, rồi đi vào thành Vesālī để khất thực.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, nhiều vị tỳ khưu trong lúc đi dạo quanh các chỗ trú ngụ đã đi đến trú xá của vị tỳ khưu ấy. Con khỉ cái ấy đã nhìn thấy các vị tỳ khưu ấy từ đàng xa đang đi lại, sau khi thấy đã đi đến gần các vị tỳ khưu ấy, sau khi đến gần đã lúc lắc hông ở phía trước các vị tỳ khưu ấy, đã lúc lắc đuôi, đã đưa hông ra, và đã làm dấu hiệu. Khi ấy, các vị tỳ khưu ấy đã khởi ý điều này: “Không còn nghi ngờ gì nữa, vị tỳ khưu ấy thực hiện việc đôi lứa với con khỉ cái này!” rồi đã nấp vào ở một bên. Sau đó, vị tỳ khưu ấy sau khi đi khất thực ở trong thành Vesālī đã mang đồ ăn khất thực quay trở về.",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "3. Khi ấy, con khỉ cái ấy đã đi đến gần vị tỳ khưu ấy. Rồi vị tỳ khưu ấy, sau khi thọ dụng đồ khất thực ấy một phần, đã cho con khỉ cái ấy một phần. Sau đó, khi đã ăn xong con khỉ cái ấy đã đưa hông ra cho vị tỳ khưu ấy. Khi ấy, vị tỳ khưu ấy thực hiện việc đôi lứa với con khỉ cái ấy.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "4. Rồi các vị tỳ khưu ấy đã nói với vị tỳ khưu ấy điều này: - “Này đại đức, chẳng phải điều học đã được đức Thế Tôn quy định hay sao? Này đại đức, tại sao đại đức lại thực hiện việc đôi lứa với con khỉ cái?” - “Này các đại đức, đúng vậy. Điều học đã được đức Thế Tôn quy định và điều ấy là với người nữ chứ không phải với thú cái.” - “Này đại đức, chẳng phải điều ấy là đúng như thế hay sao? Này đại đức, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này đại đức, tại sao đại đức sau khi xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời? Này đại đức, chẳng phải đức Thế Tôn bằng nhiều phương thức đã thuyết giảng pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, ―(như trên)― đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao? Này đại đức, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, hay làm tăng thêm niềm tin của những người đã có đức tin. Này đại đức, hơn nữa chính sự việc này đem lại sự không có niềm tin ở những kẻ chưa có đức tin và làm thay đổi (niềm tin) của một số người đã có đức tin.” Sau đó, khi đã khiển trách vị tỳ khưu ấy bằng nhiều phương thức, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn.",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "5. Khi đó, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi vị tỳ khưu ấy rằng:“Này tỳ khưu, nghe nói ngươi đã thực hiện việc đôi lứa với con khỉ cái, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng:",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "- “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, tại sao ngươi sau khi xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, ―(như trên)― đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao?",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "6. Này kẻ rồ dại, thà ngươi đặt dương vật vào trong miệng của con rắn có nọc độc khủng khiếp còn là điều cao thượng, nhưng đặt dương vật vào trong âm vật của con khỉ cái là không (cao thượng). Này kẻ rồ dại, thà ngươi đặt dương vật vào trong miệng của con hắc xà còn là điều cao thượng, nhưng đặt dương vật vào trong âm vật của con khỉ cái là không (cao thượng). Này kẻ rồ dại, thà ngươi đặt dương vật vào trong hố than được đốt cháy có ngọn lửa sáng rực còn là điều cao thượng, chớ đặt dương vật vào trong âm vật của con khỉ cái là không (cao thượng). Điều ấy có lý do như thế nào? Này kẻ rồ dại, bởi vì do nguyên nhân kia[24] ngươi có thể đi đến cái chết hoặc khổ gần như chết, nhưng không vì nguyên nhân kia, khi tan rã thân xác và chết đi, ngươi lại có thể bị sanh vào bất hạnh, cõi khổ, đọa xứ, địa ngục. Này kẻ rồ dại, quả thật do nguyên nhân này,[25] khi tan rã thân xác và chết đi, ngươi có thể bị sanh vào bất hạnh, cõi khổ, đọa xứ, địa ngục.",
+   "para_no": 6,
+   "footnotes": [
+    24,
+    25
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "7. Này kẻ rồ dại, thế mà ở đây lại là ngươi, tức là việc ngươi bị vướng vào việc kết hợp của hai người, theo từng cặp, ở nơi kín đáo, là việc làm không tốt đẹp, là việc làm của các dân làng, là việc làm của những người thấp kém, là xấu xa, kết cuộc phải dùng nước tẩy rửa. Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, hay làm tăng thêm niềm tin của những người đã có đức tin. Này đại đức, hơn nữa chính sự việc này đem lại sự không có niềm tin ở những kẻ chưa có đức tin và làm thay đổi (niềm tin) của một số người đã có đức tin.”",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "8. Sau đó, khi đã khiển trách vị tỳ khưu ấy bằng nhiều phương thức, đức Thế Tôn đã chê bai về sự khó khăn trong việc cấp dưỡng, sự khó khăn trong việc ăn uống, sự tầm cầu quá nhiều, sự không biết đủ, sự kết phe nhóm, sự biếng nhác; và bằng nhiều phương thức Ngài đã ngợi khen về sự dễ dàng trong việc cấp dưỡng, sự dễ dàng trong việc ăn uống, sự ít tầm cầu, sự biết đủ, sự từ khước, sự tiết chế, sự hài hòa, sự đoạn giảm, sự ra sức nỗ lực. Ngài đã nói Pháp thoại thích đáng và phù hợp cho các tỳ khưu rồi đã bảo các tỳ khưu rằng:",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "9. “Này các tỳ khưu, như thế thì Ta sẽ quy định điều học cho các tỳ khưu vì mười điều lợi ích: Nhằm sự tốt đẹp cho hội chúng, nhằm sự an lạc cho hội chúng, nhằm việc trấn áp những nhân vật ác xấu, nhằm sự lạc trú của các tỳ khưu hiền thiện, nhằm ngăn ngừa các lậu hoặc trong hiện tại, nhằm sự trừ diệt các lậu hoặc trong tương lai, nhằm đem lại niềm tin cho những kẻ chưa có đức tin, nhằm tăng thêm niềm tin của những người đã có đức tin, nhằm sự tồn tại của Chánh Pháp, và nhằm sự hỗ trợ Luật. Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào thực hiện việc đôi lứa ngay cả với loài thú cái là vị phạm tội pārājika, không được cộng trú.”",
+   "italic": [
+    "Vị tỳ khưu nào thực hiện việc đôi lứa ngay cả với loài thú cái là vị phạm tội pārājika, không được cộng trú"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "Và điều học này đã được đức Thế Tôn quy định cho các tỳ khưu như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "center",
+   "vi": "[Sự quy định lần hai]",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "center",
+   "vi": "Dứt chuyện con khỉ cái.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "heading",
+   "vi": "TỤNG PHẨM - ĐƯỢC CHE PHỦ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có nhiều vị tỳ khưu nhóm Vajjiputtaka trú xứ Vesālī đã thọ thực theo ý thích, ngủ theo ý thích, tắm theo ý thích. Sau khi đã thọ thực theo ý thích, sau khi đã ngủ theo ý thích, sau khi đã tắm theo ý thích, sau khi đã tác ý không chơn chánh, các vị ấy đã thực hiện việc đôi lứa khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "Thời gian sau đó, các vị ấy bị tác động bởi sự bất hạnh của quyến thuộc, bởi sự bất hạnh về tài sản, bởi sự bất hạnh về bệnh hoạn nên đã đi đến gặp đại đức Ānanda và nói như vầy: - “Thưa ngài Ānanda, chúng tôi không phải là những người chê bai đức Phật, không phải là những người chê bai Giáo Pháp, không phải là những người chê bai Hội Chúng. Thưa ngài Ānanda, chúng tôi là những người chê bai chính mình, là những người không chê bai kẻ khác. Chính chúng tôi không có may mắn, chúng tôi có phước báu ít ỏi, chúng tôi đây sau khi xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời. Thưa ngài Ānanda, nếu như giờ đây chúng tôi có thể đạt được sự xuất gia trong sự chứng minh của đức Phật, có thể đạt được sự tu lên bậc trên, thì giờ đây chúng tôi cũng có thể là những người hành Minh Sát, có thể sống gắn bó với sự tu tập về các thiện pháp tức là các pháp có liên quan đến sự giác ngộ vào đầu đêm và cuối đêm. Thưa ngài Ānanda, lành thay xin ngài hãy trình sự việc này lên đức Thế Tôn.” - “Này các đại đức, được rồi.” Nghe theo các vị nhóm Vajjiputtaka trú xứ Vesālī, đại đức Ānanda đã đi đến gặp đức Thế Tôn, sau khi đến đã trình sự việc ấy lên đức Thế Tôn.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "- “Này Ānanda, việc Như Lai có thể hủy bỏ điều học pārājika đã được quy định cho các đệ tử vì lý do của các vị Vajjī hoặc của những người con trai của các vị Vajjī là điều không có cơ sở và không hợp lý.” Sau đó, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã nói Pháp thoại rồi bảo các tỳ khưu rằng: - “Này các tỳ khưu, vị tỳ khưu nào khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược mà thực hiện việc đôi lứa thì vị ấy không được tu lên bậc trên trong tương lai. Và này các tỳ khưu, vị tỳ khưu nào sau khi lìa bỏ sự học tập và sau khi tuyên bố sự yếu nhược rồi thực hiện việc đôi lứa thì vị ấy có thể được tu lên bậc trên trong tương lai. Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "italic": [
+    "pārājika",
+    "Này các tỳ khưu, vị tỳ khưu nào khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược mà thực hiện việc đôi lứa thì vị ấy không được tu lên bậc trên trong tương lai. Và này các tỳ khưu, vị tỳ khưu nào sau khi lìa bỏ sự học tập và sau khi tuyên bố sự yếu nhược rồi thực hiện việc đôi lứa thì vị ấy có thể được tu lên bậc trên trong tương lai"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "3. “Vị tỳ khưu nào thọ trì sự học tập và lối sống của các tỳ khưu, khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược, mà thực hiện việc đôi lứa ngay cả với loài thú cái là vị phạm tội pārājika, không được cộng trú.”",
+   "italic": [
+    "Vị tỳ khưu nào thọ trì sự học tập và lối sống của các tỳ khưu, khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược, mà thực hiện việc đôi lứa ngay cả với loài thú cái là vị phạm tội pārājika, không được cộng trú"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "center",
+   "vi": "[Sự quy định lần ba]",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "4. Vị nào: là bất cứ vị nào có mối quan hệ như vầy, có giai cấp như vầy, có tên như vầy, có họ như vầy, có giới hạnh như vầy, có trú xứ như vầy, có nơi đi lại như vầy, là vị trưởng lão (trên 10 năm tỳ khưu), hoặc là vị mới tu (dưới 5 năm), hoặc là vị trung niên (trên 5 năm); vị ấy được gọi là ‘vị nào.’",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "5. Tỳ khưu: ‘Vị đi khất thực’ là tỳ khưu. ‘Vị chấp nhận việc đi khất thực’ là tỳ khưu. ‘Vị mặc y đã được cắt rời’ là tỳ khưu. Là tỳ khưu do sự thừa nhận. Là tỳ khưu do tự mình xác nhận. Là tỳ khưu khi được (đức Phật) nói rằng: ‘Này tỳ khưu, hãy đi đến.’ ‘Vị đã tu lên bậc trên bằng Tam Quy’ là tỳ khưu. ‘Vị hiền thiện’ là tỳ khưu. ‘Vị có thực chất’ là tỳ khưu. ‘Vị Thánh hữu học’ là tỳ khưu. ‘Vị Thánh vô học’ là tỳ khưu. ‘Vị đã được tu lên bậc trên với hội chúng hợp nhất bằng hành sự có lời thông báo đến lần thứ tư, không sai sót, đáng được duy trì’ là tỳ khưu. Ở đây, vị tỳ khưu đã được tu lên bậc trên với hội chúng hợp nhất, bằng hành sự có lời thông báo đến lần thứ tư, không sai sót, đáng được duy trì, vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "italic": [
+    "Vị đi khất thực",
+    "Vị chấp nhận việc đi khất thực",
+    "Vị mặc y đã được cắt rời",
+    "Này tỳ khưu, hãy đi đến",
+    "Vị đã tu lên bậc trên bằng Tam Quy",
+    "Vị hiền thiện",
+    "Vị có thực chất",
+    "Vị Thánh hữu học",
+    "Vị Thánh vô học",
+    "Vị đã được tu lên bậc trên với hội chúng hợp nhất bằng hành sự có lời thông báo đến lần thứ tư, không sai sót, đáng được duy trì"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "6. Sự học tập: Có ba sự học tập: sự học tập về tăng thượng giới, sự học tập về tăng thượng tâm, sự học tập về tăng thượng tuệ.[26] Ở đây, ‘sự học tập’ được đề cập trong ý nghĩa này là sự học tập về tăng thượng giới.",
+   "para_no": 6,
+   "footnotes": [
+    26
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "7. Lối sống: nghĩa là điều học nào đã được đức Thế Tôn quy định, điều học ấy gọi là lối sống. Vì thế, vị học tập theo lối sống ấy được gọi là ‘thọ trì lối sống.’",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "8. Khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược: Này các tỳ khưu, có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ. Này các tỳ khưu, có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ.",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "9. Này các tỳ khưu, thế nào là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ? Này các tỳ khưu, trường hợp vị tỳ khưu bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ, mong mỏi thân phận cư sĩ, mong mỏi thân phận người phụ việc chùa, mong mỏi thân phận sa di, mong mỏi thân phận ngoại đạo, mong mỏi thân phận đệ tử ngoại đạo, mong mỏi thân phận không phải là Sa-môn, mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ đức Phật?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Này các tỳ khưu, thế nào là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ",
+    "Hay là tôi nên lìa bỏ đức Phật"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "10. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ Giáo Pháp?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ Hội Chúng?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ sự học tập?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ Luật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ giới bổn Pātimokkha?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ việc đọc tụng?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ thầy tế độ?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ thầy dạy học?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ đệ tử?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ học trò?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ vị có chung thầy tế độ?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ vị có chung thầy dạy học?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên lìa bỏ vị đồng Phạm hạnh?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành gia chủ?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành nam cư sĩ?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành người phụ việc chùa?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành sa di?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành ngoại đạo?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành đệ tử ngoại đạo?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành không phải là Sa-môn?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hay là tôi nên trở thành không phải là Thích tử?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Hay là tôi nên lìa bỏ Giáo Pháp",
+    "Hay là tôi nên lìa bỏ Hội Chúng",
+    "Hay là tôi nên lìa bỏ sự học tập",
+    "Hay là tôi nên lìa bỏ Luật",
+    "Hay là tôi nên lìa bỏ giới bổn Pātimokkha",
+    "Hay là tôi nên lìa bỏ việc đọc tụng",
+    "Hay là tôi nên lìa bỏ thầy tế độ",
+    "Hay là tôi nên lìa bỏ thầy dạy học",
+    "Hay là tôi nên lìa bỏ đệ tử",
+    "Hay là tôi nên lìa bỏ học trò",
+    "Hay là tôi nên lìa bỏ vị có chung thầy tế độ",
+    "Hay là tôi nên lìa bỏ vị có chung thầy dạy học",
+    "Hay là tôi nên lìa bỏ vị đồng Phạm hạnh",
+    "Hay là tôi nên trở thành gia chủ",
+    "Hay là tôi nên trở thành nam cư sĩ",
+    "Hay là tôi nên trở thành người phụ việc chùa",
+    "Hay là tôi nên trở thành sa di",
+    "Hay là tôi nên trở thành ngoại đạo",
+    "Hay là tôi nên trở thành đệ tử ngoại đạo",
+    "Hay là tôi nên trở thành không phải là Sa-môn",
+    "Hay là tôi nên trở thành không phải là Thích tử"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "11. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Nếu như tôi có thể lìa bỏ đức Phật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Nếu như tôi có thể không phải là Thích tử?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Nếu như tôi có thể lìa bỏ đức Phật",
+    "Nếu như tôi có thể không phải là Thích tử"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "12. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Giờ tôi nên lìa bỏ đức Phật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Giờ tôi nên không phải là Thích tử?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Giờ tôi nên lìa bỏ đức Phật",
+    "Giờ tôi nên không phải là Thích tử"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "13. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Vậy tôi hãy nên lìa bỏ đức Phật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Vậy tôi hãy nên không phải là Thích tử?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Vậy tôi hãy nên lìa bỏ đức Phật",
+    "Vậy tôi hãy nên không phải là Thích tử"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "14. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Ước gì tôi có thể lìa bỏ đức Phật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Ước gì tôi có thể không phải là Thích tử?’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Ước gì tôi có thể lìa bỏ đức Phật",
+    "Ước gì tôi có thể không phải là Thích tử"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "15. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi nhớ mẹ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ cha.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ anh (em) trai.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ chị (em) gái.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ con trai.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ con gái.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ vợ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ quyến thuộc.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ bạn bè.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ làng quê.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ phố phường.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ ruộng.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ vườn.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ tiền vàng.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ vàng khối.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi nhớ nghề nghiệp.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi hồi tưởng lại sự cười, nói, đùa giỡn trước đây.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Tôi nhớ mẹ.",
+    "Tôi nhớ cha",
+    "Tôi nhớ anh (em) trai",
+    "Tôi nhớ chị (em) gái",
+    "Tôi nhớ con trai",
+    "Tôi nhớ con gái",
+    "Tôi nhớ vợ",
+    "Tôi nhớ quyến thuộc",
+    "Tôi nhớ bạn bè",
+    "Tôi nhớ làng quê",
+    "Tôi nhớ phố phường",
+    "Tôi nhớ ruộng",
+    "Tôi nhớ vườn",
+    "Tôi nhớ tiền vàng",
+    "Tôi nhớ vàng khối",
+    "Tôi nhớ nghề nghiệp",
+    "Tôi hồi tưởng lại sự cười, nói, đùa giỡn trước đây"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "16. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi có mẹ. Người ấy có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có cha. Người ấy có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có anh (em) trai. Người ấy có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có chị (em) gái. Người ấy có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có con trai. Nó có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có con gái. Nó có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có vợ. Cô ấy có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có quyến thuộc. Họ có thể nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có bạn bè. Họ có thể nuôi tôi.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Tôi có mẹ. Người ấy có thể nuôi tôi",
+    "Tôi có cha. Người ấy có thể nuôi tôi",
+    "Tôi có anh (em) trai. Người ấy có thể nuôi tôi",
+    "Tôi có chị (em) gái. Người ấy có thể nuôi tôi",
+    "Tôi có con trai. Nó có thể nuôi tôi",
+    "Tôi có con gái. Nó có thể nuôi tôi",
+    "Tôi có vợ. Cô ấy có thể nuôi tôi",
+    "Tôi có quyến thuộc. Họ có thể nuôi tôi",
+    "Tôi có bạn bè. Họ có thể nuôi tôi"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "17. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi có mẹ. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có cha. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có anh (em) trai. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có chị (em) gái. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có con trai. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có con gái. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có vợ. Người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có quyến thuộc. Các người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có bạn bè. Các người ấy sẽ nuôi tôi.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có làng quê. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có phố phường. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có ruộng. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có vườn. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có tiền vàng. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có vàng khối. Tôi sẽ sống nhờ nó.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi có nghề nghiệp. Tôi sẽ sống nhờ nó.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Tôi có mẹ. Người ấy sẽ nuôi tôi",
+    "Tôi có cha. Người ấy sẽ nuôi tôi",
+    "Tôi có anh (em) trai. Người ấy sẽ nuôi tôi",
+    "Tôi có chị (em) gái. Người ấy sẽ nuôi tôi",
+    "Tôi có con trai. Người ấy sẽ nuôi tôi",
+    "Tôi có con gái. Người ấy sẽ nuôi tôi",
+    "Tôi có vợ. Người ấy sẽ nuôi tôi",
+    "Tôi có quyến thuộc. Các người ấy sẽ nuôi tôi",
+    "Tôi có bạn bè. Các người ấy sẽ nuôi tôi",
+    "Tôi có làng quê. Tôi sẽ sống nhờ nó",
+    "Tôi có phố phường. Tôi sẽ sống nhờ nó",
+    "Tôi có ruộng",
+    "Tôi sẽ sống nhờ nó",
+    "Tôi có vườn",
+    "Tôi sẽ sống nhờ nó",
+    "Tôi có tiền vàng",
+    "Tôi sẽ sống nhờ nó",
+    "Tôi có vàng khối",
+    "Tôi sẽ sống nhờ nó",
+    "Tôi có nghề nghiệp",
+    "Tôi sẽ sống nhờ nó"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "18. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Việc khó làm!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Không phải việc dễ làm!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Việc khó thực hành!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Không phải việc dễ thực hành!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không nỗ lực!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không chịu đựng nổi!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không sung sướng!’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không thỏa thích!’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược mà sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Việc khó làm",
+    "Không phải việc dễ làm",
+    "Việc khó thực hành",
+    "Không phải việc dễ thực hành",
+    "Tôi không nỗ lực",
+    "Tôi không chịu đựng nổi",
+    "Tôi không sung sướng",
+    "Tôi không thỏa thích"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "19. Này các tỳ khưu, thế nào là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ? Này các tỳ khưu, trường hợp vị tỳ khưu bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi lìa bỏ đức Phật.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ.",
+   "italic": [
+    "Này các tỳ khưu, thế nào là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ?",
+    "Tôi lìa bỏ đức Phật."
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "20. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi lìa bỏ Giáo Pháp.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ Hội Chúng.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ sự học tập.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ Luật.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ giới bổn Pātimokkha.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ việc đọc tụng.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ thầy tế độ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ thầy dạy học.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ đệ tử.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ học trò.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ vị có chung thầy tế độ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ vị có chung thầy dạy học.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi lìa bỏ vị đồng Phạm hạnh.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là gia chủ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là cư sĩ.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là người phụ việc chùa.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là sa di.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là ngoại đạo.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi là đệ tử ngoại đạo.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi không phải là Sa-môn.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Hãy ghi nhận tôi không phải là Thích tử.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ.",
+   "italic": [
+    "Tôi lìa bỏ Giáo Pháp",
+    "Tôi lìa bỏ Hội Chúng",
+    "Tôi lìa bỏ sự học tập",
+    "Tôi lìa bỏ Luật",
+    "Tôi lìa bỏ giới bổn Pātimokkha",
+    "Tôi lìa bỏ việc đọc tụng",
+    "Tôi lìa bỏ thầy tế độ",
+    "Tôi lìa bỏ thầy dạy học",
+    "Tôi lìa bỏ đệ tử",
+    "Tôi lìa bỏ học trò",
+    "Tôi lìa bỏ vị có chung thầy tế độ",
+    "Tôi lìa bỏ vị có chung thầy dạy học",
+    "Tôi lìa bỏ vị đồng Phạm hạnh",
+    "Hãy ghi nhận tôi là gia chủ",
+    "Hãy ghi nhận tôi là cư sĩ",
+    "Hãy ghi nhận tôi là người phụ việc chùa",
+    "Hãy ghi nhận tôi là sa di",
+    "Hãy ghi nhận tôi là ngoại đạo",
+    "Hãy ghi nhận tôi là đệ tử ngoại đạo",
+    "Hãy ghi nhận tôi không phải là Sa-môn",
+    "Hãy ghi nhận tôi không phải là Thích tử"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "21. Hoặc là (vị tỳ khưu) bị bực bội, không thỏa thích, có ý định giã từ hạnh Sa-môn, trong khi bị bồn chồn, bị hổ thẹn, chán ghét thân phận tỳ khưu, mong mỏi thân phận gia chủ ―(như trên)― mong mỏi thân phận không phải là Thích tử rồi nói ra, tuyên bố rằng: ‘Tôi đã chán đức Phật.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi đã chán vị đồng Phạm hạnh.’ Này các tỳ khưu, như thế là ―(như trên)― và sự học tập được lìa bỏ.",
+   "italic": [
+    "Tôi đã chán đức Phật",
+    "Tôi đã chán vị đồng Phạm hạnh"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "22. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi còn liên quan gì với đức Phật?’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi còn liên quan gì với vị đồng Phạm hạnh?’ Này các tỳ khưu, như thế là ―(như trên)― và sự học tập được lìa bỏ.",
+   "italic": [
+    "Tôi còn liên quan gì với đức Phật?",
+    "Tôi còn liên quan gì với vị đồng Phạm hạnh"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "23. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không cần đến đức Phật.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi không cần đến vị đồng Phạm hạnh.’ Này các tỳ khưu, như thế là ―(như trên)― và sự học tập được lìa bỏ.",
+   "italic": [
+    "Tôi không cần đến đức Phật.",
+    "Tôi không cần đến vị đồng Phạm hạnh"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "24. Hoặc là ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi đã hoàn toàn lìa khỏi đức Phật.’ ―(như trên)― nói ra, tuyên bố rằng: ‘Tôi đã hoàn toàn lìa khỏi vị đồng Phạm hạnh.’ Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ.",
+   "italic": [
+    "Tôi đã hoàn toàn lìa khỏi đức Phật.",
+    "Tôi đã hoàn toàn lìa khỏi vị đồng Phạm hạnh"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "25. Hoặc là, còn có những điều khác ám chỉ đức Phật, hoặc ám chỉ Giáo Pháp, hoặc ám chỉ Hội Chúng, hoặc ám chỉ sự học tập, hoặc ám chỉ Luật, hoặc ám chỉ giới bổn Pātimokkha, hoặc ám chỉ việc đọc tụng, hoặc ám chỉ thầy tế độ, hoặc ám chỉ thầy dạy học, hoặc ám chỉ người đệ tử, hoặc ám chỉ người học trò, hoặc ám chỉ vị có chung thầy tế độ, hoặc ám chỉ vị có chung thầy dạy học, hoặc ám chỉ vị đồng Phạm hạnh, hoặc ám chỉ gia chủ, hoặc ám chỉ nam cư sĩ, hoặc ám chỉ người phụ việc chùa, hoặc ám chỉ sa di, hoặc ám chỉ ngoại đạo, hoặc ám chỉ đệ tử ngoại đạo, hoặc ám chỉ việc không phải là Sa-môn, hoặc ám chỉ việc không phải là Thích tử, và vị nói ra, tuyên bố với những hình thức ấy, với những biểu hiện ấy, với những dấu hiệu ấy. Này các tỳ khưu, như thế là có sự bày tỏ lòng yếu nhược và sự học tập được lìa bỏ.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "26. Này các tỳ khưu, thế nào là sự học tập chưa được lìa bỏ? Này các tỳ khưu, ở đây sự học tập được lìa bỏ với những hình thức, với những biểu hiện, với những dấu hiệu mà vị bị điên lìa bỏ sự học tập với những hình thức ấy, với những biểu hiện ấy, với những dấu hiệu ấy thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học trong sự chứng minh của vị bị điên thì sự học tập vẫn chưa được lìa bỏ. Vị có tâm bị rối loạn lìa bỏ sự học tập thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học trong sự chứng minh của vị có tâm bị rối loạn thì sự học tập vẫn chưa được lìa bỏ. Vị bị thọ khổ hành hạ lìa bỏ sự học tập thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học trong sự chứng minh của vị bị thọ khổ hành hạ thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học trong sự chứng minh của Thiên nhân thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học trong sự chứng minh của loài thú thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học theo ngôn ngữ quý phái trong sự chứng minh của người bình dân và nếu người ấy không hiểu thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học theo ngôn ngữ bình dân trong sự chứng minh của người quý phái và nếu người ấy không hiểu thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học theo ngôn ngữ quý phái trong sự chứng minh của người quý phái nhưng nếu người ấy không hiểu thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học theo ngôn ngữ bình dân trong sự chứng minh của người bình dân nhưng nếu người ấy không hiểu thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học theo lối đùa cợt thì sự học tập vẫn chưa được lìa bỏ. Vị lìa bỏ điều học do bị lỡ lời thì sự học tập vẫn chưa được lìa bỏ. Vị ấy nói ra nhưng có ý định không cho nghe thì sự học tập vẫn chưa được lìa bỏ. Vị ấy có ý định cho nghe nhưng nói ra không nghe được thì sự học tập vẫn chưa được lìa bỏ. Vị ấy nói với kẻ không hiểu biết thì sự học tập vẫn chưa được lìa bỏ. Vị ấy không nói ra cho nghe đến người hiểu biết thì sự học tập vẫn chưa được lìa bỏ. Hoặc vị ấy không nói ra đầy đủ thì sự học tập vẫn chưa được lìa bỏ. Này các tỳ khưu, như thế là sự học tập chưa được lìa bỏ.",
+   "italic": [
+    "Này các tỳ khưu, thế nào là sự học tập chưa được lìa bỏ?"
+   ],
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "27. Việc đôi lứa nghĩa là việc nào là việc kết hợp của hai người, theo từng cặp, ở nơi kín đáo, là việc làm không tốt đẹp, là việc làm của các dân làng, là việc làm của những người thấp kém, là xấu xa, kết cuộc phải dùng nước tẩy rửa; việc ấy gọi là việc đôi lứa.",
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "28. Thực hiện nghĩa là vị nào đưa vật biểu tượng vào vật biểu tượng, đưa dương vật vào âm vật cho dầu chỉ (đưa vào) khoảng cách bằng hạt mè, vị ấy được gọi là thực hiện.",
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "29. Ngay cả với loài thú cái: Sau khi thực hiện việc đôi lứa với giống cái của loài thú thì không còn là Sa-môn, không còn là Thích tử nữa, chứ không phải chỉ với người nữ; vì thế được gọi là ‘ngay cả với loài thú cái.’",
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "30. Là vị phạm tội pārājika: cũng giống như người đàn ông bị chặt đứt đầu không thể sống bám víu vào thân thể ấy, tương tợ như thế vị tỳ khưu sau khi thực hiện việc đôi lứa thì không còn là Sa-môn, không còn là Thích tử; vì thế được gọi ‘là vị phạm tội pārājika.’",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "31. Không được cộng trú: cộng trú nghĩa là có chung hành sự, có chung việc đọc tụng (giới bổn Pātimokkha), có sự học tập giống nhau, điều ấy gọi là cộng trú. Vị ấy không có được điều ấy, vì thế được gọi là ‘không được cộng trú.’",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "32. Nữ tánh có ba loại: người nữ, phi nhân nữ, thú cái. Lưỡng căn có ba loại: người lưỡng căn, phi nhân lưỡng căn, thú lưỡng căn. Vô căn[27] có ba loại: người vô căn, phi nhân vô căn, thú vô căn. Nam tánh có ba loại: người nam, phi nhân nam, thú đực.",
+   "italic": [
+    "Nữ tánh",
+    "Lưỡng căn",
+    "Vô căn",
+    "Nam tánh"
+   ],
+   "para_no": 32,
+   "footnotes": [
+    27
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "33. Vị thực hiện việc đôi lứa với người nữ theo ba đường: ở đường đại tiện, ở đường tiểu tiện, ở miệng thì phạm tội pārājika. Vị thực hiện việc đôi lứa với phi nhân nữ ―(như trên)― với thú cái theo ba đường: ở đường đại tiện, ở đường tiểu tiện, ở miệng thì phạm tội pārājika. Vị thực hiện việc đôi lứa với người lưỡng căn ―(như trên)― với phi nhân lưỡng căn ―(như trên)― với thú lưỡng căn theo ba đường: ở đường đại tiện, ở đường tiểu tiện, ở miệng thì phạm tội pārājika.",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "34. Vị thực hiện việc đôi lứa với người vô căn theo hai đường: ở đường đại tiện, ở miệng thì phạm tội pārājika. Vị thực hiện việc đôi lứa với phi nhân vô căn ―(như trên)― với thú vô căn ―(như trên)― với người nam ―(như trên)― với phi nhân nam ―(như trên)― với thú đực theo hai đường: ở đường đại tiện, ở miệng thì phạm tội pārājika.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "35. Vị tỳ khưu nghĩ đến việc giao hợp rồi đưa dương vật vào đường đại tiện của người nữ thì phạm tội pārājika. Vị tỳ khưu nghĩ đến việc giao hợp rồi đưa dương vật vào đường tiểu tiện ―(như trên)― vào miệng của người nữ thì phạm tội pārājika. Vị tỳ khưu nghĩ đến việc giao hợp rồi đưa dương vật vào đường đại tiện ―(như trên)― vào đường tiểu tiện ―(như trên)― vào miệng của phi nhân nữ ―(như trên)― của thú cái ―(như trên)― của người lưỡng căn ―(như trên)― của phi nhân lưỡng căn ―(như trên)― của thú lưỡng căn thì phạm tội pārājika.",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "36. Vị tỳ khưu nghĩ đến việc giao hợp rồi đưa dương vật vào đường đại tiện ―(như trên)― vào miệng của người vô căn thì phạm tội pārājika. Vị tỳ khưu nghĩ đến việc giao hợp rồi đưa dương vật vào đường đại tiện ―(như trên)― vào miệng của phi nhân vô căn ―(như trên)― của thú vô căn ―(như trên)― của người nam ―(như trên)― của phi nhân nam ―(như trên)― của thú đực ―(như trên)― thì phạm tội pārājika.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "37. Các tỳ khưu đối nghịch[28] đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện (của cô ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện (của cô ấy). Nếu vị ấy không ưng thuận việc đưa vào, (nhưng) ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện (của cô ấy). Nếu vị ấy không ưng thuận việc đưa vào, không ưng thuận khi được đẩy vào, (nhưng) ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện (của cô ấy). Nếu vị ấy không ưng thuận việc đưa vào, không ưng thuận khi được đẩy vào, không ưng thuận khi dừng lại, (nhưng) ưng thuận việc rút ra thì phạm tội pārājika. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện (của cô ấy). Nếu vị ấy không ưng thuận việc đưa vào, không ưng thuận khi được đẩy vào, không ưng thuận khi dừng lại, không ưng thuận việc rút ra thì vô tội.",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 37,
+   "footnotes": [
+    28
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "38. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường tiểu tiện ―(như trên)― với miệng (của cô ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "39. Các tỳ khưu đối nghịch đem người nữ đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "40. Các tỳ khưu đối nghịch đem người nữ đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của cô ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "41. Các tỳ khưu đối nghịch đem phi nhân nữ ―(như trên)― thú cái ―(như trên)― người lưỡng căn ―(như trên)― phi nhân lưỡng căn ―(như trên)― thú lưỡng căn lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "42. Các tỳ khưu đối nghịch đem thú lưỡng căn đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 42,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "43. Các tỳ khưu đối nghịch đem thú lưỡng căn đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 43,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "44. Các tỳ khưu đối nghịch đem người vô căn ―(như trên)― phi nhân vô căn ―(như trên)― thú vô căn lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 44,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "45. Các tỳ khưu đối nghịch đem thú vô căn đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "46. Các tỳ khưu đối nghịch đem thú vô căn đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "body",
+   "vi": "47. Các tỳ khưu đối nghịch đem người nam ―(như trên)― phi nhân nam ―(như trên)― thú đực lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "body",
+   "vi": "48. Các tỳ khưu đối nghịch đem thú nam đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 48,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "49. Các tỳ khưu đối nghịch đem thú nam đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với miệng (của đối tượng). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 49,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "50. Các tỳ khưu đối nghịch đem người nữ lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của cô ấy), của cô ấy được che phủ và của vị ấy không được che phủ ―(như trên)― của cô ấy không được che phủ và của vị ấy được che phủ ―(như trên)― của cô ấy được che phủ và của vị ấy được che phủ ―(như trên)― của cô ấy không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 50,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "51. Các tỳ khưu đối nghịch đem người nữ đang tỉnh táo ... đang ngủ ... đang say sưa ... bị điên ... đang đờ đẫn ... đã chết chưa bị (thú) ăn ... đã chết chưa bị (thú) ăn nhiều phần ... Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 51,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "52. Các tỳ khưu đối nghịch đem người nữ ―(như trên)― phi nhân nữ ―(như trên)― thú cái đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của đối tượng), của đối tượng được che phủ và của vị ấy không được che phủ ... của đối tượng không được che phủ và của vị ấy được che phủ ... của đối tượng được che phủ và của vị ấy được che phủ ... của đối tượng không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 52,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "53. Các tỳ khưu đối nghịch đem người lưỡng căn ―(như trên)― phi nhân lưỡng căn ―(như trên)― thú lưỡng căn lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với đường tiểu tiện ―(như trên)― với miệng (của đối tượng), của đối tượng được che phủ và của vị ấy không được che phủ ... của đối tượng không được che phủ và của vị ấy được che phủ ... của đối tượng được che phủ và của vị ấy được che phủ ... của đối tượng không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 53,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "54. Các tỳ khưu đối nghịch đem thú lưỡng căn đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― thì phạm tội pārājika.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 54,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "55. Các tỳ khưu đối nghịch đem thú lưỡng căn đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ... với đường tiểu tiện ... với miệng (của đối tượng), của đối tượng được che phủ và của vị ấy không được che phủ ... của đối tượng không được che phủ và của vị ấy được che phủ ... của đối tượng được che phủ và của vị ấy được che phủ ... của đối tượng không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 55,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "56. Các tỳ khưu đối nghịch đem người vô căn ... phi nhân vô căn ... thú vô căn ... người nam ... phi nhân nam ... thú đực lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ... với miệng (của đối tượng), của đối tượng được che phủ và của vị ấy không được che phủ ... của đối tượng không được che phủ và của vị ấy được che phủ ... của đối tượng được che phủ và của vị ấy được che phủ ... của đối tượng không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 56,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "57. Các tỳ khưu đối nghịch đem người vô căn ―(như trên)― thú đực đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 57,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "58. Các tỳ khưu đối nghịch đem thú đực đã chết đã bị (thú) ăn nhiều phần lại gần vị tỳ khưu rồi kết hợp dương vật (vị ấy) với đường đại tiện ―(như trên)― với miệng (của đối tượng), của đối tượng được che phủ và của vị ấy không được che phủ ... của đối tượng không được che phủ và của vị ấy được che phủ ... của đối tượng được che phủ và của vị ấy được che phủ ... của đối tượng không được che phủ và của vị ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 58,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "59. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ rồi kết hợp đường đại tiện ―(như trên)― đường tiểu tiện ―(như trên)― miệng (của cô ấy) với dương vật (vị ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 59,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "60. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ đang tỉnh táo ... đang ngủ ... đang say sưa ... bị điên ... đang đờ đẫn ... đã chết chưa bị (thú) ăn ... đã chết chưa bị (thú) ăn nhiều phần ... Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 60,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "61. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ đã chết đã bị (thú) ăn nhiều phần rồi kết hợp đường đại tiện ... đường tiểu tiện ... miệng (của cô ấy) với dương vật (vị ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 61,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "62. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần phi nhân nữ ... thú cái ... người lưỡng căn ... phi nhân lưỡng căn ... thú lưỡng căn ... người vô căn ... phi nhân vô căn ... thú vô căn ... người nam ... phi nhân nam ... thú đực rồi kết hợp đường đại tiện ―(như trên)― miệng (của đối tượng) với dương vật (vị ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 62,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "63. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần thú đực đang tỉnh táo ―(như trên)― đang ngủ ―(như trên)― đang say sưa ―(như trên)― bị điên ―(như trên)― đang đờ đẫn ―(như trên)― đã chết chưa bị (thú) ăn ―(như trên)― đã chết chưa bị (thú) ăn nhiều phần ―(như trên)― Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 63,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "64. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần thú đực đã chết đã bị (thú) ăn nhiều phần rồi kết hợp đường đại tiện ―(như trên)― miệng (của đối tượng) với dương vật (vị ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 64,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "65. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ rồi kết hợp đường đại tiện ... đường tiểu tiện ... miệng (của cô ấy) với dương vật (vị ấy), của vị ấy được che phủ và của cô ấy không được che phủ ... của vị ấy không được che phủ và của cô ấy được che phủ ... của vị ấy được che phủ và của cô ấy được che phủ ... của vị ấy không được che phủ và của cô ấy không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 65,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "66. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ đang tỉnh táo ... đang ngủ ... đang say sưa ... bị điên ... đang đờ đẫn ... đã chết chưa bị (thú) ăn ... đã chết chưa bị (thú) ăn nhiều phần ... Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 66,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "67. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần người nữ đã chết đã bị (thú) ăn nhiều phần rồi kết hợp đường đại tiện ... đường tiểu tiện ... miệng (của cô ấy) với dương vật (vị ấy). Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 67,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "body",
+   "vi": "68. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần phi nhân nữ ... thú cái ... người lưỡng căn ... phi nhân lưỡng căn ... thú lưỡng căn rồi kết hợp đường đại tiện ... đường tiểu tiện ... miệng (của đối tượng) ... lại gần người vô căn ... phi nhân vô căn ... thú vô căn ... người nam ... phi nhân nam ... thú đực rồi kết hợp đường đại tiện ... miệng (của đối tượng) với dương vật (vị ấy), của vị ấy được che phủ và của đối tượng không được che phủ ... của vị ấy không được che phủ và của đối tượng được che phủ ... của vị ấy được che phủ và của đối tượng được che phủ ... của vị ấy không được che phủ và của đối tượng không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 68,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "69. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần thú đực đang tỉnh táo ... đang ngủ ... đang say sưa ... bị điên ... đang đờ đẫn ... đã chết chưa bị (thú) ăn ... đã chết chưa bị (thú) ăn nhiều phần ... Nếu vị ấy ưng thuận ―(như trên)― thì phạm tội pārājika. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 69,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "70. Các tỳ khưu đối nghịch đem vị tỳ khưu lại gần đã chết đã bị (thú) ăn nhiều phần rồi kết hợp đường đại tiện ... miệng (của đối tượng) với dương vật (vị ấy), của vị ấy được che phủ và của đối tượng không được che phủ ... của vị ấy không được che phủ và của đối tượng được che phủ ... của vị ấy được che phủ và của đối tượng được che phủ ... của vị ấy không được che phủ và của đối tượng không được che phủ. Nếu vị ấy ưng thuận việc đưa vào, ưng thuận khi được đẩy vào, ưng thuận khi dừng lại, ưng thuận việc rút ra thì phạm tội thullaccaya. ―(như trên)― không ưng thuận thì vô tội.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 70,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "71. Các vị vua đối nghịch[29] ... Các kẻ trộm cướp đối nghịch ... Các kẻ vô lại đối nghịch ... Các kẻ thảo khấu đối nghịch ... thì phạm tội ... thì vô tội (nên phân tích tương tợ như ở các phần liên quan đến ‘các tỳ khưu đối nghịch’).",
+   "para_no": 71,
+   "footnotes": [
+    29
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "center",
+   "vi": "[Phần ‘Được Che Phủ’ đã được giảng xong].",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "72. Đưa vào đường khiếu theo đường khiếu thì phạm tội pārājika. Đưa vào nơi không phải là đường khiếu theo đường khiếu thì phạm tội pārājika. Đưa vào đường khiếu không theo đường khiếu thì phạm tội pārājika. Đưa vào nơi không phải là đường khiếu không theo đường khiếu thì phạm tội thullaccaya.",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika",
+    "thullaccaya"
+   ],
+   "para_no": 72,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "73. Vị tỳ khưu vi phạm giới với vị tỳ khưu đang ngủ. Vị kia thức giấc lại ưng thuận; cả hai nên bị trục xuất. Vị kia thức giấc không ưng thuận, kẻ làm bậy nên bị trục xuất.",
+   "para_no": 73,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "body",
+   "vi": "74. Vị tỳ khưu vi phạm giới với vị sa di đang ngủ. Vị sa di thức giấc lại ưng thuận; cả hai nên bị trục xuất. Vị sa di thức giấc không ưng thuận, kẻ làm bậy nên bị trục xuất.",
+   "para_no": 74,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "75. Vị sa di vi phạm giới với vị tỳ khưu đang ngủ. Vị tỳ khưu thức giấc lại ưng thuận; cả hai nên bị trục xuất. Vị tỳ khưu thức giấc không ưng thuận, kẻ làm bậy nên bị trục xuất.",
+   "para_no": 75,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "76. Vị sa di vi phạm giới với vị sa di đang ngủ. Vị kia thức giấc lại ưng thuận; cả hai nên bị trục xuất. Vị kia thức giấc không ưng thuận, kẻ làm bậy nên bị trục xuất.",
+   "para_no": 76,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "77. Vị không biết, vị không ưng thuận, vị bị điên, vị có tâm bị rối loạn, vị bị thọ khổ hành hạ, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "center",
+   "vi": "Dứt tụng phẩm “Được Che Phủ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "heading",
+   "vi": "CHUYỆN DẪN GIẢI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "heading",
+   "vi": "KỆ NGÔN TÓM LƯỢC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "Con khỉ cái, và các vị Vajjī, có (hình tướng) gia chủ, lõa thể, và ngoại đạo, đứa bé gái, vị ni Uppalavaṇṇā, hai trường hợp chuyển tánh kỳ lạ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "Người mẹ, con gái, chị (em) gái, người vợ, lưng dẻo, dương vật dài, hai trường hợp vết loét, tranh vẽ, và tượng gỗ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "Với năm chuyện Sundara, năm ở bãi tha ma, khúc xương, rồng cái, Dạ-xoa nữ, ma nữ, người vô căn, liệt cảm giác, khi đụng,",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "Chuyện vị A-la-hán ngủ ở Bhaddiya, bốn chuyện Sāvatthī, Vesāli ba chuyện, vòng hoa, vị ngủ mơ, ở Bhārukaccha,",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "Supabbā, Saddhā, vị tỳ khưu ni, vị ni tu tập sự, vị sa di ni, gái điếm, người vô căn, nữ gia chủ, lẫn nhau, vị lớn tuổi xuất gia, con nai.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện điều đôi lứa với con khỉ cái. Vị ấy đã có nỗi nghi hoặc: “Điều học đã được đức Thế Tôn quy định; phải chăng ta đã phạm tội pārājika?” Rồi đã trình sự việc ấy lên đức Thế Tôn. - “Này tỳ khưu, ngươi đã phạm tội pārājika.” (1)",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, nhiều vị tỳ khưu Vajjiputtaka cư trú ở Vesālī đã thực hiện việc đôi lứa khi chưa lìa bỏ sự học tập và chưa bày tỏ lòng yếu nhược. Các vị ấy đã có nỗi nghi hoặc: “Điều học đã được đức Thế Tôn quy định; phải chăng chúng ta đã phạm tội pārājika?” Rồi đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, các ngươi đã phạm tội pārājika.” (2)",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "3. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội” rồi đã thực hiện việc đôi lứa với hình tướng gia chủ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (3)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội,” sau khi trở nên trần truồng rồi đã thực hiện việc đôi lứa. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (4)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "5. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội,” sau khi mặc vải sợi cỏ ―(như trên)― sau khi mặc vỏ cây ―(như trên)― sau khi mặc gỗ lát mỏng ―(như trên)― sau khi mặc tấm mền bằng tóc ―(như trên)― sau khi mặc cánh chim cú ―(như trên)― sau khi mặc da sơn dương rồi đã thực hiện việc đôi lứa. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (5-11)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "6. Vào lúc bấy giờ, có vị tỳ khưu nọ đi khất thực. Khi thấy một đứa bé gái nằm trên ghế, vị ấy đã khởi dục vọng rồi đưa ngón tay cái vào âm vật (của đứa bé gái). Đứa bé gái đã chết. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika. Ngươi phạm tội saṅghādisesa.” (12)",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, có người thanh niên Bā-la-môn nọ đem lòng say đắm tỳ khưu ni Uppalavaṇṇā. Khi ấy, lúc tỳ khưu ni Uppalavaṇṇā đã đi vào làng để khất thực, thanh niên Bā-la-môn ấy đã đi vào liêu cốc nấp kín rồi chờ đợi. Khi đi khất thực trở về sau bữa ăn, tỳ khưu ni Uppala-vaṇṇā đã rửa chân rồi đi vào liêu cốc và ngồi xuống ở trên giường. Khi ấy, người thanh niên Bā-la-môn ấy đã nhấc bổng tỳ khưu ni Uppalavaṇṇā lên và làm điều tồi bại. Tỳ khưu ni Uppalavaṇṇā đã kể lại sự việc ấy cho các tỳ khưu ni. Các tỳ khưu ni đã kể lại sự việc ấy cho các tỳ khưu. Các tỳ khưu đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, vị ni không ưng thuận thì vô tội.”[30] (13)",
+   "para_no": 7,
+   "footnotes": [
+    30
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "8. Vào lúc bấy giờ, tướng trạng người nữ đã xuất hiện ở vị tỳ khưu nọ. Các vị đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, Ta cho phép chuyển sang (sinh hoạt) với các tỳ khưu ni (và vẫn giữ nguyên) thầy tế độ ấy, sự tu lên bậc trên ấy, các năm (thâm niên) ấy. Những tội nào của các tỳ khưu có liên quan đến các tỳ khưu ni, các tội ấy được làm cho hết tội trong sự chứng minh của các tỳ khưu ni. Những tội nào của các tỳ khưu không có liên quan đến các tỳ khưu ni thì được vô tội với các tội ấy.” (14)",
+   "italic": [
+    "Này các tỳ khưu, Ta cho phép chuyển sang (sinh hoạt) với các tỳ khưu ni (và vẫn giữ nguyên) thầy tế độ ấy, sự tu lên bậc trên ấy, các năm (thâm niên) ấy. Những tội nào của các tỳ khưu có liên quan đến các tỳ khưu ni, các tội ấy được làm cho hết tội trong sự chứng minh của các tỳ khưu ni. Những tội nào của các tỳ khưu không có liên quan đến các tỳ khưu ni thì được vô tội với các tội ấy"
+   ],
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "9. Vào lúc bấy giờ, tướng trạng người nam đã xuất hiện ở vị tỳ khưu ni nọ. Các vị đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, Ta cho phép chuyển sang (sinh hoạt) với các tỳ khưu (và vẫn giữ nguyên) thầy tế độ ấy, sự tu lên bậc trên ấy, các năm (thâm niên) ấy. Những tội nào của các tỳ khưu ni có liên quan đến các tỳ khưu, các tội ấy được làm cho hết tội trong sự chứng minh của các tỳ khưu. Những tội nào của các tỳ khưu ni không có liên quan đến các tỳ khưu thì được vô tội với các tội ấy.” (15)",
+   "italic": [
+    "Này các tỳ khưu, Ta cho phép chuyển sang (sinh hoạt) với các tỳ khưu (và vẫn giữ nguyên) thầy tế độ ấy, sự tu lên bậc trên ấy, các năm (thâm niên) ấy. Những tội nào của các tỳ khưu ni có liên quan đến các tỳ khưu, các tội ấy được làm cho hết tội trong sự chứng minh của các tỳ khưu. Những tội nào của các tỳ khưu ni không có liên quan đến các tỳ khưu thì được vô tội với các tội ấy"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "10. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội” rồi đã thực hiện việc đôi lứa với người mẹ. ―(như trên)― rồi đã thực hiện việc đôi lứa với con gái. ―(như trên)― rồi đã thực hiện việc đôi lứa với chị (em) gái. Vị ấy đã có nỗi nghi hoặc, rồi đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (16-18)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "11. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc đôi lứa với người vợ cũ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (19)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "body",
+   "vi": "12. Vào lúc bấy giờ, có vị tỳ khưu nọ là người có lưng dẻo. Vị ấy bị bực bội bởi sự không thỏa thích nên đã dùng miệng ngậm lấy dương vật của mình. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (20)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "body",
+   "vi": "13. Vào lúc bấy giờ, có vị tỳ khưu nọ là người có dương vật dài. Vị ấy bị bực bội bởi sự không thỏa thích nên đã đưa dương vật của mình vào đường đại tiện của mình. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (21)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "body",
+   "vi": "14. Vào lúc bấy giờ, có vị tỳ khưu nọ đã nhìn thấy thây người chết. Và trên thi thể ấy, có vết loét ở bên cạnh bộ phận sinh dục. Vị ấy (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội” rồi đã đưa dương vật vào bộ phận sinh dục rồi rút ra bằng chỗ vết loét. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (22)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "body",
+   "vi": "15. Vào lúc bấy giờ, có vị tỳ khưu nọ đã nhìn thấy thây người chết. Và trên thi thể ấy, có vết loét ở bên cạnh bộ phận sinh dục. Vị ấy (nghĩ rằng): “Như thế này thì ta sẽ không phạm tội” rồi đã đưa dương vật vào vết loét rồi rút ra từ bộ phận sinh dục. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (23)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "body",
+   "vi": "16. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục nên đã dùng dương vật (của mình) sờ vào vật biểu tượng ở tranh vẽ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― Này tỳ khưu, không phạm tội pārājika mà phạm tội dukkaṭa.” (24)",
+   "italic": [
+    "pārājika",
+    "dukkaṭa"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "17. Vào lúc bấy giờ, có vị tỳ khưu nọ bị khởi dục nên đã dùng dương vật (của mình) sờ vào chỗ kín ở tượng gỗ. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội dukkaṭa.” (25)",
+   "italic": [
+    "pārājika",
+    "dukkaṭa"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "body",
+   "vi": "18. Vào lúc bấy giờ, có vị tỳ khưu tên Sundara đã được xuất gia ở thành Rājagaha và (đang) đi trên đường. Có người nữ nọ [sau khi nhìn thấy vị ấy đã nói điều này]: - “Thưa ngài, xin chờ chốc lát, tôi sẽ đảnh lễ.” Trong khi đảnh lễ, người nữ ấy đã vén y nội lên rồi dùng miệng ngậm lấy dương vật (vị ấy). Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, có phải ngươi đã ưng thuận?” - “Bạch Thế Tôn, con đã không ưng thuận.” - “Này tỳ khưu, vị không ưng thuận thì vô tội.”[31] (26)",
+   "para_no": 18,
+   "footnotes": [
+    31
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "19. Vào lúc bấy giờ, có người nữ nọ sau khi nhìn thấy vị tỳ khưu đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa.” - “Này chị gái, thôi đi. Việc ấy không được phép.” - “Thưa ngài, hãy đến. Tôi sẽ ra sức, ngài đừng ra sức; như thế ngài sẽ không phạm tội.” Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (27)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "20. Vào lúc bấy giờ, có người nữ nọ sau khi nhìn thấy vị tỳ khưu đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa.” - “Này chị gái, thôi đi. Việc ấy không được phép.” - “Thưa ngài, hãy đến. Ngài hãy ra sức, tôi sẽ không ra sức; như thế ngài sẽ không phạm tội.” Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (28)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "21. Vào lúc bấy giờ, có người nữ nọ sau khi nhìn thấy vị tỳ khưu đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa.” - “Này chị gái, thôi đi. Việc ấy không được phép.” - “Thưa ngài, hãy đến. Ngài hãy cọ xát ở bên trong rồi cho xuất tinh ra ở bên ngoài. ―(như trên)― “Ngài hãy cọ xát ở bên ngoài rồi cho xuất tinh ra ở bên trong; như thế ngài sẽ không phạm tội.” Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (29-30)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "22. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy thi thể chưa bị (thú) ăn và đã thực hiện việc đôi lứa ở thi thể ấy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (31)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "23. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy thi thể chưa bị (thú) ăn nhiều phần và đã thực hiện việc đôi lứa ở thi thể ấy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (32)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "24. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy thi thể đã bị (thú) ăn nhiều phần và đã thực hiện việc đôi lứa ở thi thể ấy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội thullaccaya.” (33)",
+   "italic": [
+    "pārājika",
+    "thullaccaya"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "25. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy cái đầu bị đứt lìa rồi đã đưa dương vật vào cái miệng đã được banh ra và có va chạm. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (34)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "26. Vào lúc bấy giờ, có vị tỳ khưu nọ sau khi đi đến bãi tha ma đã nhìn thấy cái đầu bị đứt lìa rồi đã đưa dương vật vào cái miệng đã được banh ra và không va chạm. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội dukkaṭa.” (35)",
+   "italic": [
+    "pārājika",
+    "dukkaṭa"
+   ],
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "body",
+   "vi": "27. Vào lúc bấy giờ, có vị tỳ khưu nọ đem lòng say đắm người nữ nọ. Nàng ấy đã từ trần và bị quăng bỏ ở mộ địa. Các khúc xương đã bị phân tán rải rác. Khi ấy, vị tỳ khưu ấy đã đi vào bãi tha ma rồi thâu nhặt các khúc xương lại và đã đặt dương vật vào chỗ kín. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội dukkaṭa.” (36)",
+   "italic": [
+    "pārājika",
+    "dukkaṭa"
+   ],
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "body",
+   "vi": "28. Vào lúc bấy giờ, có vị tỳ khưu nọ đã thực hiện việc đôi lứa với rồng cái. ―(như trên)― đã thực hiện việc đôi lứa với Dạ-xoa nữ. ―(như trên)― đã thực hiện việc đôi lứa với ma nữ. ―(như trên)― đã thực hiện việc đôi lứa với người vô căn. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (37-40)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "29. Vào lúc bấy giờ, có vị tỳ khưu nọ bị liệt cảm giác. Vị ấy (nghĩ rằng): “Ta đây không cảm giác được lạc hay khổ, như thế ta sẽ không phạm tội” rồi đã thực hiện việc đôi lứa. ―(như trên)― Các vị đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, kẻ rồ dại ấy đã phạm tội pārājika dầu đã cảm giác hay đã không cảm giác.” (41)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "30. Vào lúc bấy giờ, có vị tỳ khưu nọ (nghĩ rằng): “Ta sẽ thực hiện việc đôi lứa với người nữ” nhưng chỉ mới chạm vào vị ấy đã hối hận. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội saṅghādisesa.” (42)",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "31. Vào lúc bấy giờ, có vị tỳ khưu nọ nằm nghỉ ngơi vào ban ngày trong khu rừng Jātiyā ở thành Bhaddiya. Các phần cơ thể của vị ấy đã bị cương lên bởi gió. Có người nữ nọ nhìn thấy rồi đã ngồi lên trên dương vật (vị ấy), đến khi đạt được mục đích đã bỏ đi. Các vị tỳ khưu nhìn thấy (vị ấy) bị nhầy nhụa nên đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, dương vật trở nên thích ứng do năm lý do: do ái dục, do phân, do nước tiểu, do gió, do bị cắn bởi sâu bọ. Này các tỳ khưu, đây là năm lý do làm cho dương vật trở nên thích ứng. Này các tỳ khưu, dương vật của vị tỳ khưu ấy trở nên thích ứng do ái dục là điều không có cơ sở và không hợp lý. Này các tỳ khưu, vị tỳ khưu ấy là vị A-la-hán. Này các tỳ khưu, vị tỳ khưu ấy không phạm tội.” (43)",
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "body",
+   "vi": "32. Vào lúc bấy giờ, có vị tỳ khưu nọ nằm nghỉ ngơi vào ban ngày trong khu rừng Andha ở thành Sāvatthī. Có cô chăn bò nọ nhìn thấy rồi đã ngồi lên trên dương vật (vị ấy). Vị tỳ khưu ấy đã ưng thuận việc đưa vào, đã ưng thuận khi được đẩy vào, đã ưng thuận khi dừng lại, đã ưng thuận việc rút ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (44)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 32,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "body",
+   "vi": "33. Vào lúc bấy giờ, có vị tỳ khưu nọ nằm nghỉ ngơi vào ban ngày trong khu rừng Andha ở thành Sāvatthī. Có cô chăn dê nọ nhìn thấy ―(như trên)― Có cô đi mót củi nọ nhìn thấy ―(như trên)― Có cô đi nhặt phân bò nọ nhìn thấy rồi đã ngồi lên trên dương vật (vị ấy). Vị tỳ khưu ấy đã ưng thuận việc đưa vào, đã ưng thuận khi được đẩy vào, đã ưng thuận khi dừng lại, đã ưng thuận việc rút ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (45-47)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "body",
+   "vi": "34. Vào lúc bấy giờ, có vị tỳ khưu nọ nằm nghỉ ngơi vào ban ngày ở Mahāvana trong thành Vesālī. Có người nữ nọ nhìn thấy rồi đã ngồi lên dương vật (vị ấy), sau khi đạt được mục đích đã đứng cạnh bên rồi cười. Vị tỳ khưu ấy thức giấc đã nói với người nữ ấy điều này: - “Có phải việc làm này là của cô?” - “Thưa vâng, là việc làm của tôi.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi có ưng thuận không?” - “Bạch Thế Tôn, con không biết.” - “Này tỳ khưu, vị không biết thì vô tội.” (48)",
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "35. Vào lúc bấy giờ, có vị tỳ khưu nọ khi nghỉ ngơi vào ban ngày ở Mahāvana trong thành Vesālī đã nằm xuống tựa vào thân cây. Có người nữ nọ nhìn thấy rồi đã ngồi lên trên dương vật (vị ấy). Vị tỳ khưu ấy đã lập tức đứng dậy. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, có phải ngươi đã ưng thuận? - “Bạch Thế Tôn, con đã không ưng thuận. - “Này tỳ khưu, vị không ưng thuận thì vô tội.” (49)",
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "36. Vào lúc bấy giờ, có vị tỳ khưu nọ khi nghỉ ngơi vào ban ngày ở Mahāvana trong thành Vesālī đã nằm xuống tựa vào thân cây. Có người nữ nọ nhìn thấy rồi đã ngồi lên trên dương vật (vị ấy). Vị tỳ khưu ấy đã nhổm dậy khiến cô ấy lăn tròn. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, có phải ngươi đã ưng thuận? - “Bạch Thế Tôn, con đã không ưng thuận. - “Này tỳ khưu, vị không ưng thuận thì vô tội.” (50)",
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "37. Vào lúc bấy giờ, có vị tỳ khưu nọ khi nghỉ ngơi vào ban ngày tại giảng đường Kūṭāgāra ở Mahāvana trong thành Vesālī đã mở cửa lớn rồi nằm xuống. Các phần thân thể của vị ấy đã bị cương lên bởi gió. Vào lúc bấy giờ, có nhiều người nữ mang theo vật thơm và tràng hoa đã đi đến tu viện ngắm nhìn các trú xá. Khi ấy, những người nữ ấy đã nhìn thấy vị tỳ khưu ấy nên đã ngồi lên trên dương vật (vị ấy), đến khi đạt được mục đích đã nói rằng: “Đây quả thật là người như bò mộng,” sau khi để lại vật thơm và tràng hoa rồi đã bỏ đi. Các vị tỳ khưu nhìn thấy (vị ấy) bị nhầy nhụa nên đã trình sự việc ấy lên đức Thế Tôn.",
+   "para_no": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "- “Này các tỳ khưu, dương vật trở nên thích ứng do năm lý do: do ái dục, do phân, do nước tiểu, do gió, do bị cắn bởi sâu bọ. Này các tỳ khưu, đây là năm lý do làm cho dương vật trở nên thích ứng. Này các tỳ khưu, dương vật của vị tỳ khưu ấy trở nên thích ứng do ái dục là điều không có cơ sở và không hợp lý. Này các tỳ khưu, vị tỳ khưu ấy là vị A-la-hán. Này các tỳ khưu, vị tỳ khưu ấy không có phạm tội. Này các tỳ khưu, đối với vị nghỉ ngơi vào ban ngày, Ta cho phép nghỉ ngơi sau khi đã đóng cửa lớn lại.” (51)",
+   "italic": [
+    "Này các tỳ khưu, đối với vị nghỉ ngơi vào ban ngày, Ta cho phép nghỉ ngơi sau khi đã đóng cửa lớn lại"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "38. Vào lúc bấy giờ, có vị tỳ khưu nọ người thành phố Bhārukaccha trong lúc đang ngủ (mơ thấy) đã thực hiện việc đôi lứa với người vợ cũ (nên nghĩ rằng): “Ta không còn là Sa-môn nữa, ta sẽ hoàn tục.” Trong lúc đi đến thành phố Bhārukaccha, giữa đường đã nhìn thấy đại đức Upāli và đã kể lại sự việc ấy. Đại đức Upāli đã nói như vầy: - “Này đại đức, với vị đang ngủ mơ thì không phạm tội.” (52)",
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "39. Vào lúc bấy giờ, nữ cư sĩ tên Supabbā ở trong thành Rājagaha là người có đức tin mù quáng. Cô ấy có tri kiến như vầy: “Người nữ nào dâng cúng việc đôi lứa thì người nữ ấy dâng cúng vật thí tối thượng.” Sau khi nhìn thấy vị tỳ khưu, cô ấy đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa. - “Này chị gái, thôi đi. Việc ấy không được phép. - “Thưa ngài, hãy đến. Ngài hãy cọ xát ở giữa hai bắp vế; như thế ngài sẽ không phạm tội. Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội saṅghādisesa.” (53)",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "body",
+   "vi": "40. Vào lúc bấy giờ, nữ cư sĩ tên Supabbā ở trong thành Rājagaha là người có đức tin mù quáng. Cô ấy có quan điểm như vầy: “Người nữ nào dâng cúng việc đôi lứa thì người nữ ấy dâng cúng vật thí tối thượng.” Sau khi nhìn thấy vị tỳ khưu, cô ấy đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa.” - “Này chị gái, thôi đi. Việc ấy không được phép.” - “Thưa ngài, hãy đến. Ngài hãy cọ xát ở lỗ rún; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở bụng; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở nách; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở cổ; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở lỗ tai; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở bím tóc; ... Thưa ngài, hãy đến. Ngài hãy cọ xát ở giữa hai ngón tay; ... Thưa ngài, hãy đến. Tôi sẽ dùng tay ra sức và làm (ngài) xuất tinh; như thế ngài sẽ không phạm tội.” Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội saṅghādisesa.” (54-61)",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "para_no": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "41. Vào lúc bấy giờ, nữ cư sĩ tên Saddhā ở trong thành Sāvatthī là người có đức tin mù quáng. Cô ấy có quan điểm như vầy: “Người nữ nào dâng cúng việc đôi lứa thì người nữ ấy dâng cúng vật thí tối thượng.” Sau khi nhìn thấy vị tỳ khưu, cô ấy đã nói điều này: - “Thưa ngài, hãy đến. Ngài hãy thực hiện việc đôi lứa.” - “Này chị gái, thôi đi. Việc ấy không được phép. - “Thưa ngài, hãy đến. Ngài hãy cọ xát ở giữa hai bắp vế; ―(như trên)― Thưa ngài, hãy đến. Tôi sẽ đến gần và dùng tay làm (ngài) xuất tinh; như thế ngài sẽ không phạm tội.” Vị tỳ khưu ấy đã làm như thế. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội pārājika mà phạm tội saṅghādisesa.” (62-70)",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "para_no": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "42. Vào lúc bấy giờ, các vương tử Licchavi ở thành Vesālī đã bắt giữ vị tỳ khưu rồi buộc phải phạm giới với vị tỳ khưu ni. Cả hai đã ưng thuận. - “Cả hai nên bị trục xuất.” ―(như trên)― Cả hai đã không ưng thuận. - “Cả hai đều vô tội.” (71)",
+   "para_no": 42,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "43. Vào lúc bấy giờ, các vương tử Licchavi ở thành Vesālī đã bắt giữ vị tỳ khưu rồi buộc phải phạm giới với cô ni tu tập sự. ―(như trên)― rồi buộc phải phạm giới với vị sa di ni. Cả hai đã ưng thuận. - “Cả hai nên bị trục xuất.” ―(như trên)― Cả hai đã không ưng thuận. - “Cả hai đều vô tội.” (72-73)",
+   "para_no": 43,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "body",
+   "vi": "44. Vào lúc bấy giờ, các vương tử Licchavi ở thành Vesālī đã bắt giữ vị tỳ khưu rồi buộc phải phạm giới với gái điếm. ―(như trên)― rồi buộc phải phạm giới với người vô căn. ―(như trên)― rồi buộc phải phạm giới với nữ gia chủ. Vị tỳ khưu đã ưng thuận. - “Vị tỳ khưu nên bị trục xuất.” ―(như trên)― Vị tỳ khưu đã không ưng thuận. - “Vị tỳ khưu vô tội.” (74-76)",
+   "para_no": 44,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "body",
+   "vi": "45. Vào lúc bấy giờ, các vương tử Licchavi ở thành Vesālī đã bắt giữ vị tỳ khưu rồi buộc phải phạm giới lẫn nhau. Cả hai đã ưng thuận. - “Cả hai nên bị trục xuất.” ―(như trên)― Cả hai đã không ưng thuận. - “Cả hai đều vô tội.” (77)",
+   "para_no": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 208,
+   "kind": "body",
+   "vi": "46. Vào lúc bấy giờ, có vị tỳ khưu nọ xuất gia lúc tuổi đã lớn. Vị ấy đã đi gặp người vợ cũ. Cô ấy đã níu giữ lại (nói rằng): - “Thưa ngài, hãy đến. Ngài hãy hoàn tục.” Vị tỳ khưu ấy trong lúc bước lui đã té ngửa ra. Cô ấy đã giở (y) lên rồi ngồi lên trên dương vật (vị ấy). Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không ưng thuận thì vô tội.” (78)",
+   "para_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 209,
+   "kind": "body",
+   "vi": "47. Vào lúc bấy giờ, có vị tỳ khưu nọ ngụ ở trong rừng. Có con nai tơ đã đi đến chỗ tiểu tiện của vị ấy. Trong lúc đang uống nước tiểu, nó đã dùng miệng ngậm lấy dương vật (vị ấy). Vị tỳ khưu ấy đã ưng thuận. Vị ấy đã có nỗi nghi hoặc, rồi đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội pārājika.” (79)",
+   "italic": [
+    "pārājika"
+   ],
+   "para_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 210,
+   "kind": "center",
+   "vi": "Dứt điều pārājika thứ nhất.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 211,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 16,
+   "vi": "Dịch sát từ sẽ là: “Sau khi nhìn thấy, điều này đã khởi đến anh ta: ...”",
+   "italic": []
+  },
+  {
+   "n": 17,
+   "vi": "Y paṃsukūla: y được may bằng vải dơ bị người ta quăng bỏ, thông thường là vải quấn tử thi được tìm thấy ở bãi tha ma (ND).",
+   "italic": [
+    "paṃsukūla"
+   ]
+  },
+  {
+   "n": 18,
+   "vi": "Ngài Buddhaghosa giải thích ở Chú Giải Samantapāsādikā rằng đã tám năm trôi qua nên người nữ tỳ không thể nhận ra đại đức Sudinna mà chỉ nhận biết qua các đặc điểm của tay, chân, và giọng nói. Thêm vào đó còn cho biết vị Sudinna đã xuất gia vào năm thứ mười hai của đức Thế Tôn và thời điểm xảy ra câu chuyện này là năm thứ hai mươi (VinA. i, 208).",
+   "italic": [
+    "Samantapāsādikā",
+    ","
+   ]
+  },
+  {
+   "n": 19,
+   "vi": "Theo ngài Buddhaghosa cho biết, hai mẹ con đã xuất gia sau đó khoảng bảy hoặc tám năm (VinA. i, 215).",
+   "italic": [
+    ","
+   ]
+  },
+  {
+   "n": 20,
+   "vi": "Là việc đặt dương vật vào trong miệng của con rắn có nọc độc khủng khiếp, vào trong miệng của con hắc xà, vào trong hố than được đốt cháy có ngọn lửa sáng rực (ND).",
+   "italic": []
+  },
+  {
+   "n": 21,
+   "vi": "Là việc đặt dương vật vào trong âm vật của người nữ (ND).",
+   "italic": []
+  },
+  {
+   "n": 22,
+   "vi": "Chánh Pháp (saddhamma): Ngài Buddhaghosa giải thích saddhamma gồm có ba phần: Pariyattisaddhamma (Pháp Học) gồm tất cả các lời dạy của đức Phật đã được kết tập thành Tam Tạng, Paṭipattisaddhamma (Pháp Hành) là 13 pháp Đầu-đà, 14 pháp hành, 82 phận sự chính, Giới, Định, và Minh Sát, Adhigamasaddhamma (Pháp Đắc Chứng) là 4 Đạo, 4 Quả, và Niết Bàn (VinA. i, 225). Giải thích về 82 phận sự chính Ṭīkā (Sớ Giải) ghi rằng: 66 phận sự của vị hành parivāsa (bắt đầu với điều “Không nên ban phép tu lên bậc trên, ..., không nên đi kinh hành ở đường kinh hành trong khi vị tỳ khưu trong sạch đi kinh hành ở trên mặt đất”); không ngụ chung với 5 hạng tỳ khưu (vị cũng thực hành parivāsa nhưng thâm niên hơn, vị xứng đáng (thực hành) trở lại từ đầu, vị tỳ khưu xứng đáng hành mānatta, vị đang thực hành mānatta, vị xứng đáng sự giải tội) tính là 5 điều thành 71; “không nên tiếp nhận sự đảnh lễ, sự đứng dậy, ..., sự kỳ cọ lưng trong khi tắm của các vị tỳ khưu trong sạch” tính là 1 điều thành 72; “không nên bôi nhọ vị tỳ khưu trong sạch với sự hư hỏng về giới, v.v...” tính là 10 điều; tổng cộng là 82 phận sự.",
+   "italic": [
+    "saddhamma",
+    "addhamma",
+    "Pariyattisaddhamma",
+    "Paṭipattisaddhamma",
+    "Adhigamasaddhamma",
+    ",",
+    "Ṭīkā",
+    "parivāsa",
+    "parivāsa",
+    "mānatta,",
+    "mānatta,"
+   ]
+  },
+  {
+   "n": 23,
+   "vi": "Từ “bất cộng trụ” đã được sử dụng quen thuộc khi đề cập đến tội pārājika. Thật ra, “bất cộng trụ” là từ dịch của asaṃvāso trong câu “ayampi pārājiko hoti asaṃvāso,” chứ không phải của pārājika. Pārājika được xem là tên của tội, còn asaṃvàso có thể xem như là một hình thức xử lý tội pārājika, là không được sống chung và tiến hành các hành sự như là lễ Uposatha, lễ Parāraṇā, v.v... Ngài Buddhaghosa chỉ ra động từ liên quan là “parājeti = khuất phục, đánh bại, chế ngự, chiến thắng” và giải thích rằng vị “pārājiko” là vị “parājito,” (parājito là quá khứ phân từ thể thụ động của parājeti, có nghĩa là: bị khuất phục, bị đánh bại, bị chế ngự). Như vậy, pārājika có nghĩa là “kẻ thất trận, kẻ bại trận người thua cuộc” và được sử dụng cho tên của một loại tội cực nặng trong giới bổn Pātimokkha của tỳ khưu gồm 4 điều được trình bày trong chương này. Chúng tôi giữ nguyên từ pārājika không dịch.",
+   "italic": [
+    "bất cộng trụ",
+    "pārājika",
+    "asaṃvāso",
+    "ayampi",
+    "pārājiko hoti asaṃvāso",
+    "pārājika",
+    "Pārājika",
+    "asaṃvàso",
+    "pārājika,",
+    "Uposatha",
+    "Parāraṇā",
+    "parājeti =",
+    "pārājiko”",
+    "“parājito,",
+    "parājito",
+    "parājeti,",
+    "pārājika",
+    "Pātimokkha",
+    "pārājika"
+   ]
+  },
+  {
+   "n": 24,
+   "vi": "Nguyên nhân kia đã được giải thích ở phần trước.",
+   "italic": []
+  },
+  {
+   "n": 25,
+   "vi": "Nguyên nhân này là việc đặt dương vật vào trong âm vật của con khỉ cái (ND).",
+   "italic": []
+  },
+  {
+   "n": 26,
+   "vi": "Adhisīla: Tăng thượng giới là giới bổn Pātimokkha. Adhicitta: Tăng thượng tâm là sự tu tập các loại định hợp thế. Adhipaññā: Tăng thượng tuệ là sự tu tập (các tâm) Đạo Siêu Thế (VinA. i, 244-245).",
+   "italic": [
+    "Adhisīla",
+    "Pātimokkha",
+    "Adhicitta",
+    "Adhipaññā"
+   ]
+  },
+  {
+   "n": 27,
+   "vi": "Từ Pāli paṇḍaka là đề cập đến người phái nam. Về phái nữ, các từ được tìm thấy là paṇḍikā, itthipaṇḍikā, itthipaṇḍaka. Từ tiếng Anh tương đương là eunuch được dịch sang tiếng Việt là “hoạn quan, thái giám.” Từ “bị thiến” đã được dùng đến trong một số bản dịch trước đây. Lâu nay, chúng tôi hiểu theo ý nghĩa thông thường đó. Gần đây, chúng tôi tìm thấy từ jātipaṇḍaka mới biết thêm được là có hạng người paṇḍaka bẩm sanh. Dựa theo phần giảng giải của giới pārājika thứ nhất này, chúng tôi có được khái niệm là hạng này không có bộ phận sinh dục, còn việc xác định nam hay nữ là do các đặc tính khác như vóc dáng, bộ ngực, giọng nói, v.v... Về tâm sinh lý, trong Mahāvagga - Đại Phẩm thuộc tạng Luật có câu chuyện đề cập đến bản chất ham muốn về nhục dục của hạng người này. Chúng tôi tạm dịch là “vô căn” cho hạng người không có bộ phận sinh dục này cho dù là bẩm sinh hay bị thiến.",
+   "italic": [
+    "paṇḍaka",
+    "paṇḍikā, itthipaṇḍikā, itthipaṇḍaka.",
+    "eunuch",
+    "jātipaṇḍaka",
+    "paṇḍaka",
+    "pārājika",
+    "Mahāvagga",
+    "Đại Phẩm"
+   ]
+  },
+  {
+   "n": 28,
+   "vi": "Bhikkhupaccatthikā được Ṭīkā (Sớ Giải) giải thích là “các kẻ đối nghịch của tỳ khưu,” còn ngài Buddhaghosa thiên về ý “các tỳ khưu đối nghịch.” Theo văn phạm, hai cách dịch trên đều có khả năng tùy theo cách phân tích hợp từ bhikkhupaccatthikā là tappurisa hay kammadhāraya. Sự chọn lựa của ngài Buddhaghosa có phần hợp lý hơn, xin xem giải thích ở phần kế.",
+   "italic": [
+    "Bhikkhupaccatthikā",
+    "Ṭīkā",
+    "bhikkhupaccatthikā",
+    "tappurisa",
+    "kammadhāraya"
+   ]
+  },
+  {
+   "n": 29,
+   "vi": "Nếu ở trên dịch hợp từ bhikkhupaccatthikā là “các kẻ đối nghịch của tỳ khưu” thì ở đây phải dịch rājapaccatthikā là “các kẻ đối nghịch của vị vua” xét ra không hợp lý. Chính vì ở đây phải dịch là “các vị vua đối nghịch” nên có thể xác định ý nghĩa cho từ bhikkhupaccatthikā ở trên là “các tỳ khưu đối nghịch.”",
+   "italic": [
+    "bhikkhupaccatthikā",
+    "rājapaccatthikā",
+    "bhikkhupaccatthikā"
+   ]
+  },
+  {
+   "n": 30,
+   "vi": "Lúc này, vị tỳ khưu ni Uppalavaṇṇa đã là vị A-la-hán. Còn người thanh niên ấy khi vừa đi khuất tầm mắt của vị tỳ khưu ni thì quả địa cầu đã nứt tạo ra lỗ hổng hút vào lòng đất như thể quả địa cầu này không thể nâng đỡ nỗi kẻ độc ác ấy. Anh ta lập tức bị đọa vào địa ngục Avīci và ở vào trạng thái bị lửa địa ngục thiêu đốt (VinA. i, 273)",
+   "italic": [
+    "Uppalavaṇṇa",
+    "Avīci",
+    ","
+   ]
+  },
+  {
+   "n": 31,
+   "vi": "Ngài Buddhaghosa giải thích rằng vị này đẹp trai (sundara) và là vị Bất Lai nên không còn ưa thích về việc đôi lứa (VinA. i, 278).",
+   "italic": [
+    "sundara",
+    ","
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,241 @@
+{
+ "schema": 2,
+ "id": "kn-vv-3-7",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 7",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 6,
+    "kind": "repeated_word",
+    "before": "hồ sen được kết với với các loại cây saḷala, cây bánh mì, cây bhujaka, với những loài dây leo khéo nở rộ hoa được treo lơ lửng từ những cây lá cọ.",
+    "after": "hồ sen được kết với các loại cây saḷala, cây bánh mì, cây bhujaka, với những loài dây leo khéo nở rộ hoa được treo lơ lửng từ những cây lá cọ.",
+    "find": "với với",
+    "replace": "với",
+    "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 82,
+     "text": "saḷala labuja bhujaka saññatā"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Thiên Cung của Sesavatī.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 7",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "647. “Ta đã nhìn thấy tòa lâu đài vô cùng đáng yêu, được bao phủ bởi những ngọc pha-lê và các màng lưới bằng bạc và vàng, có bề mặt đa dạng và nhiều màu sắc; cung điện xinh đẹp này khéo được hóa hiện ra, có dựng cổng chào, được rải lên với những hạt cát bằng vàng.",
+   "verse_no": 647,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "648. Và tựa như mặt trời, vật xua tan bóng tối vào mùa thu có ngàn ánh hào quang, chiếu sáng mười phương ở không trung, tương tự như thế cung điện này của nàng sáng chói tựa như ngọn lửa đang cháy rực ở trên đỉnh đám mây vào ban đêm.",
+   "verse_no": 648,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "649. (Cung điện) này dường như làm lóa mắt, tựa như tia chớp, được tạo lập ở không trung, làm hài lòng. Giống như thành phố của vị thần Inda, cái (cung điện) này của nàng sầm uất, được vang vang tiếng đàn vīṇā, trống con, chập chõa, và chiêng đồng.",
+   "italic": [
+    "vīṇā"
+   ],
+   "verse_no": 649,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "650. Có các bông hoa sen hồng, sen trắng, sen xanh, hoa súng, hoa nhài, hoa bandhuka, và hoa anojaka, và có các cây sālā trổ bông, các cây vô ưu nở hoa, (cung điện) này được lan tỏa hương thơm tuyệt vời của nhiều loại cây cối hạng nhất.",
+   "italic": [
+    "bandhuka",
+    "anojaka",
+    "sālā"
+   ],
+   "verse_no": 650,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "651. Này cô nàng có danh tiếng, hồ sen đáng yêu trông tựa như màng lưới ngọc ma-ni đã được hiện ra cho nàng; hồ sen được kết với các loại cây saḷala, cây bánh mì, cây bhujaka, với những loài dây leo khéo nở rộ hoa được treo lơ lửng từ những cây lá cọ.",
+   "italic": [
+    "saḷala",
+    "bhujaka"
+   ],
+   "verse_no": 651,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "652. Và có những loại cây trổ hoa là loại được mọc lên ở trong nước, có những cây cối là loại được sanh ra ở đất liền, thuộc về loài người, không thuộc về phi nhân, và thuộc về cõi Trời; tất cả đều đã được sanh lên ở chỗ trú ngụ của nàng.",
+   "verse_no": 652,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "653. Quả thành tựu này là do sự thu thúc và rèn luyện nào? Do kết quả của việc làm nào mà nàng đã được sanh ra ở nơi đây? Và như thế nào mà nàng đã được ngự đến cung điện này? Hỡi cô nàng có làn mi quý phái, nàng hãy nói điều ấy theo từng phần một.”",
+   "verse_no": 653,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "654. “Và như thế nào mà tôi đã được ngự đến cung điện này, (là nơi) được tới lui bởi các bầy chim cò, chim công, chim đa đa, được đông đúc với những con vịt trời và loài thiên nga chúa, được kêu vang bởi các loài chim như là chim kāraṇḍava và chim cu cu.",
+   "italic": [
+    "kāraṇḍava"
+   ],
+   "verse_no": 654,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "655. (Cung điện này có) các giống cây bông hoa với tàng cây rộng nhiều loại khác nhau bao gồm cây loa kèn, cây mận đỏ, cây vô ưu. Và như thế nào mà tôi đã được ngự đến cung điện này, thưa ngài, tôi sẽ trình bày với ngài về điều ấy, xin ngài hãy lắng nghe.",
+   "verse_no": 655,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "656. Thưa ngài, về phía đông của xứ Magadha cao quý có ngôi làng tên Nāḷaka. Ở nơi ấy, trước đây tôi đã là người con dâu. Ở nơi ấy, họ đã biết đến tôi là Sesavatī.",
+   "verse_no": 656,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "657. Tôi đây, với tâm ý hoan hỷ, đã tung lên những bông hoa đến ngài Upatissa, bậc thiện xảo về mục đích và Giáo Pháp đáng được tôn trọng, vị đã được chư Thiên và nhân loại cúng dường, bậc vĩ đại, không thể đo lường, đã được tịch diệt.",
+   "verse_no": 657,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "658. Và sau khi cúng dường đến vị đã đạt đến cảnh giới tuyệt đối, bậc ẩn sĩ cao cả, mang thân mạng cuối cùng, tôi đã từ bỏ xác thân nhân loại, được đi đến cõi Ba Mươi (Ba); tại đây tôi cư ngụ nơi (cung điện) này.”",
+   "verse_no": 658,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Thiên Cung của Sesavatī.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

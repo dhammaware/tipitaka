@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-7",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   464
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p464-1",
+   "marker": "1",
+   "page": 464,
+   "native": "පටිග්ගණ්හාති – මඡසං",
+   "latin": "paṭiggaṇhāti – machasaṃ"
+  },
+  {
+   "id": "p464-2",
+   "marker": "2",
+   "page": 464,
+   "native": "වොක්කමන්ති – මඡසං",
+   "latin": "vokkamanti – machasaṃ"
+  },
+  {
+   "id": "p464-3",
+   "marker": "3",
+   "page": 464,
+   "native": "මයාති පාතිකාති – මඡසං",
+   "latin": "mayāti pātikāti – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 464,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "පාටිදෙසනීයකණ්ඩො",
+   "latin": "pāṭidesanīyakaṇḍo",
+   "content_hash": "da22368c4eb672daaa3aad3eb2acd840a5f0a3cba729fd2db6b0e30ce8e0896b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 464,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො චත්තාරො පාටිදෙසනීයා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto cattāro pāṭidesanīyā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "c5094c19e49ed43cf04749ed3e7bb415e706bfa8b2d092c76d0c5ca410a7bf6b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

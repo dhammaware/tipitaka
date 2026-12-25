@@ -1,0 +1,328 @@
+{
+ "schema": 2,
+ "id": "kn-thig-66",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "66.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "85bac592fc224a92037b02cba902962ced5a9a36dce957a8e06cb9ffd75368b8",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Ambapālī.",
+ "group_no": 13,
+ "group_title_vi": "13. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "13. NHÓM HAI MƯƠI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "66.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "252. “Các sợi tóc của tôi đã là màu đen giống như màu của loài ong, có đầu ngọn bị xoắn lại. Bởi tuổi già, chúng trở thành tương tự như những thớ sợi của vỏ cây gai; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 252,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "253. Cái đầu của tôi, đầy những bông hoa, được tỏa hương tựa như cái hộp thơm. Bởi tuổi già, nó trở nên có mùi tương tự như lông của loài chó; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 253,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "254. Tựa như khu rừng rậm khéo được trồng trọt, (đầu tóc) được trông tuyệt đẹp với những đầu ngọn tóc được tách rời ra nhờ vào lược và kim găm. Bởi tuổi già, nó trở nên lơ thơ chỗ này chỗ nọ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 254,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "255. Được điểm tô với vàng ở chùm tóc đen, được trang điểm với những bím tóc xinh, (đầu tóc) trông tuyệt đẹp. Bởi tuổi già, nó bị làm trở thành cái đầu bị sói; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 255,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "256. Tựa như đường nét được khéo tạo ra bởi người thợ vẽ, cặp lông mày xinh của tôi trước đây trông tuyệt đẹp. Bởi tuổi già, chúng bị giăng ngang với những nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 256,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "257. Đôi mắt dài, có màu đen tuyền, đã là rực rỡ, vô cùng xinh xắn giống như ngọc ma-ni. Bởi tuổi già, chúng bị tàn phá, không còn tuyệt đẹp; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 257,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "258. Và lỗ mũi tựa như đỉnh chóp thanh tú, trông tuyệt đẹp vào thời điểm còn rất trẻ. Bởi tuổi già, nó tựa như bị quắt lại; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 258,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "259. Hai dái tai của tôi trông tuyệt đẹp, tựa như vòng xuyến khéo được gia công, khéo được hoàn thành. Bởi tuổi già, chúng bị giăng ngang với những nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 259,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "260. Những cái răng xinh xắn của tôi trước đây trông tuyệt đẹp, tựa như nụ hoa chuối. Bởi tuổi già, chúng bị sứt mẻ và ngả màu vàng; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 260,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "261. Tôi đã thỏ thẻ giọng ngọt ngào tựa như con chim cu cu có sự di chuyển ở trong khu rừng lớn và rừng thưa. Bởi tuổi già, giọng ấy đã bị ngập ngừng chỗ này chỗ nọ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 261,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "262. Cái cổ xinh của tôi trông vô cùng xinh đẹp, tựa như vỏ sò (có ba ngấn) mềm mại, khéo được chùi bóng. Bởi tuổi già, nó trở nên bị đứt đoạn và võng xuống; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 262,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "263. Hai cánh tay xinh của tôi trông vô cùng xinh đẹp, cả hai giống y như thanh gài cửa tròn trịa. Bởi tuổi già, chúng trở thành giống như (những cành) cây hoa kèn bị khô héo; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 263,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "264. Hai bàn tay xinh của tôi trước đây trông tuyệt đẹp, được tô điểm với chiếc nhẫn thanh nhã làm bằng vàng. Bởi tuổi già, chúng trở thành giống như rễ củ (cà rốt); lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 264,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "265. Bộ ngực nhỏ xinh của tôi trước đây trông tuyệt đẹp, cả hai đều đầy đặn, tròn trịa, liền nhau, dựng đứng. Bởi tuổi già, chúng trở thành lủng lẳng giống như hai túi da hết nước; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 265,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "266. Thân thể xinh của tôi trước đây trông tuyệt đẹp, tựa như lát vàng khéo được đánh bóng. Bởi tuổi già, nó bị tràn lan với các nếp nhăn li ti; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 266,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "267. Cặp đùi xinh của tôi trước đây trông tuyệt đẹp, cả hai tương tự như cái vòi của loài voi. Bởi tuổi già, chúng trở thành giống như các ống tre; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 267,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "268. Hai ống chân xinh của tôi trước đây trông tuyệt đẹp, được điểm tô với các vòng kiềng thanh nhã làm bằng vàng. Bởi tuổi già, chúng trở thành tựa như các cọng thân của cây mè; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 268,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "269. Hai bàn chân xinh của tôi trước đây trông tuyệt đẹp, cả hai tương tự như được phủ đầy bông gòn. Bởi tuổi già, chúng bị nứt nẻ, có nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.",
+   "verse_no": 269,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "270. Thân xác này đã trở nên như thế này, già cỗi, nơi chứa đựng nhiều khổ đau, ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.”",
+   "verse_no": 270,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Trưởng lão ni Ambapālī đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Ambapālī.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

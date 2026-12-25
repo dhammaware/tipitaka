@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-12",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 12",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ ở Hồ Sen là thứ mười hai.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 12",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "805. “Và hồ sen này của ngươi rất đáng yêu, có những bãi tắm đẹp bằng phẳng, và có nhiều nước, đã khéo được trổ hoa, có các bầy ong vò vẽ lúc nhúc; bằng cách nào ngươi đạt được (hồ sen) làm hài lòng này?",
+   "verse_no": 805,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "806. Và khu rừng xoài này của ngươi rất đáng yêu, mang nặng các trái ở tất cả các mùa, đã khéo được trổ hoa, có các bầy ong vò vẽ lúc nhúc; bằng cách nào ngươi đạt được cung điện này?”",
+   "verse_no": 806,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "807. “(Vật thí gồm có) xoài chín, nước, cháo; nhờ vào vật thí đã được dâng cúng ấy của người con gái, ở nơi này tôi đã đạt được bóng râm mát mẻ, làm thích ý.”",
+   "verse_no": 807,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "808. “Quý vị hãy nhìn xem nghiệp được thấy rõ ràng như thế này, quả thành tựu của sự bố thí, của sự rèn luyện, của sự thu thúc: sau khi là nữ tỳ trong các gia đình của ông chủ, tôi trở thành con dâu và là nữ chủ nhân của gia đình.”",
+   "verse_no": 808,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ ở Hồ Sen là thứ mười hai.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

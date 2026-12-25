@@ -1,0 +1,294 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-5-2-1",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-4.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "87e2c54d36afce95ad4e4e03384d35116212c393ac1a10d337b610340d4a80cc",
+  "pages": [
+   554,
+   556
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p554-1",
+   "marker": "1",
+   "page": 554,
+   "native": "පාණෙ – මඡසං",
+   "latin": "pāṇe – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "කොසියවග්ගො",
+   "latin": "kosiyavaggo",
+   "content_hash": "2858db3d96b59d8b06579e37b95426052cb50c20ed8daf64e023f737a2e15436",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "5. 2. 1.",
+   "latin": "5. 2. 1.",
+   "content_hash": "0869f07efb495e059880456e31d1f03775c027ddd8f27a47adf982cad1cdd493",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 2
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "කොසියසික්ඛාපදං",
+   "latin": "kosiyasikkhāpadaṃ",
+   "content_hash": "ee9d3ccdeb1ba89efacac2ee7d265e38bfd4070a980b4f8592e3210f7b51d3e6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා ආළවියං විහරති අග්ගාළවෙ චෙතියෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ කොසියකාරකෙ උපසඞ්කමිත්වා එවං වදෙන්ති: “බහූ ආවුසො කොසකාරකෙ පචථ අම්හාකම්පි දස්සථ. මයම්පි ඉච්ඡාම කොසියමිස්සකං සන්ථතං කාතු”න්ති. තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම සමණා සක්යපුත්තියා අම්හෙ උපසඞ්කමිත්වා එවං වක්ඛන්ති, බහූ ආවුසො කොසකාරකෙ පචථ, අම්හාකම්පි දස්සථ, මයම්පි ඉච්ඡාම කොසියමිස්සකං සන්ථතං කාතුන්ති. අම්හාකම්පි අලාභා අම්හාකම්පි දුල්ලද්ධං, යෙ මයං ආජීවස්ස හෙතු පුත්තදාරස්ස කාරණා බහූ ඛුද්දකෙ පාණකෙ සඞ්ඝාතං ආපාදෙමා”ති. අස්සොසුං ඛො භික්ඛූ තෙසං මනුස්සානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං. යෙ තෙ භික්ඛූ අප්පිච්ඡා තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම ඡබ්බග්ගියා භික්ඛූ කොසියකාරකෙ උපසඞ්කමිත්වා එවං වක්ඛන්ති: බහූ ආවුසො කොසකාරකෙ පචථ, අම්හාකම්පි දස්සථ, මයම්පි ඉච්ඡාම කොසියමිස්සකං සන්ථතං කාතුන්ති.” අථ ඛො තෙ භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං. “සච්චං කිර තුම්හෙ භික්ඛවෙ කොසියකාරකෙ උපසඞ්කමිත්වා එවං වදෙථ: බහූ ආවුසො කොසකාරකෙ පචථ, අම්හාකම්පි දස්සථ, මයම්පි ඉච්ඡාම කොසියමිස්සකං සන්ථතං කාතු”න්ති “සච්චං භගවා.” විගරහි බුද්ධො භගවා: කථං හි නාම තුම්හෙ මොඝපුරිසා කොසියකාරකෙ උපසඞ්කමිත්වා එවං වක්ඛථ, බහූ ආවුසො කොසකාරකෙ පචථ, අම්හාකම්පි දස්සථ, මයම්පි ඉච්ඡාම කොසියමිස්සකං සන්ථතං කාතු”න්ති. නෙතං මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "1. tena samayena buddho bhagavā āḷaviyaṃ viharati aggāḷave cetiye. tena kho pana samayena chabbaggiyā bhikkhū kosiyakārake upasaṅkamitvā evaṃ vadenti: “bahū āvuso kosakārake pacatha amhākampi dassatha. mayampi icchāma kosiyamissakaṃ santhataṃ kātu”nti. te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma samaṇā sakyaputtiyā amhe upasaṅkamitvā evaṃ vakkhanti, bahū āvuso kosakārake pacatha, amhākampi dassatha, mayampi icchāma kosiyamissakaṃ santhataṃ kātunti. amhākampi alābhā amhākampi dulladdhaṃ, ye mayaṃ ājīvassa hetu puttadārassa kāraṇā bahū khuddake pāṇake saṅghātaṃ āpādemā”ti. assosuṃ kho bhikkhū tesaṃ manussānaṃ ujjhāyantānaṃ khīyantānaṃ vipācentānaṃ. ye te bhikkhū appicchā te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma chabbaggiyā bhikkhū kosiyakārake upasaṅkamitvā evaṃ vakkhanti: bahū āvuso kosakārake pacatha, amhākampi dassatha, mayampi icchāma kosiyamissakaṃ santhataṃ kātunti.” atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ. “saccaṃ kira tumhe bhikkhave kosiyakārake upasaṅkamitvā evaṃ vadetha: bahū āvuso kosakārake pacatha, amhākampi dassatha, mayampi icchāma kosiyamissakaṃ santhataṃ kātu”nti “saccaṃ bhagavā.” vigarahi buddho bhagavā: kathaṃ hi nāma tumhe moghapurisā kosiyakārake upasaṅkamitvā evaṃ vakkhatha, bahū āvuso kosakārake pacatha, amhākampi dassatha, mayampi icchāma kosiyamissakaṃ santhataṃ kātu”nti. netaṃ moghapurisā appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "183529b2476f4fd2254cc9967033e1f1014445f2bfb181da84f34c461fc2426b",
+   "note_refs": [
+    {
+     "ref": "p554-1",
+     "native_offset": 491,
+     "latin_offset": 561
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      25,
+      31
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      39,
+      54
+     ],
+     "latin": [
+      50,
+      65
+     ]
+    },
+    {
+     "native": [
+      72,
+      82
+     ],
+     "latin": [
+      90,
+      101
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“යො පන භික්ඛු කොසියමිස්සකං සන්ථතං කාරාපෙය්ය, නිස්සග්ගියං පාචිත්තිය”න්ති.",
+   "latin": "“yo pana bhikkhu kosiyamissakaṃ santhataṃ kārāpeyya, nissaggiyaṃ pācittiya”nti.",
+   "content_hash": "eb5b7235bf01702149144fd86305484d43496817c779ba017529742188244d84",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      67
+     ],
+     "latin": [
+      0,
+      75
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. යො පනාති යො යාදිසො -පෙ-",
+   "latin": "2. yo panāti yo yādiso -pe-",
+   "content_hash": "28b1aec82e73126e31da77a68bf1deeb5a8894a7954ab7578623a1dc5d5ff996",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      9
+     ],
+     "latin": [
+      3,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛූති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතො භික්ඛූති.",
+   "latin": "bhikkhūti -pe- ayaṃ imasmiṃ atthe adhippeto bhikkhūti.",
+   "content_hash": "f68a15e5f6a5c783f967d361956044f6afa34cbd0800c5c19240929782317508",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      6
+     ],
+     "latin": [
+      0,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සන්ථතං නාම: සන්ථරිත්වා කතං හොති අවායිමං.",
+   "latin": "santhataṃ nāma: santharitvā kataṃ hoti avāyimaṃ.",
+   "content_hash": "fca14da5217d6a372cdea157992312e9d316c5ed46a23df0265c316ee12c6272",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      6
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 554,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කාරාපෙය්යාති එකෙනපි කොසියංසුනා - මිස්සෙත්වා කරොති වා කාරාපෙති වා, පයොගෙ දුක්කටං: පටිලාභෙන නිස්සග්ගියං හොති. නිස්සජිතබ්බං සඞ්ඝස්ස වා ගණස්ස වා පුග්ගලස්ස වා. එවඤ්ච පන භික්ඛවෙ නිස්සජිතබ්බං: “ඉදං මෙ භන්තෙ කොසියමිස්සකං සන්ථතං කාරාපිතං නිස්සග්ගියං, ඉමාහං සඞ්ඝස්ස නිස්සජාමීති, දදෙය්යාති, දදෙය්යුන්ති, ආයස්මතො දම්මී’ති.",
+   "latin": "kārāpeyyāti ekenapi kosiyaṃsunā - missetvā karoti vā kārāpeti vā, payoge dukkaṭaṃ: paṭilābhena nissaggiyaṃ hoti. nissajitabbaṃ saṅghassa vā gaṇassa vā puggalassa vā. evañca pana bhikkhave nissajitabbaṃ: “idaṃ me bhante kosiyamissakaṃ santhataṃ kārāpitaṃ nissaggiyaṃ, imāhaṃ saṅghassa nissajāmīti, dadeyyāti, dadeyyunti, āyasmato dammī’ti.",
+   "content_hash": "dc8389a75e6d434cb0f65b54572a447f9bd019739756a1e76c684385b89f25c4",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 556,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අත්තනා විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අත්තනා විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අඤ්ඤස්සත්ථාය කරොති වා කාරාපෙති වා, ආපත්ති දුක්කටස්ස. අඤ්ඤෙන කතං පටිලභිත්වා පරිභුඤ්ජති, ආපත්ති දුක්කටස්ස.",
+   "latin": "3. attanā vippakataṃ attanā pariyosāpeti, nissaggiyaṃ pācittiyaṃ. attanā vippakataṃ parehi pariyosāpeti, nissaggiyaṃ pācittiyaṃ. parehi vippakataṃ attanā pariyosāpeti, nissaggiyaṃ pācittiyaṃ. parehi vippakataṃ parehi pariyosāpeti, nissaggiyaṃ pācittiyaṃ. aññassatthāya karoti vā kārāpeti vā, āpatti dukkaṭassa. aññena kataṃ paṭilabhitvā paribhuñjati, āpatti dukkaṭassa.",
+   "content_hash": "1688017fe27a6297b166154ffeaeb1f16d1425987dec3925aa5442f1c5117b75",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 556,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අනාපත්ති විතානං වා භුම්මත්ථරණං වා සාණිපාකාරං වා භිසිං වා බිබ්බොහනං වා කරොති, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "4. anāpatti vitānaṃ vā bhummattharaṇaṃ vā sāṇipākāraṃ vā bhisiṃ vā bibbohanaṃ vā karoti, ummattakassa, ādikammikassāti.",
+   "content_hash": "e82653bc7c936b60597437e1243d27b6e9f86d52efa1974abb1de9b5d3c252d2",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 556,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "කොසියසික්ඛාපදං නිට්ඨිතං.",
+   "latin": "kosiyasikkhāpadaṃ niṭṭhitaṃ.",
+   "content_hash": "f8595b9d6e471c593a0bb5b9ffe13081d2c21d8a8e7067b3733a4b3c9b504ce2",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

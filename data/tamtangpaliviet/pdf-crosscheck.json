@@ -1,0 +1,233 @@
+{
+ "note": "Đối chiếu máy với 3 tệp PDF của ngài Indacanda (21/12/2026). \"manual\": Sư/TK1 xem tay, thắng kết quả máy.",
+ "results": [
+  {
+   "id": "bi-vb-1-1",
+   "unit": 12,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bi-vb-2-9",
+   "unit": 16,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 6
+  },
+  {
+   "id": "bi-vb-4-2-3",
+   "unit": 15,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 2
+  },
+  {
+   "id": "bi-vb-4-6-2",
+   "unit": 2,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bi-vb-front",
+   "unit": 193,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 3
+  },
+  {
+   "id": "bu-vb-1",
+   "unit": 2,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-2-1",
+   "unit": 186,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-2-2",
+   "unit": 74,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-2-2",
+   "unit": 187,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-2-3",
+   "unit": 166,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-3-2",
+   "unit": 82,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 8
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 10,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 15,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 19,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-3-4",
+   "unit": 2,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-3-8",
+   "unit": 55,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 2
+  },
+  {
+   "id": "bu-vb-4-1",
+   "unit": 34,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-6-1-2",
+   "unit": 22,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 3
+  },
+  {
+   "id": "bu-vb-6-1-7",
+   "unit": 24,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-6-1-8",
+   "unit": 54,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-6-2-2",
+   "unit": 2,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 6
+  },
+  {
+   "id": "bu-vb-6-3-5",
+   "unit": 1,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-6-6-3",
+   "unit": 2,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 1
+  },
+  {
+   "id": "bu-vb-8-2-10",
+   "unit": 4,
+   "status": "pdf_co",
+   "bad_in_pdf": 2,
+   "good_in_pdf": 5
+  },
+  {
+   "id": "bu-vb-8-2-9",
+   "unit": 4,
+   "status": "pdf_co",
+   "bad_in_pdf": 2,
+   "good_in_pdf": 5
+  },
+  {
+   "id": "bu-vb-8-7-15",
+   "unit": 14,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-8-7-15",
+   "unit": 24,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-8-7-9",
+   "unit": 7,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 0
+  },
+  {
+   "id": "bu-vb-ay2",
+   "unit": 14,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 4
+  },
+  {
+   "id": "bu-vb-front-v1",
+   "unit": 57,
+   "status": "pdf_co",
+   "bad_in_pdf": 1,
+   "good_in_pdf": 10
+  },
+  {
+   "id": "bu-vb-front-v1",
+   "unit": 330,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 3
+  },
+  {
+   "id": "bu-vb-front-v2",
+   "unit": 237,
+   "status": "pdf_dung",
+   "bad_in_pdf": 0,
+   "good_in_pdf": 3
+  }
+ ],
+ "manual": {
+  "bu-vb-2-4|1": "PDF Pārājika (ttpv_01_Pr): thân sách ghi \"2. 4. CHƯƠNG PĀRĀJIKA THỨ TƯ\", mục lục ghi \"ĐIỀU PĀRĀJIKA THỨ TƯ\"; tập Ni ghi \"1. 4. ĐIỀU\". Chữ \"CHƯƠNG\" là của bản in.",
+  "bu-vb-6-4-4-b|1": "PDF Pācittiya (ttpv_02_Pc_I): hai tiêu đề đều ghi \"6. 4. 4.\" (điều học về người mẹ của Kāṇā và điều học thứ nhất về ngăn vật thực). Số trùng là của bản in."
+ }
+}

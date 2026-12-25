@@ -1,0 +1,26 @@
+{
+ "text_id": "bu-vb-2",
+ "bjt": "data/bjt/batch/bu-vb-2.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Pārājika 1: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k2": [
+    "câu này nguồn đặt trong ngoặc vuông, kèm chú thích là các sách không thấy có"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 1, "71ce0049c5e442a9"],
+   [1, 1, "6bc54f13bea593dc"]
+  ],
+  "k2": [
+   [2, 6, "110487b23000e2a2"]
+  ]
+ }
+}

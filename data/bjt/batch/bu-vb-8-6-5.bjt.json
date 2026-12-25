@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-6-5",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   534
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p534-1",
+   "marker": "1",
+   "page": 534,
+   "native": "කොකනුදෙ – කත්ථචි",
+   "latin": "kokanude – katthaci"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 6. 5.",
+   "latin": "8. 6. 5.",
+   "content_hash": "349f281e0dd327d14841ee9d6eebb34684e42913b2b7149d8239436e49a0618c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා භග්ගෙසු විහරති සුසුමාරගිරෙ භෙසකලාවනෙ මිගදායෙ. තෙන ඛො පන සමයෙන භික්ඛූ කොකනදෙ පාසාදෙ සාමිසෙන හත්ථෙන පානීයථාලකං පටිගණ්හන්ති. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති “කථං හි නාම සමණා සක්යපුත්තියා සාමිසෙන හත්ථෙන පානීයථාලකං පටිග්ගහෙස්සන්ති සෙය්යථාපි ගිහී කාමභොගිනො”ති.",
+   "latin": "1. tena samayena buddho bhagavā bhaggesu viharati susumāragire bhesakalāvane migadāye. tena kho pana samayena bhikkhū kokanade pāsāde sāmisena hatthena pānīyathālakaṃ paṭigaṇhanti. manussā ujjhāyanti khīyanti vipācenti “kathaṃ hi nāma samaṇā sakyaputtiyā sāmisena hatthena pānīyathālakaṃ paṭiggahessanti seyyathāpi gihī kāmabhogino”ti.",
+   "content_hash": "4dcd07749585dfdac8dcf066d766b38548323d546855e599a7c02f1b8891ebb1",
+   "note_refs": [
+    {
+     "ref": "p534-1",
+     "native_offset": 100,
+     "latin_offset": 126
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      25,
+      32
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      40,
+      69
+     ],
+     "latin": [
+      50,
+      85
+     ]
+    },
+    {
+     "native": [
+      94,
+      100
+     ],
+     "latin": [
+      118,
+      126
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. අස්සොසුං ඛො භික්ඛූ තෙසං මනුස්සානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං. යෙ තෙ භික්ඛූ අප්පිච්ඡා -පෙ- තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති “කථං හි නාම භික්ඛූ සාමිසෙන හත්ථෙන පානීයථාලකං පටිග්ගහෙස්සන්තී”ති -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛූ සාමිසෙන හත්ථෙන පානීයථාලකං පටිගණ්හන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම තෙ භික්ඛවෙ මොඝපුරිසා සාමිසෙන හත්ථෙන පානීයථාලකං පටිග්ගහෙස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "2. assosuṃ kho bhikkhū tesaṃ manussānaṃ ujjhāyantānaṃ khīyantānaṃ vipācentānaṃ. ye te bhikkhū appicchā -pe- te ujjhāyanti khīyanti vipācenti “kathaṃ hi nāma bhikkhū sāmisena hatthena pānīyathālakaṃ paṭiggahessantī”ti -pe- saccaṃ kira bhikkhave bhikkhū sāmisena hatthena pānīyathālakaṃ paṭigaṇhantīti. saccaṃ bhagavā. vigarahi buddho bhagavā -pe- kathaṃ hi nāma te bhikkhave moghapurisā sāmisena hatthena pānīyathālakaṃ paṭiggahessanti. netaṃ bhikkhave appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "7a33da76f31f24da6b0983ae2a6843732cc6b908287e98fbb0e28bac2694c9dc",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සාමිසෙන හත්ථෙන පානීයථාලකං පටිග්ගහෙස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na sāmisena hatthena pānīyathālakaṃ paṭiggahessāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "9b086db8f2f734cd919219dff0b47fc3a4c1b9f620db44b1a8c285d6599fa61d",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      59
+     ],
+     "latin": [
+      0,
+      69
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. න සාමිසෙන හත්ථෙන පානීයථාලකො පටිග්ගහෙතබ්බො. යො අනාදරියං පටිච්ච සාමිසෙන හත්ථෙන පානීයථාලකං පටිග්ගණ්හාති ආපත්ති දුක්කටස්ස.",
+   "latin": "3. na sāmisena hatthena pānīyathālako paṭiggahetabbo. yo anādariyaṃ paṭicca sāmisena hatthena pānīyathālakaṃ paṭiggaṇhāti āpatti dukkaṭassa.",
+   "content_hash": "66670481c780b44043695c80bf75e4901c7da05ac6448a8ab3d5e64da92e4ea5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, ධොවිස්සාමීති වා ධොවාපෙස්සාමීති වා පටිගණ්හාති, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, dhovissāmīti vā dhovāpessāmīti vā paṭigaṇhāti, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "d06e39720d4040bd30f76bc6e8a0f351355b4a1909970fc416f1d6c431fa352c",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "පඤ්චමසික්ඛාපදං.",
+   "latin": "pañcamasikkhāpadaṃ.",
+   "content_hash": "a3386c7553219c1023e5b353247cf17a1f6be22540c2106b5c27fbe6ef4aaf2b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

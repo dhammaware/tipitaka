@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-5-3-4",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-4.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "87e2c54d36afce95ad4e4e03384d35116212c393ac1a10d337b610340d4a80cc",
+  "pages": [
+   612,
+   614,
+   616
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p612-1",
+   "marker": "1",
+   "page": 612,
+   "native": "අනට්ඨසඤ්ඤි – මඡසං",
+   "latin": "anaṭṭhasaññi – machasaṃ"
+  },
+  {
+   "id": "p612-2",
+   "marker": "2",
+   "page": 612,
+   "native": "පටිකච්චෙව – මඡසං",
+   "latin": "paṭikacceva – machasaṃ"
+  },
+  {
+   "id": "p614-1",
+   "marker": "1",
+   "page": 614,
+   "native": "නිවාසත්ථං – කත්ථචි",
+   "latin": "nivāsatthaṃ – katthaci"
+  },
+  {
+   "id": "p616-1",
+   "marker": "1",
+   "page": 616,
+   "native": "නාහජ – කත්ථචි",
+   "latin": "nāhaja – katthaci"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 612,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "5. 3. 4.",
+   "latin": "5. 3. 4.",
+   "content_hash": "ade4cb42377aa977c4b051c44f5e5a5bead2273ff9c327cafb0ecdce778577b1",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 612,
+    "entry": 7
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "වස්සිකසාටික සික්ඛාපදං.",
+   "latin": "vassikasāṭika sikkhāpadaṃ.",
+   "content_hash": "3048d85ffd4cf69ae296cd85c9951c14c36af04b0bd7c4041233d2ddf00905b0",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 612,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භගවතා භික්ඛූනං වස්සිකසාටිකා අනුඤ්ඤාතා හොති. ඡබ්බග්ගියා භික්ඛූ “භගවතා වස්සිකසාටිකා අනුඤ්ඤාතා”ති, පටිගච්චෙව වස්සිකසාටිකචීවරං පරියෙසන්ති, පටිකච්චෙව කත්වා නිවාසෙන්ති. ජිණ්ණාය වස්සිකසාටිකාය නග්ගා කායං ඔවස්සාපෙන්ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම ඡබ්බග්ගියා භික්ඛූ පටිගච්චෙව වස්සිකසාටිකචීවරං පරියෙසිස්සන්ති, පටිගච්චෙව කත්වා නිවාසෙස්සන්ති, ජිණ්ණායවස්සිකසාටිකාය නග්ගා කායං ඔවස්සාපෙස්සන්තී”ති. අථ ඛො තෙ භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං “සච්චං කිර තුම්හෙ භික්ඛවෙ පටිගච්චෙව වස්සිකසාටිකචීවරං පරියෙසථ, පටිගච්චෙව කත්වා නිවාසෙථ, ජිණ්ණාය වස්සිකසාටිකාය නග්ගා කායං ඔවස්සාපෙථා”ති? “සච්චං භගවා”ති? විගරහි බුද්ධො භගවා: “කථං හි නාම තුම්හෙ මොඝපුරිසා පටිගච්චෙව වස්සිකසාටිකචීවරං පරියෙසිස්සථ, පටිගච්චෙව කත්වා නිවාසෙස්සථ, ජිණ්ණාය වස්සිකසාටිකාය නග්ගා කායං ඔවස්සාපෙස්සථ. නෙතං මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ”.",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena bhagavatā bhikkhūnaṃ vassikasāṭikā anuññātā hoti. chabbaggiyā bhikkhū “bhagavatā vassikasāṭikā anuññātā”ti, paṭigacceva vassikasāṭikacīvaraṃ pariyesanti, paṭikacceva katvā nivāsenti. jiṇṇāya vassikasāṭikāya naggā kāyaṃ ovassāpenti. ye te bhikkhū appicchā te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma chabbaggiyā bhikkhū paṭigacceva vassikasāṭikacīvaraṃ pariyesissanti, paṭigacceva katvā nivāsessanti, jiṇṇāyavassikasāṭikāya naggā kāyaṃ ovassāpessantī”ti. atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ “saccaṃ kira tumhe bhikkhave paṭigacceva vassikasāṭikacīvaraṃ pariyesatha, paṭigacceva katvā nivāsetha, jiṇṇāya vassikasāṭikāya naggā kāyaṃ ovassāpethā”ti? “saccaṃ bhagavā”ti? vigarahi buddho bhagavā: “kathaṃ hi nāma tumhe moghapurisā paṭigacceva vassikasāṭikacīvaraṃ pariyesissatha, paṭigacceva katvā nivāsessatha, jiṇṇāya vassikasāṭikāya naggā kāyaṃ ovassāpessatha. netaṃ moghapurisā appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha”.",
+   "content_hash": "96d2dd45c39246b1a9e46fa3bbaae75f26534f2a3ef35573f143baab5a15dfb0",
+   "note_refs": [
+    {
+     "ref": "p612-2",
+     "native_offset": 192,
+     "latin_offset": 228
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    },
+    {
+     "native": [
+      131,
+      141
+     ],
+     "latin": [
+      159,
+      170
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“මාසො සෙසො ගිම්හානන්ති භික්ඛුනා වස්සිකසාටිකචීවරං පරියෙසිතබ්බං. අද්ධමාසො සෙසො ගිම්හානන්ති කත්වා නිවාසෙතබ්බං.  ඔරෙන චෙ මාසො සෙසො ගිම්හානන්ති වස්සිකසාටිකචීවරං පරියෙසෙය්ය, ඔරෙනද්ධමාසො සෙසො ගිම්හානන්ති කත්වා නිවාසෙය්ය, නිස්සග්ගියං පාචිත්තිය”න්ති.",
+   "latin": "“māso seso gimhānanti bhikkhunā vassikasāṭikacīvaraṃ pariyesitabbaṃ. addhamāso seso gimhānanti katvā nivāsetabbaṃ.  orena ce māso seso gimhānanti vassikasāṭikacīvaraṃ pariyeseyya, orenaddhamāso seso gimhānanti katvā nivāseyya, nissaggiyaṃ pācittiya”nti.",
+   "content_hash": "83ef412060d83d8bd17074bdf4a40ff96c0fa25a8dead29ace114dd2b77541e2",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      61
+     ],
+     "latin": [
+      0,
+      67
+     ]
+    },
+    {
+     "native": [
+      63,
+      106
+     ],
+     "latin": [
+      69,
+      113
+     ]
+    },
+    {
+     "native": [
+      108,
+      236
+     ],
+     "latin": [
+      115,
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. මාසො සෙසො ගිම්හානන්ති භික්ඛුනා වස්සිකසාටිකචීවරං පරියෙසිතබ්බන්ති. යෙ මනුස්සා පුබ්බෙපි වස්සිකසාටිකචීවරං දෙන්ති තෙ උපසඞ්කමිත්වා එවමස්සු වචනීයා: “කාලො වස්සිකසාටිකාය, සමයො වස්සිකසාටිකාය, “අඤ්ඤෙපි මනුස්සා වස්සිකසාටිකචීවරං දෙන්තී”ති. න වත්තබ්බා: “දෙථ මෙ වස්සිකසාටිකචීවරං, ආහරථ මෙ වස්සිකසාටිකචීවරං, පරිවත්තෙථ මෙ වස්සිකසාටිකචීවරං, චෙතාපෙථ මෙ වස්සිකසාටිකචීවරන්ති.”",
+   "latin": "2. māso seso gimhānanti bhikkhunā vassikasāṭikacīvaraṃ pariyesitabbanti. ye manussā pubbepi vassikasāṭikacīvaraṃ denti te upasaṅkamitvā evamassu vacanīyā: “kālo vassikasāṭikāya, samayo vassikasāṭikāya, “aññepi manussā vassikasāṭikacīvaraṃ dentī”ti. na vattabbā: “detha me vassikasāṭikacīvaraṃ, āharatha me vassikasāṭikacīvaraṃ, parivattetha me vassikasāṭikacīvaraṃ, cetāpetha me vassikasāṭikacīvaranti.”",
+   "content_hash": "b0f1d5aa26f15db04d1651d95839fca8411c37f6fe7e00a6379efeaa3e07c7be",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      1,
+      62
+     ],
+     "latin": [
+      1,
+      68
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අද්ධමාසො සෙසො ගිම්හානන්ති කත්වා නිවාසෙතබ්බන්ති. අද්ධමාසෙ සෙසෙ ගිම්හානෙ කත්වා නිවාසෙතබ්බං.",
+   "latin": "addhamāso seso gimhānanti katvā nivāsetabbanti. addhamāse sese gimhāne katvā nivāsetabbaṃ.",
+   "content_hash": "52409208d4d34da91524110ccd4570abb7cf9177cd017e8aae28c6ff37c0f472",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      42
+     ],
+     "latin": [
+      0,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඔරෙන චෙ මාසො සෙසො ගිම්හානන්ති අතිරෙකමාසෙ සෙස ගිම්හානෙ වස්සිකසාටිකචීවරං පරියෙසති, නිස්සග්ගියං පාචිත්තියං.",
+   "latin": "orena ce māso seso gimhānanti atirekamāse sesa gimhāne vassikasāṭikacīvaraṃ pariyesati, nissaggiyaṃ pācittiyaṃ.",
+   "content_hash": "bbd378ee3523dffb67d9de5f62db928be69ab08583bdceacda20ef36dd6f3a27",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      25
+     ],
+     "latin": [
+      0,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඔරෙනද්ධමාසො සෙසො ගිම්හානන්ති අතිරෙකද්ධමාසෙ සෙසෙ ගිම්හානෙ කත්වා නිවාසෙති, නිස්සග්ගියං හොති. නිස්සජිතබ්බං සඞ්ඝස්ස වා ගණස්ස වා පුග්ගලස්ස වා. එවඤ්ච පන භික්ඛවෙ නිස්සජ්ජිතබ්බං: “ඉදං මෙ භන්තෙ වස්සිකසාටිකචීවරං අතිරෙකමාසෙ සෙසෙ ගිම්හානෙ පරියිට්ඨං, අතිරෙකද්ධමාසෙ සෙසෙ ගිම්හානෙ කත්වා පරිදහිතං නිස්සග්ගියං. ඉමාහං සඞ්ඝස්ස නිස්සජාමී”ති-දදෙය්යාති-දදෙය්යුන්ති-ආයස්මතො දම්මී”ති.",
+   "latin": "orenaddhamāso seso gimhānanti atirekaddhamāse sese gimhāne katvā nivāseti, nissaggiyaṃ hoti. nissajitabbaṃ saṅghassa vā gaṇassa vā puggalassa vā. evañca pana bhikkhave nissajjitabbaṃ: “idaṃ me bhante vassikasāṭikacīvaraṃ atirekamāse sese gimhāne pariyiṭṭhaṃ, atirekaddhamāse sese gimhāne katvā paridahitaṃ nissaggiyaṃ. imāhaṃ saṅghassa nissajāmī”ti-dadeyyāti-dadeyyunti-āyasmato dammī”ti.",
+   "content_hash": "fded110ca6a9f977faf3b4d29d002159d1709d67c0221d1be216fff2a8d4c69a",
+   "note_refs": [
+    {
+     "ref": "p614-1",
+     "native_offset": 280,
+     "latin_offset": 305
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      24
+     ],
+     "latin": [
+      0,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අතිරෙකමාසෙ සෙසෙ ගිම්හානෙ අතිරෙකසඤ්ඤී, වස්සිකසාටිකචීවරං පරියෙසති, නිස්සග්ගියං පාචිත්තියං. අතිරෙකමාසෙ සෙසෙ ගිම්හානෙ වෙමතිකො වස්සිකසාටිකචීවරං පරියෙසති, නිස්සග්ගියං පාචිත්තියං. අතිරෙකමාසෙ සෙසෙ ගිම්හානෙ ඌනකසඤ්ඤී, වස්සිකසාටිකචීවරං පරියෙසති, නිස්සග්ගියං පාචිත්තියං.",
+   "latin": "3. atirekamāse sese gimhāne atirekasaññī, vassikasāṭikacīvaraṃ pariyesati, nissaggiyaṃ pācittiyaṃ. atirekamāse sese gimhāne vematiko vassikasāṭikacīvaraṃ pariyesati, nissaggiyaṃ pācittiyaṃ. atirekamāse sese gimhāne ūnakasaññī, vassikasāṭikacīvaraṃ pariyesati, nissaggiyaṃ pācittiyaṃ.",
+   "content_hash": "7f3663b959e9b3c82381691cc2d59ffe3a46c7340bc8c5e25ac5922fe7ef760c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අතිරෙකද්ධමාසෙ සෙසෙ ගිම්හානෙ අතිරෙකසඤ්ඤී කත්වා නිවාසෙති, නිස්සග්ගියං පාචිත්තියං. අතිරෙකද්ධමාසෙ සෙසෙ ගිම්හානෙ වෙමතිකො කත්වා නිවාසෙති, නිස්සග්ගියං පාචිත්තියං. අතිරෙකද්ධමාසෙ සෙසෙ ගිම්හානෙ ඌනකසඤ්ඤී කත්වා නිවාසෙති, නිස්සග්ගියං පාචිත්තියං.",
+   "latin": "4. atirekaddhamāse sese gimhāne atirekasaññī katvā nivāseti, nissaggiyaṃ pācittiyaṃ. atirekaddhamāse sese gimhāne vematiko katvā nivāseti, nissaggiyaṃ pācittiyaṃ. atirekaddhamāse sese gimhāne ūnakasaññī katvā nivāseti, nissaggiyaṃ pācittiyaṃ.",
+   "content_hash": "f15483d0f2feb8bc22bee31cda8ecef6bbff8bc76f5d52518f889709281ac513",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. සතියා වස්සිකසාටිකාය නග්ගො කායං ඔවස්සාපෙති, ආපත්ති දුක්කටස්ස. ඌනකමාසෙ සෙසෙ ගිම්හානෙ අතිරෙකසඤ්ඤී, ආපත්ති දුක්කටස්ස. ඌනකමාසෙ සෙසෙ ගිම්හානෙ වෙමතිකො, ආපත්ති දුක්කටස්ස. ඌනකමාසෙ සෙසෙ ගිම්හානෙ ඌනකසඤ්ඤී, අනාපත්ති.",
+   "latin": "5. satiyā vassikasāṭikāya naggo kāyaṃ ovassāpeti, āpatti dukkaṭassa. ūnakamāse sese gimhāne atirekasaññī, āpatti dukkaṭassa. ūnakamāse sese gimhāne vematiko, āpatti dukkaṭassa. ūnakamāse sese gimhāne ūnakasaññī, anāpatti.",
+   "content_hash": "ae5553669761542d290efb7265e50fb3e40c088faf5eb69871097a1046dbd562",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 614,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 6,
+   "native": "6. ඌනකද්ධමාසෙ සෙසෙ ගිම්හානෙ අතිරෙකසඤ්ඤී, ආපත්ති දුක්කටස්ස. ඌනකද්ධමාසෙ සෙසෙ ගිම්හානෙ වෙමතිකො, ආපත්ති දුක්කටස්ස. ඌනකද්ධමාසෙ සෙසෙ ගිම්හානෙ ඌනකසඤ්ඤී, අනාපත්ති.",
+   "latin": "6. ūnakaddhamāse sese gimhāne atirekasaññī, āpatti dukkaṭassa. ūnakaddhamāse sese gimhāne vematiko, āpatti dukkaṭassa. ūnakaddhamāse sese gimhāne ūnakasaññī, anāpatti.",
+   "content_hash": "27fa0b2e5064563ae54adf239dc2ec8774f07a970497ba08cb451c69bd354ee8",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 616,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 7,
+   "native": "7. අනාපත්ති මාසො සෙසො ගිම්හානන්ති වස්සිකසාටිකචීවරං පරියෙසති , අද්ධමාසො සෙසො ගිම්හානන්ති කත්වා නිවාසෙති, ඌනකමාසො සෙසො ගිම්හානන්ති වස්සිකසාටිකචීවරං පරියෙසති, ‘ඌනකද්ධමාසො සෙසො ගිම්හානන්ති කත්වා නිවාසෙති, පරියිට්ඨාය වස්සිකසාටිකාය වස්සං උක්කඩ්ඪියති, නිවත්ථාය වස්සිකසාටිකාය වස්සං උක්කඩ්ඪියති, ධොවිත්වා නික්ඛිපිතබ්බං. සමයෙන නිවාසෙතබ්බං, අච්ඡින්නචීවරස්ස, නට්ඨචීවරස්ස, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "7. anāpatti māso seso gimhānanti vassikasāṭikacīvaraṃ pariyesati , addhamāso seso gimhānanti katvā nivāseti, ūnakamāso seso gimhānanti vassikasāṭikacīvaraṃ pariyesati, ‘ūnakaddhamāso seso gimhānanti katvā nivāseti, pariyiṭṭhāya vassikasāṭikāya vassaṃ ukkaḍḍhiyati, nivatthāya vassikasāṭikāya vassaṃ ukkaḍḍhiyati, dhovitvā nikkhipitabbaṃ. samayena nivāsetabbaṃ, acchinnacīvarassa, naṭṭhacīvarassa, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "c564947d4e6262882b6044cb8ed6ab9b4daa38fed5731b1d53e1558cdf3398d2",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 616,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "වස්සිකසාටිකසික්ඛාපදං නිට්ඨිතං.",
+   "latin": "vassikasāṭikasikkhāpadaṃ niṭṭhitaṃ.",
+   "content_hash": "67bb0cf0285497cca1743cdec610c94d892136a16634053f4d01eebc891b53ab",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

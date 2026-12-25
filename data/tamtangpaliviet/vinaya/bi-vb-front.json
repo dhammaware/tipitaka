@@ -1,0 +1,2860 @@
+{
+ "schema": 2,
+ "id": "bi-vb-front",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "TAM TẠNG PĀLI - VIỆT tập 3",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu Ni",
+  "volume": 3,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/03/03_00.html",
+  "source_anchor": null,
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "9d18b6d97479738d1d631b4b53e2daa4720330e731fe9c7408f1d3bb981b658f",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 193,
+    "kind": "repeated_word",
+    "before": "- Saṅghādisesa: tội tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+    "after": "- Saṅghādisesa: tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+    "find": "tội tội",
+    "replace": "tội",
+    "note": "Sư xác nhận 21/12/2026: thừa một chữ \"tội\" (\"tội tăng tàn\").",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "TAM TẠNG PĀLI - VIỆT tập 3",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "PHÂN TÍCH GIỚI TỲ KHƯU NI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "center",
+   "vi": "ẤN BẢN 2013",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "center",
+   "vi": "Người Dịch: Tỳ khưu Indacanda",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "(Đọc với font VU- Times và Acrobat Reader)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "(Văn Bản Song Ngữ Pāli - Việt)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "heading",
+   "vi": "MỤC LỤC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "LỜI GIỚI THIỆU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "1. CHƯƠNG PĀRĀJIKA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "1. 1. - Điều Pārājika thứ nhất",
+   "italic": [
+    "Pārājika"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "1. 2. - Điều Pārājika thứ nhì",
+   "italic": [
+    "Pārājika"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "1. 3. - Điều Pārājika thứ ba",
+   "italic": [
+    "Pārājika"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "1. 4. - Điều Pārājika thứ tư",
+   "italic": [
+    "Pārājika"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "2. MƯỜI BẢY ĐIỀU (SAṄGHĀDISESA)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "2. 1. - Điều Saṅghādisesa thứ nhất",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "2. 2. - Điều Saṅghādisesa thứ nhì",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "2. 3. - Điều Saṅghādisesa thứ ba",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "2. 4. - Điều Saṅghādisesa thứ tư",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "2. 5. - Điều Saṅghādisesa thứ năm",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "2. 6. - Điều Saṅghādisesa thứ sáu",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "2. 7. - Điều Saṅghādisesa thứ bảy",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "2. 8. - Điều Saṅghādisesa thứ tám",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "2. 9. - Điều Saṅghādisesa thứ chín",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "2. 10. - Điều Saṅghādisesa thứ mười",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "center",
+   "vi": "3. CÁC ĐIỀU HỌC NISSAGGIYA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "3. 1. - Điều học thứ nhất",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "3. 2. - Điều học thứ nhì",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "3. 3. - Điều học thứ ba",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "3. 4. - Điều học thứ tư",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "3. 5. - Điều học thứ năm",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "3. 6. - Điều học thứ sáu",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "3. 7. - Điều học thứ bảy",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "3. 8. - Điều học thứ tám",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "3. 9. - Điều học thứ chín",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "3. 10. - Điều học thứ mười",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "3. 11. - Điều học thứ mười một",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "3. 12. - Điều học thứ mười hai",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "center",
+   "vi": "4. CHƯƠNG PĀCITTIYA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "center",
+   "vi": "4. 1. Phẩm Tỏi",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "4. 1. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "4. 1. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "4. 1. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "4. 1. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "4. 1. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "4. 1. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "4. 1. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "4. 1. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "4. 1. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "4. 1. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "center",
+   "vi": "4. 2. Phẩm Bóng Tối",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "4. 2. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "4. 2. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "4. 2. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "4. 2. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "4. 2. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "4. 2. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "4. 2. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "4. 2. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "4. 2. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "4. 2. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "center",
+   "vi": "4. 3. Phẩm Lõa Thể",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "4. 3. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "4. 3. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "4. 3. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "4. 3. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "4. 3. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "4. 3. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "4. 3. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "4. 3. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "4. 3. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "4. 3. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "center",
+   "vi": "4. 4. Phẩm Nằm Chung",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "4. 4. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "4. 4. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "4. 4. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "4. 4. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "4. 4. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "4. 4. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "4. 4. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "4. 4. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "4. 4. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "4. 4. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "center",
+   "vi": "4. 5. Phẩm Nhà Triển Lãm Tranh",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "4. 5. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "4. 5. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "4. 5. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "4. 5. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "4. 5. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "4. 5. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "4. 5. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "4. 5. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "4. 5. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "4. 5. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "center",
+   "vi": "4. 6. Phẩm Tu Viện",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "4. 6. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "4. 6. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "4. 6. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "4. 6. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "4. 6. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "4. 6. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "4. 6. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "4. 6. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "4. 6. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "4. 6. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "center",
+   "vi": "4. 7. Phẩm Sản Phụ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "4. 7. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "4. 7. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "4. 7. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "4. 7. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "4. 7. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "4. 7. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "4. 7. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "4. 7. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "4. 7. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "4. 7. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "center",
+   "vi": "4. 8. Phẩm Thiếu Nữ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "4. 8. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "4. 8. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "body",
+   "vi": "4. 8. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "body",
+   "vi": "4. 8. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "4. 8. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "4. 8. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "4. 8. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "4. 8. 8. - Điều học thứ tám",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "4. 8. 9. - Điều học thứ chín",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "4. 8. 10. - Điều học thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "4. 8. 11. - Điều học thứ mười một",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "4. 8. 12. - Điều học thứ mười hai",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "4. 8. 13. - Điều học thứ mười ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "center",
+   "vi": "4. 9. Phẩm Dù Dép",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "4. 9. 1. - Điều học thứ nhất",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "4. 9. 2. - Điều học thứ nhì",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "4. 9. 3. - Điều học thứ ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "4. 9. 4. - Điều học thứ tư",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "4. 9. 5. - Điều học thứ năm",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "4. 9. 6. - Điều học thứ sáu",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "4. 9. 7. - Điều học thứ bảy",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "4. 9. 8 - 9 - 10. Điều học thứ tám - thứ chín - thứ mười",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "4. 9. 11. - Điều học thứ mười một",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "body",
+   "vi": "4. 9. 12. - Điều học thứ mười hai",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "4. 9. 13. - Điều học thứ mười ba",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "center",
+   "vi": "5. CÁC ĐIỀU PĀṬIDESANĪYA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "5. 1. - Điều pāṭidesanīya thứ nhất",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "5. 2 - 8. - Điều pāṭidesanīya thứ hai - thứ tám",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "center",
+   "vi": "6. CÁC ĐIỀU SEKHIYA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "Điều học thứ nhất ... Điều học thứ bảy mươi lăm",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "center",
+   "vi": "7. CÁC PHÁP DÀN XẾP TRANH TỤNG",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "heading",
+   "vi": "LỜI GIỚI THIỆU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "Phân Tích Giới Tỳ Khưu Ni (Bhikkhunīvibhaṅga) là phần cuối của bộ Pācittiyapāḷi thuộc Tạng Luật (Vinayapiṭaka). Phần này được trình bày riêng thành một tập, và đây là tập thứ ba (TTPV tập 03) tính theo thứ tự ở lược đồ Tam Tạng của Công Trình Ấn Tống Tam Tạng Song Ngữ Pāḷi - Việt.",
+   "italic": [
+    "Bhikkhunīvibhaṅga",
+    "Pācittiyapāḷi",
+    "Vinayapiṭaka"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "body",
+   "vi": "Tuy có tên gọi là Phân Tích Giới Tỳ Khưu Ni nhưng chỉ có những điều học đã được quy định riêng cho tỳ khưu ni (asādhāraṇapaññatti) là được trình bày trong tập này, còn những điều học đã được quy định chung cho tỳ khưu và tỳ khưu ni (sādhāraṇapaññatti) thì cần phải xem ở Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu (TTPV tập 01 và 02).",
+   "italic": [
+    "asādhāraṇapaññatti",
+    "sādhāraṇapaññatti",
+    "Bhikkhuvibhaṅga"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "body",
+   "vi": "Qua Chú Giải Tạng Luật Samantapāsādikā, ngài Buddhaghosa đã giúp chúng ta xác định những điều học được quy định chung này, tuy nhiên thứ tự các điều học trong giới bổn đầy đủ của tỳ khưu ni được trình bày như thế nào không thấy ngài đề cập đến. Muốn biết đầy đủ 311 điều học quy định cho tỳ khưu ni thì cần phải xem Bhikkhunīpātimokkha, tức là giới bổn Pātimokkha của tỳ khưu ni. Giới bổn ấy gồm có các điều học như sau:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "body",
+   "vi": "- 8 Pārājika (ở đây chỉ trình bày 4 điều được quy định riêng)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "- 17 Saṅghādisesa (chỉ trình bày 10 điều được quy định riêng)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "- 30 Nissaggiya Pācittiya (chỉ trình bày 12 điều được quy định riêng)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "- 166 Pācittiya (chỉ trình bày 96 điều được quy định riêng)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "- 8 Pāṭidesanīya (trình bày đầy đủ 8 điều)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "- 75 Sekhiya (tương tợ giới bổn của tỳ khưu)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "- 7 Adhikaraṇasamathā Dhammā (tương tợ giới bổn của tỳ khưu).",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "Qua văn bản Luật này, có một số vấn đề đáng được lưu ý như sau:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "1/- Tỳ khưu ni không có phần giới aniyata. Tỳ khưu và tỳ khưu ni đều có 30 điều nissaggiya pācittiya, tuy rằng có số lượng giống nhau nhưng một số điều học lại khác nhau. Về 75 điều sekhiya và 7 pháp dàn xếp tranh tụng (adhikaraṇasamathā dhammā) thì hoàn toàn giống nhau.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "2/- Đức Phật quy định các điều học cho các tỳ khưu ni thông qua các tỳ khưu. Mỗi khi có sự việc sanh khởi, các tỳ khưu ni đã kể lại sự việc cho các tỳ khưu rồi các tỳ khưu mới trình lên đức Phật. Khi đức Phật quy định điều học, ngài cũng quy định gián tiếp qua các tỳ khưu: “... Và này các tỳ khưu, các tỳ khưu ni hãy phổ biến điều học này ...” Cũng nên lưu ý về thể của động từ sử dụng trong lời nói của đức Phật: Động từ uddissantu trong trường hợp của các tỳ khưu ni thuộc mệnh lệnh cách hàm ý sự chỉ thị, sự ra lệnh, nên được dịch là “hãy,” còn uddisseyyātha áp dụng cho các tỳ khưu thuộc giả định cách có ý nghĩa khuyên bảo được dịch là “nên;” phải chăng việc nói gián tiếp hay trực tiếp là lý do của sự khác biệt này?",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "3/- Trong các câu chuyện ở Tạng Luật, dường như chỉ có bà Mahāpajāpatī Gotamī là chủ động thưa chuyện cùng đức Phật, còn các tỳ khưu ni chỉ lắng nghe và trả lời mỗi khi đức Phật hỏi đến. Các tỳ khưu ni khi đến với đức Phật đều đứng cho dù nghe Pháp. Điều này được ghi nhận ở các đoạn văn “... rồi đứng ở một bên. Khi đã đứng ở một bên...” Và khi từ giã đức Phật, chỉ có phần mô tả việc các tỳ khưu ni đảnh lễ đức Phật, hướng vai phải nhiễu quanh và ra đi, không có đoạn “... từ chỗ ngồi đứng dậy...” Riêng đối với các tỳ khưu, vị tỳ khưu ni cần phải xin phép khi ngồi xuống ở phía trước (điều pācittiya 94).",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "4/- Tội quy định cho tỳ khưu thường được giảm nhẹ so với các tỳ khưu ni trong khi cả hai đều thực hiện hành động phạm tội giống nhau. Ví dụ như việc che giấu tội pārājika của vị khác, tỳ khưu phạm pācittiya điều 64 tỳ khưu ni lại phạm pārājika điều 2, hoặc vị xu hướng theo tà kiến và vẫn không dứt bỏ sau khi được nhắc nhở, tỳ khưu phạm pācittiya điều 68 còn tỳ khưu ni phạm pārājika điều 3, v.v...",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "5/- Tuy nhiên, tỳ khưu ni cũng được hai điều giảm nhẹ là chỉ hầu cận ni sư tế độ hai năm trong khi tỳ khưu tối thiểu phải năm năm hoặc hơn và tỳ khưu ni không phải hành parivāsa khi phạm tội saṅghādisesa, bù lại phải thực hành mānatta nửa tháng ở cả hai hội chúng, trong khi đó tỳ khưu phải hành parivāsa tùy theo số ngày che giấu và chỉ sáu đêm mānatta.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "6/- Vấn đề xuất gia cho người nữ có phần phức tạp hơn: Ví dụ như ni sư tế độ phải đủ mười hai năm thâm niên (điều pācittiya 74) so với tỳ khưu chỉ mười năm. Mỗi hai năm chỉ có thể cho tu lên bậc trên một nữ đệ tử (điều pācittiya 83), việc này không thấy quy định cho tỳ khưu. Sau khi cho tu lên bậc trên xong, cần phải di chuyển vị tân tỳ khưu ni đi xa để tránh trường hợp người chồng bắt lại (điều pācittiya 70).",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "7/- Về phần giới tử ni muốn tu lên bậc trên phải có sự cho phép của cha mẹ và người chồng (đã xuất giá vẫn còn lệ thuộc vào cha mẹ), phải tròn đủ hai mươi tuổi, đã thực hành sáu pháp trong hai năm, và sự truyền pháp tu lên bậc trên cần được tiến hành lần lượt ở cả hai hội chúng. Giới tử ni được chia làm hai hạng: kumārībhūtā có thể hiểu là hạng người nữ chưa có sự tiếp xúc thể xác với người nam và hạng thứ nhì là gihīgatā (nghĩa là người nữ đã đi đến nhà) được dịch là người nữ đã kết hôn; ở phần giải nghĩa từ ngữ ghi là purisantaragatā nghĩa là “người nữ đã đi đến ở giữa (những) người nam.” Nếu vị tỳ khưu ni cho tu lên bậc trên hạng người nữ gihīgatā chưa đủ mười hai năm (ūnadvādasavassā) thì phạm tội điều pācittiya 65. Nên hiểu như thế nào về việc chưa đủ mười hai năm? Lời giải thích của ngài Buddhaghosa cũng không soi sáng được vấn đề. Học giả I. B. Horner đã lý luận nhiều về vấn đề này: Là kém mười hai tuổi? Hay kết hôn chưa đủ 12 năm? Và chọn lấy ý kiến thứ nhì. Đa số dịch giả theo quan điểm này. Tuy nhiên, như thế thì không liên quan gì đến lời giải thích của đức Phật về việc hạng người nữ này khi chưa đủ mười hai năm thì “không có khả năng chịu đựng đối với sự lạnh, sự nóng, ...” Trái lại, chúng tôi hiểu theo nghĩa đơn giản của lời giải nghĩa từ ngữ ở trên là người nữ “có sự tiếp xúc thể xác với người nam” khi bản thân chưa đủ mười hai tuổi. Do thể chất và tâm lý của người nữ vào lứa tuổi ấy chưa được chuẩn bị đầy đủ nên việc người nam xâm phạm tiết hạnh sẽ gây ra những tác hại về tâm sinh lý khiến khả năng chịu đựng của hạng người nữ ấy bị kém đi. Học giả I.B. Horner cho biết rằng ở Ấn Độ có những địa phương vẫn duy trì tập tục cưới gả các cô gái lúc còn tám tuổi.",
+   "italic": [
+    "purisantaragatā"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "8/- Xã hội Ấn Độ thời đó có vẻ rất nguy hiểm đối với nữ giới qua những sự việc bất trắc xảy ra cho các tỳ khưu ni đi riêng lẻ hay nhóm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "9/- Vấn đề thâu hồi Kaṭhina lại được tìm thấy ở bộ Luật này (điều pācittiya 30) thay vì được kết tập ở chương Kaṭhina (Mahāvagga - Đại Phẩm, chương VII).",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "Ngoài ra, còn có một vài điều thắc mắc đã nảy sanh lên như sau:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "body",
+   "vi": "1/- Phải chăng phần Luật dành riêng cho Tỳ Khưu Ni đã được rút gọn lại? Hay nói cách khác, phải chăng có một bộ Luật được kết tập đầy đủ cho tỳ khưu ni để tiện việc học tập? Theo Mahāvagga - Đại Phẩm, vào ngày lễ Uposatha các tỳ khưu không được đọc tụng giới bổn Pātimokkha khi có sự hiện diện của vị tỳ khưu ni (TTPV tập 04, chương II, trang 340). Như thế, các tỳ khưu ni đã đọc tụng riêng theo như ở lời mở đầu và kết thúc của mỗi loại điều học hoặc ở lời kết thúc giới bổn đã xác định rõ. Ngoài ra, cần có sự chuyển đổi về văn tự ở các điều học đã được quy định chung, ví dụ ở điều pārājika thứ nhất phải đọc “yā pana bhikkhunī” thay vì đọc “yo pana bhikkhu,” “antamaso tiracchānagatena” thay vì “antamaso tiracchānagatāya” v.v... cho thấy việc lưu truyền một bộ giới bổn đầy đủ của các tỳ khưu ni là hợp lý. Nếu chấp nhận giả thiết như vậy, phải chăng bộ Luật của tỳ khưu ni đã được rút gọn lại sau khi sự tồn tại của các tỳ khưu ni không còn nữa? Vào thời gian nào?",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "body",
+   "vi": "2/- Ngoại trừ một số sinh hoạt của các tỳ khưu ni qua các câu chuyện, không rõ các hành sự của hội chúng tỳ khưu ni đã được tiến hành như thế nào? Ví dụ như các tỳ khưu ni tụng đọc giới bổn vào lúc nào trong ngày lễ Uposatha? Trước hay sau khi đi nghe giáo giới? Ni viện có xác định ranh giới (sīmā) riêng hay không? Nếu có, các tỳ khưu ni sẽ tự thực hiện lấy hay cần phải có sự giúp đỡ của các tỳ khưu? Trong lúc tra cứu cách giải quyết cho một số vấn đề, chúng tôi đã không tìm được lời giải thích của ngài Buddhaghosa hoặc có giải thích nhưng không rõ ràng. Phải chăng ngài đã không có sự tham khảo với các tỳ khưu ni thời đó? Hay nói theo sự suy diễn là không còn sự sinh hoạt của hội chúng tỳ khưu ni vào thế kỷ thứ 5 sau Công Nguyên ở đảo Laṅkā?",
+   "italic": [
+    "sīmā"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "body",
+   "vi": "Nếu xem xét kỹ lưỡng hai bộ Luật của tỳ khưu và tỳ khưu ni, chúng ta có thể tìm ra những sự khác biệt về tâm lý giữa hai giới tính đã được đức Phật nghiệm ra bằng sự tu chứng và giác ngộ của bản thân. Ngoài ra, sẽ còn có nhiều vấn đề lý thú khác mà bản thân chúng tôi đã bỏ sót hoặc không đủ khả năng để phát hiện.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "body",
+   "vi": "Về hình thức, văn bản Pāḷi Roman được trình bày ở đây đã được phiên âm lại từ văn bản Pāḷi - Sinhala, ấn bản Buddha Jayanti Tripitaka Series của nước quốc giáo Sri Lanka. Nhân đây, chúng tôi cũng xin thành tâm tán dương công đức của Ven. Mettāvihārī đã hoan hỷ cho phép chúng tôi sử dụng văn bản đã được phiên âm sẵn đang phổ biến trên mạng internet. Điều này đã tiết kiệm cho chúng tôi nhiều thời gian và công sức trong việc nhận diện mặt chữ và đánh máy; tuy nhiên việc kiểm tra đối chiếu lại với văn bản chánh cũng đã chiếm khá nhiều thời gian.",
+   "italic": [
+    "Roman"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "Về phương diện dịch thuật và trình bày văn bản tiếng Việt, như đã trình bày ở tập Luật trước, chúng tôi giữ nguyên từ Pāli của một số thuật ngữ không dịch sang tiếng Việt ví dụ như tên các điều học pārājika, saṅghādisesa, hoặc tên của các nghi thức như là lễ Uposatha, lễ Pavāraṇā, v.v... Ngoài ra cũng có một số từ không tìm ra được nghĩa Việt như trường hợp tên các loại thảo mộc. Thêm vào đó, chúng tôi cũng đã sử dụng dạng chữ nghiêng cho một số câu hoặc đoạn văn nhằm gợi sự chú ý của người đọc về tầm quan trọng của ý nghĩa hoặc về tính chất thực dụng của chúng. Riêng về các câu kệ ngôn, chúng tôi đã ghi nghĩa Việt bằng văn xuôi nhằm diễn tả trọn vẹn ý nghĩa của văn bản gốc.",
+   "italic": [
+    "chữ nghiêng"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "body",
+   "vi": "Về văn phong của lời dịch, chúng tôi chủ trương ghi lại lời tiếng Việt sát theo văn bản gốc và cố gắng không bỏ sót từ nào không dịch. Lời văn tiếng Việt của chúng tôi có chứa đựng những mấu chốt giúp cho những ai có ý thích nghiên cứu Pāḷi thấy ra được cấu trúc của loại ngôn ngữ này. Việc làm này của chúng tôi không hẳn đã được hoàn hảo, dẫu sao cũng là bước khởi đầu nhằm thúc đẩy phong trào nghiên cứu cổ ngữ Phật Học của người Việt Nam. Tuy nhiên, một số sai sót trong quá trình phiên dịch đương nhiên không thể tránh khỏi, chúng tôi xin chịu hoàn toàn trách nhiệm về trình độ yếu kém.",
+   "italic": [
+    "Pāḷi"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "Nhân đây, chúng tôi cũng xin chân thành ghi nhận sự quan tâm chăm sóc trực tiếp hoặc gián tiếp đối với công tác phiên dịch của chúng tôi về phương diện vật thực bồi dưỡng và thuốc men chữa bệnh của các vị hữu ân sau: Phật tử Phạm Thu Hương (Hồng Kông) và Phật tử Ngô Lý Vạn Ngọc (Việt Nam). Công việc soạn thảo này được thông suốt, không bị gián đoạn, chính là nhờ có sự hỗ trợ cấp thời và quý báu của quý vị. Thành tâm cầu chúc quý vị luôn giữ vững niềm tin và thành tựu được nhiều kết quả trong công việc tu tập giải thoát và hộ trì Tam Bảo.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "Một điều thiếu sót lớn nếu không đề cập đến sự nhiệt tình giúp đỡ của Phật tử Tung Thiên cùng với hai người bạn là Đông Triều và Hiền đã sắp xếp thời gian để đọc qua bản thảo và đã đóng góp nhiều ý kiến sâu sắc giúp cho chúng tôi tránh được một số điểm vụng về trong việc sử dụng từ ngữ tiếng Việt. Chúng tôi cũng xin thành tâm tùy hỷ và tán dương công đức của các thí chủ đã nhiệt tâm đóng góp tài chánh giúp cho Công Trình Ấn Tống Tam Tạng Song Ngữ Pāḷi - Việt được tồn tại và phát triến, mong sao phước báu Pháp thí này luôn dẫn dắt quý vị vào con đường tu tập đúng theo Chánh Pháp, thành tựu Chánh Trí, chứng ngộ Niết Bàn, không còn luân hồi sanh tử nữa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "Nhân đây, cũng xin thành kính tri ân công đức của Ven. Wattegama Dhammawasa, Sanghanāyaka ở Australia và cũng là Tu Viện Trưởng tu viện Sri Subodharama Buddhist Centre ở Peradeniya - Sri Lanka, đã cung cấp trú xứ cho chúng tôi ở Khu Ẩn Lâm Subodha, dưới chân núi Ambuluwawa, Gampola, cách thủ đô Colombo khoảng 150 cây số. Điều kiện yên tĩnh và khí hậu mát mẻ trong lành ở đây đã giúp cho chúng tôi rất nhiều trong việc chú tâm và kiên trì thực hiện bản soạn thảo của các tập Luật. Cũng không quên nhắc đến sự phục vụ và chăm sóc về mọi mặt, nhất là vật thực của ba vị cư sĩ người Sri Lanka là Gunavardhana, Jayampati, Dayānanda ở trú xứ này đã giúp cho chúng tôi có thể tập trung toàn thời gian cho công việc phiên dịch này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "Cuối cùng, ngưỡng mong phước báu phát sanh trong công việc soạn thảo tập Kinh này được thành tựu đến thầy tổ, song thân, và tất cả chúng sanh trong tam giới. Nguyện cho hết thảy đều được an vui, sức khỏe, có trí tuệ, và tinh tấn tu tập ngõ hầu thành đạt cứu cánh giải thoát, chấm dứt khổ đau.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "Kính bút,",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "Khu Ẩn Lâm Subodha",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "ngày 28 tháng 02 năm 2009",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "Tỳ Khưu Indacanda (Trương đình Dũng)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "center",
+   "vi": "CÁC TỪ CHUYÊN MÔN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "Một số từ chuyên môn cùng với các từ dịch nghĩa hoặc dịch âm bởi các dịch giả khác đã được trích lục và ghi lại dưới đây:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "- Pātimokkha: giới bổn Ba-la-đề-mộc-xoa, biệt biệt giải thoát giới.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "- Pārājika: tội bất cộng trụ, ba-la-di, triệt khai, ba-la-thị-ca, giới khí.",
+   "italic": [
+    "Pārājika"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "body",
+   "vi": "- Saṅghādisesa: tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "body",
+   "vi": "- Aniyata: tội bất định.",
+   "italic": [
+    "Aniyata"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "body",
+   "vi": "- Nissaggiya pācittiya: tội ưng xả đối trị, ni-tát-kỳ-ba-dật-đề, ni-tát-kỳ-ba-dật-để-ca, giới xả đọa.",
+   "italic": [
+    "Nissaggiya pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "- Pācittiya: tội ưng đối trị, ba-dật-đề, ba-dật-để-ca, giới đọa.",
+   "italic": [
+    "Pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "- Pāṭidesanīya: tội ưng phát lộ, ba-la-đề đề-xá-ni, ba-dạ-đề, ba-la-để-đề-xá-ni, giới hối quá.",
+   "italic": [
+    "Pāṭidesanīya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "- Sekhiya dhamma: ưng học pháp, chúng-học-pháp, pháp chúng học, giới học.",
+   "italic": [
+    "Sekhiya dhamma"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "- Adhikaraṇa dhamma: pháp diệt tranh, pháp diệt-tránh, pháp điều giải.",
+   "italic": [
+    "Adhikaraṇa dhamma"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "- Thullaccaya: trọng tội, tội thâu lan giá.",
+   "italic": [
+    "Thullaccaya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "- Dukkaṭa: tội tác ác, đột cát la.",
+   "italic": [
+    "Dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "body",
+   "vi": "- Dubbhāsita: tội ác khẩu.",
+   "italic": [
+    "Dubbhāsita"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "- Parivāsa: phạt biệt trú.",
+   "italic": [
+    "Parivāsa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "- Mānatta: hành tự hối.",
+   "italic": [
+    "Mānatta"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "- Abbhāna: phục vị.",
+   "italic": [
+    "Abbhāna"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "body",
+   "vi": "- Uposatha: lễ Bố Tát.",
+   "italic": [
+    "Uposatha"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "body",
+   "vi": "- Pavāraṇā: lễ Tự Tứ.",
+   "italic": [
+    "Pavāraṇā"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 208,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 209,
+   "kind": "heading",
+   "vi": "CÁC CHỮ VIẾT TẮT",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 210,
+   "kind": "body",
+   "vi": "VinA. : Vinaya Aṭṭhakathā (Samantapāsādikā)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 211,
+   "kind": "body",
+   "vi": "- Chú Giải Tạng Luật (PTS)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 212,
+   "kind": "body",
+   "vi": "ND : Chú thích của Người Dịch",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 213,
+   "kind": "body",
+   "vi": "PTS : Nhà Xuất Bản Pali Text Society (Anh Quốc)",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 214,
+   "kind": "body",
+   "vi": "Sđd. : Sách đã dẫn",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 215,
+   "kind": "body",
+   "vi": "TTPV : Tam Tạng Pāḷi - Việt",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

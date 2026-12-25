@@ -1,0 +1,803 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-2",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 2",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Serissaka là thứ nhì.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 2",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "613. Chúng ta hãy lắng nghe về sự gặp gỡ của vị Dạ-xoa và các người thương buôn đã xảy ra vào lúc ấy. Câu chuyện đã khéo được trao đổi bởi người này với người kia như thế nào, xin tất cả hãy lắng nghe câu chuyện ấy.",
+   "verse_no": 613,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "614. Vị vua ấy tên là Pāyāsi, có danh tiếng, đã đi đến cộng trú với chư Thiên địa cầu. Ngay trong lúc đang vui thích ở Thiên cung của mình, vị phi nhân ấy đã nói với loài người rằng:[11]",
+   "verse_no": 614,
+   "footnotes": [
+    11
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "615. “Ở khu rừng hiểm trở, nơi không có loài người, ở sa mạc, thiếu nước, thiếu thức ăn, nơi vô cùng khó đi, ở giữa đầm cát, nhiều người bị mất trí vì nỗi sợ hãi sự hiểm trở.",
+   "verse_no": 615,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "616. Ở nơi đây, không có các trái cây, và các loại cây có rễ, không có củi lửa, lấy đâu ở đây có thức ăn, ngoại trừ nhiều bụi bặm, lắm cát, các sự thiêu đốt, các sự nóng bức, và các sự khắc nghiệt?",
+   "verse_no": 616,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "617. Vùng sa mạc tựa như cái chảo đã được đốt nóng, không có lợi ích, tương đương với thế giới khác (địa ngục); chỗ trú ngụ này là của những kẻ hung dữ trước đây, là vùng đất bị nguyền rủa.",
+   "verse_no": 617,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "618. Còn các người, vì nguyên nhân gì, trong khi đang mong mỏi điều gì, lại vội vã tập hợp rồi đi vào chính khu vực này, do lòng tham, do sự sợ hãi, hay là đã bị lầm lẫn?”",
+   "verse_no": 618,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "619. “Các chủ đoàn xe ở xứ sở Magadha và Aṅga sau khi cho chất lên hàng hoá với số lượng dồi dào, những người ấy đi đến vùng đất Sindhu và Sovīra với mục đích về tài sản, với mong mỏi về lợi nhuận.",
+   "verse_no": 619,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "620. Vào ban ngày, do không chịu đựng được cơn khát và mãi quan tâm đến sự thương xót đối với các con vật kéo xe, tất cả chúng tôi di chuyển với tốc độ này và đến được con đường vào ban đêm, không đúng thời điểm.",
+   "verse_no": 620,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "621. Đã khởi hành chậm trễ, đã bị lạc đường, bị rối loạn như người mù, đã bị lạc lối trong khu rừng, ở chỗ vô cùng khó đi, ở giữa biển cát, chúng tôi đây không nhận ra phương hướng, có tâm bị hoang mang.",
+   "verse_no": 621,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "622. Và thưa vị Dạ-xoa, sau khi nhìn thấy việc này, việc chưa được thấy trước đây, là Thiên cung hạng nhất và ngài, trong khi đang mong mỏi về mạng sống sau này, đến lúc nhìn thấy (ngài), chúng tôi trở nên mừng rỡ, có tâm ý vui vẻ, phấn khởi.”",
+   "verse_no": 622,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "623. “Vì nguyên nhân của cải, quý vị đi đến những phương trời khác biệt, đến bờ bên kia của biển cả và đầm cát này, đến con đường có sự di chuyển với gậy chống và lối đi có cắm cọc, đến những con sông, thêm nữa là những con đường hiểm trở ở các ngọn núi.",
+   "verse_no": 623,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "624. Này quý vị, sau khi tiến vào lãnh thổ của những người khác, trong khi ngắm nhìn những con người thuộc nhiều quốc độ, điều nào đã được quý vị nghe, hoặc nhìn thấy, hãy cho chúng tôi nghe điều kỳ diệu ấy từ quý vị.”",
+   "verse_no": 624,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "625. “Thưa Thiên tử, điều kỳ diệu hơn thế này chúng tôi không được nghe hoặc được nhìn thấy, tất cả đều vượt trội (thế giới) loài người, sau khi nhìn thấy chúng tôi được thỏa mãn về vẻ đẹp tuyệt vời.",
+   "verse_no": 625,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "626. Ở không trung có những hồ sen với vô số bông hoa, với nhiều sen trắng, và những cây cối này được trổ quả thường xuyên, có những hương thơm tỏa ra cực kỳ thơm ngát.",
+   "verse_no": 626,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "627. Có những cây cột bằng ngọc bích vươn cao một trăm (ratana),[12] có bề mặt trải dài làm bằng đá và san hô, có các viên ngọc mắt mèo và các viên hồng ngọc, còn những trụ cột này làm bằng ngọc như ý.",
+   "italic": [
+    "ratana"
+   ],
+   "verse_no": 627,
+   "footnotes": [
+    12
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "628. Có ngàn cây cột có năng lực không sánh bằng, phía trên chúng là Thiên cung tốt đẹp này, ở bên trong có châu báu, được kết hợp với hành lang bằng vàng, và được che phủ một cách khéo léo với những tấm lợp bằng vàng.",
+   "verse_no": 628,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "629. (Thiên cung) này chói sáng với vàng từ sông Jambu đã được tinh luyện. (Khu vực ấy) khéo được đánh bóng, được hiện hữu với các tòa lâu đài, các cầu thang, các sân thượng, vững chãi, dễ thương, có dáng xinh xắn, khéo được phối hợp, vô cùng cuốn hút sự nhìn ngắm, làm hài lòng.",
+   "verse_no": 629,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "630. Ở bên trong (Thiên cung) châu ngọc, có nhiều thức ăn thức uống, được vây quanh bởi đoàn tiên nữ, được vang vang tiếng trống con, trống lớn, và các nhạc cụ, ngài được tôn vinh với sự ngợi ca và lễ bái.",
+   "verse_no": 630,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "631. Ở tòa lâu đài nơi Thiên cung cao quý, làm thích ý, với sự đánh thức bởi các nhóm phụ nữ, ngài đây, không thể nghĩ bàn, có đủ mọi đức tính, vui sướng giống như đức vua Vessavaṇa ở Nalinī.",
+   "verse_no": 631,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "632. Ngài là Thiên nhân, hay ngài là Dạ-xoa, là Chúa của chư Thiên, hay là bản thể nhân loại? Những người thương buôn, các chủ đoàn xe hỏi ngài. Xin ngài hãy nói tên (của ngài) là gì, có phải ngài là Dạ-xoa?”",
+   "verse_no": 632,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "633. “Tôi chính là Dạ-xoa tên Serissaka, sống ở sa mạc, là người canh giữ đầm cát. Tôi hộ trì khu vực này, là người thực thi mệnh lệnh của đức Vua Vessavaṇa.”",
+   "verse_no": 633,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "634. “(Công việc này) được nhận lãnh bởi ngài một cách ngẫu nhiên, được nảy sanh do sự phát triển, tự mình tạo ra, hay được chư Thiên giao cho? Những người thương buôn, các chủ đoàn xe hỏi ngài: Bằng cách nào mà ngài đã đạt được công việc hài lòng này?”",
+   "verse_no": 634,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "635. “(Công việc này) không được nhận lãnh bởi tôi một cách ngẫu nhiên, không được nảy sanh do sự phát triển, không tự mình tạo ra, cũng không được chư Thiên giao cho. Công việc hài lòng này tôi đã đạt được nhờ vào những nghiệp không xấu xa, nhờ vào những phước thiện của chính mình.”",
+   "verse_no": 635,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "636. “(Trước đây) phận sự của ngài là gì? Còn có hạnh kiểm cao đẹp gì? Quả thành tựu này là của việc gì đã khéo được thực hành? Những người thương buôn, các chủ đoàn xe hỏi ngài: Bằng cách nào mà ngài đã đạt được Thiên cung này?”",
+   "verse_no": 636,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "637. “Vào lúc tôi cai quản vương quốc Kosala, Pāyāsi đã là danh hiệu của tôi. Lúc ấy tôi đã là người có quan điểm hư vô, keo kiệt, có bản tính xấu xa, và là người tuyên bố về đoạn kiến.",
+   "verse_no": 637,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "638. Và rồi đã có vị Sa-môn Kumārakassapa, đa văn, có sự thuyết giảng sinh động, cao thượng. Khi ấy, vị ấy đã thực hiện việc thuyết giảng Giáo Pháp cho tôi, đã xua đuổi những sự méo mó về quan điểm cho tôi.",
+   "verse_no": 638,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "639. Tôi đây, sau khi lắng nghe sự thuyết giảng Giáo Pháp của vị ấy, đã tuyên bố bản thân là người cư sĩ. Tôi đã kiêng chừa việc giết hại mạng sống, tôi đã xa lánh vật chưa được cho (việc trộm cắp) ở trên đời, không có việc uống chất say, và tôi đã không nói lời dối trá, tôi đã được vui thích (chỉ) với người vợ của mình.",
+   "verse_no": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "640. Việc ấy là phận sự của tôi, việc ấy còn là hạnh kiểm cao đẹp. Quả thành tựu này là của việc đã khéo được thực hành ấy. Nhờ vào những nghiệp không xấu xa, nhờ vào những phước thiện ấy đấy, mà tôi đã đạt được Thiên cung này.”",
+   "verse_no": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "641. “Nghe rằng những người có trí tuệ đã nói sự thật; lời nói của các bậc hiền trí là không sai khác. Người có nghiệp phước thiện đi đến bất cứ nơi nào đều vui sướng ở tại nơi ấy, là người có dục lạc theo như ước muốn.",
+   "verse_no": 641,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "642. Bất cứ nơi nào có sự sầu muộn và than vãn, có sự giết chóc và sự giam cầm, có sự chướng ngại, kẻ có ác pháp đi đến nơi ấy, không khi nào được thoát khỏi cảnh giới khổ đau.”",
+   "verse_no": 642,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "643. “Tập thể (chư Thiên) tựa như có vẻ bị bối rối, tựa như đã bị làm vẩn đục vào giây phút này. Thưa Thiên tử, vậy thì do điều gì mà tập thể này và ngài đã có sự thất vọng?”",
+   "verse_no": 643,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "644. “Thưa quý vị, từ khu rừng sirīsa kế cận những hương thơm này thuộc cõi Trời tỏa ra thơm ngát; sau khi đã tiêu diệt bóng tối vào ban ngày và ban đêm chúng tự tỏa đến Thiên cung này.",
+   "italic": [
+    "sirīsa"
+   ],
+   "verse_no": 644,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "645. Và khi đã trải qua một trăm năm, chỉ một quả của những cây này được kết trái. Kể từ khi tôi được sanh ra ở tập thể (chư Thiên) tại nơi này thì một trăm năm nhân loại đã trôi qua.",
+   "verse_no": 645,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "646. Thưa quý vị, tôi đã nhìn thấy tôi sẽ tồn tại ở Thiên cung này năm trăm năm, do sự cạn kiệt của tuổi thọ, do sự cạn kiệt của phước báu, tôi sẽ chết; chính vì nỗi sầu muộn ấy tôi bị hoảng loạn.”",
+   "verse_no": 646,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "647. “Bằng cách nào mà vị ấy, thuộc thành phần như thế, sau khi đạt được Thiên cung không thể sánh bằng một cách lâu dài, lại có thể sầu muộn? Chỉ có những người nào đã được sanh lên một cách ngắn ngủi, phải chăng những người ấy, với phước báu ít ỏi, mới có thể sầu muộn?”",
+   "verse_no": 647,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "648. “Việc quý vị nói lời nói yêu mến với tôi (nghĩa là) điều khuyên bảo của tôi thích hợp đối với quý vị. Thưa quý vị, quý vị đã được tôi hộ trì theo như ước muốn, vì thế quý vị hãy lên đường một cách an toàn.”",
+   "verse_no": 648,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "649. “Sau khi đi đến vùng đất Sindhu và Sovīra, chúng tôi với mục đích về tài sản, với mong mỏi về lợi nhuận, có sự hào phóng đầy đủ theo như kế hoạch, sẽ làm lễ hội cao sang cho Serissa.”",
+   "verse_no": 649,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "650. “Quý vị chớ có làm lễ hội cho Serissa, và tất cả sẽ trở thành hiện thực cho quý vị theo điều quý vị nói. Quý vị hãy tránh xa hẳn các nghiệp ác xấu, và hãy phát nguyện gắn bó với Giáo Pháp.",
+   "verse_no": 650,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "651. Ở tập thể này, có người cận sự nam đa văn, được đầy đủ giới hạnh và phận sự, có đức tin, có sự hào phóng, và vô cùng tốt lành, có sự suy xét, tự hài lòng, có sự thận trọng.",
+   "verse_no": 651,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "652. Là người không cố tình nói lời dối trá, không suy nghĩ đến việc hãm hại người khác, không gây ra sự chia rẽ, đâm thọc, và nói lời mềm mỏng, tử tế.",
+   "verse_no": 652,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "653. Có sự tôn kính, có sự phục tùng, đã được huấn luyện, không độc ác, thanh tịnh về giới bậc thượng, có hạnh kiểm thánh thiện, con người ấy nuôi dưỡng mẹ và luôn cả cha đúng theo Pháp.",
+   "verse_no": 653,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "654. Tôi nghĩ rằng vị ấy tầm cầu của cải vì lý do (phụng dưỡng) mẹ cha, không vì nguyên nhân của bản thân. Với sự qua đời của mẹ và cha, người ấy, với khuynh hướng xuất ly, sẽ thực hành Phạm hạnh.",
+   "verse_no": 654,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "655. Là người ngay thẳng, không khúc mắc, không gian trá, không xảo quyệt, và không phát biểu theo lối viện cớ. Vị ấy, như thế ấy, là người tạo nên hành động đã được thực hiện một cách tốt đẹp, đứng vững trong Giáo Pháp, sao lại nhận lãnh sự khổ đau?",
+   "verse_no": 655,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "656. Bởi lý do người ấy, tôi tự thân hiện ra; vì thế, quý vị thương buôn hãy nhận thức Giáo Pháp. Ở đây, không có người ấy, quý vị có thể trở thành tro bụi, bị rối loạn như người mù, bị lạc lối trong khu rừng; (bởi vì) đối với kẻ đang xử tệ người ấy, như thế ấy hay việc khác nữa là điều dễ dàng. Quả vậy, việc kết giao với người tốt lành là hạnh phúc.”",
+   "verse_no": 656,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "657. “Người ấy tên là gì, làm nghề nghiệp gì, tên gọi là gì, hơn nữa họ của người ấy là gì? Thưa vị Dạ-xoa, chúng tôi cũng có mong muốn được gặp người ấy, vì lòng thương tưởng người ấy mà ngài đã đi đến nơi đây, bởi vì người nào mà ngài yêu quý thì lợi ích là thuộc về người ấy.”",
+   "verse_no": 657,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "658. “Người nào là thợ cạo, có tên gọi là Sambhava, là người cận sự nam, có sự nuôi mạng bằng lược và dao cạo, quý vị biết người ấy, người ấy là người sai vặt của quý vị. Đúng vậy, chớ khinh chê người ấy, người ấy vô cùng tốt lành.”",
+   "verse_no": 658,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "659. Thưa vị Dạ-xoa, chúng tôi biết người mà ngài nói, nhưng chúng tôi quả không biết người ấy là người như thế ấy. Thưa vị Dạ-xoa, chúng tôi cũng sẽ tôn vinh người ấy sau khi lắng nghe lời nói cao cả của ngài.”",
+   "verse_no": 659,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "660. “Bất cứ người nào ở đoàn xe này, thanh niên, lão niên, luôn cả trung niên, hết thảy tất cả những người ấy hãy bước lên Thiên cung, những kẻ keo kiệt hãy nhìn xem quả báo của các việc phước thiện.”",
+   "verse_no": 660,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "661. “Tại đó, sau khi đã đưa người thợ cạo ấy lên phía trước tại nơi ấy, hết thảy tất cả những người ấy (đã nói rằng): ‘Tôi trước,’ hết thảy tất cả những người ấy đã bước lên Thiên cung tựa như (Thiên cung) Masakkasāra của vị Vāsava (Chúa Trời Sakka).[13]",
+   "verse_no": 661,
+   "footnotes": [
+    13
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "662. Tại đó, hết thảy tất cả những người ấy (đã nói rằng): ‘Tôi trước’ và đã tuyên bố bản thân là người cư sĩ. Họ đã kiêng chừa việc giết hại mạng sống, họ đã xa lánh vật chưa được cho (việc trộm cắp) ở trên đời.",
+   "verse_no": 662,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "663. Không có việc uống chất say, và họ đã không nói lời dối trá, họ đã được vui thích (chỉ) với người vợ của mình. Tại đó, hết thảy tất cả những người ấy (đã nói rằng): ‘Tôi trước’ và đã tuyên bố bản thân là người cư sĩ. Trong khi đang tùy hỷ với thần thông của vị Dạ-xoa đợt này đến đợt khác, đoàn xe, được cho phép, đã khởi hành.",
+   "verse_no": 663,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "664. Sau khi đi đến vùng đất Sindhu và Sovīra, những người ấy với mục đích về tài sản, với mong mỏi về lợi nhuận, có sự đạt được đầy đủ theo như kế hoạch, đã trở về lại Pāṭaliputta không bị tổn hại.",
+   "verse_no": 664,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "665. Những người ấy, sau khi đi về đến căn nhà của mình, có sự an toàn, được gần gũi với những người con và những người vợ, có sự vui thích, hớn hở, có tâm ý vui vẻ, trở nên mừng rỡ, đã làm lễ hội cao sang cho Serissa.",
+   "verse_no": 665,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "666. Những người ấy đã cho xây dựng tòa nhà Serissakā. Sự thân cận với những người tốt lành là như thế ấy, sự thân cận với những đức tính của Giáo Pháp là có lợi ích lớn, nhờ vào sự lợi ích của một cận sự nam, hết thảy tất cả chúng sanh đã có trạng thái hạnh phúc.”",
+   "verse_no": 666,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Serissaka là thứ nhì.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "center",
+   "vi": "TỤNG PHẨM THỨ BA.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 11,
+   "vi": "Câu chuyện này giống câu chuyện Thiên Cung của Serissaka (TTPV 30, Chuyện Thiên Cung, chương 7, trang 202).",
+   "italic": []
+  },
+  {
+   "n": 12,
+   "vi": "1 ratana = 0.25 mét; như vậy 100 ratana = 25 mét.",
+   "italic": [
+    "ratana",
+    "ratana"
+   ]
+  },
+  {
+   "n": 13,
+   "vi": "Sáu câu kệ cuối cùng, 661-666, là của các vị tham gia cuộc Kết Tập (VvA, 350).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

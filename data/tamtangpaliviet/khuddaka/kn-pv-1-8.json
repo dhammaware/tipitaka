@@ -1,0 +1,159 @@
+{
+ "schema": 2,
+ "id": "kn-pv-1-8",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 8",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Bò Đực là thứ tám.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "1. 8",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "46. “Tại sao con cắt cỏ xanh tươi rồi lảm nhảm với con bò già có mạng sống đã lìa rằng: ‘Ăn đi, hãy ăn đi,’ như là có vẻ điên khùng?",
+   "verse_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "47. Bởi vì con bò đã chết không sống lại được nhờ vào cơm ăn nước uống; con là kẻ ngu và đần độn, giống như bất cứ kẻ mất trí nào khác.”",
+   "verse_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "48. “Các chân này, cái đầu này, thân này với cái đuôi, những con mắt còn tồn tại y nguyên như thế; con bò này có thể sống lại được.",
+   "verse_no": 48,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "49. Còn các tay chân, thân hình, và đầu của ông nội là không được nhìn thấy, trong khi khóc than ở đống đất chẳng phải chính cha mới là kẻ mất trí hay sao?”",
+   "verse_no": 49,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "50. “Quả vậy, trong khi ta đang bị thiêu đốt tựa như ngọn lửa được rưới bơ lỏng, ta có thể dập tắt tất cả nỗi buồn bực như là đang rưới nước xuống.",
+   "verse_no": 50,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "51. Quả vậy, mũi tên sầu muộn cắm ở tim của ta đã được nhổ lên, trong khi ta bị ưu phiền vì nỗi sầu muộn, con đã xua tan nỗi sầu muộn về người cha cho ta.",
+   "verse_no": 51,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "52. Ta đây, với mũi tên đã được rút ra, có được trạng thái mát mẻ, được an tịnh. Này chàng thanh niên, sau khi lắng nghe con, ta không sầu muộn, ta không khóc than.",
+   "verse_no": 52,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "53. Những người có trí tuệ, những người có lòng thương tưởng hành động như thế. Họ giúp cho thoát khỏi cơn sầu muộn giống như Sujāta đối với người cha vậy.”",
+   "verse_no": 53,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Bò Đực là thứ tám.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

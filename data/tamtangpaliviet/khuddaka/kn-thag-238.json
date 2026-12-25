@@ -1,0 +1,202 @@
+{
+ "schema": 2,
+ "id": "kn-thag-238",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "238.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Upasena.",
+ "group_no": 10,
+ "group_title_vi": "10. NHÓM MƯỜI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "238.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "577. “Vị tỳ khưu, vì nguyên nhân thiền tịnh, nên tới lui chỗ trú ngụ vắng vẻ, ít tiếng ồn, được lai vãng bởi các thú dữ.",
+   "verse_no": 577,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "578. Sau khi mang lại từ đống rác, từ bãi tha ma, và từ những đường lộ, từ đó sau khi thực hiện y hai lớp, nên mặc y thô xấu.",
+   "verse_no": 578,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "579. Sau khi làm cho tâm hạ thấp xuống, vị tỳ khưu nên đi khất thực theo tuần tự từ nhà này đến nhà khác, có cánh cửa (của các giác quan) được canh phòng, khéo được thu thúc.",
+   "verse_no": 579,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "580. Nên hoan hỷ với vật dầu tồi tàn, không nên mong mỏi nhiều vị nếm khác. Đối với vị bị tham đắm ở các vị nếm, tâm của vị ấy không thích thú trong việc tham thiền.",
+   "verse_no": 580,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "581. Vị hiền trí nên sống, có ít ham muốn, và tự hoan hỷ (tri túc), được tách biệt, và không giao tiếp với cả hai hạng tại gia và xuất gia.",
+   "verse_no": 581,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "582. Người ngu hoặc người câm như thế nào, nên phô bày bản thân như thế ấy, bậc sáng trí không nên giảng giải ở giữa hội chúng quá dài thời gian.",
+   "verse_no": 582,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "583. Vị ấy không nên khiển trách bất cứ người nào, nên tránh xa việc hãm hại, được thu thúc trong giới bổn Pātimokkha, và nên biết chừng mực về vật thực.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "verse_no": 583,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "584. Được rành rẽ về việc làm sanh khởi đối với tâm, đối với hiện tướng đã được nắm lấy, nên gắn bó với chỉ tịnh và minh sát đúng theo thời điểm.",
+   "verse_no": 584,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "585. Được đầy đủ sự liên tục về tinh tấn, nên luôn luôn có sự tu luyện được gắn bó, và khi chưa đạt đến sự chấm dứt của khổ, vị sáng trí không nên đi đến sự quả quyết.",
+   "verse_no": 585,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "586. Đối với vị tỳ khưu có ước muốn về sự thanh tịnh, trong khi sống như vậy, tất cả các lậu hoặc của vị ấy được cạn kiệt, và (vị ấy) chứng đắc sự Tịch Tịnh.”",
+   "verse_no": 586,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Upasena Vaṅgantaputta đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Upasena.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

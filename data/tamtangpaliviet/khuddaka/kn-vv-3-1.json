@@ -1,0 +1,258 @@
+{
+ "schema": 2,
+ "id": "kn-vv-3-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 1",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Cao Sang.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. PHẨM PĀRICCHATTAKA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "3. 1",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "283. “Danh tiếng và màu da cao sang của nàng chói sáng khắp các phương. Các nữ nhân và các Thiên tử, đã được trang điểm, nhảy múa ca hát.",
+   "verse_no": 283,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "284. Hỡi nàng tiên, do tôn vinh nàng mà họ làm cho nàng được vui và tháp tùng nàng. Hỡi cô nàng có dáng vóc xinh xắn, những Thiên cung bằng vàng này là thuộc về nàng.",
+   "verse_no": 284,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "285. Nàng là nữ chủ nhân của chúng, nàng có được sự thành tựu tất cả các dục lạc, nàng đã được sanh ra tốt đẹp, nàng là vĩ đại, nàng vui thích ở tập thể chư Thiên. Này nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?",
+   "verse_no": 285,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "286. Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?",
+   "verse_no": 286,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "287. Hỡi nàng tiên có đại oai lực, tôi hỏi nàng, ở thế giới loài người nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?”[1]",
+   "verse_no": 287,
+   "footnotes": [
+    1
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "288. Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Được hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:",
+   "verse_no": 288,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "289. “Tôi, khi là con người ở cõi nhân loại, trong kiếp sống trước đây ở thế giới loài người, tôi đã là con dâu ở gia đình có giới hạnh xấu xa. Tôi ở giữa những người không có đức tin, bỏn xẻn.",
+   "verse_no": 289,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "290. Được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ, tôi đã dâng chiếc bánh bột chiên đến vị đang đi khất thực.",
+   "verse_no": 290,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "291. Rồi tôi đã thuật lại với mẹ chồng rằng: ‘Có vị Sa-môn đã đi đến đây. Được tịnh tín, con đã tự tay dâng chiếc bánh bột đến vị ấy.’",
+   "verse_no": 291,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "292. Như thế, người mẹ chồng đã mắng chửi rằng: ‘Cô là con dâu không được dạy dỗ. Cô đã không muốn xin phép tôi là: Con muốn dâng đến vị Sa-môn.’",
+   "verse_no": 292,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "293. Do đó, bị nổi giận, mẹ chồng của tôi đã đánh tôi bằng cái chày. Bà đã làm gãy xương bả vai, đã làm tôi bị thương; tôi đã không thể sống lâu.",
+   "verse_no": 293,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "294. Tôi đây, do sự tan rã của thân xác, đã chết từ nơi ấy, đã được giải thoát; tôi đã được sanh lên cộng trú với chư Thiên cõi Ba Mươi Ba.",
+   "verse_no": 294,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "295. Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.",
+   "verse_no": 295,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "296. Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”",
+   "verse_no": 296,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "center",
+   "vi": "Thiên Cung Cao Sang.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Hai câu kệ 286, 287 không có ở Tạng Miến Điện và Thái Lan (ND).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

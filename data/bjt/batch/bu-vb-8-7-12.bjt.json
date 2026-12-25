@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-7-12",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   550
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 12
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 7. 12.",
+   "latin": "8. 7. 12.",
+   "content_hash": "c4180e2a2bc33d457180a804862183aff5e3d1836ca6f3f7e4de7cdfa71602c4",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ උප්පථෙන ගච්ඡන්තා පථෙන ගච්ඡන්තස්ස ධම්මං දෙසෙන්ති. -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū uppathena gacchantā pathena gacchantassa dhammaṃ desenti. -pe-",
+   "content_hash": "c785f7f83547257137873ad8b67044448d71d2f3e1f6ad5b0d5e634041c41703",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න උප්පථෙන ගච්ඡන්තො පථෙන ගච්ඡන්තස්ස අගිලානස්ස ධම්මං දෙසිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na uppathena gacchanto pathena gacchantassa agilānassa dhammaṃ desissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "9d1fa50d16ce034f537aa008c25fc536d5a741bf1e37090ea11767bf62500579",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      81
+     ],
+     "latin": [
+      0,
+      94
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න උප්පථෙන ගච්ඡන්තෙන පථෙන ගච්ඡන්තස්ස අගිලානස්ස ධම්මො දෙසෙතබ්බො. යො අනාදරියං පටිච්ච උප්පථෙන ගච්ඡන්තො පථෙන ගච්ඡන්තස්ස අගිලානස්ස ධම්මං දෙසෙති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na uppathena gacchantena pathena gacchantassa agilānassa dhammo desetabbo. yo anādariyaṃ paṭicca uppathena gacchanto pathena gacchantassa agilānassa dhammaṃ deseti āpatti dukkaṭassa.",
+   "content_hash": "e594f1766a3400c03413cccf1cbd5b8ddbdf5a9f71fd44bd8d61b5b96372221c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 550,
+    "entry": 17
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "ද්වාදසමසික්ඛාපදං.",
+   "latin": "dvādasamasikkhāpadaṃ.",
+   "content_hash": "b8ceb88eb7c34773d40703d169e2713a18b84a2bd65f8512e28a3fe8e8cb4608",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

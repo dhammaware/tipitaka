@@ -1,0 +1,157 @@
+{
+ "schema": 2,
+ "id": "kn-thig-37",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "37.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Bhaddākāpilānī.",
+ "group_no": 4,
+ "group_title_vi": "4. NHÓM BỐN",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. NHÓM BỐN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "37.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "63. “Kassapa, người con trai, người thừa tự của đức Phật, khéo được định tĩnh, là vị có sự biết được đời sống trong thời quá khứ, nhìn thấy được cõi trời và địa ngục.",
+   "verse_no": 63,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "64. Rồi (vị ấy) đã đạt đến sự cạn kiệt của tái sanh, là vị hiền trí được hoàn hảo về Thắng Trí, với ba sự hiểu biết ấy trở thành vị Bà-la-môn có ba Minh.",
+   "verse_no": 64,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "65. Tương tự như thế ấy, Bhaddākāpilānī là vị ni có ba Minh, có sự chiến thắng Thần Chết, mang thân mạng cuối cùng, sau khi chiến thắng Ma Vương cùng với đạo quân binh.",
+   "verse_no": 65,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "66. Sau khi nhìn thấy điều bất lợi ở thế gian, cả hai chúng tôi đã xuất gia. Chúng tôi đây có các lậu hoặc đã được cạn kiệt, đã được huấn luyện, đã có được trạng thái mát mẻ, chứng được Niết Bàn.”",
+   "verse_no": 66,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Trưởng lão ni Bhaddākāpilānī đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Bhaddākāpilānī.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Nhóm Bốn được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,81 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-2",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "af9e7c27e4f8fa6a60ccb1413dd76c4cd90565a977d1639d861c5bf523e13019",
+  "pages": [
+   28
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p28-1",
+   "marker": "*",
+   "page": 28,
+   "native": "පාඨො යං පොත්ථකෙසු න දිස්සතෙ.",
+   "latin": "pāṭho yaṃ potthakesu na dissate."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 28,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "පාරාජිකකණ්ඩො",
+   "latin": "pārājikakaṇḍo",
+   "content_hash": "71ce0049c5e442a9428d97e4982e13656e29cce32d95de1d3eb522ad6594620c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 28,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "2.",
+   "latin": "2.",
+   "content_hash": "6bc54f13bea593dc5e1c8e6b16249e669d1ce99cbeac65f2a10f36e1d86f1fd4",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 28,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "[තත්රිමෙ චත්තාරො පාරාජිකා ධම්මා උද්දෙසං ආගච්ඡන්ති]",
+   "latin": "[tatrime cattāro pārājikā dhammā uddesaṃ āgacchanti]",
+   "content_hash": "110487b23000e2a225dd0f036ab1598e20c82c2b7c09cc7805ed852f1bb2e0e3",
+   "note_refs": [
+    {
+     "ref": "p28-1",
+     "native_offset": 49,
+     "latin_offset": 51
+    }
+   ],
+   "bold": []
+  }
+ ]
+}

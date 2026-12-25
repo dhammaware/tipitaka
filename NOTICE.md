@@ -1,0 +1,14 @@
+# NOTICE: giấy phép của dữ liệu, văn bản, phông và ảnh
+
+`LICENSE` (PolyForm Noncommercial 1.0.0) chỉ áp cho **mã nguồn**: `tools/`, `.github/`, và các tệp HTML, CSS, JavaScript do DhammaWare viết dưới `site/`. Văn bản kinh điển, dữ liệu dẫn xuất và tệp của bên thứ ba **không** theo `LICENSE`; mỗi phần giữ điều khoản của chủ nguồn như dưới đây. Chi tiết từng phần: `LICENSE-NOTE.md` trong thư mục dữ liệu tương ứng.
+
+| Phần | Nguồn | Điều khoản | Ghi chú |
+|---|---|---|---|
+| `data/bjt/`, `data/pali/bjt/`, `site/pali/bjt/` | Buddha Jayanti Tripitaka, tipitaka.lk và pitaka.lk, Path Nirvana Foundation | CC BY-ND 4.0, kèm sự cho phép bằng thư của Path Nirvana (chuyển tự máy móc, kéo bản mới định kỳ, ghi công, báo lỗi qua GitHub issues) | Không sửa lời kinh; chữ gốc ở `data/bjt/source/` chép nguyên bản. Điều khoản gốc: `data/bjt/source/LICENSE-tipitaka.lk.md` |
+| `data/pali/ms/`, `site/pali/ms/` | Mahāsaṅgīti, qua SuttaCentral (bilara-data) | CC0 (phạm vi công cộng); chỉ đổi ṁ thành ṃ | SuttaCentral xin ghi công và xin đừng dùng làm dữ liệu huấn luyện AI |
+| `data/tamtangpaliviet/`, `site/vi/` | Bản dịch Tạng Luật và Tạng Kinh của Tỳ khưu Indacanda, tamtangpaliviet.net | Dùng theo sự đồng ý bằng thư của người dịch: giữ nguyên văn, ghi nguồn; bản quyền bản dịch không thuộc DhammaWare | Xin hỏi người dịch trước khi tái sử dụng ngoài trang này |
+| `site/assets/fonts/Inter-*`, `SourceSerif4-*`, `NotoSerifSinhala-*`, `NotoSerifMyanmar-*` | Inter Project Authors, Google, Noto Project Authors | SIL Open Font License 1.1 | Văn bản giấy phép: `*-OFL.txt` cạnh phông |
+| `site/assets/hero.jpg`, `hero-s.jpg` (ảnh nền trang chủ) | DhammaWare | Ảnh minh hoạ tạo riêng cho dự án DhammaWare; bảo lưu mọi quyền theo tên DhammaWare | Chưa thuộc `LICENSE` |
+| `site/assets/logo*.svg`, `seal*.svg`, `og-image*.png`, `favicon.*`, `site/apple-touch-icon*.png`, `site/favicon.ico` | DhammaWare | Biểu trưng và hình ảnh đồ hoạ của DhammaWare; bảo lưu mọi quyền, không cấp phép dùng cho sản phẩm khác ngoài hệ sinh thái DhammaWare | Chưa thuộc `LICENSE`. Sư xác nhận 25/12/2026 cho cả nhóm (gồm `hero-s.jpg`, `favicon.*`, `apple-touch-icon*`) |
+
+Dòng bản quyền của trang: "Copyright © 2026 Ujudhammo."

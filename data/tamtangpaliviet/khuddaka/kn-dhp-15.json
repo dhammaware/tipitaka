@@ -1,0 +1,234 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-15",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "15. PHẨM AN LẠC",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "15",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "15. PHẨM AN LẠC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[197] 1. Thật vậy, chúng ta sống vô cùng an lạc, không thù hận giữa những người thù hận. Giữa những người thù hận, chúng ta hãy sống không thù hận.",
+   "verse_no": 197,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[198] 2. Thật vậy, chúng ta sống vô cùng an lạc, không bệnh[3] giữa những người bệnh. Giữa những người bệnh, chúng ta hãy sống không bệnh.",
+   "verse_no": 198,
+   "para_no": 2,
+   "footnotes": [
+    3
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[199] 3. Thật vậy, chúng ta sống vô cùng an lạc, không khao khát giữa những người khao khát. Giữa những người khao khát, chúng ta hãy sống không khao khát.",
+   "verse_no": 199,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[200] 4. Thật vậy, chúng ta sống vô cùng an lạc, không có vật gì thuộc về chúng ta. Chúng ta sẽ là những người có sự nuôi dưỡng bằng pháp hỷ, giống như chư Thiên ở cõi Quang Âm.",
+   "verse_no": 200,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[201] 5. Chiến thắng làm nảy sanh thù hận. Kẻ bị chiến bại ngủ một cách khổ sở. Người an tịnh, ngủ một cách an lạc, sau khi đã từ bỏ thắng và bại.",
+   "verse_no": 201,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[202] 6. Không có lửa nào sánh bằng tham, không có tội nào sánh bằng sân, không có khổ nào sánh bằng các uẩn, không có lạc nào vượt trội Niết Bàn.",
+   "verse_no": 202,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[203] 7. Đói là bệnh tối thượng, các hành là khổ tối thượng. Sau khi biết được điều ấy đúng theo bản thể, Niết Bàn là an lạc tối thượng.",
+   "verse_no": 203,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[204] 8. Không bệnh là lợi ích tối thượng, tự biết đủ là tài sản tối thượng, sự tự tin là thân quyến tối thượng, Niết Bàn là an lạc tối thượng.",
+   "verse_no": 204,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[205] 9. Sau khi đã uống hương vị của sự ẩn cư và hương vị của sự an tịnh, người uống hương vị hoan hỷ của Giáo Pháp trở nên không còn buồn bực, không còn ác xấu.",
+   "verse_no": 205,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[206] 10. Việc nhìn thấy các bậc Thánh là tốt lành, việc sống chung (với các bậc Thánh) thì luôn luôn an lạc, do việc không gặp gỡ những kẻ ngu, có thể có được sự an lạc thường xuyên.",
+   "verse_no": 206,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[207] 11. Người có sự sinh hoạt gần gũi với kẻ ngu sầu muộn thời gian lâu dài. Sự cộng trú với những kẻ ngu là khổ sở, ví như sống với kẻ thù vào mọi lúc. Còn sự sống chung với người sáng trí là an lạc, như là sự gặp gỡ với những người thân.",
+   "verse_no": 207,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[208] 12. Chính vì thế, các ngươi nên giao thiệp với người ấy, vị như thế ấy, bậc chân nhân, khôn ngoan, sáng trí, có trí tuệ, nghe nhiều, giới được kiên trì, đầy đủ phận sự, thánh thiện, ví như mặt trăng liên kết với hành trình của các ngôi sao.",
+   "verse_no": 208,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Phẩm An Lạc là thứ mười lăm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 3,
+   "vi": "Theo Chú Giải, bệnh (ātura) ở đây có nghĩa là ô nhiễm (kilesa), không bệnh nghĩa là không có ô nhiễm (DhA. iii, 257).",
+   "italic": [
+    "ātura",
+    "kilesa"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

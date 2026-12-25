@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-3",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-3.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "0621c5e90e84b27937588db7610479826c7a7924ba08a33c04d8146be4602ae8",
+  "pages": [
+   256
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p256-1",
+   "marker": "1",
+   "page": 256,
+   "native": "න්හාය, න්හායිත්වා – මඡසං",
+   "latin": "nhāya, nhāyitvā – machasaṃ"
+  },
+  {
+   "id": "p256-2",
+   "marker": "2",
+   "page": 256,
+   "native": "මොචෙසි – මඡසං",
+   "latin": "mocesi – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 256,
+    "entry": 0
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "සඞ්ඝාදිසෙසකණ්ඩො",
+   "latin": "saṅghādisesakaṇḍo",
+   "content_hash": "6212ef18e68dc0cb92da293d633744ed67a1f6fd3804fccadb5f15bbf60f8ce6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 256,
+    "entry": 1
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "3.",
+   "latin": "3.",
+   "content_hash": "267c23695b6e8fc29bd88b9f5d1962d3d208fa9c2fafd974614e6ab3b84fa55c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 256,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "තෙරසකං.",
+   "latin": "terasakaṃ.",
+   "content_hash": "369a65d8156d8083b48d71f3dbd397c03c3c57abf32d5cfda29a09a828a9a444",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 256,
+    "entry": 3
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො තෙරස සඞ්ඝාදිසෙසා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto terasa saṅghādisesā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "f2114c07f17993e357b7898603f29a5eec119d3d0d0fbacf749c33942eedd814",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

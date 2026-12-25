@@ -1,0 +1,943 @@
+{
+ "schema_version": 1,
+ "edition": "ms",
+ "repo": "suttacentral/bilara-data",
+ "branch": "published",
+ "commit": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6",
+ "source_dir": "root/pli/ms",
+ "retrieved": "2026-12-24",
+ "changes": "ṁ → ṃ, Ṁ → Ṃ; không đổi gì khác",
+ "rights": "phạm vi công cộng (LICENSE-NOTE.md)",
+ "files": {
+  "sutta/dn/dn1": {
+   "segments": 662,
+   "source_sha256": "16b1b1c26b9c3bee3845edd384136dfcc8d43abe80c2a75af5a7c7c64487e916",
+   "sha256": "2be43b517fbd6bfc5c2e179378a5f823fbb065dea642123abe51671c734a60be"
+  },
+  "sutta/dn/dn2": {
+   "segments": 650,
+   "source_sha256": "618bd8b69cda5bc6f316ded24faed55753a59142d60a3452414633f19c72477e",
+   "sha256": "fa207b4bfc68936c1732fb58bfc0d064933c88cade3b2ff8fbba910f52b02ca4"
+  },
+  "sutta/dn/dn3": {
+   "segments": 437,
+   "source_sha256": "c7e31c3bc08c510d66ad9f3aa35da19fb3384b26ae7b4f60493b9025de537621",
+   "sha256": "62ed9c309f33d84968a69fc3dd342a03dbb129b1f03654c56ee393e756daf161"
+  },
+  "sutta/dn/dn4": {
+   "segments": 297,
+   "source_sha256": "d85a5eae768ec702fab84655824a770ed1a3355311623806d22b9f9acbe061c9",
+   "sha256": "3e3d83ae5dd9593d5b078d9bad3f457a65ce54dc32e05e01a6186348dda69018"
+  },
+  "sutta/dn/dn5": {
+   "segments": 374,
+   "source_sha256": "c508d28e58ac67b823a36bedddf802958d280fe1e2015df8e4077e7adcbd45c2",
+   "sha256": "6303a11abccfce3cea4ab049102bc18a3973ff7f51c3798bd1f7313957701930"
+  },
+  "sutta/dn/dn6": {
+   "segments": 156,
+   "source_sha256": "c33c3dc944ec6e3a2f02c59603c77c24edb93ba5072696ffa2e01d27905d3405",
+   "sha256": "cebd80a393d839e16cfd1683628ad85356d3fdd242cd9271ee61e545e72ac5d3"
+  },
+  "sutta/dn/dn7": {
+   "segments": 51,
+   "source_sha256": "f9bc33094420668e8632a9b71de295378d33026bd6beacd644b61aa81f2fd5f4",
+   "sha256": "3b8308f8cff8539403e288ebc1f00ef105ac4ae95da3ffee6a9a0e78c3957807"
+  },
+  "sutta/dn/dn8": {
+   "segments": 252,
+   "source_sha256": "c237b0194e2313bc69fe3d57d39a7fe7cd3e294fef533ca50742f1498d0f1f59",
+   "sha256": "a8de3862d115be1878d9913c3a534b88cfcc32f6765f127466f2f38b2712883a"
+  },
+  "sutta/dn/dn9": {
+   "segments": 474,
+   "source_sha256": "4d9e529571d37709b5059b8c592909580066de1da46154ac6471cfdd29588b06",
+   "sha256": "098a75f285f51f6f60ecdf5a22eb1dac4b52cc97b28979eee346065fccf9db29"
+  },
+  "sutta/dn/dn10": {
+   "segments": 285,
+   "source_sha256": "4319e49abfb0f6a303f1a46a078e56f8f6c3c2cd5f8285acb161339339ffb69e",
+   "sha256": "7347e44d7020e6650482658f5f198d35cb45249eae8161f5a60d63e1431f9361"
+  },
+  "sutta/dn/dn11": {
+   "segments": 199,
+   "source_sha256": "6d24010a64ae2323d076d1784420bdffbe0609e4e292f3f2e6f38e952af97fb6",
+   "sha256": "e981bf5504f1e34be52981e99626b6ed54be9c7376f579e2ba9bb03a04d8aa93"
+  },
+  "sutta/dn/dn12": {
+   "segments": 189,
+   "source_sha256": "b09895d52c5c6bd241162091fd785afefa43a871cb01a0fa743c531611776b14",
+   "sha256": "023e8f2056f39bbd941eef166517c29b5ee413c997ead55b695866a07cd1be27"
+  },
+  "sutta/dn/dn13": {
+   "segments": 280,
+   "source_sha256": "596dde405ee94d1dc7e5a4dc2f4ef36919975df68436dbf8d5a3e81c17574434",
+   "sha256": "84f9e879a9a5bda61baa995be6d0542678246d9075b18e37361047f04da20d6a"
+  },
+  "sutta/dn/dn14": {
+   "segments": 851,
+   "source_sha256": "f2a2b026fb3b69639e6cb88c865e260b63786dff2877b352f0b6677405db050c",
+   "sha256": "b961c6338ff1fa9937b13d5e1757bee122192f5bf000451aa12651c7c6e1ef79"
+  },
+  "sutta/dn/dn15": {
+   "segments": 277,
+   "source_sha256": "e94db212b9375c37f5edd205921a7c425f1f579b946f45cea9017ca754b6b5d8",
+   "sha256": "2b36d641f1ffc1fc882b387d5004cbe02e4ee25768bfd8e5f5a7e4e6d709e7bc"
+  },
+  "sutta/dn/dn16": {
+   "segments": 1664,
+   "source_sha256": "b876c751764f72fecd74c6dd3af7adc243d4f7a695c6002583100d80ec83e159",
+   "sha256": "5244cb5022fe2a40c896525583082b47a325537cfd1dc92f425fbb65f4fdeff2"
+  },
+  "sutta/dn/dn17": {
+   "segments": 444,
+   "source_sha256": "cd14733c1b1818e024d96a74cee5400de4c1b3f8e939f995c291fe57f9d7352c",
+   "sha256": "1d47dcf0c0f2aea07619c8a5057e66382127998ce2bd249d4954cf50aae1b2ac"
+  },
+  "sutta/dn/dn18": {
+   "segments": 299,
+   "source_sha256": "ee23e439307ae0016af71ba727ac67b43516f4aaedf6eec7749b203322ac0078",
+   "sha256": "26b0729f8b60b98d747b7558fa5bebf12646a9b0bd350e098b07374c69ffcb10"
+  },
+  "sutta/dn/dn19": {
+   "segments": 559,
+   "source_sha256": "e03cb40f0fdd06a50d103bcdef4045524d601baff1a7931cbbfd306139409e20",
+   "sha256": "5ad8646dc74d2c199b9a737a3c85e0dcd32efe8b883a8cdd536b4d1d48554ba9"
+  },
+  "sutta/dn/dn20": {
+   "segments": 337,
+   "source_sha256": "da56cfe154c64e5bee8ee0de6be4fa2504f94bfc9415b09a86fb1650bba7fe51",
+   "sha256": "b3d7dfaf28d69a69588acdf42bcb2d9da2958f3f76b364c6520203be9e47e305"
+  },
+  "sutta/dn/dn21": {
+   "segments": 515,
+   "source_sha256": "42e1ea1b92ade556694f1df1bcc74d31e6c5133519d91a98e412e8cd4e9dc736",
+   "sha256": "000f567d5e088cec88bc2f73012ea6fa47e3a935c3e177493ed41e2148e0b83f"
+  },
+  "sutta/dn/dn22": {
+   "segments": 454,
+   "source_sha256": "3872197cb1998b3281225c66c2929bf6a9535654ef630118ab372a6f33385e49",
+   "sha256": "da6dbecb9b8181e92d9fc0f1113dd5664baa45af0fba34e87f2c8d809af88f11"
+  },
+  "sutta/dn/dn23": {
+   "segments": 715,
+   "source_sha256": "553be95c480542f5bb01d404a087b418a9b1a1df4f3c090078dcad60973d4610",
+   "sha256": "dd44336c88de90b6adbebfc5c1cad8f2e7458d7ae45a8a49b1fbed2f94c59fc0"
+  },
+  "sutta/dn/dn24": {
+   "segments": 581,
+   "source_sha256": "092e0c9967ac5d449977c7f9fa56ab5a7b85f412fb7384a72e655d7ac683f5fd",
+   "sha256": "4806c2076d00aa785d8d4520ea8d57bf1a4319afff0b3b6af8b77d7f76e11c53"
+  },
+  "sutta/dn/dn25": {
+   "segments": 383,
+   "source_sha256": "678f3407b5a246169f543e1c2c26819eb6d0cdd19fb079ce205a09582f14fb4c",
+   "sha256": "713578fae708f0d5f5fa694eb6fd3b4cb5bebed15954063cb93ec512bf5ac4cc"
+  },
+  "sutta/dn/dn26": {
+   "segments": 355,
+   "source_sha256": "94e224f695e619a0636752678dff52f9e6c1a44ebffd0c2bb65c2bb70fc7863a",
+   "sha256": "7374f2129ddfc8190099194a87ee9cc87910fa22aa8434b3d3300050e04f2f18"
+  },
+  "sutta/dn/dn27": {
+   "segments": 323,
+   "source_sha256": "112b5fa89a829e0ffb7dcf9d1090e7692ad927c27804558e0ab00db9f32e9116",
+   "sha256": "248865f096bdb1966232dcbeb0d32b82b1c00663287d3fc130634bb36e4b2242"
+  },
+  "sutta/dn/dn28": {
+   "segments": 250,
+   "source_sha256": "946db99ea91c7bd66c1900ceb3f15ec9ae1008b2800d75d8258af0aba8576f73",
+   "sha256": "151a9fa4af977224295a363de8f59650437e4c6232d3ae66de428ed0501ebfef"
+  },
+  "sutta/dn/dn29": {
+   "segments": 465,
+   "source_sha256": "97284776a84e3784b7d3bdf279eb23f5c398e9bdd3854a146ac5ca72969ed09e",
+   "sha256": "60eaf00e337dfc3e4015c3aa77818d6c6c285da51db7c039177ba0866733d1b1"
+  },
+  "sutta/dn/dn30": {
+   "segments": 721,
+   "source_sha256": "f1bb8227555cb4ead68a9d9d9616a646a9773e13399fd6ee651f8881d7f95a6b",
+   "sha256": "150e7e88ed21d9f251e908be2ab64e2e99651c14b4581121c235f5cfeab54ce4"
+  },
+  "sutta/dn/dn31": {
+   "segments": 267,
+   "source_sha256": "7b14e99b8e11e7d85af51aadb900797ce2c66ed1e15ea16b0917348e0204e9dd",
+   "sha256": "ea5506ea2d8d8254e2815d76aec40e6a015f36c5adfe42905f318b50af9352a0"
+  },
+  "sutta/dn/dn32": {
+   "segments": 574,
+   "source_sha256": "2df7001295c6bf47c60f489decea561c97defb799e594f3a298cca9343d547e9",
+   "sha256": "d379b7953ad082ab0f6bcacdd19f5293b6117a0aeca8f5ba8aa54e92710d7f0c"
+  },
+  "sutta/dn/dn33": {
+   "segments": 1167,
+   "source_sha256": "a4ee8d3aead6729a4ea9730e3ad56a5ac2900c602f30b011c779c72c92afadfa",
+   "sha256": "0796f0b662f41742d68fccf14f8a75276efee8c59d2af123ab24ca1101703342"
+  },
+  "sutta/dn/dn34": {
+   "segments": 894,
+   "source_sha256": "0dc1170b36893eb989d981398f1819084d6a1f445068a2617926c3adc4c92749",
+   "sha256": "1d3c98d3f27490406b25a298620b261c9b584f711943b34b1f96d326276fa05a"
+  },
+  "sutta/mn/mn1": {
+   "segments": 334,
+   "source_sha256": "bee49a5461f36eea8b0c3895a8cb5ff77353134b763898a8c9bf83248757f9ee",
+   "sha256": "0139a4e31ff66cc492ac9cf56c05fca3acb98e68ac7ac85ddf90a355ebfd2271"
+  },
+  "sutta/mn/mn2": {
+   "segments": 125,
+   "source_sha256": "bf242d57e2167daf7aa94b368b31743fde392caaccfe5c488a13c89887872420",
+   "sha256": "2500145fc43ef60b6074ea6d6bfa7a01da1f6819b6b53958ba797bb77f4935d7"
+  },
+  "sutta/mn/mn3": {
+   "segments": 128,
+   "source_sha256": "da4c60a6fbf1c7635f7afb8cd89da158b46b0b9d46b768f8cdbd8b57f1603b42",
+   "sha256": "e14d5db8eb533194bb8fba6e6f671fae2f7a8e2b9d04c5d2179304255d8cd16f"
+  },
+  "sutta/mn/mn4": {
+   "segments": 165,
+   "source_sha256": "e281badbc9911d50d658a337318af4d2c759e97f45bca5f50f75e1bc7ca70154",
+   "sha256": "e68588dba20852524089c7a96771dcbaccded4f01062f7ad43bd8b5a2fcfebf7"
+  },
+  "sutta/mn/mn5": {
+   "segments": 203,
+   "source_sha256": "2597573cc92df66dceeda5a3aeb7d72806c0d0d8001ec879036bd178b34bf0b9",
+   "sha256": "dc00873f6ca8741dd179b669361d6bd31a35972513e1f57ac09182730ff7ac0e"
+  },
+  "sutta/mn/mn6": {
+   "segments": 51,
+   "source_sha256": "9ec5bed7cf3223488089351f9d47e6cee14b6cbc4cb7b0a5c3226f1047660a52",
+   "sha256": "8281738fc82b36b7d1b1ab858253c4f63796a373cc33a1f3b1cc9d6daa9c09d1"
+  },
+  "sutta/mn/mn7": {
+   "segments": 147,
+   "source_sha256": "d4fbe118ee7b3e4467be11df44f8226e82030468226602d5af4e3aff42bb472b",
+   "sha256": "a7bfb2ea669235edf478f5ae7f92d3e4c37215087e71622ee8ce21aa12cb2709"
+  },
+  "sutta/mn/mn8": {
+   "segments": 170,
+   "source_sha256": "539142bed99656b16b9a115d3e41dc397b5d7cfaebf5c688af0f46a485e6e46d",
+   "sha256": "6afdbffb701d85b7bc52767ddf4ce455503ac4feb2bee4d0ddbec7f593589b45"
+  },
+  "sutta/mn/mn9": {
+   "segments": 234,
+   "source_sha256": "cbd4cd8a3e327da1fe7a20a88b44fd6576f9130234d54f3d9b31fe9d7fb1ef32",
+   "sha256": "86cdd80fdd889fa04ba7f8c3c6cf85079f0b1dcab5fa1009b0beb893b97adde4"
+  },
+  "sutta/mn/mn10": {
+   "segments": 235,
+   "source_sha256": "34c9a49a84a76d70fc366529973cfe8d1627728f38057de9117e67328fea745b",
+   "sha256": "4e5891432ec7ecb13e9000cbc553a41913b5f698551fded8242af6c336e24fb7"
+  },
+  "sutta/mn/mn11": {
+   "segments": 132,
+   "source_sha256": "3c551b396f317c013f233ba11eb5c9493f3e36160603aca6ee20e926a443b718",
+   "sha256": "5731bff500d7fcba9a1865fc1f8a4c5ed00ccf966876996045a316fe5860d290"
+  },
+  "sutta/mn/mn12": {
+   "segments": 372,
+   "source_sha256": "0edac9c8eb2fe9274e379dd1facb6158129eccb95bad6756fd329d6700599f1d",
+   "sha256": "614573368d072f11765d48f7c2c605abd058ff4e490caab6bf3d81a6b1f4d72c"
+  },
+  "sutta/mn/mn13": {
+   "segments": 152,
+   "source_sha256": "9d2e34d4bd0d75ddb27aab72442f82f94b0552f9754db73b5939630002f8ca07",
+   "sha256": "b45f3c6e5f795bb1ce59e4ca06bc00aee458130e1a35e9eb2b974e2c90c85532"
+  },
+  "sutta/mn/mn14": {
+   "segments": 144,
+   "source_sha256": "114dbc6eade984e735c729a24f20922d58abad6806c439498ee784adc7326ee1",
+   "sha256": "f20c58463371d273bd7c105e8de60d3a01001aee8fbe9e964b6bc77ba612f70a"
+  },
+  "sutta/mn/mn15": {
+   "segments": 263,
+   "source_sha256": "aa9567754aac4815799ba23ca7e04ea0f4143b4fc8bee9158ae322f847968cfe",
+   "sha256": "ee5e0fe703a5f44bf9d45307427a2f7c709260147e269c66bbec29794853a707"
+  },
+  "sutta/mn/mn16": {
+   "segments": 83,
+   "source_sha256": "52f6aadbfd28d2f2ff46eb56f58f5e1d4e213f46274b523c2e49755bbf35362f",
+   "sha256": "bcca7534b398167b9f94a200ebe8dc3b1126a717567321e71412f4d0b203e768"
+  },
+  "sutta/mn/mn17": {
+   "segments": 83,
+   "source_sha256": "252a32a004ccd0de15df25a5c0af022be7fbc37ce530c99bbcb529307e6f52bb",
+   "sha256": "3ba66b3c23c450a581518218bf0b75fce4035f95b1081fb273e0173ddca4b20a"
+  },
+  "sutta/mn/mn18": {
+   "segments": 150,
+   "source_sha256": "806a6568e224402315386499416e8f4ee854b18578d6195a7d753ff061004491",
+   "sha256": "84814296521a50d64542c114caa4a3383ef4dd4128e0e464db191682c6ce5284"
+  },
+  "sutta/mn/mn19": {
+   "segments": 123,
+   "source_sha256": "fa1449e3407028f03f61f89492c6a83242896d5c63279ba1bdf8de3892568dcc",
+   "sha256": "981e3c77c628806b7ad789ac3c3a27932da0712af850eadbc6a3a64392a3edd4"
+  },
+  "sutta/mn/mn20": {
+   "segments": 87,
+   "source_sha256": "c1f16e9665e7469434c4fbc93a2ab96bf35c86e27cf4cc9d45a720b0b1848a72",
+   "sha256": "e3c76bc22c4b420c6641f3a4edc5bfcd7a269fa58b436868d006e2a8b2156109"
+  },
+  "sutta/mn/mn21": {
+   "segments": 227,
+   "source_sha256": "921721fe862ad7b411f394cec19f38d3f991a9140a5c08ad63ab9411c09730b1",
+   "sha256": "1914836d786833cb8c2048ad498c98980b860fe62e5a900a3fb5f8c60ef69bc6"
+  },
+  "sutta/mn/mn22": {
+   "segments": 359,
+   "source_sha256": "d8b06b3d82b0d49eb465fcb1712c69f489103928696ad08d142647b104457a64",
+   "sha256": "4cb591043df6e0a1b66bccf03de390dbed5598628052778db34ec478464b753d"
+  },
+  "sutta/mn/mn23": {
+   "segments": 104,
+   "source_sha256": "99149874513ecee82b6a45958bd7035fd73afd576fba42c32f0368ce52cf3f02",
+   "sha256": "ba5d6c691c7bf83fdbab98c16b16ac282838344a8a8d9410e54422958331c05c"
+  },
+  "sutta/mn/mn24": {
+   "segments": 139,
+   "source_sha256": "dbea40066947edf27c1dec05cc526d88f6a245b266b1bee3495b00351a359096",
+   "sha256": "ac7be3cec0ae5b983abbcb129346f9b17b0de80e44f4d6f04d419a5d9b6de268"
+  },
+  "sutta/mn/mn25": {
+   "segments": 199,
+   "source_sha256": "aa58e10b05a702e8f16a1472600ec41302cf7d2c5fabc5492252b5bf00118e59",
+   "sha256": "02c7b6d8cc74a35c1481fb73267c31b02816dfcc4ce14a650824db7bd6e66ec5"
+  },
+  "sutta/mn/mn26": {
+   "segments": 365,
+   "source_sha256": "818a96901d70d322087671bed3bc2669f0ec1d8f4a0b463e6b7d935931f6adec",
+   "sha256": "5549255b129a88ce036be796c91ef51943141749e29b7fae0499dea0630edae7"
+  },
+  "sutta/mn/mn27": {
+   "segments": 201,
+   "source_sha256": "f3e75fa1585ca7679d9f1cb6569a7828aa2cd8beeec2bf17756936a273db4d15",
+   "sha256": "f2270b13a90b8939a94fbd521c8f73f56a42681967262f5d92ae3ebad966d132"
+  },
+  "sutta/mn/mn28": {
+   "segments": 166,
+   "source_sha256": "c9f92823f155dc48e6a0ef7d754dbc0766ba05f5b13c305aef5ddb6779046e53",
+   "sha256": "d0e3d2ec10be9f8344a1015b1963b0478c4743b9c33b815fbafbfbcaa2fff337"
+  },
+  "sutta/mn/mn29": {
+   "segments": 181,
+   "source_sha256": "72c149d95acd9f937140a12436fc5400e6ccbd88a2b5578fad516aa3158264bb",
+   "sha256": "7e72952a26221ea6b530065d1d8703d4c88c697528e7493be4f34dad7581d4e8"
+  },
+  "sutta/mn/mn30": {
+   "segments": 163,
+   "source_sha256": "78eab779e8056ad61034b944c07803dbb74c7045cadeeb659c51b3e2faefb0ef",
+   "sha256": "fb470d730174f648dbf19cd56683ff2111dda78776ad724a22c8fab7c7605db5"
+  },
+  "sutta/mn/mn31": {
+   "segments": 147,
+   "source_sha256": "75d80705c8aa4783e39064a8dae282ce170ed50069b780ce35d4b4bc61241ef1",
+   "sha256": "0c83ba28a3cf2b82643cd4270616743eccdae75d69ed1731fd215f650a15b9af"
+  },
+  "sutta/mn/mn32": {
+   "segments": 168,
+   "source_sha256": "269e3bda15f532f3b32b77778141f91cd7963a9d5c758d7f5b9606180a1d2a38",
+   "sha256": "89153265ac68a181a0d196151e1e7b9b237e372f800d6d2409a46330b87a74e3"
+  },
+  "sutta/mn/mn33": {
+   "segments": 118,
+   "source_sha256": "bcf313a74c6438144d65168d8e9f418df0a9f876994e32c404a8559c32552f68",
+   "sha256": "6baca5bc88ff7cf7c54defa0f6352167e0c0a1c6cd62b1c56f5c580ed313652d"
+  },
+  "sutta/mn/mn34": {
+   "segments": 52,
+   "source_sha256": "696aeec1789f871ec57d04eb1f05d7bdc422160aa8735615aeee42c972cfa9c8",
+   "sha256": "76e033ca548138af9913e170a5d9926fefa7af6fb73b09f78fed7693db4be5d0"
+  },
+  "sutta/mn/mn35": {
+   "segments": 235,
+   "source_sha256": "d8b9dfd17563239742da1a2c359ff62c570a515b71f1846716656d7ef5c39784",
+   "sha256": "04906e6658835c0730ee3d3d36dbff8e760763ed244481f001cb87b57a6e4745"
+  },
+  "sutta/mn/mn36": {
+   "segments": 360,
+   "source_sha256": "a6129a3ff64c2990d358e14ef8b4903e8ae9f388ed43fdff6a11ed8e4f39a182",
+   "sha256": "8e70fa193bf9af21b7e3479a4eea21bad871453266ba30c6ea6e478c6c2872de"
+  },
+  "sutta/mn/mn37": {
+   "segments": 110,
+   "source_sha256": "9ad65335794b28ea52baa671dbdb7194314fe8d27c37b18da24a1876f15a21e6",
+   "sha256": "8725208ec03f806f2cbdd5e671fdd32a66b4e5d26eba4c817196e06609d0a0d5"
+  },
+  "sutta/mn/mn38": {
+   "segments": 445,
+   "source_sha256": "7cd8a193af12715649a2fe84346a0f43743cb8dfb4efb6e9e273742cecece94d",
+   "sha256": "5cdc786c0929083bcc84ba264b688b118e24c69144c64d3575d66cc7f930575c"
+  },
+  "sutta/mn/mn39": {
+   "segments": 191,
+   "source_sha256": "eeca1d436857ecc749446bf986eb3f64b696ca134da20147de45f1dcfa157458",
+   "sha256": "3a822d9ecb2d6eed8efeea9202295df382a50c4c9c91e2d2a41c8dd0b2f61804"
+  },
+  "sutta/mn/mn40": {
+   "segments": 71,
+   "source_sha256": "b2d9c7206a3b86ea56b5f340468a0583b3472d5306fdd29093cfb9ca63db7a96",
+   "sha256": "690340513a5bee39d6fe4c679d3d9d3ff62c7810a7c9e3ca2491fb57a06fbe8b"
+  },
+  "sutta/mn/mn41": {
+   "segments": 122,
+   "source_sha256": "3893a3e04b2d0026a0fd3440bdcac942595f0024aafa38a5f7595c141a404397",
+   "sha256": "c53d329f0a668aeb815d61f6b0203e9d1068eb9753f008d71d8b4a3ba0331a77"
+  },
+  "sutta/mn/mn42": {
+   "segments": 122,
+   "source_sha256": "43cf7751c1a259637768efbe48a178cc725f7f1411d2bd8fcf70677a2e88e2ed",
+   "sha256": "148e38a642ba994a0e0812c2c665cbdd7a3a1e489247a21987a268197b31df66"
+  },
+  "sutta/mn/mn43": {
+   "segments": 183,
+   "source_sha256": "8d04c656e6a7f455bde6ce7c27980633b0562322162c6c5e968f8e0d34534229",
+   "sha256": "c830d05eb9340ccea2909d96ed522233695e9ef7dc77b9afc793f882b7d744b8"
+  },
+  "sutta/mn/mn44": {
+   "segments": 138,
+   "source_sha256": "e0aaac131a23a879d49ef5b173c3eff7fcbcf7a59d81324b31a200627a534f3b",
+   "sha256": "7d157d8c56a1afec232b7686d010f7a817d5f0c2c947443b47b6b5bc119cd8d1"
+  },
+  "sutta/mn/mn45": {
+   "segments": 97,
+   "source_sha256": "8b8629a4763b37cc15da9de18454dfd86505abb5b3e2ec0d088c622f3521d132",
+   "sha256": "772110420365748268f59b7981e1eeaacb282097a47d53e82aebaf7a88bae0c2"
+  },
+  "sutta/mn/mn46": {
+   "segments": 176,
+   "source_sha256": "8bf865f45acaac5509dccf5b041760d63f9d7bd2bed121650661ca120cf7a7db",
+   "sha256": "6c204712382362901d820a273c8feefca8fc82e42d8b8b9cfc86f8ad3059fcb1"
+  },
+  "sutta/mn/mn47": {
+   "segments": 84,
+   "source_sha256": "695b012ee1a7060d3ae02a4e51317922999bf6208baaa2152942a3c9420c7a16",
+   "sha256": "a51e77ab32275a61b0ac031978687aee87f9279b3deef38a54274c9b12bad6ae"
+  },
+  "sutta/mn/mn48": {
+   "segments": 110,
+   "source_sha256": "1c1bb54f15997580f8eb99e93f60091a834166cc14a9a9cf7584d0c85d80de9c",
+   "sha256": "f1eaac76993c4924a1458a33faba020f7629d710822904630751f3666668d148"
+  },
+  "sutta/mn/mn49": {
+   "segments": 164,
+   "source_sha256": "76369d1ead3405628c4d3561d3138703b761cdd256ead8fc2ab16fa4291adb03",
+   "sha256": "a2499fb407e45a54614f63c852574daddb839ae0f21a0acb872845a5aea8c1c0"
+  },
+  "sutta/mn/mn50": {
+   "segments": 239,
+   "source_sha256": "809de380fa0572949079916773431260181ffac18b9bceaf9cdfed7b8ec3cc22",
+   "sha256": "16163a65afa0db5e83dc8b084513489b34811dd5d95e430cf6d4960612eba50b"
+  },
+  "sutta/mn/mn51": {
+   "segments": 190,
+   "source_sha256": "314cf46c02c7d1f3c15c0d823a73496f42347a6b9bac1ed14154f6ab82a33dd6",
+   "sha256": "5622b635f43563a43dbfff3726bc825547d25975b8f6ea17fb1e191727472696"
+  },
+  "sutta/mn/mn52": {
+   "segments": 74,
+   "source_sha256": "1b119068d50df249236ea9d33101dff9db035ed81974b224f146ab4bd982387e",
+   "sha256": "035840669cda89b5ecf6aad68bccb09cd4b5f24b1586f51fc1c982dd28adf4f1"
+  },
+  "sutta/mn/mn53": {
+   "segments": 100,
+   "source_sha256": "c88b2437ba599ed568e80dfb87bf373033b694ba06d3db6dd2126007ca845a63",
+   "sha256": "b32c68735be2b60eef0b18ebda787959b99da70f034fa81bd3087d7ab1d4f8ea"
+  },
+  "sutta/mn/mn54": {
+   "segments": 209,
+   "source_sha256": "d1463f4bd6f8f22cc9cd23b1b27e887724a6fcfbd1b86cbfbd22e554c156be99",
+   "sha256": "4c54c5bc6ff981ebbc67db9fa5b27f94ebd7b01cfb0b5f25ee08048f5088ea02"
+  },
+  "sutta/mn/mn55": {
+   "segments": 80,
+   "source_sha256": "4c51f1b68c830932ac4dab3b1d01a2d419fba4dac6ce5d891e0c2bd393828b86",
+   "sha256": "d8553108eef812874f41346df46130a779397c88c45f9dd88e7d7f09b5eea2eb"
+  },
+  "sutta/mn/mn56": {
+   "segments": 382,
+   "source_sha256": "8514d29a634b959cd47552c965beb602611d436a881bdd78fabdae3a9f2a59da",
+   "sha256": "40ced218a8388fc1e746418828b98cec7d04058672e558a2056e9302c950a8ab"
+  },
+  "sutta/mn/mn57": {
+   "segments": 114,
+   "source_sha256": "a14072ad5f7c64e2f9e149c3867e20ed84353b3d3cea0bc945a63c49098762af",
+   "sha256": "b841e53def22cc61dfde2e1fc4fcc64f574a1ce9719b1c147f92d5a554693e91"
+  },
+  "sutta/mn/mn58": {
+   "segments": 95,
+   "source_sha256": "254215f20df17ba2ec56da31285233983b9f6481d40403f24e413679e3d69484",
+   "sha256": "4213b453cbd67f20c26509e698061ece4bcf1502ca100e2e5ddebd34cbef9323"
+  },
+  "sutta/mn/mn59": {
+   "segments": 111,
+   "source_sha256": "29979ba8ac2cf76c8abd2fdb552d3c5b9f91b33d9edd12ff18969c4535e0bcea",
+   "sha256": "eb22f8c6903427b74d0926596282b14ea7bb93ee450a4e3d089dd4c52332dc8a"
+  },
+  "sutta/mn/mn60": {
+   "segments": 294,
+   "source_sha256": "3810f31631ebbea0d6f6068947d66a2b334852d9b3224bfab6ebcfcc6467e05f",
+   "sha256": "dc82cb3260035f19f24ec514589e6fe4b3e6b5be84cc82aec195e4f3cb2c460a"
+  },
+  "sutta/mn/mn61": {
+   "segments": 134,
+   "source_sha256": "36e006d9be69c0646ad6dc98deb1677dbd91dae933eb7aa34a787a6fe2cfbf78",
+   "sha256": "9a2b7e242e3c3e7c1a95ed2f83eda885ec47ec0bb8695cbb532cac55b230cde4"
+  },
+  "sutta/mn/mn62": {
+   "segments": 122,
+   "source_sha256": "e7af98c00e8a6ed3c8e99bd83f791acf01a4207b5dcfcaeef8a36b32968d5433",
+   "sha256": "6a8dd73da4f67425d1068cad77d9630e82cb98cb72a7cd78dc99f9105c8db4fe"
+  },
+  "sutta/mn/mn63": {
+   "segments": 182,
+   "source_sha256": "8716b3a4e0b9a9a710640d81fa91f7922ced94ac61ab330f908f3b9ba55184a8",
+   "sha256": "660d7fcb44b77a2f2c0406022543b24be37715ee5d4757f6d47e8933d713ae3e"
+  },
+  "sutta/mn/mn64": {
+   "segments": 123,
+   "source_sha256": "90a8b138a580716015fa3ee3883810740128dde15f20ab34d4960eb386b8a1d4",
+   "sha256": "541ba4462ce08c9f06d4df8fe19df9902ad797c67ca316c2185cab89920cbc04"
+  },
+  "sutta/mn/mn65": {
+   "segments": 211,
+   "source_sha256": "9e6981a3f59b9230642d0308b3da5f3b22445114838be6ff3eee6b95435c2eef",
+   "sha256": "b874f652e97563186b7551ef6189d2aa8653f0b675b81a11314ac32ed0314842"
+  },
+  "sutta/mn/mn66": {
+   "segments": 202,
+   "source_sha256": "18109629dc7736a393f55a96c33550c5665a31b9f02ba1aa9fbf69461eb811e9",
+   "sha256": "44f6091ae9c6acc3ca8edfe1ec9fb0467a539743d1bdb44d6df8ffa1c9d23531"
+  },
+  "sutta/mn/mn67": {
+   "segments": 129,
+   "source_sha256": "98cc3d7afd510d5ed1624d21604260cd348637839b53c86e2dbecb4f3af03cf3",
+   "sha256": "ac86decda6b9b7a005970be2dee254303723881018724e7ed2e14714eaf159a4"
+  },
+  "sutta/mn/mn68": {
+   "segments": 177,
+   "source_sha256": "b6fda091668a4e603f8792ddfff5d8121ad44cbe1fc6414ef6bb1471dac0a51a",
+   "sha256": "636145ce069c929c344cfb81676cdd47755a270175fde20bd71633be511f8076"
+  },
+  "sutta/mn/mn69": {
+   "segments": 104,
+   "source_sha256": "459c3c9e6b133b2d4d0f0b6071652adb024dd3463e9bd5e49f2b3576be68a075",
+   "sha256": "6cc239d56cdb0333820ea429ab37c696cb5b3b92e2768494fe4bcc853d32b6e5"
+  },
+  "sutta/mn/mn70": {
+   "segments": 203,
+   "source_sha256": "bd6838a240290152f163aee3169711491f47c0ec493f8fbd5d665842e20336d6",
+   "sha256": "2b9cb507d710fea923f06d11360ba09dc7548bd0a4e86c81f0d771dee30d7b9b"
+  },
+  "sutta/mn/mn71": {
+   "segments": 46,
+   "source_sha256": "d686bd2433cf57dd58eded73a20bf8ab1ced644d3535a84ffe4dc38cfdb67749",
+   "sha256": "1bd172789049821f61d85b4f170824ae415414607f0bc4713b98e503d7e9aa2f"
+  },
+  "sutta/mn/mn72": {
+   "segments": 161,
+   "source_sha256": "ebb16c7425d6514927a86c1e0fcd0e293da82e978ca72326eea2ab3e599857c3",
+   "sha256": "746d42c39dbc58cf1f38b228829b434b6d1c726d71324f3bac259c45da7d68b7"
+  },
+  "sutta/mn/mn73": {
+   "segments": 140,
+   "source_sha256": "fd5e54bd3c49def07ea77a04f0ce33eb40fd7ab49484ef55ae8ab1b74b92168f",
+   "sha256": "0528325874aa3546ace4d8ca1d9a53c27f4574287061613bc781faa074bb2ce9"
+  },
+  "sutta/mn/mn74": {
+   "segments": 104,
+   "source_sha256": "242c462e1e538b9aa5ae34c80a5edb583c73f29901eea6b2a421530a631796fd",
+   "sha256": "0e9834b3aef786108ace98f4e1b1ea08df47d6800d42f2a01dcfdf8d88b9ac89"
+  },
+  "sutta/mn/mn75": {
+   "segments": 263,
+   "source_sha256": "c6115726fb5bc5ba45ffc1f90f6c47d0d1e0af15cdc958a31882ccac9bbdb779",
+   "sha256": "08cedaf17bffa161a38546081e1a5ff6146aa933743127c04f4c6e956dbf8a06"
+  },
+  "sutta/mn/mn76": {
+   "segments": 240,
+   "source_sha256": "0f360eeb7325a8d81431ac65db46c5f414350f9390e8e028d7ede15e5fd030d7",
+   "sha256": "a58dfdb9522c617e5078e46ff77294eaafbb384b7c2acc14b9f99ed99a713dd8"
+  },
+  "sutta/mn/mn77": {
+   "segments": 390,
+   "source_sha256": "8db6618983d4aeaee0524db9a79705225892d5fb85523737f96fbbee8e56266c",
+   "sha256": "a6994eec24c268e39cde026a0d3c5b76302096b08918c8748ab2c4059b156925"
+  },
+  "sutta/mn/mn78": {
+   "segments": 162,
+   "source_sha256": "80b9c6cfac6ee0a7250093fec3986f988d5ac4cc794025193978f0db0e861051",
+   "sha256": "b9964d4957e4c128657f20b9addc5bb3c59811584c88e7c076f602015e451b97"
+  },
+  "sutta/mn/mn79": {
+   "segments": 200,
+   "source_sha256": "dfbf228ebc47dccaa42b57cf733f8397940438e35ead6f63ea6a035f40db4adc",
+   "sha256": "2392cdea707f3f0bd1a9ef9f80c184a7f15358d7fd825b5cd70368afa42f6b5b"
+  },
+  "sutta/mn/mn80": {
+   "segments": 101,
+   "source_sha256": "d06cf0dc95b431bd4cb5f19952ad505165d353b5d052ef5f62ee697745d0ef48",
+   "sha256": "dfd9c50fba478389bcb309bf8ad20796389577b5cc66ba81880724e81a5b13c8"
+  },
+  "sutta/mn/mn81": {
+   "segments": 198,
+   "source_sha256": "23bb7579d38a9981003666719e9c718d049bfd764d464a5dacdf7dc34ec00d91",
+   "sha256": "25352e0b38c3b7ed528653b6431c9bd7a268122a74e4e38fcc613c8b4a13b89a"
+  },
+  "sutta/mn/mn82": {
+   "segments": 434,
+   "source_sha256": "aacec1e02de0a217dea81bc9513a16d5deca4d530ad22cd3ae76ca26bbdba06b",
+   "sha256": "6a07835059d83f95567bdc1ff02735970dc1f3d917e911d755ffb4846c46ecef"
+  },
+  "sutta/mn/mn83": {
+   "segments": 181,
+   "source_sha256": "e8a527534735f5cbb4541aa0b6e0d535f94798589a5503c747aa7e0344bbbb6c",
+   "sha256": "77f15a8bc09d142c5f5b28d11885f394721a8c9b725508049d50c1a5822504f0"
+  },
+  "sutta/mn/mn84": {
+   "segments": 171,
+   "source_sha256": "50d16708facdd6c2f6adb87b731375b10f6477fe1b0ce06d54482dd36f7e2605",
+   "sha256": "b518c98131ecec5634a8568859ec4a93316bf6b2390250a3e16a22451c0ca267"
+  },
+  "sutta/mn/mn85": {
+   "segments": 553,
+   "source_sha256": "6b673d46c7b9e5b78940405c711743019ef6cf124cc6404047cc7a8d6a71e2de",
+   "sha256": "0dc1d04569edd390ed603d70b47f0531fd9bdc9b29399e1323a84e543cd52508"
+  },
+  "sutta/mn/mn86": {
+   "segments": 208,
+   "source_sha256": "923474f1f7cda98f585628c10254001210f5f2e593306d06717e67cec15b3abb",
+   "sha256": "8a5e871dcfe8c94d1756c72ba24d0875bf0fedd64a85744e1c587306f946714e"
+  },
+  "sutta/mn/mn87": {
+   "segments": 150,
+   "source_sha256": "0cf1708554df93f5c8437bdd1cb85e240762f81092a250e719edc4dab894122f",
+   "sha256": "2474ab21519c368bfb1eedffcd986b2e50e47587715bc8c48d73879ad8485874"
+  },
+  "sutta/mn/mn88": {
+   "segments": 128,
+   "source_sha256": "f2af6c1e7dce5817185c1fc25b4f552da0a699c7fd59da3e618f9f84eee9b09e",
+   "sha256": "c27d5cbc5c67c7681b7168a45561b40a214f89ed5361fd803c52b5db5ed0763d"
+  },
+  "sutta/mn/mn89": {
+   "segments": 159,
+   "source_sha256": "3d78aecad353906bc020db9812ebeaf9401aa0b1e40ebacec210c4c8754dc97b",
+   "sha256": "a3cffa233dbbaae2d2aaa8bf344e9af0fa3335e61003240b3dfa390cfae532b6"
+  },
+  "sutta/mn/mn90": {
+   "segments": 172,
+   "source_sha256": "22a69356ab67f2442f2b583f1e20b61bd5275daa86cf37ecf8d39ac5b2f17c4d",
+   "sha256": "bf238e5085ee5da7629d8c1295c99b2c51f28a2734b768f82721a636918294ec"
+  },
+  "sutta/mn/mn91": {
+   "segments": 308,
+   "source_sha256": "87de849eac012747b865637d500c0be37ef7554c238161829ba9f9181706adc7",
+   "sha256": "6b85454035304cca671bfd2d16ca077feb744978e11f354defeadd8d2f2191fa"
+  },
+  "sutta/mn/mn92": {
+   "segments": 205,
+   "source_sha256": "f816141c61082438403a2a21457cddf2e4bde6656bc8ff9bf11dafd86d43391f",
+   "sha256": "11ebefa59bfcb759617664c20d8f7bc8f864e92882a15c683120839669bb62b6"
+  },
+  "sutta/mn/mn93": {
+   "segments": 244,
+   "source_sha256": "f771cf2f86288f17064d1e4389e5324c6e6e4da809537aa5f0347930792c9bc8",
+   "sha256": "c728d07c6fb9942968d34ff87c223b9cf2e3221235bfe35bb5d3f2980c5d6259"
+  },
+  "sutta/mn/mn94": {
+   "segments": 203,
+   "source_sha256": "a3f9b380f358f0bdd8e48d88ded7ab26814870dc57e921de2fa55b29743ae7ca",
+   "sha256": "8a86d057fe6c28bde63a01160153e22ca00e260ac2a3c4cb1889f9a623aabd82"
+  },
+  "sutta/mn/mn95": {
+   "segments": 305,
+   "source_sha256": "7c23ae8c99b0deede9de6ba3a38fa4753eebe299a8a061c91ec82aad0d9d0140",
+   "sha256": "dab55c43eeb2e788a47437f8b03e85ca3a011582be95ce57e77e2378fadcc6d7"
+  },
+  "sutta/mn/mn96": {
+   "segments": 143,
+   "source_sha256": "2ec5765634885b57d7d2928005a2334b2f07fa9054db89d9205c47b91734c09f",
+   "sha256": "f8f55f5ecbc50419ef1df94e821ab0ad19951b61e096ec326b513ac53246ea02"
+  },
+  "sutta/mn/mn97": {
+   "segments": 232,
+   "source_sha256": "fd6cde0f8e3f4a98c1a40331ba586ab4c3697137b1c1ed862307eb7d7fcb3109",
+   "sha256": "0eb80e9a7b9eccb9ddc0d9d32e6e4dc91b5da04bc64924ec45ba2064fa729a9e"
+  },
+  "sutta/mn/mn98": {
+   "segments": 294,
+   "source_sha256": "e943e456a3322cfd5f0af38c6195a749c5a194e639b877d13cf6b915059def95",
+   "sha256": "836cc303669b8073e365039d61756b0e4e848e85b0e5e6767b657d01a18a17f6"
+  },
+  "sutta/mn/mn99": {
+   "segments": 270,
+   "source_sha256": "e8de79b257b74090830a75f706b6d482b740e8db718c5985cf8a506d39000413",
+   "sha256": "ea97f01093fc6972bf664d42a839107ff30336b10c697e6d457a21fdb042a87b"
+  },
+  "sutta/mn/mn100": {
+   "segments": 306,
+   "source_sha256": "fae5efe62677ed8a7e7e0796d14945bb1271b7289889f2a77b27aa8693144081",
+   "sha256": "c2ffd1c757051cfa35d4eee3826b6ee7bfefeb6033ac3735aa96e8fba31577c1"
+  },
+  "sutta/mn/mn101": {
+   "segments": 362,
+   "source_sha256": "cbf9a9c0e37fd8ae630a6a7983144599ae60033a69e3699eb0ee937702a8061b",
+   "sha256": "caf0313bcec9cbaba8482a73a35a29f13f8f74930b728a9f83e7a1654461d2b9"
+  },
+  "sutta/mn/mn102": {
+   "segments": 161,
+   "source_sha256": "460a5c33c0e2dead1a35fbf67e1c3ca7d09570f76b754923a51bbd6a28f60ca4",
+   "sha256": "0c0c5a5de6cdf03fdf041c19cbdf1c518038608a02e1b870c6856fc5e2f4df4f"
+  },
+  "sutta/mn/mn103": {
+   "segments": 128,
+   "source_sha256": "6f7e2f8d95806afee27ebaf90756e5416c49f8488bae2524d2b8491106489c59",
+   "sha256": "f2771daba45d260f7ae13ce9235627a0c9f73feeaf6cc2e9ae099ae88217730c"
+  },
+  "sutta/mn/mn104": {
+   "segments": 166,
+   "source_sha256": "0768c8e1a95ecfa21c7a7fd8ecd7b39d35aee5b7505b3e30a218f2fd96ff558d",
+   "sha256": "43dd06a0e178bc109ffa9264f280a1590e35e3055ab6b1fa41f07708a88e007d"
+  },
+  "sutta/mn/mn105": {
+   "segments": 188,
+   "source_sha256": "80da6d66cfb4355954c250e9d07c9a2b5b1097ca2046096db85075010fcb70e6",
+   "sha256": "48747b2535d98a90bef301a944c8fbb3a03631e313e9d46eb4b7e09358c9adfb"
+  },
+  "sutta/mn/mn106": {
+   "segments": 127,
+   "source_sha256": "18d9eb97feea54ec324162cf24f286740c813e53c2cf53c2503df3170c24c95e",
+   "sha256": "a178512cb57f7c44b6d544c9857f4949b88aecc7dd736b977ae99882326fb099"
+  },
+  "sutta/mn/mn107": {
+   "segments": 104,
+   "source_sha256": "7de9bce60a4e63fb7fb2811db4f7794de4878307e11b20284aaa059d1fdd58df",
+   "sha256": "d8a9ff37b04f060f65043bc7ae5dfd9e74248f9e94d89986fc5687ae50655660"
+  },
+  "sutta/mn/mn108": {
+   "segments": 160,
+   "source_sha256": "4cb550c7f163c671b51207b46155f68e074070f5c8b3da8eb4efd11692557169",
+   "sha256": "9b819ebddc14482a6bb88ca891557ada5587b1aa705421ff4ecdaeb0725fded1"
+  },
+  "sutta/mn/mn109": {
+   "segments": 117,
+   "source_sha256": "28f894bf58f16c4dd72b5cb3ae088008c18d062189fef7ca67b4c7f61ba1db9b",
+   "sha256": "6e04ceec973c3b0da1aa228b7e902ab4c1c0abfb657f5005209bc5940b585169"
+  },
+  "sutta/mn/mn110": {
+   "segments": 100,
+   "source_sha256": "59782ac68f4ce0cbfa166012154009afe02c5b053e72d71c22d94655b9513513",
+   "sha256": "1640d1703333fac4f4e2080b53c6d28f12d838c50b3e00f4f8a61bbd9877df11"
+  },
+  "sutta/mn/mn111": {
+   "segments": 97,
+   "source_sha256": "70065bb475529aa58a0cc01cbdc4f6e9991dee2d172bafa3c1e0cf8872df895d",
+   "sha256": "b6c14d6da902e50890b7ff4a0c51361bcb51eb61d55ff6ed4ce9803d24fcb574"
+  },
+  "sutta/mn/mn112": {
+   "segments": 147,
+   "source_sha256": "4520cf83678d2ef2b708851bfd5026c35f732b36d9d85896867911784aa490e1",
+   "sha256": "e5a95c783d77acd744b77f60cfb79337e278816eed558e9600f400c6b5d30d0f"
+  },
+  "sutta/mn/mn113": {
+   "segments": 218,
+   "source_sha256": "a2f13d15c69a546a5e5e334e77a80c7b64b122995df2d77b8e78735c4fb27d49",
+   "sha256": "99025192abc4236e4081c84c28c57b1d259af10ecd08d7bc51c5d749b54b6f44"
+  },
+  "sutta/mn/mn114": {
+   "segments": 373,
+   "source_sha256": "f0105e18cc9d58fd8ee4499e2a11ac45caeb30599ef1bc11f427b4e7c3e657e9",
+   "sha256": "d209f440c2169452f4553cd4474a572f3c6c215ce2e2a618fe1f35149b84bfac"
+  },
+  "sutta/mn/mn115": {
+   "segments": 158,
+   "source_sha256": "68ed107142c266870671b4edb07d87769013b9f94c18a55035c9bb729a69e7a5",
+   "sha256": "3069bdaa81f1af136b212a59be74db653b147401e5f162c9821e22f3453bfdb5"
+  },
+  "sutta/mn/mn116": {
+   "segments": 96,
+   "source_sha256": "fab3151e74141a7bcace56375a9b8e6977a81a4209801e234e8aa9bad4e7a8a6",
+   "sha256": "a40a501d7b857b234fa35cb8c09f44ee56fd436277ce2be75acc3566afece899"
+  },
+  "sutta/mn/mn117": {
+   "segments": 152,
+   "source_sha256": "e629efd2ba17f86b75df7aebcd2e4dd288aaa08729fb8c6bc532a013ef410624",
+   "sha256": "ff93d69b1d404e4b31f1423bda11fc17b9f051aae550463c8bb4afc3684003a3"
+  },
+  "sutta/mn/mn118": {
+   "segments": 154,
+   "source_sha256": "65eeb3cb1e395fa4aa103928c2262e2f50bad8d76b197534746e161ef988c15c",
+   "sha256": "f615893ba5c5bec45ca7a6a7b0610dd2236c6c46382a34cbe2952990ed15d5e4"
+  },
+  "sutta/mn/mn119": {
+   "segments": 190,
+   "source_sha256": "b57486db7d174efc91b6876ac72177493c292abbee27938cc26d9510cb10342f",
+   "sha256": "c636c99e996cc1eb0cb1e68dba32c844ff5be056383fa74ef0a67750acd1b8dc"
+  },
+  "sutta/mn/mn120": {
+   "segments": 201,
+   "source_sha256": "2527d6c9e159eb8c0626d1d2c4134ea3c83a755aa167864ae927a80a105966d6",
+   "sha256": "4a51bb54f7b0b3845cd94cb70519839505e5e6a805187a3611f9a173191023d9"
+  },
+  "sutta/mn/mn121": {
+   "segments": 102,
+   "source_sha256": "d53677b1e9a2156fa2de57a379ef93f7ab0d694134bbc2c7ccbe773c2eea7cf2",
+   "sha256": "c1c24d48ec104d62463add17f9c4085dd233d20e304436d658b01c6a791fd93c"
+  },
+  "sutta/mn/mn122": {
+   "segments": 172,
+   "source_sha256": "4dd6569e99d5d877a61802c33ad66adedf8483229e093b34802f1f51211c2f6a",
+   "sha256": "e02cdf888183757c419f104f4daa375a585b035d82f888bcb42c38a17720825d"
+  },
+  "sutta/mn/mn123": {
+   "segments": 107,
+   "source_sha256": "8c7b7b02a6395ac0a911c30fef77ad275ae627c891f5d7309902f0afe1255bb7",
+   "sha256": "47a231cb1633ca82ddfcfe243c3811e1ef37a17c7160321741ee736c0a5f21d3"
+  },
+  "sutta/mn/mn124": {
+   "segments": 71,
+   "source_sha256": "47b2653fb1e513c417cac8ab860a0cad95bcf61060ed1f1127104ce4e34327c3",
+   "sha256": "6acf4d7208c3278b76d5a164ffe88f0034fe85054449d1f2a8781986dcf310af"
+  },
+  "sutta/mn/mn125": {
+   "segments": 145,
+   "source_sha256": "103422c6ee72c694f81908f95d075ecf656cd16ff3d69291937435d3a50974fb",
+   "sha256": "d9e5ae3a42fabffe737f8fc59d226a7189951cd179001031c62346ee07b3330b"
+  },
+  "sutta/mn/mn126": {
+   "segments": 181,
+   "source_sha256": "bce6bc0a758fc2d750885c8ed01d9321eee64aac912aa3a8a04b355e1ad6b809",
+   "sha256": "674b36ef00ba49c25a64282be3a5dcc4224e0e39914f2ec5c4f0184c4f3093d3"
+  },
+  "sutta/mn/mn127": {
+   "segments": 147,
+   "source_sha256": "86f63e8819441a53464bb885ceb7a0e89e92ec41c9d6bc0785f12ea6ddb72f6a",
+   "sha256": "6860237efadd78f72ddd3497e89083cc07151fb49fe283114e558dfb718ad38e"
+  },
+  "sutta/mn/mn128": {
+   "segments": 279,
+   "source_sha256": "913e7b7ee7657f6f0cee2227555997dbd3dffff358f46839b408118c4f6d0940",
+   "sha256": "cfe50231b70f67e188c2f5be1976b9097219e8d4d3acb1249532a652cb0360e5"
+  },
+  "sutta/mn/mn129": {
+   "segments": 303,
+   "source_sha256": "393c85db8811fecb13181f2378d68c8229d998f1d045712d83194f91816eecfc",
+   "sha256": "d20528717ac7c8a2b1092c8f4c59b747cc21abdd6ec69043601f2dce4501b651"
+  },
+  "sutta/mn/mn130": {
+   "segments": 203,
+   "source_sha256": "c450b18060e53db0b7ba7e15795ce2e167061ba52a1e3779e58a4967ef9c0912",
+   "sha256": "6d99e87f3eb84e59d2bde4bd5ba917e126bcb2f589cdbff9fac4a1f4909e1ff3"
+  },
+  "sutta/mn/mn131": {
+   "segments": 77,
+   "source_sha256": "8dcac53332b2553c4711dfafac46f057f66debbb5102b4d5ef32edd04b4a30ff",
+   "sha256": "eea868375582314435a7f77dc6626181df7e87529d12d61de0e2d25c85e52a1d"
+  },
+  "sutta/mn/mn132": {
+   "segments": 104,
+   "source_sha256": "47ae5711ba2d3a9206ecc9980190b93b9933a132e7b7a6a5d9df06af1bb0064a",
+   "sha256": "6ef6081d8ff8653212b1c7818333c73314f11c7bbca9e1f62ab8b373bb426451"
+  },
+  "sutta/mn/mn133": {
+   "segments": 232,
+   "source_sha256": "da56ced7d90eed92b259993695c4b9949d3d3e414a33e9a01d5ba24f71efab02",
+   "sha256": "2fc394a9975d597bdcda8655ca2923503370aa1496d258f576f27301befa6a8d"
+  },
+  "sutta/mn/mn134": {
+   "segments": 122,
+   "source_sha256": "26b5d709f2de1733d37f51e19130997fee2a3db24a9981720896073ff8b7a175",
+   "sha256": "01ffa89dc8bf1ffb958056a76508e95385d1045d979dbc45c707fbf732ac6a3e"
+  },
+  "sutta/mn/mn135": {
+   "segments": 137,
+   "source_sha256": "c03352119d44ce72bccaf6dbeac732ec2e1e191bbca9fd52ca8c1a4be073c432",
+   "sha256": "fdbd498d31b1cb595cff4ac8bbf4a9ba89e9c4257a08403ca4d6d1f6f10fa22e"
+  },
+  "sutta/mn/mn136": {
+   "segments": 161,
+   "source_sha256": "0d8310e1165278d98c2f495a061c476ccbf7709b0e02ccfcca3acdb982c1ec94",
+   "sha256": "1f34be4899afa67253e37eb0d29e62a3d0921ee7be0a008c6b220f6e2664f0a7"
+  },
+  "sutta/mn/mn137": {
+   "segments": 195,
+   "source_sha256": "4abf0c6b6a7cde4843bcb9b3ab5338cf9e4a35aef109a54f04b88d0821347906",
+   "sha256": "8a14e93d049733b620187a6166ed53c46364e510d2e2c095fc6e65d0d35afdf1"
+  },
+  "sutta/mn/mn138": {
+   "segments": 152,
+   "source_sha256": "5d08bc6b6899313247b2c75f5b141b66d26c3122146386f8a7b39eec2637b396",
+   "sha256": "cd531811d3d8ee56c9bdba6b8b16d02ba985b012b6313d33667e81d2e692c802"
+  },
+  "sutta/mn/mn139": {
+   "segments": 201,
+   "source_sha256": "08335004dd5a592a00cf0c853ed0129cd4a9afee571d135a5a756dd92a906b51",
+   "sha256": "5cdb354e2873b6dc9bbd7254093fed2279fef63136eb83be17eb432b6f9a0e4f"
+  },
+  "sutta/mn/mn140": {
+   "segments": 239,
+   "source_sha256": "e0e1b144a41b0a4fcdba9e9d57b790afa69958cfa077585f1291f4a7d73221f6",
+   "sha256": "8959591a4d706e4ab51c85509ceef074c39e3c27cab39b200c850f3d708d5470"
+  },
+  "sutta/mn/mn141": {
+   "segments": 122,
+   "source_sha256": "d8c6f9899cbc608a0a78b94f8c4de8bc3f54e23b3c17974e9cb3f441ca3516e6",
+   "sha256": "1539539015c1c09e86332b687ba9160d3e314c5bfe8ba306052876f492a8557a"
+  },
+  "sutta/mn/mn142": {
+   "segments": 141,
+   "source_sha256": "af96708e449c5f33450578d557980d96e7224e3edb081a63e01d7083e8fd9b4c",
+   "sha256": "4e89e0d2bd96c8fe15400121bc6f872003f5b6d9f3ad1edde61359afc62d4cd3"
+  },
+  "sutta/mn/mn143": {
+   "segments": 193,
+   "source_sha256": "b8e49b024c2bfdfe9efdd059b155f6346976974d251cf10fa45500a91a879d06",
+   "sha256": "bb8f6e6eb84a33708605929d6b95f90884d6523d05b9269df406506947aa780c"
+  },
+  "sutta/mn/mn144": {
+   "segments": 86,
+   "source_sha256": "24305edd78e65e8cddda90b7d939f9486756dcd14a9ac3ef65034ae1d5333c0c",
+   "sha256": "76e2296f6556c98e19d907a77547e1ade7c06835ad961eb73eaeda1babb36c1c"
+  },
+  "sutta/mn/mn145": {
+   "segments": 83,
+   "source_sha256": "86bfbd13a44fe649395cef230553b2f86c91e1ddaea68319b3c25d33e344789e",
+   "sha256": "51d5e8cffa50ef155691802d05476f92d1379a41a3f54929ccb8a2f089941dba"
+  },
+  "sutta/mn/mn146": {
+   "segments": 361,
+   "source_sha256": "857d1e0b77f19c14a463a60673f3bdb7d24baec9464ed81da07df6aba5a83cb3",
+   "sha256": "5a2869e74a4d3905874f6d8f630b6d93682c6474f611d28de88e073aa9c4cfe3"
+  },
+  "sutta/mn/mn147": {
+   "segments": 115,
+   "source_sha256": "6426eba6a49cc79795be87a89dc726a3828f06c2fc3a7649414d520c079aef27",
+   "sha256": "be3956d7cf2f95def99219e682fc1e242b1d504346ed90192b46354bddfb4e96"
+  },
+  "sutta/mn/mn148": {
+   "segments": 227,
+   "source_sha256": "817b5ca1fadd1d7c9973387b5d6ba1ff1470e7e2b6defc3e26a9cf99dc8e927e",
+   "sha256": "171597e471ffedaaf5660c673ba51f9351908c8e8704d8c87a33d989a8f7d853"
+  },
+  "sutta/mn/mn149": {
+   "segments": 105,
+   "source_sha256": "e9079939346db099cb7fdca559dbed6e12e6de9194ef49a0f9dd02ace61c8516",
+   "sha256": "80f636e3d7108b49d11766d54a1cfcd70f4ee12fc3e7ca6306fd2ae4c192f88f"
+  },
+  "sutta/mn/mn150": {
+   "segments": 59,
+   "source_sha256": "9c5c3932cc24d50c0404bc496a31fe753062d4c3265b8df08201f1cb8a583a52",
+   "sha256": "a0d1636c39505e6a8d506f9b2a2972e13efd7c1ffc3dd94af8a969a58a738bbf"
+  },
+  "sutta/mn/mn151": {
+   "segments": 109,
+   "source_sha256": "2f59830560f4f540d63a69231d51245dd2a9885fbd4939815fd09306a2377dea",
+   "sha256": "f2ffa0a404058622252a357f5f82263c282d1d3700b135b99e66ca5e7b1c8250"
+  },
+  "sutta/mn/mn152": {
+   "segments": 141,
+   "source_sha256": "62bb935f412e535792ef6c2f98bacd7c0a451385c414ae746f304c1e288e2f43",
+   "sha256": "1eb3667d06b34242b87eff1832f0dcd8d22896ad46b16071e0e0d3cfc2a1ce65"
+  }
+ }
+}

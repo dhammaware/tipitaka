@@ -1,0 +1,104 @@
+{
+ "text_id": "bu-vb-5-1-3",
+ "bjt": "data/bjt/batch/bu-vb-5-1-3.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Nissaggiya phẩm 1: máy xếp, TK1 đọc từng hàng, Sư và Gemini rà 13 hàng xếp tay (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "scope": "13 hàng xếp tay",
+  "flags": {
+   "k15": [
+    "khối chia 3 hàng",
+    "xếp tay"
+   ],
+   "k16": [
+    "khối chia 3 hàng",
+    "xếp tay"
+   ],
+   "k17": [
+    "khối chia 3 hàng",
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k18": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "c725247af7474ed7"],
+   [1, 1, "23055ed21b547e29"]
+  ],
+  "k2": [
+   [2, 99, "7360efbe0c4d98e6"]
+  ],
+  "k3": [
+   [3, 110, "02d8b2285043840b"]
+  ],
+  "k4": [
+   [4, 34, "49b45ff7c6c16ef1"]
+  ],
+  "k5": [
+   [5, 16, "66451025bfb0cbc3"]
+  ],
+  "k6": [
+   [6, 13, "f0fe7d7005b5faf2"]
+  ],
+  "k7": [
+   [7, 16, "4426d07ff59bb890"]
+  ],
+  "k8": [
+   [8, 15, "a626b7f50875e22a"]
+  ],
+  "k9": [
+   [9, 3, "c7c5f6031a71ccf7"]
+  ],
+  "k10": [
+   [10, 5, "1f8e8e6763cbded0"]
+  ],
+  "k11": [
+   [11, 5, "abf30edda6852209"]
+  ],
+  "k12": [
+   [12, 8, "e101f53b823c5e92"]
+  ],
+  "k13": [
+   [13, 4, "53bf6bba26ba8369"]
+  ],
+  "k14": [
+   [14, 17, "cc6ca3dfbe415e6e"]
+  ],
+  "k15": [
+   [15, 38, "b13477db5ad24b35"]
+  ],
+  "k16": [
+   [15, 34, "b13477db5ad24b35"]
+  ],
+  "k17": [
+   [15, 44, "b13477db5ad24b35"],
+   [16, 19, "38a1da2b85f5ec76"]
+  ],
+  "k18": [
+   [16, 20, "38a1da2b85f5ec76"]
+  ],
+  "k19": [
+   [17, 13, "8b80d73aa67ee0f5"]
+  ],
+  "k20": [
+   [18, 33, "2b32ccaa89edcea3"]
+  ],
+  "k21": [
+   [19, 18, "81f0ea49d2a2cdee"]
+  ],
+  "k22": [
+   [20, 16, "7a1d527a742ea00e"]
+  ],
+  "k23": [
+   [21, 2, "ac8d96ebeed7e5b4"]
+  ]
+ }
+}

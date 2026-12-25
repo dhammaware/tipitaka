@@ -1,0 +1,865 @@
+{
+ "schema": 2,
+ "id": "bu-vb-ay2",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "4. 2. ĐIỀU HỌC ANIYATA THỨ NHÌ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_07.htm",
+  "source_anchor": "04.2",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "6378288ecb9651136d0ed8e690f49bed088988a3cf584f4975be7db165eeb655",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách. Không sửa chữ. Chỗ thiếu dấu cách do gõ dính chữ (\"tai.Kín\") được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/ giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 14,
+    "kind": "missing_space",
+    "before": "đối với tai.Kín đáo",
+    "after": "đối với tai. Kín đáo",
+    "note": "Nguồn gõ dính \"tai.\" với chữ \"Kín\" (thẻ in đậm không có dấu cách); thêm một dấu cách, không đổi chữ nào.",
+    "date": "2026-12-20"
+   }
+  ]
+ },
+ "pali_source": {
+  "name": "Mahāsaṅgīti (SuttaCentral bilara-data)",
+  "id": "pli-tv-bu-vb-ay2",
+  "segments_total": 154,
+  "source_commit": "eedd97ee7a86c26d4a4ac6d5a3f670a48bc4c62e",
+  "retrieved": "2026-12-20",
+  "normalised": "ṁ→ṃ khi nạp; không sửa gì khác",
+  "note": "Chưa ghép câu: chữ Pāli không chép vào tệp này."
+ },
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 2. ĐIỀU HỌC ANIYATA THỨ NHÌ",
+   "italic": [
+    "ANIYATA"
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:0.4"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Udāyi (nghĩ rằng): “Đức Thế Tôn đã cấm đoán việc cùng với người nữ, một nam một nữ ngồi ở chỗ ngồi kín đáo, được che khuất, thuận tiện cho hành động” nên đã cùng với chính người con gái ấy, một nam một nữ ngồi ở nơi kín đáo, tùy lúc thì tâm sự, tùy lúc thì nói Pháp. Đến lần thứ nhì, bà Visākhā mẹ của Migāra được thỉnh mời nên đã đi đến gia đình ấy. Rồi bà Visākhā mẹ của Migāra đã nhìn thấy đại đức Udāyi cùng với chính người con gái ấy, một nam một nữ ngồi ở nơi kín đáo, sau khi nhìn thấy đã nói với đại đức Udāyi điều này: - “Thưa ngài, điều này là không thích hợp, là không đúng đắn. Là việc ngài đại đức cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo. Thưa ngài, mặc dầu ngài đại đức không có ước muốn gì đến chuyện ấy, tuy nhiên những người không có niềm tin thì khó mà thuyết phục lắm.” Tuy được bà Visākhā mẹ của Migāra nói như thế, đại đức Udāyi đã không lưu tâm đến.",
+   "para_no": 1,
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:1.1",
+    "pli-tv-bu-vb-ay2:1.2",
+    "pli-tv-bu-vb-ay2:1.3",
+    "pli-tv-bu-vb-ay2:1.4",
+    "pli-tv-bu-vb-ay2:1.5",
+    "pli-tv-bu-vb-ay2:1.6",
+    "pli-tv-bu-vb-ay2:1.7",
+    "pli-tv-bu-vb-ay2:1.8"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 1
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Sau đó, bà Visākhā mẹ của Migāra đã ra về và đã kể lại sự việc ấy cho các tỳ khưu. Các tỳ khưu nào ít ham muốn, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao đại đức Udāyi lại cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo?” Sau đó, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này Udāyi, nghe nói ngươi cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng: - “Này kẻ rồ dại, vì sao ngươi lại cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo vậy? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 2,
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:1.9",
+    "pli-tv-bu-vb-ay2:1.10",
+    "pli-tv-bu-vb-ay2:1.11",
+    "pli-tv-bu-vb-ay2:1.12",
+    "pli-tv-bu-vb-ay2:1.13",
+    "pli-tv-bu-vb-ay2:1.14",
+    "pli-tv-bu-vb-ay2:1.15",
+    "pli-tv-bu-vb-ay2:1.16",
+    "pli-tv-bu-vb-ay2:1.17",
+    "pli-tv-bu-vb-ay2:1.18"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 1
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Hơn nữa, khi chỗ ngồi là không được che khuất, không thuận tiện cho hành động, nhưng thích hợp để nói với người nữ bằng những lời thô tục. Vị tỳ khưu nào ở chỗ ngồi có hình thức như thế cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo, có nữ cư sĩ có lời nói đáng tin cậy sau khi thấy rồi tố cáo vị ấy với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya. (Nếu) vị tỳ khưu thú nhận việc ngồi thì nên hành xử với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya; hoặc là nữ cư sĩ có lời nói đáng tin cậy ấy tố cáo với tội nào thì nên hành xử vị tỳ khưu ấy theo tội ấy. Đây cũng là điều aniyata.”",
+   "italic": [
+    "Hơn nữa, khi chỗ ngồi là không được che khuất, không thuận tiện cho hành động, nhưng thích hợp để nói với người nữ bằng những lời thô tục. Vị tỳ khưu nào ở chỗ ngồi có hình thức như thế cùng với người nữ, một nam một nữ ngồi ở nơi kín đáo, có nữ cư sĩ có lời nói đáng tin cậy sau khi thấy rồi tố cáo vị ấy với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya. (Nếu) vị tỳ khưu thú nhận việc ngồi thì nên hành xử với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya; hoặc là nữ cư sĩ có lời nói đáng tin cậy ấy tố cáo với tội nào thì nên hành xử vị tỳ khưu ấy theo tội ấy. Đây cũng là điều aniyata."
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:1.19.1",
+    "pli-tv-bu-vb-ay2:1.20",
+    "pli-tv-bu-vb-ay2:1.21",
+    "pli-tv-bu-vb-ay2:1.22",
+    "pli-tv-bu-vb-ay2:1.23",
+    "pli-tv-bu-vb-ay2:1.24"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 1
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "3. Hơn nữa, khi chỗ ngồi là không được che khuất: là không được che khuất bởi bức tường, hoặc bởi cánh cửa, hoặc bởi tấm màn, hoặc bởi tấm vách chắn, hoặc bởi cội cây, hoặc bởi cột nhà, hoặc bởi nhà kho, hoặc bởi bất cứ vật gì.",
+   "para_no": 3,
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.1",
+    "pli-tv-bu-vb-ay2:2.1.2"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Không thuận tiện cho hành động: là không thể thực hiện việc đôi lứa.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.3",
+    "pli-tv-bu-vb-ay2:2.1.4"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Nhưng thích hợp để thốt ra với người nữ bằng những lời thô tục: là có thể nói với người nữ bằng những lời thô tục.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.5",
+    "pli-tv-bu-vb-ay2:2.1.6"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Vị nào: là bất cứ vị nào ―(như trên)―",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.7",
+    "pli-tv-bu-vb-ay2:2.1.8"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Tỳ khưu ―(như trên)― Vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.9",
+    "pli-tv-bu-vb-ay2:2.1.10"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Ở chỗ ngồi có hình thức như thế: ở chỗ ngồi y như thế ấy.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.11",
+    "pli-tv-bu-vb-ay2:2.1.12"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Người nữ nghĩa là nữ nhân loại, không phải nữ Dạ-xoa, không phải ma nữ, không phải loài thú cái, có trí suy xét, có khả năng nhận biết lời nói tốt và lời nói xấu, là (lời nói) thô tục và không thô tục.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.13",
+    "pli-tv-bu-vb-ay2:2.1.14"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Với: cùng chung.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.15",
+    "pli-tv-bu-vb-ay2:2.1.16"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Một nam một nữ: chỉ có vị tỳ khưu và người nữ.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.17",
+    "pli-tv-bu-vb-ay2:2.1.18"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Kín đáo: nghĩa là kín đáo đối với mắt, kín đáo đối với tai. Kín đáo đối với mắt nghĩa là không thể nhìn thấy trong khi bị che mắt lại, trong khi nhướng mày, trong khi ngẩng đầu lên. Kín đáo đối với tai nghĩa là không thể nghe lời nói (với giọng) bình thường.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.19",
+    "pli-tv-bu-vb-ay2:2.1.20",
+    "pli-tv-bu-vb-ay2:2.1.21",
+    "pli-tv-bu-vb-ay2:2.1.22",
+    "pli-tv-bu-vb-ay2:2.1.23",
+    "pli-tv-bu-vb-ay2:2.1.24"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Ngồi: Khi người nữ đang ngồi thì vị tỳ khưu ngồi gần hoặc nằm gần, khi vị tỳ khưu đang ngồi thì người nữ ngồi gần hoặc nằm gần, hoặc cả hai đang ngồi, hoặc cả hai đang nằm.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.25",
+    "pli-tv-bu-vb-ay2:2.1.26",
+    "pli-tv-bu-vb-ay2:2.1.27",
+    "pli-tv-bu-vb-ay2:2.1.28"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Có lời nói đáng tin cậy: nghĩa là người nữ đã chứng Thánh Quả, đã thông suốt Tứ Diệu Đế, đã hiểu rõ Tam Học: Giới, Định, Tuệ.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.29",
+    "pli-tv-bu-vb-ay2:2.1.30"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Nữ cư sĩ nghĩa là người nữ đã đi đến nương nhờ đức Phật, đã đi đến nương nhờ Giáo Pháp, đã đi đến nương nhờ Hội Chúng.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.31",
+    "pli-tv-bu-vb-ay2:2.1.32"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Sau khi thấy: sau khi đã nhìn thấy.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.1.33",
+    "pli-tv-bu-vb-ay2:2.1.34"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "(Cô ấy) có thể tố cáo với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya, (nếu) vị tỳ khưu thú nhận việc ngồi thì nên được hành xử với một tội nào đó trong hai tội: hoặc là với tội saṅghādisesa, hoặc là với tội pācittiya; hoặc là nữ cư sĩ có lời nói đáng tin cậy ấy tố cáo với tội nào thì nên hành xử vị tỳ khưu ấy theo tội ấy.",
+   "italic": [
+    "saṅghādisesa",
+    "pācittiya",
+    "saṅghādisesa",
+    "pācittiya"
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.1",
+    "pli-tv-bu-vb-ay2:2.2.2",
+    "pli-tv-bu-vb-ay2:2.2.3"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã thấy ngài đại đức đã ngồi và đang thực hiện việc xúc chạm cơ thể với người nữ,” và vị ấy thú nhận điều ấy thì nên hành xử theo tội vi phạm.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.4",
+    "pli-tv-bu-vb-ay2:2.2.5",
+    "pli-tv-bu-vb-ay2:2.2.6"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã thấy ngài đại đức đã ngồi và đang thực hiện việc xúc chạm cơ thể với người nữ,” nếu vị ấy nói như vầy: “Sự thật là tôi đã ngồi nhưng tôi đã không thực hiện việc xúc chạm cơ thể” thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không ngồi nhưng đã nằm” thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không ngồi nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.7",
+    "pli-tv-bu-vb-ay2:2.2.8",
+    "pli-tv-bu-vb-ay2:2.2.9",
+    "pli-tv-bu-vb-ay2:2.2.10",
+    "pli-tv-bu-vb-ay2:2.2.11",
+    "pli-tv-bu-vb-ay2:2.2.12",
+    "pli-tv-bu-vb-ay2:2.2.13",
+    "pli-tv-bu-vb-ay2:2.2.14",
+    "pli-tv-bu-vb-ay2:2.2.15"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã thấy ngài đại đức đã nằm và đang thực hiện việc xúc chạm cơ thể với người nữ,” và vị ấy thú nhận điều ấy thì nên hành xử theo tội vi phạm. ―(như trên)― “Sự thật là tôi đã nằm nhưng tôi đã không thực hiện việc xúc chạm cơ thể” thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không nằm nhưng đã ngồi” thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không nằm nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.16",
+    "pli-tv-bu-vb-ay2:2.2.17",
+    "pli-tv-bu-vb-ay2:2.2.18",
+    "pli-tv-bu-vb-ay2:2.2.19",
+    "pli-tv-bu-vb-ay2:2.2.20",
+    "pli-tv-bu-vb-ay2:2.2.21",
+    "pli-tv-bu-vb-ay2:2.2.22",
+    "pli-tv-bu-vb-ay2:2.2.23",
+    "pli-tv-bu-vb-ay2:2.2.24"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã nghe được rằng ngài đại đức đã ngồi và đang nói với người nữ bằng những lời thô tục,” và vị ấy thú nhận điều ấy thì nên hành xử theo tội vi phạm. ―(như trên)― “Sự thật là tôi đã ngồi nhưng tôi đã không nói với người nữ bằng những lời thô tục” thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không ngồi nhưng đã nằm” thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không ngồi nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.25",
+    "pli-tv-bu-vb-ay2:2.2.26",
+    "pli-tv-bu-vb-ay2:2.2.27",
+    "pli-tv-bu-vb-ay2:2.2.28",
+    "pli-tv-bu-vb-ay2:2.2.29",
+    "pli-tv-bu-vb-ay2:2.2.30",
+    "pli-tv-bu-vb-ay2:2.2.31",
+    "pli-tv-bu-vb-ay2:2.2.32",
+    "pli-tv-bu-vb-ay2:2.2.33",
+    "pli-tv-bu-vb-ay2:2.2.34",
+    "pli-tv-bu-vb-ay2:2.2.35",
+    "pli-tv-bu-vb-ay2:2.2.36"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã nghe được rằng ngài đại đức đã nằm và đang nói với người nữ bằng những lời thô tục,” và vị ấy thú nhận điều ấy thì nên hành xử theo tội vi phạm. ―(như trên)― “Sự thật là tôi đã nằm nhưng tôi đã không nói bằng những lời thô tục” thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không nằm nhưng đã ngồi” thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không nằm nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.37",
+    "pli-tv-bu-vb-ay2:2.2.38",
+    "pli-tv-bu-vb-ay2:2.2.39",
+    "pli-tv-bu-vb-ay2:2.2.40",
+    "pli-tv-bu-vb-ay2:2.2.41",
+    "pli-tv-bu-vb-ay2:2.2.42",
+    "pli-tv-bu-vb-ay2:2.2.43",
+    "pli-tv-bu-vb-ay2:2.2.44",
+    "pli-tv-bu-vb-ay2:2.2.45"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã thấy ngài đại đức cùng với người nữ, một nam một nữ đã ngồi ở chỗ kín đáo,” và vị ấy thú nhận điều ấy thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không ngồi nhưng đã nằm” thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không ngồi nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.46",
+    "pli-tv-bu-vb-ay2:2.2.47",
+    "pli-tv-bu-vb-ay2:2.2.48",
+    "pli-tv-bu-vb-ay2:2.2.49",
+    "pli-tv-bu-vb-ay2:2.2.50",
+    "pli-tv-bu-vb-ay2:2.2.51",
+    "pli-tv-bu-vb-ay2:2.2.52"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Nếu cô ấy tố cáo như vầy: “Tôi đã thấy ngài đại đức cùng với người nữ, một nam một nữ đã nằm ở chỗ kín đáo,” và vị ấy thú nhận điều ấy thì nên hành xử theo việc nằm. ―(như trên)― “Tôi đã không nằm nhưng đã ngồi” thì nên hành xử theo việc ngồi. ―(như trên)― “Tôi đã không nằm nhưng đã đứng” thì không nên hành xử.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.53",
+    "pli-tv-bu-vb-ay2:2.2.54",
+    "pli-tv-bu-vb-ay2:2.2.55",
+    "pli-tv-bu-vb-ay2:2.2.56",
+    "pli-tv-bu-vb-ay2:2.2.57",
+    "pli-tv-bu-vb-ay2:2.2.58",
+    "pli-tv-bu-vb-ay2:2.2.59"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "Đây cũng là: được gọi như thế vì có liên quan đến điều trước.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.60",
+    "pli-tv-bu-vb-ay2:2.2.61"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Tội aniyata: không chắc chắn là tội saṅghādisesa, hay là tội pācittiya.",
+   "italic": [
+    "saṅghādisesa",
+    "pācittiya"
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:2.2.62",
+    "pli-tv-bu-vb-ay2:2.2.63"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 2
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "4. Vị thú nhận việc đi đến, thú nhận việc ngồi xuống, thú nhận tội thì nên hành xử theo tội vi phạm. Vị thú nhận việc đi đến, không thú nhận việc ngồi xuống, thú nhận tội thì nên hành xử theo tội vi phạm. Vị thú nhận việc đi đến, thú nhận việc ngồi xuống, không thú nhận tội thì nên hành xử theo việc ngồi. Vị thú nhận việc đi đến, không thú nhận việc ngồi xuống, không thú nhận tội thì không nên hành xử.",
+   "para_no": 4,
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.1",
+    "pli-tv-bu-vb-ay2:3.2",
+    "pli-tv-bu-vb-ay2:3.3",
+    "pli-tv-bu-vb-ay2:3.4"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Vị không thú nhận việc đi đến, thú nhận việc ngồi xuống, thú nhận tội thì nên hành xử theo tội vi phạm. Vị không thú nhận việc đi đến, không thú nhận việc ngồi xuống, thú nhận tội thì nên hành xử theo tội vi phạm. Vị không thú nhận việc đi đến, thú nhận việc ngồi xuống, không thú nhận tội thì nên hành xử theo việc ngồi. Vị không thú nhận việc đi đến, không thú nhận việc ngồi xuống, không thú nhận tội thì không nên hành xử.”",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.5",
+    "pli-tv-bu-vb-ay2:3.6",
+    "pli-tv-bu-vb-ay2:3.7",
+    "pli-tv-bu-vb-ay2:3.8"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 31,
+   "kind": "center",
+   "vi": "Dứt điều học aniyata thứ nhì.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.9"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 32,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false,
+    "reviewer": null,
+    "checked_at": null
+   },
+   "section": 3
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "5. Bạch chư đại đức, hai điều aniyata đã được đọc tụng xong. Trong các điều ấy, tôi hỏi các đại đức rằng: Chắc hẳn các vị được thanh tịnh trong vấn đề này? Đến lần thứ nhì, tôi hỏi rằng: Chắc hẳn các vị được thanh tịnh trong vấn đề này? Đến lần thứ ba, tôi hỏi rằng: Chắc hẳn các vị được thanh tịnh trong vấn đề này? Các đại đức được thanh tịnh nên mới im lặng. Tôi ghi nhận sự việc này là như vậy.”",
+   "para_no": 5,
+   "italic": [
+    "aniyata"
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.10",
+    "pli-tv-bu-vb-ay2:3.11",
+    "pli-tv-bu-vb-ay2:3.12",
+    "pli-tv-bu-vb-ay2:3.13",
+    "pli-tv-bu-vb-ay2:3.14",
+    "pli-tv-bu-vb-ay2:3.15",
+    "pli-tv-bu-vb-ay2:3.16",
+    "pli-tv-bu-vb-ay2:3.17",
+    "pli-tv-bu-vb-ay2:3.18",
+    "pli-tv-bu-vb-ay2:3.19"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 34,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false,
+    "reviewer": null,
+    "checked_at": null
+   },
+   "section": 3
+  },
+  {
+   "n": 35,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC CHƯƠNG NÀY",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.20"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "(Nơi) thuận tiện cho hành động, và tương tợ y như thế về nơi không thuận tiện. (Hai) điều học aniyata đã khéo được quy định bởi đức Phật tối thượng như thế ấy.",
+   "italic": [
+    "aniyata"
+   ],
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.21",
+    "pli-tv-bu-vb-ay2:3.22",
+    "pli-tv-bu-vb-ay2:3.23",
+    "pli-tv-bu-vb-ay2:3.24"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 37,
+   "kind": "center",
+   "vi": "Dứt Chương Aniyata.",
+   "pali_ids": [
+    "pli-tv-bu-vb-ay2:3.25"
+   ],
+   "align": {
+    "method": "auto",
+    "level": "range",
+    "checked": true,
+    "reviewer": "chief-editor",
+    "checked_at": "2026-12-20"
+   },
+   "section": 3
+  },
+  {
+   "n": 38,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false,
+    "reviewer": null,
+    "checked_at": null
+   },
+   "section": 3
+  }
+ ],
+ "status": "verified",
+ "sections": [
+  {
+   "section": 0,
+   "label": "tiêu đề",
+   "pali_range": [
+    "0.1",
+    "0.4"
+   ],
+   "vi_units": [
+    1
+   ]
+  },
+  {
+   "section": 1,
+   "label": "duyên khởi và câu điều học",
+   "pali_range": [
+    "1.1",
+    "1.24"
+   ],
+   "vi_units": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "section": 2,
+   "label": "giải từ và các trường hợp tố cáo",
+   "pali_range": [
+    "2.1.1",
+    "2.2.63"
+   ],
+   "vi_units": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "section": 3,
+   "label": "phán định, đọc tụng, tóm lược, kết",
+   "pali_range": [
+    "3.1",
+    "3.25"
+   ],
+   "vi_units": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  }
+ ]
+}

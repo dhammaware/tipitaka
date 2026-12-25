@@ -1,0 +1,48 @@
+{
+ "text_id": "bu-vb-5-2-2",
+ "bjt": "data/bjt/batch/bu-vb-5-2-2.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô thử Nissaggiya phẩm 2: máy xếp, Sư và Gemini đã rà 166 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {}
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "9e018e796ee70986"],
+   [1, 1, "6eac18edac03c39d"]
+  ],
+  "k2": [
+   [2, 104, "dbc984be6cef13c0"]
+  ],
+  "k3": [
+   [3, 9, "04c1ce60e9f51f66"]
+  ],
+  "k4": [
+   [4, 6, "28b1aec82e73126e"]
+  ],
+  "k5": [
+   [5, 7, "f68a15e5f6a5c783"]
+  ],
+  "k6": [
+   [6, 9, "ffc6842447fd4fd7"]
+  ],
+  "k7": [
+   [7, 6, "fca14da5217d6a37"]
+  ],
+  "k8": [
+   [8, 38, "0283fc28d2ebf59e"]
+  ],
+  "k9": [
+   [9, 38, "1688017fe27a6297"]
+  ],
+  "k10": [
+   [10, 15, "e82653bc7c936b60"]
+  ],
+  "k11": [
+   [11, 2, "291254323ac6102a"]
+  ]
+ }
+}

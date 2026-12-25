@@ -1,0 +1,134 @@
+{
+ "schema": 2,
+ "id": "kn-thag-206",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "206.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Vijitasena.",
+ "group_no": 5,
+ "group_title_vi": "5. NHÓM NĂM",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "206.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "355. “Này tâm, ta sẽ buộc chặt ngươi tựa như buộc chặt con voi ở chốt cửa. Này mạng lưới dục vọng, này kẻ sanh ra thân thể, ta sẽ không xúi giục ngươi về việc xấu xa.",
+   "verse_no": 355,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "356. Đã bị buộc chặt, ngươi không di chuyển, tựa như con voi trong khi không đạt được việc mở ra cánh cửa. Này tâm xảo quyệt, trong khi còn tiếp tục thể hiện sức mạnh, ưa thích điều xấu xa, ngươi sẽ không đi tới lui.",
+   "verse_no": 356,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "357. Giống như người có sức mạnh, cầm cái móc câu, làm cho con voi mới bị bắt, chưa được huấn luyện, phải xoay chuyển nghịch với ước muốn, tương tự như vậy ta sẽ khiến ngươi xoay chuyển.",
+   "verse_no": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "358. Giống như người đánh xe xuất chúng, thiện xảo trong việc thuần phục ngựa quý, huấn luyện con ngựa thuần chủng, tương tự như thế, đã được đứng vững ở năm lực, ta sẽ huấn luyện ngươi.",
+   "verse_no": 358,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "359. Ta sẽ trói buộc ngươi bằng niệm. Có bản thể trong sạch, ta sẽ làm cho ngươi sạch sẽ. Này tâm, bị khống chế bởi cái ách tinh tấn, bị kiềm chế, ngươi sẽ không đi xa.”",
+   "verse_no": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Vijitasena đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Vijitasena.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

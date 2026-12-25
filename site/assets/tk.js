@@ -1,0 +1,30 @@
+(function(){
+var CS=document.currentScript;
+var R=document.documentElement,S=["auto","light","dark","oled","dusk","mangosteen","classic"],IC={auto:'<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>',light:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',dark:'<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>',oled:'<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/>',dusk:'<path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 6v3M5.6 10.6 7 12M18.4 10.6 17 12"/>',mangosteen:'<circle cx="12" cy="14" r="7"/><path d="M9 7.5l3 1.5 3-1.5M12 9V4"/>',classic:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7"/>'},Z=[1,1.12,1.25,1.4];
+var L=R.lang==="en"?"en":"vi";
+var N={vi:{skin:"Giao diện",skins:["Tự động (theo máy)","Sáng","Tối","OLED","Chạng vạng","Măng cụt","Cổ điển"],read:"Cỡ chữ và phông",sizes:["Nhỏ","Vừa","Lớn","Rất lớn"],fonts:["Có chân","Không chân","Phông của máy"]},en:{skin:"Appearance",skins:["Auto (match device)","Light","Dark","OLED","Dusk","Mangosteen","Classic"],read:"Text size and font",sizes:["Small","Medium","Large","Extra large"],fonts:["Serif","Sans","Device font"]}}[L];
+function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}function p(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var sk=g("dw-skin","auto"),zi=+g("dw-zoom","0")||0,fo=g("dw-font","serif");
+function ap(){if(sk==="auto")R.removeAttribute("data-skin");else R.setAttribute("data-skin",sk);R.setAttribute("data-font",fo);document.querySelectorAll("main,footer").forEach(function(e){e.style.zoom=Z[zi]})}
+ap();
+// Cổng cho reader.js (hộp Cài đặt đọc, ô tìm): dùng chung biểu tượng, tên nền và hàm áp dụng
+window.tk={IC:IC,N:N,S:S,set:function(o){if(o.skin!=null)sk=o.skin;if(o.zoom!=null)zi=+o.zoom;if(o.font!=null)fo=o.font;ap()}};
+if(CS&&CS.src&&typeof HTMLDialogElement==="function"){var rs=document.createElement("script");rs.src=CS.src.replace(/tk\.js.*$/,"reader.js");rs.defer=true;document.head.appendChild(rs)}
+function mk(btn,menu,fill){btn.addEventListener("click",function(e){e.stopPropagation();var o=menu.hidden;document.querySelectorAll(".menu").forEach(function(m){m.hidden=true});menu.hidden=!o;btn.setAttribute("aria-expanded",String(o));if(o)fill()})}
+function row(m,t,on,fn,dot){var b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",String(on));if(dot){var d=document.createElementNS("http://www.w3.org/2000/svg","svg");d.setAttribute("viewBox","0 0 24 24");d.setAttribute("aria-hidden","true");d.innerHTML=dot;b.appendChild(d)}b.appendChild(document.createTextNode(t));b.addEventListener("click",function(e){e.stopPropagation();fn();ap();m.hidden=true});m.appendChild(b)}
+var sb=document.getElementById("skin-btn"),sm=document.getElementById("skin-menu"),rb=document.getElementById("read-btn"),rm=document.getElementById("read-menu");
+mk(sb,sm,function(){sm.textContent="";var h=document.createElement("b");h.textContent=N.skin;sm.appendChild(h);S.forEach(function(s,i){row(sm,N.skins[i],sk===s,function(){sk=s;p("dw-skin",s)},IC[s])})});
+mk(rb,rm,function(){rm.textContent="";var h=document.createElement("b");h.textContent=N.read;rm.appendChild(h);N.sizes.forEach(function(t,i){row(rm,t,zi===i,function(){zi=i;p("dw-zoom",i)})});["serif","sans","system"].forEach(function(f,i){row(rm,N.fonts[i],fo===f,function(){fo=f;p("dw-font",f)})})});
+document.addEventListener("click",function(){document.querySelectorAll(".menu").forEach(function(m){m.hidden=true})});
+// Nút (i), kể cả nút do reader.js và tree.js dựng sau: lời giải thích nằm ở phần tử ẩn có id ghi trong aria-controls
+if(CS&&CS.src){var it=document.createElement("script");it.src=CS.src.replace(/tk\.js.*$/,"info-tip.js");window.infoTips=[[".ibtn",function(b){return document.getElementById(b.getAttribute("aria-controls"))}]];document.head.appendChild(it)}
+// Trang chủ và trang mục lục (.toc, các khung .bk), "ngã tư": viền ô, viền hai khung lớn và vạch chia cột hiện quanh con trỏ chuột. Bỏ qua khi chạm; mỗi khung hình tính một lần.
+// Chạy cả khi máy tắt hiệu ứng hoạt hình (prefers-reduced-motion): Tổng Biên tập quyết 23/12/2026, viền mảnh và rất nhẹ máy; khi ấy viền hiện và tắt ngay, không mờ dần.
+document.querySelectorAll(".rv,.toc").forEach(function(g){var c=g.classList.contains("toc")?[].slice.call(g.querySelectorAll(".bk")):[].slice.call(g.children).concat([].slice.call(g.querySelectorAll(".trad+.trad"))),at=null;
+function paint(){var e=at;at=null;if(!e)return;c.forEach(function(x){var r=x.getBoundingClientRect(),z=r.width/x.offsetWidth||1;x.style.setProperty("--mx",(e.x-r.left)/z+1+"px");x.style.setProperty("--my",(e.y-r.top)/z+1+"px")});g.classList.add("on")}
+g.addEventListener("pointermove",function(e){if(e.pointerType!=="mouse")return;if(!at)requestAnimationFrame(paint);at={x:e.clientX,y:e.clientY}});
+g.addEventListener("pointerleave",function(){at=null;g.classList.remove("on")});
+// iPhone chỉ hiện :active khi có nghe touchstart
+g.addEventListener("touchstart",function(){},{passive:true})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".menu").forEach(function(m){m.hidden=true})}});
+})();

@@ -1,0 +1,339 @@
+{
+ "schema": 2,
+ "id": "kn-thig-65",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "65.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "85bac592fc224a92037b02cba902962ced5a9a36dce957a8e06cb9ffd75368b8",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 13,
+    "kind": "typo",
+    "before": "‘Hãy để tấm vải choảng cho chính ông, tôi không thích tấm vải choàng.",
+    "after": "‘Hãy để tấm vải choàng cho chính ông, tôi không thích tấm vải choàng.",
+    "find": "tấm vải choảng",
+    "replace": "tấm vải choàng",
+    "note": "Lỗi gõ sai dấu; vế sau của chính kệ này viết \"tấm vải choàng\".",
+    "date": "2026-12-24",
+    "pali": {
+     "page": 58,
+     "text": "246. tuyheva sāṭako hotu nāhaṃ icchāmi sāṭakaṃ"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Puṇṇā.",
+ "group_no": 12,
+ "group_title_vi": "12. NHÓM MƯỜI SÁU",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "12. NHÓM MƯỜI SÁU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "65.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "236. “‘Tôi đã đội nước, vào lúc trời lạnh tôi đã thường xuyên lội xuống nước. Tôi bị sợ hãi vì nỗi lo về hình phạt của những người chủ, bị khổ sở vì nỗi lo về sự thô tháo của lời nói (la mắng).[4]",
+   "verse_no": 236,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "237. Này người Bà-la-môn, ông sợ hãi điều gì khiến ông đã thường xuyên lội xuống nước? Với các bộ phận của cơ thể đang run rẩy, ông biết sự lạnh là kinh khủng.’",
+   "verse_no": 237,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "238. ‘Này cô Puṇṇikā quý mến, quả nhiên trong khi cô biết lại còn chất vấn ta là người đang thực hiện việc tốt và đang cản ngăn điều ác đã làm.",
+   "verse_no": 238,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "239. Và người nào già cả hay còn trẻ mà thực hiện việc làm ác, người ấy nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác.’",
+   "verse_no": 239,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "240. ‘Ai đã nói cho ông điều này, kẻ không biết nói cho kẻ không biết, cái gọi là nhờ vào việc tắm gội bằng nước mà được thoát khỏi nghiệp ác?",
+   "verse_no": 240,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "241. (Nếu vậy) chắc hẳn tất cả các con ếch, các con rùa, các con ba ba, các con cá sấu, và các loài thủy tộc khác đều sẽ đi đến cõi Trời.",
+   "verse_no": 241,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "242. Những kẻ giết cừu, những kẻ giết heo, những ngư phủ, những người bẫy thú, những kẻ trộm cướp, những người đao phủ, và những kẻ khác có việc làm ác, những người ấy nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác.",
+   "verse_no": 242,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "243. Nếu những con sông này đã mang đi việc ác đã được ông làm trước đây, chúng cũng có thể mang đi những phước thiện, vì thế ông không có gì.",
+   "verse_no": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "244. Này người Bà-la-môn, điều nào khiến ông sợ hãi rồi đã thường xuyên lội xuống nước, này người Bà-la-môn, ông chớ làm chính cái điều ấy, chớ để cái lạnh hủy hoại thân thể của ông.’",
+   "verse_no": 244,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "245. ‘Này cô gái quý mến, cô đã đưa tôi, kẻ đã thực hành đạo lộ sai trái, vào con đường thánh thiện khỏi việc tắm gội bằng nước, tôi biếu cô tấm vải choàng này.’",
+   "verse_no": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "246. ‘Hãy để tấm vải choàng cho chính ông, tôi không thích tấm vải choàng. Nếu ông sợ khổ, nếu khổ không được ông ưa thích, ...",
+   "verse_no": 246,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "247. ... ông chớ thực hiện việc làm ác, lộ liễu hay khuất lấp. Và nếu ông sẽ thực hiện hoặc đang thực hiện việc làm ác, ...",
+   "verse_no": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "248. ... đối với ông, sự thoát khỏi khổ đau là không có, cho dầu ông đang cố tình chạy trốn. Nếu ông sợ khổ, nếu khổ không được ông ưa thích, ...",
+   "verse_no": 248,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "249. ... ông hãy đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, hãy thọ trì các giới; việc ấy sẽ đem lại lợi ích cho ông.’",
+   "verse_no": 249,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "250. ‘Tôi đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, tôi thọ trì các giới; việc ấy sẽ đem lại lợi ích cho tôi.",
+   "verse_no": 250,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "251. Trước đây, tôi đã là thân quyến của Phạm Thiên. Hôm nay, tôi là vị Bà-la-môn thật sự. Có ba Minh, đã đạt được sự hiểu biết, và có các sự tốt lành, tôi là người đã hoàn tất việc tắm.’”",
+   "verse_no": 251,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Trưởng lão ni Puṇṇā đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Puṇṇā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "center",
+   "vi": "Nhóm Mười Sáu được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Các câu kệ 236-239 tương tự như các câu kệ 1293-1296 của Therī Apadānāpāḷi - Thánh Nhân Ký Sự tập 3 (TTPV tập 41, trang 213).",
+   "italic": [
+    "Therī Apadānāpāḷi - Thánh Nhân Ký Sự"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

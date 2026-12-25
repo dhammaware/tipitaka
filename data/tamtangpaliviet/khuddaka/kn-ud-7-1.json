@@ -1,0 +1,131 @@
+{
+ "schema": 2,
+ "id": "kn-ud-7-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "7. 1. KINH BHADDIYA - THỨ NHẤT",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_05.htm",
+  "source_anchor": "07",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c8f40a8a754513f69173795a4c43d699b92dc30aca0cf35d06905e08e0d625a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "PHẨM NHỎ - THỨ BẢY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "7. 1. KINH BHADDIYA - THỨ NHẤT",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Sāriputta đang chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi cho đại đức Lakuṇṭakabhaddiyaṃ[3] bằng bài Pháp thoại với nhiều phương thức. Khi ấy, trong lúc đại đức Lakuṇṭakabhaddiyaṃ đang được đại đức Sāriputta chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi bằng bài Pháp thoại với nhiều phương thức, tâm của vị ấy đã không còn chấp thủ và đã giải thoát khỏi các lậu hoặc. Đức Thế Tôn đã nhìn thấy đại đức Lakuṇṭakabhaddiyaṃ đang được đại đức Sāriputta chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi bằng bài Pháp thoại với nhiều phương thức, tâm của vị ấy đã không còn chấp thủ và đang được giải thoát khỏi các lậu hoặc.",
+   "para_no": 1,
+   "footnotes": [
+    3
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "2. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "verse",
+   "vi": "“Bên trên, bên dưới, tất cả các nơi, người đã được giải thoát không có sự suy xét rằng: ‘Tôi là cái này.’",
+   "lines": [
+    "“Bên trên, bên dưới, tất cả các nơi, người đã được giải thoát",
+    "không có sự suy xét rằng: ‘Tôi là cái này.’"
+   ],
+   "italic": [
+    "Bên trên, bên dưới, tất cả các nơi, người đã được giải thoát",
+    "không có sự suy xét rằng: ‘Tôi là cái này.’"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "verse",
+   "vi": "Người được giải thoát như vậy đã vượt lên dòng chảy trước đây chưa vượt qua, do việc không còn hiện hữu lại nữa.”",
+   "lines": [
+    "Người được giải thoát như vậy đã vượt lên dòng chảy",
+    "trước đây chưa vượt qua, do việc không còn hiện hữu lại nữa.”"
+   ],
+   "italic": [
+    "Người được giải thoát như vậy đã vượt lên dòng chảy",
+    "trước đây chưa vượt qua, do việc không còn hiện hữu lại nữa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 3,
+   "vi": "Lakuṇṭakabhaddiyaṃ: vị này có tên là Bhaddiya và có thân hình thấp (lakuṇṭaka) nên được gọi như trên (UdA. 360).",
+   "italic": [
+    "lakuṇṭaka"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

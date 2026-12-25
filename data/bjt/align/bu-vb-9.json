@@ -1,0 +1,47 @@
+{
+ "text_id": "bu-vb-9",
+ "bjt": "data/bjt/batch/bu-vb-9.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô chương 9 Adhikaraṇasamatha: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 9 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k1": [
+    "không có phần Pāli",
+    "xếp tay",
+    "hai bản khác nhau: nguồn BJT không có dòng tên chương"
+   ],
+   "k2": [
+    "xếp tay"
+   ],
+   "k3": [
+    "độ dài lệch"
+   ],
+   "k7": [
+    "số đoạn: Việt không, BJT 3"
+   ]
+  }
+ },
+ "rows": {
+  "k2": [
+   [0, 8, "5d57ab54c8ae4c2b"]
+  ],
+  "k3": [
+   [1, 16, "b3c95d6dccc13e2e"]
+  ],
+  "k4": [
+   [2, 24, "0b99387684a195d5"]
+  ],
+  "k5": [
+   [3, 1, "e95d0ca851a7eda9"]
+  ],
+  "k7": [
+   [4, 52, "2e2cb7374cb421c6"]
+  ],
+  "k8": [
+   [5, 2, "c59f4e8d540a468e"]
+  ]
+ }
+}

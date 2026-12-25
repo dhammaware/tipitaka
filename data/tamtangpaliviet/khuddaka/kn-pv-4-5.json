@@ -1,0 +1,172 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 5",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Mía là thứ năm.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 5",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "746. “Rừng mía rộng lớn này sanh lên cho tôi là quả phước không phải ít, mà giờ đây nó không đem lại (cho tôi) việc thọ hưởng. Thưa ngài, xin ngài hãy nói cho đây là quả thành tựu của việc gì?",
+   "verse_no": 746,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "747. Tôi bị đánh đập và bị nhai nghiến. (Khi) tôi ra sức, cố gắng thọ dụng cái gì đó, thì tôi đây có sức lực bị đứt đoạn, thê thảm, nên than vãn; đây là quả thành tựu của việc gì?",
+   "verse_no": 747,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "748. Và bị đánh đập, tôi ngã quỵ ở mặt đất. Tôi lăn quay trong sự nóng bức tựa như loài cá (ở đất khô nóng bỏng). Và trong khi khóc lóc, nước mắt của tôi nhỏ xuống. Thưa ngài, xin ngài hãy nói cho đây là quả thành tựu của việc gì?",
+   "verse_no": 748,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "749. Bị đói, bị nhọc mệt, và bị khát, bị hoảng sợ, tôi không tìm thấy thoải mái, an lạc. Thưa ngài đại đức, tôi hỏi ngài về việc này, làm thế nào tôi có thể đạt được việc thọ dụng mía?”",
+   "verse_no": 749,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "750. “Trước đây, ngươi đã đích thân tạo nghiệp khi là con người trong kiếp sống trước đây. Và ta nói cho ngươi về việc này. Sau khi lắng nghe, ngươi hãy nhận biết về việc này.",
+   "verse_no": 750,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "751. Ngươi đã bước đi trong lúc nhai mía. Và người đàn ông đã đi theo sau lưng ngươi. Trong lúc mong mỏi, người ấy đã nói với ngươi, ngươi đã không nói điều gì với người ấy.",
+   "verse_no": 751,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "752. Và trong lúc ngươi không nói, người ấy đã cầu xin và đã nói với ngươi rằng: ‘Này ông, xin ông cho mía.’ Ngươi đã cho người ấy cây mía ở sau lưng của ngươi; đây là quả thành tựu của nghiệp ấy.",
+   "verse_no": 752,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "753. ‘Này, ông hãy cầm lấy cây mía ở sau lưng, sau khi cầm lấy ông hãy ăn tùy theo ý thích. Do chính điều ấy, ông sẽ hoan hỷ, vui mừng, phấn khởi, và hứng thú.’",
+   "verse_no": 753,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "754. Người ấy đã đi đến cầm lấy (cây mía) ở sau lưng, sau khi cầm lấy đã nhai nó tùy theo ý thích. Do chính điều ấy, ông ấy đã trở nên hoan hỷ, vui mừng, phấn khởi, và hứng thú.”",
+   "verse_no": 754,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Mía là thứ năm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

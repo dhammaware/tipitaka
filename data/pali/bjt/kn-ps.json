@@ -1,0 +1,1217 @@
+{
+ "file": "kn-ps",
+ "book_id": 37,
+ "pages": [
+  {"pageNum": 2,
+   "entries": [
+    {"type": "centered", "text": "suttantapiṭake", "level": 2, "noAudio": true},
+    {"type": "centered", "text": "khuddakanikāyo", "level": 3, "noAudio": true},
+    {"type": "heading", "text": "paṭisambhidāmaggo", "level": 4},
+    {"type": "centered", "text": "1. paṭhamo paṇṇāsako", "level": 3},
+    {"type": "heading", "text": "1. mahāvaggo", "level": 3},
+    {"type": "centered", "text": "namo tassa bhagavato arahato sammāsambuddhassa.", "level": 1},
+    {"type": "centered", "text": "1.", "level": 1, "noAudio": true},
+    {"type": "heading", "text": "ñāṇakathā.", "level": 2},
+    {"type": "heading", "text": "mātikā", "level": 1, "keyOffset": 0},
+    {"type": "paragraph", "text": "1. sotāvadhāne paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "2. sutvāna saṃvare paññā sīlamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "3. saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "4. paccayapariggahe paññā dhammaṭṭhiti ñāṇaṃ."},
+    {"type": "paragraph", "text": "5. atītānāgatapaccuppannānaṃ dhammānaṃ saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "6. paccuppannānaṃ dhammānaṃ viparināmānupassane paññā udayabbayānupassane ñāṇaṃ."},
+    {"type": "paragraph", "text": "7. ārammaṇaṃ paṭisaṅkhā bhaṅgānupassane paññā vipassane ñāṇaṃ."},
+    {"type": "paragraph", "text": "8. bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "paragraph", "text": "9. muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."},
+    {"type": "paragraph", "text": "10. bahiddhā vuṭṭhānavivaṭṭane paññā gotrabhū ñāṇaṃ."},
+    {"type": "paragraph", "text": "11. dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "12. payogapaṭippassaddhi paññā phale ñāṇaṃ."},
+    {"type": "paragraph", "text": "13. chinnavaṭṭamanupassane{1} paññā vimutti ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. chinnavaṭumānupassane – machasaṃ; chinnamanupassane – syā, PTS"}
+   ]},
+  {"pageNum": 4,
+   "entries": [
+    {"type": "paragraph", "text": "14. tadā samudāgate{1} dhamme passane{2} paññā paccavekkhane ñāṇaṃ."},
+    {"type": "paragraph", "text": "15. ajjhattavavatthāne paññā vatthunānatte ñāṇaṃ."},
+    {"type": "paragraph", "text": "16. bahiddhāvavatthāne paññā gocaranānatte ñāṇaṃ."},
+    {"type": "paragraph", "text": "17. cariyāvavatthāne{3} paññā cariyānānatte ñāṇaṃ."},
+    {"type": "paragraph", "text": "18. catudhammavavatthāne paññā bhūminānatte ñāṇaṃ."},
+    {"type": "paragraph", "text": "19. navadhammavavatthāne paññā dhammanānatte ñāṇaṃ."},
+    {"type": "paragraph", "text": "20. abhiññāpaññā ñātaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "21. pariññāpaññā tīraṇaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "22. pahāne paññā pariccāgaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "23. bhāvanāpaññā ekarasaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "24. sacchikiriyāpaññā phusanaṭṭhe{4} ñāṇaṃ."},
+    {"type": "paragraph", "text": "25. atthanānatte paññā atthapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "26. dhammanānatte paññā dhammapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "27. niruttinānatte paññā niruttipaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "28. paṭibhāna{5} nānatte paññā paṭibhānapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "29. vihāranānatte paññā vihāraṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "30. samāpattinānatte paññā samāpattaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "31. vihārasamāttinānatte paññā vihārasamāpattaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "32. avikkhepaparisuddhattā āsavasamucchede paññā ānantarikasamādhismiṃ{6} ñāṇaṃ."},
+    {"type": "paragraph", "text": "33. dassanādhipateyyaṃ santo ca vihārādhigamo paṇītādhimuttatā paññā araṇavihāre ñāṇaṃ."},
+    {"type": "paragraph", "text": "34. dvīhi balehi samannāgatattā tayo ca saṅkhārānaṃ paṭippassaddhiyā soḷasahi ñāṇacariyāhi navahi samādhicariyāhi vasibhāvatā{7} paññā nirodhasamāpattiyā ñāṇaṃ."},
+    {"type": "paragraph", "text": "35. sampajānassa pavattapariyādāne paññā parinibbāne ñāṇaṃ."},
+    {"type": "paragraph", "text": "36. sabbadhammānaṃ sammā samucchede nirodhe ca anupaṭṭhānatā paññā samasīsaṭṭhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "37. puthunānattatejapariyādāne{8} paññā sallekhaṭṭhe ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. samupāgate – syā"},
+    {"type": "footnote", "text": "2. vipassane – PTS"},
+    {"type": "footnote", "text": "3. cariyavavatthāne – a.pu"},
+    {"type": "footnote", "text": "4. phassanaṭṭhe – machasaṃ, syā"},
+    {"type": "footnote", "text": "5. paṭibhāṇa – syā"},
+    {"type": "footnote", "text": "6. samādhimhi – machasaṃ, syā"},
+    {"type": "footnote", "text": "7. vasībhāvatā – a.pu"},
+    {"type": "footnote", "text": "8. nānattepariyādāṇe – sī.mopa; nānattejapariyādāne – sī.pāsi"}
+   ]},
+  {"pageNum": 6,
+   "entries": [
+    {"type": "paragraph", "text": "38. asallīnatta pahitatta-paggahaṭṭhe paññā viriyārambhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "39. nānādhammapakāsanatā{1} paññā atthasandassane ñāṇaṃ."},
+    {"type": "paragraph", "text": "40. sabbadhammānaṃ ekasaṅgahatānānattekattapaṭivedhe paññā dassanavisuddhiñāṇaṃ."},
+    {"type": "paragraph", "text": "41. viditattā paññā khanti ñāṇaṃ."},
+    {"type": "paragraph", "text": "42. phuṭṭhattā paññā pariyogāhane{2} ñāṇaṃ."},
+    {"type": "paragraph", "text": "43. samodahane{3} paññā padesavihāre ñāṇaṃ."},
+    {"type": "paragraph", "text": "44. adhipatattā paññā saññāvivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "45. nānatte paññā cetovivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "46. adhiṭṭhāne paññā cittavivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "47. suññate paññā ñāṇavivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "48. vossagge paññā vimokkhavivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "49. tathaṭṭhe paññā saccavivaṭṭe ñāṇaṃ."},
+    {"type": "paragraph", "text": "50. kāyampi cittampi ekavavatthānatā sukhasaññañca lahusaññañca adhiṭṭhānavasena ijjhanaṭṭhe paññā iddhividhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "51. vitakkavipphāravasena nānattekatta saddanimittānaṃ pariyogāhane{2} paññā sotadhātuvisuddhiñāṇaṃ."},
+    {"type": "paragraph", "text": "52. tiṇṇaṃ{4} cittānaṃ vipphārattā indriyānaṃ pasādavasena nānattekattaviññāṇacariyāpariyogāhane paññā cetopariyañāṇaṃ."},
+    {"type": "paragraph", "text": "53. paccayappavattānaṃ dhammānaṃ nānattekattakammavipphāravasena pariyogāhane{2} paññā pubbenivāsānussati ñāṇaṃ."},
+    {"type": "paragraph", "text": "54. obhāsavasena nānattekattarūpanimittānaṃ dassanaṭṭhe paññā dibbacakkhuñāṇaṃ."},
+    {"type": "paragraph", "text": "55. catusaṭṭhiyā ākārehi tiṇṇaṃ indriyānaṃ vasibhāvatā paññā āsavānaṃ khaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "56. pariññaṭṭhe paññā dukkhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "57. pahānaṭṭhe paññā samudaye ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. dhammappakāsanatā – syā, machasaṃ"},
+    {"type": "footnote", "text": "2. pariyogāhaṇe – machasaṃ"},
+    {"type": "footnote", "text": "3. samodhāne – a.pu"},
+    {"type": "footnote", "text": "4. tiṇṇannaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 8,
+   "entries": [
+    {"type": "paragraph", "text": "58. sacchikiriyaṭṭhe paññā nirodhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "59. bhāvanaṭṭhe paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "60. dukkhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "61. dukkhasamudaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "62. dukkhanirodhe ñāṇaṃ."},
+    {"type": "paragraph", "text": "63. dukkhanirodhagāminiyā paṭipadāya ñāṇaṃ."},
+    {"type": "paragraph", "text": "64. atthapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "65. dhammapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "66. niruttipaṭisambhide ñāṇaṃ,"},
+    {"type": "paragraph", "text": "67. paṭibhānapaṭisambhide ñāṇaṃ."},
+    {"type": "paragraph", "text": "68. indriyaparopariyattañāṇaṃ.{1}"},
+    {"type": "paragraph", "text": "69. sattānaṃ āsayānusaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "70. yamakapāṭihīre ñāṇaṃ."},
+    {"type": "paragraph", "text": "71. mahākaruṇāsamāpattiyā ñāṇaṃ."},
+    {"type": "paragraph", "text": "72. sabbaññutañāṇaṃ."},
+    {"type": "paragraph", "text": "73. anāvaraṇañāṇaṃ."},
+    {"type": "paragraph", "text": "imāni tesattati ñāṇāni. imesaṃ tesattatiyā{2} ñāṇānaṃ sattasaṭṭhi ñāṇāni sāvakasādhāraṇāni. cha ñāṇāni asādhāraṇāni sāvekehi.{3}"},
+    {"type": "centered", "text": "mātikā niṭṭhitā.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. indriyavarovariyattañāṇaṃ – a.pu; indriyaparopariyanteñāṇaṃ – a.pu, machasaṃ, syā, PTS, sī.mopa, sī.pāsi, sī.pævi"},
+    {"type": "footnote", "text": "2. tesattatīnaṃ – PTS"},
+    {"type": "footnote", "text": "3. sāvakehīti – syā"}
+   ]},
+  {"pageNum": 10,
+   "entries": [
+    {"type": "heading", "text": "1. sutamayañāṇaṃ.", "level": 1},
+    {"type": "paragraph", "text": "1. kathaṃ sotāvadhāne paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "‘ime dhammā abhiññeyyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā pariññeyyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā pahātabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā bhāvetabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā sacchikātabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā hānabhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā ṭhitibhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā visesabhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘ime dhammā nibbedhabhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘sabbe saṅkhārā aniccā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘sabbe saṅkhārā dukkhā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘sabbe dhammā anattā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘idaṃ dukkhaṃ ariyacca’nti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘idaṃ dukkhasamudayo{1} ariyasacca’nti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. dukkhasamudayaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 12,
+   "entries": [
+    {"type": "paragraph", "text": "‘idaṃ dukkhanirodho{1} ariyasacca’nti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "centered", "text": "(2)", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ‘ime dhammā abhiññeyyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko dhammo abhiññeyyo: sabbe sattā āhāraṭṭhitikā"},
+    {"type": "paragraph", "text": "dve dhammā abhiññeyyā: dve dhātuyo."},
+    {"type": "paragraph", "text": "tayo dhammā abhiññeyyā: tisso dhātuyo."},
+    {"type": "paragraph", "text": "cattāro dhammā abhiññeyyā: cattāri ariyasaccāni."},
+    {"type": "paragraph", "text": "pañca dhammā abhiññeyyā: pañca vimuttāyatanāni."},
+    {"type": "paragraph", "text": "cha dhammā abhiññeyyā: cha anuttariyāni."},
+    {"type": "paragraph", "text": "satta dhammā abhiññeyyā: satta niddasavatthūni."},
+    {"type": "paragraph", "text": "aṭṭha dhammā abhiññeyyā: aṭṭha abhibhāyatanāni."},
+    {"type": "paragraph", "text": "nava dhammā abhiññeyyā: nava anupubbavihārā."},
+    {"type": "paragraph", "text": "dasa dhammā abhiññeyyā: dasa nijjaravatthūni."},
+    {"type": "centered", "text": "(3)", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "“sabbaṃ bhikkhave, abhiññeyyaṃ. kiñca bhikkhave, sabbaṃ abhiññeyyaṃ:"},
+    {"type": "paragraph", "text": "cakkhuṃ{2} bhikkhave, abhiññeyyaṃ, rūpā abhiññeyyā, cakkhuviññāṇaṃ abhiññeyyaṃ, cakkhusamphasso abhiññeyyo, yampidaṃ{3} cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "sotaṃ abhiññeyyaṃ, saddā abhiññeyyā -pe- ghānaṃ abhiññeyyaṃ, gandhā abhiññeyyā, -pe- jivhā abhiññeyyā, rasā abhiññeyyā -pe- kāyo abhiññeyyo, phoṭṭhabbā abhiññeyyā -pe- manoabhiññeyyā, dhammā abhiññeyyā, manoviññāṇaṃ abhiññeyyaṃ, manosamphasso abhiññeyyo, yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi abhiññeyyaṃ. {a}", "native": "සොතං අභිඤ්ඤෙය්යං, සද්දා අභිඤ්ඤෙය්යා -පෙ- ඝානං අභිඤ්ඤෙය්යං, ගන්ධා අභිඤ්ඤෙය්යා, -පෙ- ජිව්හා අභිඤ්ඤෙය්යා, රසා අභිඤ්ඤෙය්යා -පෙ- කායො අභිඤ්ඤෙය්යො, ඵොට්ඨබ්බා අභිඤ්ඤෙය්යා -පෙ- මනොඅභිඤ්ඤෙය්යා, ධම්මා අභිඤ්ඤෙය්යා, මනොවිඤ්ඤාණං අභිඤ්ඤෙය්යං, මනොසම්ඵස්සො අභිඤ්ඤෙය්යො, යම්පිදං මනොසම්ඵස්සපච්චයා උප්පජ්ජති වෙදයිතං සුඛං වා දුක්ඛං වා අදුක්ඛමසුඛං වා, තම්පි අභිඤ්ඤෙය්යං. {a}"},
+    {"type": "paragraph", "text": "rūpaṃ abhiññeyyaṃ, vedanā abhiññeyyā, saññā abhiññeyyā, saṅkhārā abhiññeyyā, viññāṇaṃ abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. dukkhanirodhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. cakkhu – machasaṃ"},
+    {"type": "footnote", "text": "3. yadidaṃ – PTS"},
+    {"type": "footnote", "text": "a. __vedanāsaṃyutta > aniccavagge catutthaṃ__", "native": "a. __වෙදනාසංයුත්ත > අනිච්චවග්ගෙ චතුත්ථං__"}
+   ]},
+  {"pageNum": 14,
+   "entries": [
+    {"type": "paragraph", "text": "cakkhuṃ abhiññeyyaṃ, sotaṃ abhiññeyyaṃ, ghānaṃ{1} abhiññeyyaṃ, jivhā abhiññeyyā, kāyo abhiññeyyo, mano abhiññeyyo."},
+    {"type": "paragraph", "text": "rūpā abhiññeyyā, saddā abhiññeyyā, gandhā abhiññeyyā, rasā abhiññeyyā, phoṭṭhabbā abhiññeyyā, dhammā abhiññeyyā."},
+    {"type": "paragraph", "text": "cakkhuviññāṇaṃ abhiññeyyaṃ, sotaviññāṇaṃ abhiññeyyaṃ, ghānaviññāṇaṃ abhiññeyyaṃ, jivhāviññāṇaṃ abhiññeyyaṃ, kāyaviññāṇaṃ abhiññeyyaṃ, manoviññāṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "cakkhusamphasso abhiññeyyo, sotasamphasso abhiññeyyo, ghānasamphasso abhiññeyyo, jivhāsamphasso abhiññeyyo, kāyasamphasso abhiññeyyo, manosamphasso abhiññeyyo."},
+    {"type": "paragraph", "text": "cakkhusamphassajā vedanā abhiññeyyā, sotasamphassajā vedanā abhiññeyyā, ghānasamphassajā vedanā abhiññeyyā, jivhāsamphassajā vedanā abhiññeyyā, kāyasamphassajā vedanā abhiññeyyā, manosamphassajā vedanā abhiññeyyā."},
+    {"type": "paragraph", "text": "rūpasaññā abhiññeyyā, saddasaññā abhiññeyyā, gandhasaññā abhiññeyyā, rasasaññā abhiññeyyā, phoṭṭhabbasaññā abhiññeyyā, dhammasaññā abhiññeyyā."},
+    {"type": "paragraph", "text": "rūpasañcetanā abhiññeyyā, saddasañcetanā abhiññeyyā, gandhasañcetanā abhiññeyyā, rasasañcetanā abhiññeyyā, phoṭṭhabbasañcetanā abhiññeyyā, dhammasañcetanā abhiññeyyā."},
+    {"type": "paragraph", "text": "rūpataṇhā abhiññeyyā, saddataṇhā abhiññeyyā, gandhataṇhā abhiññeyyā, rasataṇhā abhiññeyyā, phoṭṭhabbataṇhā abhiññeyyā, dhammataṇhā abhiññeyyo."},
+    {"type": "paragraph", "text": "rūpavitakko abhiññeyyā, saddavitakko abhiññeyyo, gandhavitakko abhiññeyyo, rasavitakko abhiññeyyo, phoṭṭhabbavitakko abhiññeyyo, dhammavitakko abhiññeyyo."},
+    {"type": "paragraph", "text": "rūpavicāro abhiññeyyo, saddavicāro abhiññeyyo, gandhavicāro abhiññeyyo, rasavicāro abhiññeyyo, phoṭṭhabbavicāro abhiññeyyo, dhammavicāro abhiññeyyo."},
+    {"type": "paragraph", "text": "paṭhavīdhātu{2} abhiññeyyā, āpodhātu abhiññeyyā, tejodhātu abhiññeyyā, vāyodhātu abhiññeyyā, ākāsadhātu abhiññeyyā, viññāṇadhātu abhiññeyyā."},
+    {"type": "paragraph", "text": "paṭhavīkasiṇaṃ{3} abhiññeyyaṃ, āpokasiṇaṃ abhiññeyyaṃ, tejokasiṇaṃ abhiññeyyaṃ, vāyokasiṇaṃ abhiññeyyaṃ, nīlakasiṇaṃ abhiññeyyaṃ, pītakasiṇaṃ abhiññeyyaṃ. lohitakasiṇaṃ abhiññeyyaṃ, odātakasiṇaṃ abhiññeyyaṃ, ākāsakasiṇaṃ abhiññeyyaṃ viññāṇakasiṇaṃ abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ghāṇaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. pathavīdhātu – machasaṃ"},
+    {"type": "footnote", "text": "3. pathavīkasiṇaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 16,
+   "entries": [
+    {"type": "paragraph", "text": "kesā abhiññeyyā, lomā abhiññeyyā, nakhā abhiññeyyā, dantā abhiññeyyā, taco abhiññeyyā, maṃsaṃ abhiññeyyaṃ, nahārū{1} abhiññeyyā, aṭṭhi abhiññeyyā, aṭṭhimiñjaṃ{2} abhiññeyyaṃ, vakkaṃ abhiññeyyaṃ, hadayaṃ abhiññeyyaṃ, yakanaṃ abhiññeyyaṃ, kilomakaṃ abhiññeyyaṃ, pihakaṃ abhiññeyyaṃ, papphāsaṃ abhiññeyyaṃ, antaṃ abhiññeyyaṃ, antaguṇaṃ abhiññeyyaṃ, udariyaṃ abhiññeyyaṃ, karīsaṃ abhiññeyyaṃ, pittaṃ abhiññeyyaṃ, semhaṃ abhiññeyyaṃ, pubbo abhiññeyyo, lohitaṃ abhiññeyyaṃ, sedo abhiññeyyo, medo abhiññeyyo, assu abhiññeyyaṃ, vasā abhiññeyyā, kheḷo abhiññeyyo, siṅghāṇikā abhiññeyyā, lasikā abhiññeyyā, muttaṃ abhiññeyyaṃ, matthaluṅgaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "cakkhāyatanaṃ abhiññeyyaṃ, rūpāyatanaṃ abhiññeyyaṃ, sotāyatanaṃ abhiññeyyaṃ, saddāyatanaṃ abhiññeyyaṃ, ghānāyatanaṃ abhiññeyyaṃ, gandhāyatanaṃ abhiññeyyaṃ, jivhāyatanaṃ abhiññeyyaṃ, rasāyatanaṃ abhiññeyyaṃ, kāyāyatanaṃ abhiññeyyaṃ, phoṭṭhabbāyatanaṃ abhiññeyyaṃ, manāyatanaṃ abhiññeyyaṃ, dhammāyatanaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "cakkhudhātu abhiññeyyā, rūpadhātu abhiññeyyā, cakkhuviññāṇadhātu abhiññeyyā, sotadhātu abhiññeyyā, saddadhātu abhiññeyyā, sotaviññāṇadhātu abhiññeyyā, ghānadhātu abhiññeyyā, gandhadhātu abhiññeyyā, ghānaviññāṇadhātu abhiññeyyā, jivhādhātu abhiññeyyā, rasadhātu abhiññeyyā, jivhāviññāṇadhātu abhiññeyyā, kāyadhātu abhiññeyyā, phoṭṭhabbadhātu abhiññeyyā, kāyaviññāṇadhātu abhiññeyyā, manodhātu abhiññeyyā, dhammadhātu abhiññeyyā, manoviññāṇadhātu abhiññeyyā."},
+    {"type": "paragraph", "text": "cakkhundriyaṃ abhiññeyyaṃ, sotindriyaṃ abhiññeyyaṃ, ghānindriyaṃ abhiññeyyaṃ, jivhindriyaṃ abhiññeyaṃ, kāyindriyaṃ abhiññeyyaṃ, manindriyaṃ abhiññeyyaṃ, jīvitindriyaṃ abhiññeyyaṃ, itthindriyaṃ abhiññeyyaṃ, purisindriyaṃ abhiññeyyaṃ, sukhindriyaṃ abhiññeyyaṃ, dukkhindriyaṃ abhiññeyyaṃ, somanassindriyaṃ abhiññeyyaṃ, domanassindriyaṃ abhiññeyyaṃ, upekkhindriyaṃ abhiññeyyaṃ, saddhindriyaṃ abhiññeyyaṃ, viriyindriyaṃ{3} abhiññeyyaṃ, satindriyaṃ abhiññeyyaṃ, samādhindriyaṃ abhiññeyyaṃ, paññindriyaṃ abhiññeyyaṃ. anaññātaññassāmītindriyaṃ abhiññeyyaṃ, aññindriyaṃ abhiññeyyaṃ, aññātāvindriyaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "kāmadhātu abhiññeyyā, rūpadhātu abhiññeyyā, arūpadhātu abhiññeyyā, kāmabhavo abhiññeyyo, rūpabhavo abhiññeyyo, arūpabhavo abhiññeyyo, saññābhavo abhiññeyyo, asaññābhavo abhiññeyyo, nevasaññānāsaññābhavo abhiññeyyo, ekavokārabhavo abhiññeyyo, catuvokārabhavo abhiññeyyo, pañcavokārabhavo abhiññeyyo."},
+    {"type": "paragraph", "text": "paṭhamaṃ jhānaṃ{4} abhiññeyyaṃ, dutiyaṃ jhānaṃ abhiññeyyaṃ, tatiyaṃ jhānaṃ abhiññeyyaṃ, catutthaṃ jhānaṃ abhiññeyyaṃ, mettā cetovimutti abhiññeyyā, karuṇācetovimutti abhiññeyyā, muditācetovimutti abhiññeyyā, upekkhācetovimutti abhiññeyyā, ākāsānañcāyatanasamāpatti abhiññeyyā, viññāṇañcāyatanasamāpatti abhiññeyyā, ākiñcaññāyatanasamāpatti abhiññeyyā, nevasaññānāsaññāyatanasamāpatti abhiññeyyā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. nahārū – machasaṃ"},
+    {"type": "footnote", "text": "2. aṭṭhimiñjaṃ abhiññeyyaṃ – syā, PTS"},
+    {"type": "footnote", "text": "3. vīriyindriyaṃ – machasaṃ"},
+    {"type": "footnote", "text": "4. paṭhamajjhānaṃ – syā"}
+   ]},
+  {"pageNum": 18,
+   "entries": [
+    {"type": "paragraph", "text": "avijjā abhiññeyyā, saṅkhārā abhiññeyyā, viññāṇaṃ abhiññeyyaṃ, nāmarūpaṃ abhiññeyyaṃ, saḷāyatanaṃ abhiññeyyaṃ, phasso abhiññeyyo, vedanā abhiññeyyā, taṇhā abhiññeyyā, upādānaṃ abhiññeyyaṃ, bhavo abhiññeyyo, jāti abhiññeyyā, jarāmaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "dukkhaṃ abhiññeyyaṃ, dukkhasamudayo abhiññeyyo, dukkhanirodho abhiññeyyo, dukkhanirodhagāminī paṭipadā abhiññeyyā."},
+    {"type": "paragraph", "text": "rūpaṃ abhiññeyyaṃ, rūpasamudayo abhiññeyyo, rūpanirodho abhiññeyyo, rūpanirodhagāminī paṭipadā abhiññeyyā."},
+    {"type": "paragraph", "text": "vedanā abhiññeyyā -pe- saññā abhiññeyyā -pe- saṅkhārā abhiññeyyā -pe- viññāṇaṃ abhiññeyyaṃ -pe-"},
+    {"type": "paragraph", "text": "cakkhuṃ{1} abhiññeyyaṃ -pe- jarāmaraṇaṃ abhiññeyyaṃ, jarāmaraṇasamudayo abhiññeyyo, jarāmaraṇanirodho abhiññeyyo, jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā."},
+    {"type": "paragraph", "text": "dukkhassa pariññaṭṭho abhiññeyyo, dukkhasamudayassa pahānaṭṭho abhiññeyyo, dukkhanirodhassa sacchikiriyaṭṭho abhiññeyyo, dukkhanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "rūpassa pariññaṭṭho abhiññeyyo, rūpasamudayassa pahānaṭṭho abhiññeyyo, rūpanirodhassa sacchikiriyaṭṭho abhiññeyyo, rūpanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "vedanāya -pe- saññāya -pe- saṅkhārānaṃ -pe- viññāṇassa -pe- cakkhussa -pe- jarāmaraṇassa pariññaṭṭho abhiññeyyo, jarāmaraṇasamudayassa pahānaṭṭho abhiññeyyo, jarāmaraṇanirodhassa sacchikiriyaṭṭho abhiññeyyo, jarāmaraṇanirodhagāminiyā paṭipadāya bhāvanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "dukkhassa pariññāpaṭivedhaṭṭho abhiññeyyo, dukkhasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo, dukkhanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo, dukkhanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "rūpassa pariññāpaṭivedhaṭṭho abhiññeyyo, rūpasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo, rūpanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo, rūpanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "vedanāya -pe- saññāya -pe- saṅkhārānaṃ -pe- viññāṇassa -pe- cakkhussa -pe- jarāmaraṇassa pariññāpaṭivedhaṭṭho abhiññeyyo, jarāmaraṇasamudayassa pahānapaṭivedhaṭṭho abhiññeyyo, jarāmaraṇanirodhassa sacchikiriyāpaṭivedhaṭṭho abhiññeyyo, jarāmaraṇanirodhagāminiyā paṭipadāya bhāvanāpaṭivedhaṭṭho abhiññeyyo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cakkhu – machasaṃ"}
+   ]},
+  {"pageNum": 20,
+   "entries": [
+    {"type": "paragraph", "text": "dukkhaṃ abhiññeyyaṃ, dukkhasamudayo abhiññeyyo, dukkhanirodho abhiññeyyo, dukkhassa samudayanirodho abhiññeyyo, dukkhassa chandarāganirodho abhiññeyyo, dukkhassa assādo abhiññeyyo, dukkhassa ādīnavo abhiññeyyo, dukkhassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "rūpaṃ abhiññeyyaṃ, rūpasamudayo abhiññeyyo, rūpanirodho abhiññeyyo, rūpassa samudayanirodho abhiññeyyo, rūpassa chandarāganirodho abhiññeyyo, rūpassa assādo abhiññeyyo, rūpassa ādīnavo abhiññeyyo, rūpassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "vedanā abhiññeyyā -pe- saññā abhiññeyyā -pe- saṅkhārā abhiññeyyā, -pe- viññāṇaṃ abhiññeyyaṃ -pe- cakkhuṃ abhiññeyyaṃ, -pe- jarāmaraṇaṃ abhiññeyyaṃ, jarāmaraṇasamudayo abhiññeyyo. jarāmaraṇanirodho abhiññeyyo, jarāmaraṇassa samudayanirodho abhiññeyyo, jarāmaraṇassa chandarāganirodho abhiññeyyo, jarāmaraṇassa assādo abhiññeyyo, jarāmaraṇassa ādīnavo abhiññeyyo, jarāmaraṇassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "dukkhaṃ abhiññeyyaṃ, dukkhasamudayo abhiññeyyo, dukkhanirodho abhiññeyyo, dukkhanirodhagāminī paṭipadā abhiññeyyā, dukkhassa assādo abhiññeyyo, dukkhassa ādīnavo abhiññeyyo, dukkhassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "rūpaṃ abhiññeyyaṃ, rūpasamudayo abhiññeyyo, rūpanirodho abhiññeyyo, rūpanirodhagāminī paṭipadā abhiññeyyā, rūpassa assādo abhiññeyyo, rūpassa ādīnavo abhiññeyyo, rūpassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "vedanā abhiññeyyā -pe- saññā abhiññeyyā -pe- saṅkhārā abhiññeyyā, -pe- viññāṇaṃ abhiññeyyaṃ -pe- jarāmaraṇaṃ abhiññeyyaṃ, jarāmaraṇasamudayo abhiññeyyo, jarāmaraṇanirodho abhiññeyyo, jarāmaraṇanirodhagāminī paṭipadā abhiññeyyā, jarāmaraṇassa assādo abhiññeyyo. jarāmaraṇassa ādīnavo abhiññeyyo. jarāmaraṇassa nissaraṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "aniccānupassanā abhiññeyyā, dukkhānupassanā abhiññeyyā, anattānupassanā abhiññeyyā, nibbidānupassanā abhiññeyyā, virāgānupassanā abhiññeyyā, nirodhānupassanā abhiññeyyā, paṭinissaggānupassanā abhiññeyyā."},
+    {"type": "paragraph", "text": "rūpe aniccānupassanā abhiññeyyā, rūpe dukkhānupassanā abhiññeyyā, rūpe anattānupassanā abhiññeyyā, rūpe nibbidānupassanā{1} abhiññeyyā, rūpe virāgānupassanā abhiññeyyā, rūpe nirodhānupassanā abhiññeyyā, rūpe paṭinissaggānupassanā abhiññeyyā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. nibbānupassanā – PTS"}
+   ]},
+  {"pageNum": 22,
+   "entries": [
+    {"type": "paragraph", "text": "vedanāya -pe- saññāya -pe- saṅkhāresu -pe- viññāṇe -pe- cakkhusmiṃ -pe- jarāmaraṇe aniccānupassanā abhiññeyyā, jarāmaraṇe dukkhānupassanā abhiññeyyā, jarāmaraṇe anattānupassanā abhiññeyyā, jarāmaraṇe nibbidānupassanā abhiññeyyā, jarāmaraṇe virāgānupassanā abhiññeyyā, jarāmaraṇe nirodhānupassanā abhiññeyyā, jarāmaraṇe paṭinissaggānupassanā abhiññeyyā."},
+    {"type": "paragraph", "text": "uppādo abhiññeyyo. pavattaṃ{1} abhiññeyyaṃ, nimittaṃ abhiññeyyaṃ, āyūhanā{2} abhiññeyyā, paṭisandhi abhiññeyyā, gati abhiññeyyā, nibbatti abhiññeyyā, upapatti abhiññeyyā, jāti abhiññeyyā, jarā abhiññeyyā, vyādhi abhiññeyyo, maraṇaṃ abhiññeyyaṃ, soko abhiññeyyo, paridevo abhiññeyyo, upāyāso abhiññeyyo."},
+    {"type": "paragraph", "text": "anuppādo abhiññeyyo. appavattaṃ abhiññeyyaṃ, animittaṃ abhiññeyyaṃ, anāyūhanā abhiññeyyā, appaṭisandhi abhiññeyyā, agati abhiññeyyā, anibbatti abhiññeyyā, anupapatti abhiññeyyā, ajāti abhiññeyyā, ajarā abhiññeyyā, avyādhi abhiññeyyo, amaraṇaṃ abhiññeyyaṃ, asoko abhiññeyyo, aparidevo abhiññeyyo, anupāyāso abhiññeyyo."},
+    {"type": "paragraph", "text": "uppādo abhiññeyyo, anuppādo abhiññeyyo, pavattaṃ abhiññeyyaṃ, appavattaṃ abhiññeyyaṃ, nimittaṃ abhiññeyyaṃ, animittaṃ abhiññeyyaṃ, āyūhanā abhiññeyyā, anāyūhanā abhiññeyyā, paṭisandhi abhiññeyyā, appaṭisandhi abhiññeyyā, gati abhiññeyyā, agati abhiññeyyā, nibbatti abhiññeyyā, anibbatti abhiññeyyā, upapatti abhiññeyyā, anupapatti abhiññeyyā, jāti abhiññeyyā, ajāti abhiññeyyā, jarā abhiññeyyā, ajarā abhiññeyyā, vyādhi abhiññeyyā, avyādhi abhiññeyyo, maraṇaṃ abhiññeyyaṃ, amaraṇaṃ abhiññeyyaṃ, soko abhiññeyyo, asoko abhiññeyyo, paridevo abhiññeyyo, aparidevo abhiññeyyo, upāyāso abhiññeyyo, anupāyāso abhiññeyyo."},
+    {"type": "paragraph", "text": "uppādo dukkhanti abhiññeyyaṃ, pavattaṃ dukkhanti abhiññeyyaṃ, nimittaṃ dukkhanti abhiññeyyaṃ, āyūhanā{2} dukkhanti abhiññeyyaṃ, paṭisandhi dukkhanti abhiññeyyaṃ, gati dukkhanti abhiññeyyaṃ, nibbatti dukkhanti abhiññeyyaṃ. upapatti dukkhanti abhiññeyyaṃ, jāti dukkhanti abhiññeyyaṃ, jarā dukkhanti abhiññeyyaṃ, vyādhi dukkhanti abhiññeyyaṃ, maraṇaṃ dukkhanti abhiññeyyaṃ, soko dukkhanti abhiññeyyaṃ, paridevo dukkhanti abhiññeyyaṃ, upāyāso dukkhanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "anuppādo sukhanti abhiññeyyaṃ, appavatti sukhanti abhiññeyyaṃ, animittaṃ sukhanti abhiññeyyaṃ, anāyūhanā sukhanti abhiññeyyaṃ, appaṭisandhi sukhanti abhiññeyyaṃ, agati sukhanti abhiññeyyaṃ, anibbatti sukhanti abhiññeyyaṃ. anupapatti sukhanti abhiññeyyaṃ, ajāti sukhanti abhiññeyyaṃ, ajarā sukhanti abhiññeyyaṃ, avyādhi sukhanti abhiññeyyaṃ, amaraṇaṃ sukhanti abhiññeyyaṃ, asoko sukhanti abhiññeyyaṃ, aparidevo sukhanti abhiññeyyaṃ, anupāyāso sukhanti abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pavatti – syā"},
+    {"type": "footnote", "text": "2. āyuhanā – syā"}
+   ]},
+  {"pageNum": 24,
+   "entries": [
+    {"type": "paragraph", "text": "uppādo dukkhaṃ, anuppādo sukhanti abhiññeyyaṃ, pavattaṃ dukkhaṃ, appavattaṃ sukhanti abhiññeyaṃ, nimittaṃ dukkhaṃ, animittaṃ sukhanti abhiññeyyaṃ, āyūhanā dukkhaṃ, anāyūhanā{1} sukhanti abhiññeyyaṃ, paṭisandhi dukkhaṃ, appaṭisandhi sukhanti abhiññeyyaṃ, gati dukkhaṃ, agati sukhanti abhiññeyyaṃ, nibbatti dukkhaṃ, anibbatti sukhanti abhiññeyyaṃ, upapatti dukkhaṃ, anupapatti sukhanti abhiññeyyaṃ, jāti dukkhaṃ, ajāti sukhanti abhiññeyyaṃ, jarā dukkhaṃ, ajarā sukhanti abhiññeyyaṃ, vyādhi dukkhaṃ, avyādhi sukhanti abhiññeyyaṃ, maraṇaṃ dukkhaṃ, amaraṇaṃ{2} sukhanti abhiññeyyaṃ, soko dukkhaṃ, asoko sukhanti abhiññeyyaṃ, paridevo dukkhaṃ, aparidevo sukhanti abhiññeyyaṃ, upāyāso dukkhaṃ anupāyāso sukhanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "uppādo bhayanti abhiññeyyaṃ, pavattaṃ bhayanti abhiññeyyaṃ, nimittaṃ bhayanti abhiññeyyaṃ, āyūhanā bhayanti abhiññeyyaṃ, paṭisandhi bhayanti abhiññeyyaṃ, gati bhayanti abhiññeyyaṃ, nibbatti bhayanti abhiññeyyaṃ, upapatti bhayanti abhiññeyyaṃ, jāti bhayanti abhiññeyyaṃ, jarā bhayanti abhiññeyyaṃ, vyādhi bhayanti abhiññeyyaṃ, maraṇaṃ bhayanti abhiññeyyaṃ, soko bhayanti abhiññeyyaṃ, paridevo bhayanti abhiññeyyaṃ, upāyāso bhayanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "anuppādo khemanti abhiññeyyaṃ, appavattaṃ khemanti abhiññeyyaṃ. animittaṃ khemanti abhiññeyyaṃ, anāyūhanā khemanti abhiññeyyaṃ, appaṭisandhi khemanti abhiññeyyaṃ, agati khemanti abhiññeyyaṃ, anibbatti khemanti abhiññeyyaṃ, anupapatti khemanti abhiññeyyaṃ, ajāti khemanti abhiññeyyaṃ, ajarā khemanti abhiññeyyaṃ, avyādhi khemanti abhiññeyyaṃ, amaraṇaṃ{2} khemanti abhiññeyyaṃ, asoko khemanti abhiññeyyaṃ, aparidevo khemanti abhiññeyyaṃ, anupāyāso khemanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "uppādo bhayaṃ, anuppādo khemanti abhiññeyyaṃ, pavattaṃ bhayaṃ, appavattaṃ khemanti abhiññeyyaṃ, nimittaṃ bhayaṃ, animittaṃ khemanti abhiññeyyaṃ, āyūhanā bhayaṃ, anāyūhanā{1}, khemanti abhiññeyyaṃ, paṭisandhi bhayaṃ, appaṭisandhi khemanti abhiññeyyaṃ, gati bhayaṃ, agati khemanti abhiññeyyaṃ, nibbatti bhayaṃ, anibbatti khemanti abhiññeyyaṃ, upapatti bhayaṃ, anupapatti khemanti abhiññeyyaṃ, jāti bhayaṃ, ajāti khemanti abhiññeyyaṃ, jarā bhayaṃ, ajarā khemanti abhiññeyyaṃ, vyādhi bhayaṃ, avyādhi khemanti abhiññeyyaṃ, maraṇaṃ bhayaṃ, amaraṇaṃ,{2} khemanti abhiññeyyaṃ, soko bhayaṃ, asoko khemanti abhiññeyyaṃ, paridevo bhayaṃ, aparidevo khemanti abhiññeyyaṃ, upāyāso bhayaṃ anupāyāso khemanti abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. āyūhanā-anāyūhanā – syā"},
+    {"type": "footnote", "text": "2. amataṃ – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 26,
+   "entries": [
+    {"type": "paragraph", "text": "uppādo sāmisanti abhiññeyyaṃ, pavattaṃ sāmisanti abhiññeyyaṃ, nimittaṃ sāmisanti abhiññeyyaṃ, āyūhanā{1}, sāmisanti abhiññeyyaṃ, paṭisandhi sāmisanti abhiññeyyaṃ, gati sāmisanti abhiññeyyaṃ, nibbatti sāmisanti abhiññeyyaṃ, upapatti sāmisanti abhiññeyyaṃ, jāti sāmisanti abhiññeyyaṃ, jarā sāmisanti abhiññeyyaṃ, vyādhi sāmisanti abhiññeyyaṃ, maraṇaṃ sāmisanti abhiññeyyaṃ, soko sāmisanti abhiññeyyaṃ, paridevo sāmisanti abhiññeyyaṃ, upāyāso sāmisanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "anuppādo nirāmisanti abhiññeyyaṃ, appavattaṃ nirāmisanti abhiññeyyaṃ. animittaṃ nirāmisanti abhiññeyyaṃ, anāyūhanā nirāmisanti abhiññeyyaṃ, appaṭisandhi nirāmisanti abhiññeyyaṃ, agati nirāmisanti abhiññeyyaṃ, anibbatti nirāmisanti abhiññeyyaṃ, anupapatti nirāmisanti abhiññeyyaṃ, ajāti nirāmisanti abhiññeyyaṃ, ajarā nirāmisanti abhiññeyyaṃ, avyādhi nirāmisanti abhiññeyyaṃ, amaraṇaṃ{2} nirāmisanti abhiññeyyaṃ, asoko nirāmisanti abhiññeyyaṃ, aparidevo nirāmisanti abhiññeyyaṃ, anupāyāso nirāmisanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "uppādo sāmisaṃ, anuppādo nirāmisanti abhiññeyyaṃ. pavattaṃ sāmisaṃ, appavattaṃ nirāmisanti abhiññeyyaṃ, nimittaṃ sāmisaṃ, animittaṃ nirāmisanti abhiññeyyaṃ, āyūhanā sāmisaṃ, anāyūhanā nirāmisanti abhiññeyyaṃ, paṭisandhi sāmisaṃ, appaṭisandhi nirāmisanti abhiññeyyaṃ, gati sāmisaṃ, agati nirāmisanti abhiññeyyaṃ, nibbatti sāmisaṃ, anibbatti nirāmisanti abhiññeyyaṃ, upapatti sāmisaṃ, anupapatti nirāmisanti abhiññeyyaṃ, jāti sāmisaṃ, ajāti nirāmisanti abhiññeyyaṃ, jarā sāmisaṃ, ajarā nirāmisanti abhiññeyyaṃ, vyādhi sāmisaṃ, avyādhi nirāmisanti abhiññeyyaṃ, maraṇaṃ sāmisaṃ, amaraṇaṃ{2} nirāmisanti abhiññeyyaṃ, soko sāmisaṃ, asoko nirāmisanti abhiññeyyaṃ, paridevo sāmisaṃ, aparidevo nirāmisanti abhiññeyyaṃ, upāyāso sāmisaṃ, anupāyāso nirāmisanti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "uppādo saṅkhārāti abhiññeyyaṃ. pavattaṃ saṅkhārāti abhiññeyyaṃ, nimittaṃ saṅkhārāti abhiññeyyaṃ, āyūhanā saṅkhārāti abhiññeyyaṃ, paṭisandhi saṅkhārāti abhiññeyyaṃ, gati saṅkhārāti abhiññeyyaṃ, nibbatti saṅkhārāti abhiññeyyaṃ, upapatti saṅkhārāti abhiññeyyaṃ, jāti saṅkhārāti abhiññeyyaṃ, jarā saṅkhārāti abhiññeyyaṃ, vyādhi saṅkhārāti abhiññeyyaṃ, maraṇaṃ saṅkhārāti abhiññeyyaṃ, soko saṅkhārāti abhiññeyyaṃ, paridevo saṅkhārāti abhiññeyyaṃ, upāyāso saṅkhārāti abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "anuppādo nibbānanti abhiññeyyaṃ, appavattaṃ nibbānanti abhiññeyyaṃ, animittaṃ nibbānanti abhiññeyyaṃ, anāyūhanā nibbānanti abhiññeyyaṃ, appaṭisandhi nibbānanti abhiññeyyaṃ, agati nibbānanti abhiññeyyaṃ, anibbatti nibbānanti abhiññeyyaṃ, anupapatti nibbānanti abhiññeyyaṃ, ajāti nibbānanti abhiññeyyaṃ, ajarā nibbānanti abhiññeyyaṃ, avyādhi nibbānanti abhiññeyyaṃ, amaraṇaṃ nibbānanti abhiññeyyaṃ, asoko nibbānanti abhiññeyyaṃ, aparidevo nibbānanti abhiññeyyaṃ, anupāyāso nibbānanti abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. āyūhanā – syā"},
+    {"type": "footnote", "text": "2. amataṃ – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 28,
+   "entries": [
+    {"type": "paragraph", "text": "uppādo saṅkhārā, anuppādo nibbānanti abhiññeyyaṃ, pavattaṃ saṅkhārā, appavattaṃ nibbānanti abhiññeyyaṃ, nimittaṃ saṅkhārā, animittaṃ nibbānanti abhiññeyyaṃ, āyūhanā saṅkhārā, anāyūhanā nibbānanti abhiññeyyaṃ, paṭisandhi saṅkhārā, appaṭisandhi nibbānanti abhiññeyyaṃ, gati saṅkhārā, agati nibbānanti abhiññeyyaṃ, nibbatti saṅkhārā, anibbatti nibbānanti abhiññeyyaṃ, upapatti saṅkhārā, anupapatti nibbānanti abhiññeyyaṃ, jāti saṅkhārā, ajāti nibbānanti abhiññeyyaṃ, jarā saṅkhārā, ajarā nibbānanti abhiññeyyaṃ, vyādhi saṅkhārā, avyādhi nibbānanti abhiññeyyaṃ, maraṇaṃ saṅkhārā, amaraṇaṃ nibbānanti abhiññeyyaṃ, soko saṅkhārā, asoko nibbānanti abhiññeyyaṃ. paridevo saṅkhārā, aparidevo nibbānanti abhiññeyyaṃ, upāyāso saṅkhārā, anupāyāso nibbānanti abhiññeyyaṃ."},
+    {"type": "centered", "text": "paṭhamakabhāṇavāraṃ.", "level": 1},
+    {"type": "paragraph", "text": "pariggahaṭṭho abhiññeyyo, parivāraṭṭho abhiññeyyo, paripūraṭṭho{1} abhiññeyyo, ekaggaṭṭho abhiññeyyo, avikkhepaṭṭho abhiññeyyo, paggahaṭṭho abhiññeyyo, avisāraṭṭho abhiññeyyo, anāvilaṭṭho abhiññeyyo, aniñjanaṭṭho abhiññeyyo, ekattupaṭṭhānavasena{2} cittassa ṭhitaṭṭho abhiññeyyo, ārammaṇaṭṭho abhiññeyyo, gocaraṭṭho abhiññeyyo, pahānaṭṭho abhiññeyyo, pariccāgaṭṭho abhiññeyyo, vuṭṭhānaṭṭho abhiññeyyo, nivattanaṭṭho abhiññeyyo, santaṭṭho abhiññeyyo, paṇītaṭṭho abhiññeyyo, vimuttaṭṭho abhiññeyyo, anāsavaṭṭho abhiññeyyo, taraṇaṭṭho abhiññeyyo, animittaṭṭho abhiññeyyo, appaṇihitaṭṭho abhiññeyyo, suññataṭṭho abhiññeyyo, ekarasaṭṭho abhiññeyyo, anativattanaṭṭho abhiññeyyo, yuganandhaṭṭho,{3} abhiññeyyo, niyyānaṭṭho abhiññeyyo, hetuṭṭho abhiññeyyo, dassanaṭṭho abhiññeyyo, ādhipateyyaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "samathassa avikkhepaṭṭho abhiññeyyo, vipassanāya anupassanaṭṭho abhiññeyyo, samathavipassanānaṃ ekarasaṭṭho abhiññeyyo, yuganandhassa{4} anativattanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "sikkhāya samādānaṭṭho abhiññeyyo, ārammaṇassa gocaraṭṭho abhiññeyyo, līnassa cittassa paggahaṭṭho abhiññeyyo, uddhatassa cittassa niggahaṭṭho{5} abhiññeyyo, ubhovisuddhānaṃ ajjhupekkhanaṭṭho abhiññeyyo, bhāvanā visesādhigamaṭṭho{6} abhiññeyyo, uttari paṭivedhaṭṭho abhiññeyyo, saccābhisamayaṭṭho abhiññeyyo, nirodhe patiṭṭhānaṭṭho abhiññeyyo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paripuriṭṭho – a.paṭi"},
+    {"type": "footnote", "text": "2. ekatta paṭṭhānavasena – PTS"},
+    {"type": "footnote", "text": "3. yuganaddhaṭṭho – machasaṃ"},
+    {"type": "footnote", "text": "4. yuganaddhassa – machasaṃ"},
+    {"type": "footnote", "text": "5. viniggahaṭṭho – PTS"},
+    {"type": "footnote", "text": "6. visesādhigamaṭṭho – machasaṃ, syā"}
+   ]},
+  {"pageNum": 30,
+   "entries": [
+    {"type": "paragraph", "text": "saddhindriyassa adhimokkhaṭṭho abhiññeyyo, viriyindriyassa paggahaṭṭho abhiññeyyo, satindriyassa upaṭṭhānaṭṭho abhiññeyyo, samādhindriyassa avikkhepaṭṭho abhiññeyyo, paññindriyassa dassanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "saddhābalassa assaddhiye akampiyaṭṭho abhiññeyyo, viriyabalassa kosajje akampiyaṭṭho abhiññeyyo, satibalassa pamāde akampiyaṭṭho abhiññeyyo, samādhibalassa uddhacce akampiyaṭṭho abhiññeyyo, paññābalassa avijjāya akampiyaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "satisambojjhaṅgassa upaṭṭhānaṭṭho abhiññeyyo, dhammavicayasambojjhaṅgassa pavicayaṭṭho abhiññeyyo, viriyasambojjhaṅgassa paggahaṭṭho abhiññeyyo, pītisambojjhaṅgassa upasamaṭṭho abhiññeyyo, samādhisambojjhaṅgassa avikkhepaṭṭho abhiññeyyo, upekkhāsambojjhaṅgassa paṭisaṅkhānaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "sammādiṭṭhiyā dassanaṭṭho abhiññeyyo, sammāsaṅkappassa abhiniropanaṭṭho abhiññeyyo, sammāvācāya pariggahaṭṭho abhiññeyyo, sammākammantassa samuṭṭhānaṭṭho abhiññeyyo, sammāājīvassa vodānaṭṭho abhiññeyyo, sammāvāyāmassa paggahaṭṭho abhiññeyyo, sammāsatiyā upaṭṭhānaṭṭho abhiññeyyo, sammāsamādhissa avikkhepaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "indriyānaṃ ādhipateyyaṭṭho{1} abhiññeyyo, balānaṃ akampiyaṭṭho abhiññeyyo, bojjhaṅgānaṃ niyyānaṭṭho abhiññeyyo, maggassa hetuṭṭho abhiññeyyo, satipaṭṭhānānaṃ upaṭṭhānaṭṭho abhiññeyyo, sammappadhānānaṃ padahanaṭṭho{2} abhiññeyyo, iddhipādānaṃ ijjhanaṭṭho abhiññeyyo, saccānaṃ tathaṭṭho abhiññeyyo, payogānaṃ{3} paṭippassaddhaṭṭho abhiññeyyo, phalānaṃ sacchikiriyaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "vitakkassa abhiniropanaṭṭho abhiññeyyo, vicārassa upavicāraṭṭho abhiññeyyo, pītiyā pharaṇaṭṭho abhiññeyyo, sukhassa abhisandanaṭṭho abhiññeyyo, cittassa ekaggaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "āvajjanaṭṭho abhiññeyyo, vijānanaṭṭho{4} abhiññeyyo, pajānanaṭṭho abhiññeyyo, sañjānanaṭṭho abhiññeyyo, (ekārammaṇaṭṭho abhiññeyyo,) ekodaṭṭho{5} abhiññeyyo, abhiññāya ñātaṭṭho abhiññeyyo, pariññāya tīraṇaṭṭho abhiññeyyo, pahānassa pariccāgaṭṭho abhiññeyyo, bhāvanāya ekarasaṭṭho abhiññeyyo, sacchikiriyāya phassanaṭṭho abhiññeyyo, khandhānaṃ khandhaṭṭho abhiññeyyo, dhātūnaṃ dhātuṭṭho{6} abhiññeyyo, āyatānānaṃ āyatanaṭṭho abhiññeyyo, saṅkhatānaṃ saṅkhataṭṭho abhiññeyyo, asaṅkhatassa asaṅkhataṭṭho abhiññeyyo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. adhipateyyaṭṭho – PTS"},
+    {"type": "footnote", "text": "2. padhānaṭṭho – a.pu"},
+    {"type": "footnote", "text": "3. maggānaṃ – machasaṃ; yoganaṃ – __sā__"},
+    {"type": "footnote", "text": "4. vijānaṭṭho – syā"},
+    {"type": "footnote", "text": "5. ekarasaṭṭho – machasaṃ;  ekārammaṇaṭṭho – sani"},
+    {"type": "footnote", "text": "6. dhātaṭṭho – syā"}
+   ]},
+  {"pageNum": 32,
+   "entries": [
+    {"type": "paragraph", "text": "cittaṭṭho abhiññeyyo, cittānantariyaṭṭho{1} abhiññeyyo, cittassa vuṭṭhānaṭṭho abhiññeyyo, cittassa vivaṭṭanaṭṭho abhiññeyyo, cittassa hetuṭṭho{2} abhiññeyyo, cittassa paccayaṭṭho abhiññeyyo, cittassa vatthuṭṭho abhiññeyyo, cittassa bhummaṭṭho.{3} abhiññeyyo, cittassa ārammaṇaṭṭho abhiññeyyo, cittassa gocaraṭṭho abhiññeyyo, cittassa cariyaṭṭho abhiññeyyo, cittassa gataṭṭho abhiññeyyo, cittassa abhinīhāraṭṭho abhiññeyyo, cittassa niyyānaṭṭho abhiññeyyo, cittassa nissaraṇaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "ekatte āvajjanaṭṭho abhiññeyyo, ekatte vijānanaṭṭho abhiññeyyo, ekatte pajānanaṭṭho abhiññeyyo, ekatte sañjānanaṭṭho abhiññeyyo, ekatte ekodaṭṭho abhiññeyyo, ekatte upatibandhanaṭṭho{4} abhiññeyyo, ekatte pakkhandanaṭṭho{5} abhiññeyyo, ekatte pasīdanaṭṭho abhiññeyyo, ekatte santiṭṭhanaṭṭho abhiññeyyo, ekatte vimuccanaṭṭho{6} abhiññeyyo, ekatte ‘etaṃ santa’nti passanaṭṭho abhiññeyyo, ekatte yānīkataṭṭho abhiññeyyo, ekatte vatthukataṭṭho abhiññeyyo, ekatte anuṭṭhitaṭṭho abhiññeyyo, ekatte paricitaṭṭho abhiññeyyo, ekatte susamāraddhaṭṭho abhiññeyyo, ekatte pariggahaṭṭho abhiññeyyo, ekatte parivāraṭṭho abhiññeyyo, ekatte paripūraṭṭho abhiññeyyo, ekatte samodhānaṭṭho abhiññeyyo, ekatte adhiṭṭhānaṭṭho abhiññeyyo, ekatte āsevanaṭṭho abhiññeyyo, ekatte bhāvanaṭṭho abhiññeyyo, ekatte bahulīkammaṭṭho abhiññeyyo, ekatte susamuggataṭṭho abhiññeyyo, ekatte suvimuttaṭṭho abhiññeyyo, ekatte bujjhanaṭṭho abhiññeyyo, ekatte anubujjhanaṭṭho abhiññeyyo, ekatte paṭibujjhanaṭṭho abhiññeyyo, ekatte sambujjhanaṭṭho abhiññeyyo, ekatte bodhanaṭṭho abhiññeyyo, ekatte anubodhanaṭṭho abhiññeyyo, ekatte paṭibodhanaṭṭho abhiññeyyo, ekatte sambodhanaṭṭho abhiññeyyo, ekatte bodhapakkhiyaṭṭho:{7} abhiññeyyo, ekatte anubodhapakkhiyaṭṭho abhiññeyyo, ekatte paṭibodhapakkhiyaṭṭho abhiññeyyo, ekatte sambodhapakkhiyaṭṭho abhiññeyyo, ekatte jotanaṭṭho abhiññeyyo, ekatte ujjotanaṭṭho abhiññeyyo, ekatte anujotanaṭṭho abhiññeyyo, ekatte paṭijānanaṭṭho abhiññeyyo, ekatte sañjotanaṭṭho abhiññeyyo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cittānantaritaṭṭho – PTS"},
+    {"type": "footnote", "text": "2. hetaṭṭho – syā"},
+    {"type": "footnote", "text": "3. bhumaṭṭho – machasaṃ"},
+    {"type": "footnote", "text": "4. upanibandhaṭṭho – syā"},
+    {"type": "footnote", "text": "5. pakkhandhanaṭṭho – a.paṭi"},
+    {"type": "footnote", "text": "6. muccanaṭṭho – a.paṭi"},
+    {"type": "footnote", "text": "7. bodhipakkhiyaṭṭho – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 34,
+   "entries": [
+    {"type": "paragraph", "text": "pakāsanaṭṭho{1} abhiññeyyo, virocanaṭṭho abhiññeyyo, kilesānaṃ santāpanaṭṭho abhiññeyyo, amalaṭṭho abhiññeyyo, vimalaṭṭho abhiññeyyo, nimmalaṭṭho abhiññeyyo, samaṭṭho abhiññeyyo, samayaṭṭho abhiññeyyo, vivekaṭṭho abhiññeyyo, vivekacariyaṭṭho abhiññeyyo, virāgaṭṭho abhiññeyyo, virāgacariyaṭṭho abhiññeyyo, nirodhaṭṭho abhiññeyyo, nirodhacariyaṭṭho abhiññeyyo, vossaggaṭṭho{2} abhiññeyyo, vossaggacariyaṭṭho abhiññeyyo, vimuttaṭṭho abhiññeyyo, vimutticariyaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "chandaṭṭho abhiññeyyo, chandassa mūlaṭṭho abhiññeyyo, chandassa pādaṭṭho abhiññeyyo, chandassa padhānaṭṭho abhiññeyyo, chandassa ijjhanaṭṭho abhiññeyyo, chandassa adhimokkhaṭṭho abhiññeyyo, chandassa paggahaṭṭho abhiññeyyo, chandassa upaṭṭhānaṭṭho abhiññeyyo, chandassa avikkhepaṭṭho abhiññeyyo, chandassa dassanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "viriyaṭṭho{3} abhiññeyyo, viriyassa{4} mūlaṭṭho abhiññeyyo, viriyassa pādaṭṭho abhiññeyyo, viriyassa padhānaṭṭho abhiññeyyo, viriyassa ijjhanaṭṭho abhiññeyyo, viriyassa adhimokkhaṭṭho abhiññeyyo, viriyassa paggahaṭṭho abhiññeyyo, viriyassa upaṭṭhānaṭṭho abhiññeyyo, viriyassa avikkhepaṭṭho abhiññeyyo, viriyassa dassanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "cittaṭṭho abhiññeyyo, cittassa mūlaṭṭho abhiññeyyo, cittassa pādaṭṭho abhiññeyyo, cittassa padhānaṭṭho abhiññeyyo, cittassa ijjhanaṭṭho abhiññeyyo, cittassa adhimokkhaṭṭho abhiññeyyo, cittassa paggahaṭṭho abhiññeyyo, cittassa upaṭṭhānaṭṭho abhiññeyyo, cittassa avikkhepaṭṭho abhiññeyyo, cittassa dassanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "vīmaṃsaṭṭho abhiññeyyo, vīmaṃsāya mūlaṭṭho abhiññeyyo, vīmaṃsāya pādaṭṭho abhiññeyyo, vīmaṃsāya padhānaṭṭho abhiññeyyo, vīmaṃsāya ijjhanaṭṭho abhiññeyyo, vīmaṃsāya adhimokkhaṭṭho abhiññeyyo, vīmaṃsāya paggahaṭṭho abhiññeyyo, vīmaṃsāya upaṭṭhānaṭṭho abhiññeyyo, vīmaṃsāya avikkhepaṭṭho abhiññeyyo, vīmaṃsāya dassanaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "{*}dukkhassa pīḷanaṭṭho abhiññeyyo, dukkhassa saṅkhataṭṭho abhiññeyyo, dukkhassa santāpaṭṭho abhiññeyyo, dukkhassa vipariṇāmaṭṭho abhiññeyyo, ."},
+    {"type": "paragraph", "text": "samudayassa āyūhanaṭṭho{5}, abhiññeyyo, samudayassa nidānaṭṭho abhiññeyyo, samudayassa saññogaṭṭho abhiññeyyo, samudayassa paḷibodhaṭṭho{6} abhiññeyyo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. patāpanaṭṭho – machasaṃ, syā, PTS"},
+    {"type": "footnote", "text": "2. vosaggaṭṭho – machasaṃ"},
+    {"type": "footnote", "text": "3. vīriyaṭṭho – machasaṃ"},
+    {"type": "footnote", "text": "4. vīriyassa – machasaṃ"},
+    {"type": "footnote", "text": "5. āyuhanaṭṭho – syā"},
+    {"type": "footnote", "text": "6. palibodhanaṭṭho – PTS"},
+    {"type": "footnote", "text": "*. dukkhaṭṭhoti ādīti mūlapadānī maramma chaṭṭhasaṅgītipotthakādīsu adhikāni."}
+   ]},
+  {"pageNum": 36,
+   "entries": [
+    {"type": "paragraph", "text": "nirodhassa nissaraṇaṭṭho abhiññeyyo, nirodhassa vivekaṭṭho abhiññeyyo, nirodhassa asaṅkhataṭṭho abhiññeyyo, nirodhassa amataṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "maggassa niyyānaṭṭho abhiññeyyo, maggassa hetuṭṭho{1} abhiññeyyo, maggassa dassanaṭṭho abhiññeyyo, maggassa ādhipateyyaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "tathaṭṭho abhiññeyyo, anattaṭṭho abhiññeyyo, saccaṭṭho abhiññeyyo, paṭivedhaṭṭho abhiññeyyo, abhijānanaṭṭho abhiññeyyo, parijānaṭṭho abhiññeyyo, dhammaṭṭho abhiññeyyo, dhātuṭṭho{2} abhiññeyyo, ñātaṭṭho abhiññeyyo, sacchikiriyaṭṭho abhiññeyyo, phassanaṭṭho abhiññeyyo, abhisamayaṭṭho abhiññeyyo."},
+    {"type": "paragraph", "text": "nekkhammaṃ abhiññeyyaṃ, avyāpādo abhiññeyyo, ālokasaññā abhiññeyyā, avikkhepo abhiññeyyo, dhammavavatthānaṃ abhiññeyyaṃ, ñāṇaṃ abhiññeyyaṃ, pāmojjaṃ.{3} abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "paṭhamaṃ jhānaṃ{4} abhiññeyyaṃ, dutiyaṃ jhānaṃ abhiññeyyaṃ, tatiyaṃ jhānaṃ abhiññeyyaṃ, catutthaṃ jhānaṃ abhiññeyyaṃ, ākāsānañcāyatanasamāpatti abhiññeyyā, viññāṇañcāyatanasamāpatti abhiññeyyā, ākiñcaññāyatanasamāpatti abhiññeyyā, nevasaññānāsaññāyatanasamāpatti abhiññeyyā."},
+    {"type": "paragraph", "text": "aniccānupassanā abhiññeyyā, dukkhānupassanā abhiññeyyā, anattānupassanā abhiññeyyā, nibbidānupassanā abhiññeyyā, virāgānupassanā abhiññeyyā, nirodhānupassanā abhiññeyyā, paṭinissaggānupassanā abhiññeyyā, khayānupassanā abhiññeyyā, vayānupassanā abhiññeyyā, vipariṇāmānupassanā abhiññeyyā, animittānupassanā abhiññeyyā, appaṇihitānupassanā abhiññeyyā, suññatānupassanā abhiññeyyā, adhipaññādhammavipassanā abhiññeyyā, yathābhūtañāṇadassanaṃ abhiññeyyaṃ, ādīnavānupassanā abhiññeyyā, paṭisaṅkhānupassanā abhiññeyyā, vivaṭṭānupassanā abhiññeyyā."},
+    {"type": "paragraph", "text": "sotāpattimaggo abhiññeyyo, sotāpattiphalasamāpatti abhiññeyyā, sakadāgāmimaggo abhiññeyyā, sakadāgāmiphalasamāpatti abhiññeyyā, anāgāmimaggo abhiññeyyo, anāgāmiphalasamāpatti abhiññeyyā, arahattamaggo abhiññeyyo, arahattaphalasamāpatti abhiññeyyā."},
+    {"type": "paragraph", "text": "adhimokkhaṭṭhena saddhindriyaṃ abhiññeyyaṃ, paggahaṭṭhena viriyindriyaṃ{5} abhiññeyyaṃ, upaṭṭhānaṭṭhena satindriyaṃ abhiññeyyaṃ, avikkhepaṭṭhena samādhindriyaṃ abhiññeyyaṃ, dassanaṭṭhena paññindriyaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "assaddhiye akampiyaṭṭhena saddhābalaṃ abhiññeyyaṃ, kosajje akampiyaṭṭhena viriyabalaṃ abhiññeyyaṃ, pamāde akampiyaṭṭhena satibalaṃ abhiññeyyaṃ, uddhacce akampiyaṭṭhena samādhibalaṃ abhiññeyyaṃ, avijjāya akampiyaṭṭhena paññābalaṃ abhiññeyyaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. hetaṭṭho – syā"},
+    {"type": "footnote", "text": "2. dhātaṭṭho – syā"},
+    {"type": "footnote", "text": "3. pāmujjaṃ – syā"},
+    {"type": "footnote", "text": "4. paṭhamajjhānaṃ (ādi) – syā, PTS"},
+    {"type": "footnote", "text": "5. vīriyindriyaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 38,
+   "entries": [
+    {"type": "paragraph", "text": "upaṭṭhānaṭṭhena satisambojjhaṅgo abhiññeyyo, pavicayaṭṭhena dhammavicayasambojjhaṅgo abhiññeyyo, paggahaṭṭhena viriyasambojjhaṅgo abhiññeyyo, pharaṇaṭṭhena pītisambojjhaṅgo abhiññeyyo, upasamaṭṭhena passaddhisambojjhaṅgo abhiññeyyo, avikkhepaṭṭhena samādhisambojjhaṅgo abhiññeyyo, paṭisaṅkhānaṭṭhena upekkhāsambojjhaṅgo abhiññeyyo."},
+    {"type": "paragraph", "text": "dassanaṭṭhena sammādiṭṭhi abhiññeyyā, abhiniropanaṭṭhena sammāsaṅkappo abhiññeyyo, pariggahaṭṭhena sammāvācā abhiññeyyā, samuṭṭhānaṭṭhena sammākammanto abhiññeyyo, vodānaṭṭhena sammāājīvo abhiññeyyo, paggahaṭṭhena sammāvāyāmo abhiññeyyo, upaṭṭhānaṭṭhena sammāsati abhiññeyyā, avikkhepaṭṭhena sammāsamādhi abhiññeyyo."},
+    {"type": "paragraph", "text": "ādhipateyyaṭṭhena indriyā abhiññeyyā, akampiyaṭṭhena balā abhiññeyyā, niyyānaṭṭhena bojjhaṅgā abhiññeyyā, hetuṭṭhena maggo abhiññeyyo, upaṭṭhānaṭṭhena satipaṭṭhānā abhiññeyyā, padahanaṭṭhena sammappadhānā abhiññeyyā, ijjhanaṭṭhena iddhipādā abhiññeyyā, tathaṭṭhena saccā abhiññeyyā."},
+    {"type": "paragraph", "text": "avikkhepaṭṭhena samatho abhiññeyyo, anupassanaṭṭhena vipassanā abhiññeyyā, ekarasaṭṭhena samathavipassanā abhiññeyyā, anativattanaṭṭhena yuganandhaṃ{1} abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "saṃvaraṭṭhena sīlavisuddhi abhiññeyyā, avikkhepaṭṭhena cittavisuddhi abhiññeyyā, dassanaṭṭhena diṭṭhivisuddhi abhiññeyyā, muttaṭṭhena vimokkho abhiññeyyo, paṭivedhaṭṭhena vijjā abhiññeyyā, pariccāgaṭṭhena vimutti abhiññeyyā, samucchedaṭṭhena khaye ñāṇaṃ abhiññeyyaṃ, paṭippassaddhaṭṭhena anuppāde ñāṇaṃ abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "chando mūlaṭṭhena abhiññeyyo, manasikāro samuṭṭhānaṭṭhena abhiññeyyo, phasso samodhānaṭṭhena abhiññeyyo, vedanā samosaraṇaṭṭhena abhiññeyyā, samādhi pamukhaṭṭhena abhiññeyyo, sati ādhipateyaṭṭhena abhiññeyyā, paññā taduttaraṭṭhena{2} abhiññeyyā, vimutti sāraṭṭhena abhiññeyyā, amatogadhaṃ nibbānaṃ pariyosānaṭṭhena abhiññeyyaṃ."},
+    {"type": "paragraph", "text": "ye ye dhammā abhiññātā honti, te te dhammā ñātā honti, taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati: **“ime dhammā abhiññeyyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ”**nti."},
+    {"type": "centered", "text": "abhiññeyyaniddeso.", "level": 1},
+    {"type": "centered", "text": "dutiyaka bhāṇavāraṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yuganaddhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. tatuttaraṭṭhena – machasaṃ"}
+   ]},
+  {"pageNum": 40,
+   "entries": [
+    {"type": "centered", "text": "(1)", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ‘ime dhammā pariññeyyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko dhammo pariññeyyo: phasso sāsavo upādāniyo."},
+    {"type": "paragraph", "text": "dve dhammā pariññeyyā: nāmañca rūpañca."},
+    {"type": "paragraph", "text": "tayo dhammā pariññeyyā: tisso vedanā"},
+    {"type": "paragraph", "text": "cattāro dhammā pariññeyyā: cattāro āhārā"},
+    {"type": "paragraph", "text": "pañca dhammā pariññeyyā: pañcupādānakkhandhā."},
+    {"type": "paragraph", "text": "cha dhammā pariññeyyā: cha ajjhattikāni āyatanāni."},
+    {"type": "paragraph", "text": "satta dhammā pariññeyyā: satta viññāṇaṭṭhitiyo."},
+    {"type": "paragraph", "text": "aṭṭha dhammā pariññeyyā: aṭṭha loka dhammā."},
+    {"type": "paragraph", "text": "nava dhammā pariññeyyā: nava sattāvāsā."},
+    {"type": "paragraph", "text": "dasa dhammā pariññeyyā: dasāyatanāni."},
+    {"type": "centered", "text": "(2)", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "sabbaṃ bhikkhave, pariññeyyaṃ, kiñca bhikkhave, sabbaṃ pariññeyyaṃ."},
+    {"type": "paragraph", "text": "cakkhuṃ{1} bhikkhave, pariññeyyaṃ, rūpā pariññeyyā, cakkhuviññāṇaṃ pariññeyyaṃ, cakkhusamphasso pariññeyyo, yampidaṃ{2} cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi pariññeyyaṃ."},
+    {"type": "paragraph", "text": "sotaṃ pariññeyyaṃ, saddā pariññeyyā -pe- ghānaṃ pariññeyyaṃ, gandhā pariññeyyā -pe- jivhā pariññeyyā, rasā pariññeyyā -pe- kāyo pariññeyyo, phoṭṭhabbo pariññeyyo -pe- mano pariññeyyo, dhammā pariññeyyā, manoviññāṇaṃ pariññeyyaṃ, manosamphasso pariññeyyo, yampidaṃ{2} manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi pariññeyyaṃ.{a}", "native": "සොතං පරිඤ්ඤෙය්යං, සද්දා පරිඤ්ඤෙය්යා -පෙ- ඝානං පරිඤ්ඤෙය්යං, ගන්ධා පරිඤ්ඤෙය්යා -පෙ- ජිව්හා පරිඤ්ඤෙය්යා, රසා පරිඤ්ඤෙය්යා -පෙ- කායො පරිඤ්ඤෙය්යො, ඵොට්ඨබ්බො පරිඤ්ඤෙය්යො -පෙ- මනො පරිඤ්ඤෙය්යො, ධම්මා පරිඤ්ඤෙය්යා, මනොවිඤ්ඤාණං පරිඤ්ඤෙය්යං, මනොසම්ඵස්සො පරිඤ්ඤෙය්යො, යම්පිදං{2} මනොසම්ඵස්සපච්චයා උප්පජ්ජති වෙදයිතං සුඛං වා දුක්ඛං වා අදුක්ඛමසුඛං වා, තම්පි පරිඤ්ඤෙය්යං.{a}"},
+    {"type": "paragraph", "text": "rūpaṃ pariññeyyaṃ, vedanā pariññeyyā, saññā pariññeyyā, saṅkhārā pariññeyyā, viññāṇaṃ pariññeyyaṃ, cakkhuṃ{1} pariññeyyaṃ -pe- jarāmaraṇaṃ pariññeyyaṃ -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena pariññeyyaṃ -pe-"},
+    {"type": "paragraph", "text": "yesaṃ yesaṃ dhammānaṃ paṭilābhatthāya vāyamantassa te te dhammā paṭiladdhā honti. evaṃ te dhammā pariññātā ceva honti tīritā ca."},
+    {"type": "paragraph", "text": "nekkhammaṃ paṭilābhatthāya vāyamantassa nekkhammaṃ paṭiladdhaṃ hoti. evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "abyāpādaṃ paṭilābhatthāya vāyamantassa abyāpādo paṭiladdho hoti evaṃ so dhammo pariññāto ceva hoti tīrito ca."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cakkhu – machasaṃ"},
+    {"type": "footnote", "text": "2. yadidaṃ – PTS"},
+    {"type": "footnote", "text": "a. vedanāsaṃyutta > aniccavagge > pañcamaṃ", "native": "a. වෙදනාසංයුත්ත > අනිච්චවග්ගෙ > පඤ්චමං"}
+   ]},
+  {"pageNum": 42,
+   "entries": [
+    {"type": "paragraph", "text": "ālokasaññaṃ paṭilābhatthāya vāyamantassa ālokasaññā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "avikkhepaṃ paṭilābhatthāya vāyamantassa avikkhepo paṭiladdho hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "dhammavavatthānaṃ paṭilābhatthāya vāyamantassa dhammavavatthānaṃ paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "ñāṇaṃ paṭilābhatthāya vāyamantassa ñāṇaṃ paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "pāmojjaṃ{1}, paṭilābhatthāya vāyamantassa pāmojjaṃ paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "paṭhamaṃ jhānaṃ{2} paṭilābhatthāya vāyamantassa paṭhamaṃ jhānaṃ{2} paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ paṭilābhatthāya vāyamantassa catutthaṃ jhānaṃ paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "ākāsānañcāyatanasamāpattiṃ paṭilābhatthāya vāyamantassa ākāsānañcāyatanasamāpatti paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "viññāṇañcāyatanasamāpattiṃ paṭilābhatthāya vāyamantassa viññāṇañcāyatanasamāpatti paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "ākiñcaññāyatanasamāpattiṃ paṭilābhatthāya vāyamantassa ākiñcañcāyatanasamāpatti paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya vāyamantassa nevasaññānāsaññāyatanasamāpatti paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "aniccānupassanaṃ paṭilābhatthāya vāyamantassa aniccānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "dukkhānupassanaṃ paṭilābhatthāya vāyamantassa dukkhānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "anattānupassanaṃ paṭilābhatthāya vāyamantassa anattānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "nibbidānupassanaṃ paṭilābhatthāya vāyamantassa nibbidānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pāmujjaṃ – syā"},
+    {"type": "footnote", "text": "2. paṭhamajjhānaṃ – PTS"}
+   ]},
+  {"pageNum": 44,
+   "entries": [
+    {"type": "paragraph", "text": "virāgānupassanaṃ paṭilābhatthāya vāyamantassa virāgānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "nirodhānupassanaṃ paṭilābhatthāya vāyamantassa nirodhānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "paṭinissaggānupassanaṃ paṭilābhatthāya vāyamantassa paṭinissaggānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "khayānupassanaṃ paṭilābhatthāya vāyamantassa khayānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "vayānupassanaṃ paṭilābhatthāya vāyamantassa vayānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "vipariṇāmānupassanaṃ paṭilābhatthāya vāyamantassa vipariṇāmānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "animittānupassanaṃ paṭilābhatthāya vāyamantassa animittānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "appaṇihitānupassanaṃ paṭilābhatthāya vāyamantassa appaṇihitānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "suññatānupassanaṃ paṭilābhatthāya vāyamantassa suññatānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "adhipaññādhammavipassanaṃ paṭilābhatthāya vāyamantassa adhipaññādhammavipassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "yathābhūtañāṇadassanaṃ paṭilābhatthāya vāyamantassa yathābhūtañāṇadassanaṃ paṭiladdhaṃ hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "ādīnavānupassanaṃ paṭilābhatthāya vāyamantassa ādīnavānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "paṭisaṅkhānupassanaṃ paṭilābhatthāya vāyamantassa paṭisaṅkhānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."}
+   ],
+   "footnotes": []},
+  {"pageNum": 46,
+   "entries": [
+    {"type": "paragraph", "text": "vivaṭṭānupassanaṃ paṭilābhatthāya vāyamantassa vivaṭṭānupassanā paṭiladdhā hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "sotāpattimaggaṃ paṭilābhatthāya vāyamantassa sotāpattimaggo paṭiladdho hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "sakadāgāmimaggaṃ paṭilābhatthāya vāyamantassa sakadāgāmimaggo paṭiladdho hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "anāgāmimaggaṃ paṭilābhatthāya vāyamantassa anāgāmimaggo paṭiladdho hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "arahattamaggaṃ paṭilābhatthāya vāyamantassa arahattamaggo paṭiladdho hoti, evaṃ so dhammo pariññāto ceva hoti tīrito ca."},
+    {"type": "paragraph", "text": "yesaṃ yesaṃ dhammānaṃ paṭilābhatthāya vāyamantassa te te dhammā paṭiladdhā honti, evaṃ te dhammā pariññātā ceva honti tīritā ca. taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati “ime dhammā pariññeyyā’ti sotāvadhānaṃ, taṃ pajānanā paññā sutamaye ñāṇa”nti."},
+    {"type": "centered", "text": "pariññeyyaniddeso.", "level": 1},
+    {"type": "centered", "text": "(3)", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ‘ime dhammā pahātabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko dhammo pahātabbo: asmimāno."},
+    {"type": "paragraph", "text": "dve dhammā pahātabbā: avijjā ca bhavataṇhā ca"},
+    {"type": "paragraph", "text": "tayo dhammā pahātabbā: tisso taṇhā."},
+    {"type": "paragraph", "text": "cattāro dhammā pahātabbā: cattāro oghā."},
+    {"type": "paragraph", "text": "pañca dhammā pahātabbā: pañca nīvaraṇāni."},
+    {"type": "paragraph", "text": "cha dhammā pahātabbā: cha taṇhākāyā."},
+    {"type": "paragraph", "text": "sattadhammā pahātabbā: sattānusayā,"},
+    {"type": "paragraph", "text": "aṭṭha dhammā pahātabbā: aṭṭha micchattā."},
+    {"type": "paragraph", "text": "nava dhammā pahātabbā: nava taṇhā mūlakā"},
+    {"type": "paragraph", "text": "dasa dhammā pahātabbā: dasa micchattā."}
+   ],
+   "footnotes": []},
+  {"pageNum": 48,
+   "entries": [
+    {"type": "paragraph", "text": "dve pahānāni: samucchedappahānaṃ paṭippassaddhippahānaṃ. samucchedappahānañca lokuttaraṃ khayagāmimaggaṃ bhāvayato paṭippassaddhippahānañca phalakkhaṇe."},
+    {"type": "paragraph", "text": "tīṇi pahānāni: kāmānametaṃ nissaraṇaṃ yadidaṃ nekkhammaṃ, rūpānametaṃ nissaraṇaṃ yadidaṃ āruppaṃ, yaṃ kho pana kiñci bhūtaṃ saṅkhataṃ paṭiccasamuppannaṃ nirodho. tassa nissaraṇaṃ nekkhammaṃ paṭiladdhassa kāmā pahīnā ceva honti pariccattā ca, āruppaṃ paṭiladdhassa rūpā pahīnā ceva honti pariccattā ca, nirodhaṃ paṭiladdhassa saṅkhārā pahīnā ceva honti pariccattā ca."},
+    {"type": "paragraph", "text": "cattāri pahānāni: dukkhasaccaṃ pariññā paṭivedhaṃ paṭivijjhanto pajahāti,{1} samudayasaccaṃ pahānapaṭivedhaṃ paṭivijjhanto pajahāti,{1} nirodhasaccaṃ sacchikiriyāpaṭivedhaṃ paṭivijjhanto pajahāti,{1} maggasaccaṃ bhāvanāpaṭivedhaṃ paṭivijjhanto pajahāti.{1}"},
+    {"type": "paragraph", "text": "pañca pahānāni: vikkhambhanappahānaṃ tadaṅgappahānaṃ samucchedappahānaṃ paṭippassaddhippahānaṃ nissaraṇappahānaṃ. vikkhambhanappahānañca nīvaraṇānaṃ paṭhamaṃ jhānaṃ bhāvayato, tadaṅgappahānañca diṭṭhigatānaṃ nibbedhabhāgiyaṃ samādhiṃ bhāvayato, samucchedappahānañca lokuttaraṃ khayagāmimaggaṃ bhāvayato, paṭippassaddhippahānañca phalakkhaṇe, nissaraṇappahānañca nirodho nibbānaṃ."},
+    {"type": "centered", "text": "(4)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "“sabbaṃ bhikkhave, pahātabbaṃ, kiñca bhikkhave, sabbaṃ pahātabbaṃ:"},
+    {"type": "paragraph", "text": "cakkhuṃ{2}, bhikkhave, pahātabbaṃ, rūpā pahātabbā, cakkhuviññāṇaṃ pahātabbaṃ, cakkhusamphasso pahātabbo, yampidaṃ{3}, cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi pahātabbaṃ."},
+    {"type": "paragraph", "text": "sotaṃ pahātabbaṃ, saddā pahātabbā -pe- ghānaṃ pahātabbaṃ, gandhā pahātabbā -pe- jivhā pahātabbā, rasā pahātabbā -pe- kāyo pahātabbo, phoṭṭhabbā pahātabbā -pe- mano pahātabbo, dhammā pahātabbā, manoviññāṇaṃ pahātabbaṃ, manosamphasso pahātabbo, yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi pahātabbaṃ.{a}", "native": "සොතං පහාතබ්බං, සද්දා පහාතබ්බා -පෙ- ඝානං පහාතබ්බං, ගන්ධා පහාතබ්බා -පෙ- ජිව්හා පහාතබ්බා, රසා පහාතබ්බා -පෙ- කායො පහාතබ්බො, ඵොට්ඨබ්බා පහාතබ්බා -පෙ- මනො පහාතබ්බො, ධම්මා පහාතබ්බා, මනොවිඤ්ඤාණං පහාතබ්බං, මනොසම්ඵස්සො පහාතබ්බො, යම්පිදං මනොසම්ඵස්සපච්චයා උප්පජ්ජති වෙදයිතං සුඛං වා දුක්ඛං වා අදුක්ඛමසුඛං වා තම්පි පහාතබ්බං.{a}"}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pajahati – a.pu, machasaṃ, syā"},
+    {"type": "footnote", "text": "2. cakkhu – machasaṃ"},
+    {"type": "footnote", "text": "3. yadidaṃ – PTS"},
+    {"type": "footnote", "text": "a. vedanāsaṃyutta > aniccavagge > chaṭṭhaṃ", "native": "a. වෙදනාසංයුත්ත > අනිච්චවග්ගෙ > ඡට්ඨං"}
+   ]},
+  {"pageNum": 50,
+   "entries": [
+    {"type": "paragraph", "text": "rūpaṃ passanto pajahāti, vedanaṃ passanto pajahāti, saññaṃ passanto pajahāti, saṅkhāre passanto pajahāti, viññāṇaṃ passanto pajahāti, cakkhuṃ -pe- jarāmaraṇaṃ -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena passanto pajahāti."},
+    {"type": "paragraph", "text": "ye ye dhammā pahīnā honti, te te dhammā pariccattā honti. taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati. “ime dhammā pahātabbāti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇa”nti."},
+    {"type": "centered", "text": "pahātabbaniddeso", "level": 1},
+    {"type": "centered", "text": "tatiyo bhāṇavāro.", "level": 1},
+    {"type": "centered", "text": "(5)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ime dhammā bhāvetabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko dhammo bhāvetabbo: kāyagatā sati sātasahagatā."},
+    {"type": "paragraph", "text": "dve dhammā bhāvetabbā: samatho ca vipassanā ca."},
+    {"type": "paragraph", "text": "tayo dhammā bhāvetabbā: tayo samādhī."},
+    {"type": "paragraph", "text": "cattāro dhammā bhāvetabbā: cattāro satipaṭṭhānā."},
+    {"type": "paragraph", "text": "pañca dhammā bhāvetabbā: pañcaṅgiko samādhi.{1}"},
+    {"type": "paragraph", "text": "cha dhammā bhāvetabbā: cha anussatiṭṭhānāni."},
+    {"type": "paragraph", "text": "satta dhammā bhāvetabbā: satta bojjhaṅgā."},
+    {"type": "paragraph", "text": "aṭṭha dhammā bhāvetabbā: ariyo aṭṭhaṅgiko maggo."},
+    {"type": "paragraph", "text": "nava dhammā bhāvetabbā: nava pārisuddhipadhāniyaṅgāni.{2}"},
+    {"type": "paragraph", "text": "dasa dhammā bhāvetabbā: dasa kasiṇāyatanāni."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sammā samādhi – syā "},
+    {"type": "footnote", "text": "2. pārisuddhippadhāniyaṅgāni – syā"}
+   ]},
+  {"pageNum": 52,
+   "entries": [
+    {"type": "paragraph", "text": "dve bhāvanā: lokiyā ca bhāvanā, lokuttarā ca bhāvanā."},
+    {"type": "paragraph", "text": "tisso bhāvanā: rūpāvacarakusalānaṃ dhammānaṃ bhāvanā, arūpāvacarakusalānaṃ dhammānaṃ bhāvanā, apariyāpanna{1} kusalānaṃ dhammānaṃ bhāvanā. rūpāvacarakusalānaṃ dhammānaṃ bhāvanā atthi hīnā, atthi majjhimā, atthi paṇītā. arūpāvacarakusalānaṃ dhammānaṃ bhāvanā atthi hīnā, atthi majjhimā, atthi paṇītā. apariyāpanna kusalānaṃ dhammānaṃ bhāvanā paṇītā."},
+    {"type": "paragraph", "text": "catasso bhāvanā: dukkhasaccaṃ pariññāpaṭivedhaṃ paṭivijjhanto bhāveti, samudayasaccaṃ pahānapaṭivedhaṃ{2} paṭivijjhanto bhāveti, nirodhasaccaṃ sacchikiriyāpaṭivedhaṃ paṭivijjhanto bhāveti, maggasaccaṃ bhāvanā paṭivedhaṃ paṭivijjhanto bhāveti. imā catasso bhāvanā."},
+    {"type": "paragraph", "text": "aparāpi catasso bhāvanā. esanā bhāvanā, paṭilābhā bhāvanā, ekarasā bhāvanā, āsevanā bhāvanā."},
+    {"type": "paragraph", "text": "katamā esanā bhāvanā. sabbesaṃ samādhiṃ samāpajjantānaṃ tattha jātā dhammā ekarasā hontīti ayaṃ esanā bhāvanā."},
+    {"type": "paragraph", "text": "katamā paṭilābhā bhāvanā: sabbesaṃ samādhiṃ samāpannānaṃ tattha jātā dhammā aññamaññaṃ nātivattantīti ayaṃ paṭilābhā bhāvanā."},
+    {"type": "paragraph", "text": "katamā ekarasā bhāvanā: adhimokkhaṭṭhena saddhindriyaṃ bhāvayato saddhindriyassa vasena cattāri indriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā, paggahaṭṭhena viriyindriyaṃ{3} bhāvayato viriyindriyassa vasena cattāri indriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā, upaṭṭhānaṭṭhena satindriyaṃ bhāvayato satindriyassa vasena cattāri indriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā, avikkhepaṭṭhena samādhindriyaṃ bhāvayato samādhindriyassa vasena cattāri indriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā, dassanaṭṭhena paññindriyaṃ yameva bhāvayato paññindriyassa vasena cattāri indriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "assaddhiye akampiyaṭṭhena saddhābalaṃ bhāvayato saddhābalassa vasena cattāri balāni ekarasā hontīti balānaṃ ekarasaṭṭhena bhāvanā, kosajje akampiyaṭṭhena viriyabalaṃ bhāvayato viriyabalassa vasena cattāri balāni ekarasā hontīti balānaṃ ekarasaṭṭhena bhāvanā, pamāde akampiyaṭṭhena satibalaṃ bhāvayato satibalassa vasena cattāri balāni ekarasā hontīti balānaṃ ekarasaṭṭhena bhāvanā, uddhacce akampiyaṭṭhena samādhibalaṃ bhāvayato samādhibalassa vasena cattāri balāni ekarasā hontīti balānaṃ ekarasaṭṭhena bhāvanā, avijjāya akampiyaṭṭhena paññābalaṃ bhāvayato paññābalassa vasena cattāri balāni ekarasā hontīti balānaṃ ekarasaṭṭhena bhāvanā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. apariyāpannānaṃ – syā"},
+    {"type": "footnote", "text": "2. pahānappaṭivedhaṃ – machasaṃ, syā"},
+    {"type": "footnote", "text": "3. viriyindriyaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 54,
+   "entries": [
+    {"type": "paragraph", "text": "upaṭṭhānaṭṭhena satisambojjhaṅgaṃ bhāvayato satisambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, pavicayaṭṭhena dhammavicayasambojjhaṅgaṃ bhāvayato dhammavicayasambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, paggahaṭṭhena viriyasambojjhaṅgaṃ bhāvayato viriya sambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, pharaṇaṭṭhena pītisambojjhaṅgaṃ bhāvayato pītisambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, upasamaṭṭhena passaddhisambojjhaṅgaṃ bhāvayato passaddhisambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, avikkhepaṭṭhena samādhi sambojjhaṅgaṃ bhāvayato samādhisambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā, paṭisaṅkhānaṭṭhena upekkhāsambojjhaṅgaṃ bhāvayato upekkhāsambojjhaṅgassa vasena cha bojjhaṅgā ekarasā hontīti bojjhaṅgānaṃ ekarasaṭṭhena bhāvanā"},
+    {"type": "paragraph", "text": "dassanaṭṭhena sammādiṭṭhiṃ bhāvayato sammādiṭṭhiyā vasena sattamaggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, abhiniropanaṭṭhena sammāsaṅkappaṃ bhāvayato sammāsaṅkappassa vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, pariggahaṭṭhena sammāvācaṃ bhāvayato sammāvācāya vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, samuṭṭhānaṭṭhena sammākammantaṃ bhāvayato sammākammantassa vasena satta maggaṅgāṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, vodānaṭṭhena sammāājīvaṃ bhāvayato sammāājīvassa vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, paggahaṭṭhena sammāvāyāmaṃ bhāvayato sammāvāyāmassa vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, upaṭṭhānaṭṭhena sammāsatiṃ bhāvayato sammāsatiyā vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā, avikkhepaṭṭhena sammāsamādhiṃ bhāvayato sammāsamādhissa vasena satta maggaṅgā ekarasā hontīti maggaṅgānaṃ ekarasaṭṭhena bhāvanā. ayaṃ ekarasā bhāvanā."},
+    {"type": "paragraph", "text": "katamā āsevanā bhāvanā: “idha bhikkhu pubbanhasamayampi{1} āsevati, majjhantikasamayampi{2} āsevati, sāyanhasamayampi āsevati, purebhattampi āsevati, pacchābhattampi āsevati, purimepi yāme āsevati, majjhimepi yāme āsevati, pacchimepi yāme āsevati, rattimpi āsevati, divāpi āsevati, rattindivāpi āsevati, kālepi āsevati, juṇhepi āsevati, vassepi āsevati, hemantepi āsevati, gimhepi āsevati, purimepi vayokhandhe āsevati, majjhimepi vayokhandhe āsevati, pacchimepi vayokhandhe āsevati. ayaṃ āsevanā bhāvanā."},
+    {"type": "paragraph", "text": "imā catasso bhāvanā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pubbaṇhasamayaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. majjhaṇhikasamayampi – machasaṃ"}
+   ]},
+  {"pageNum": 56,
+   "entries": [
+    {"type": "paragraph", "text": "aparāpi catasso bhāvanā. tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, indriyānaṃ ekarasaṭṭhena bhāvanā, tadupagaviriyavāhanaṭṭhena bhāvanā, asevanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "kathaṃ tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "kāmacchandaṃ pajahato nekkhammavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, byāpādaṃ pajahato abyāpādavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, thinamiddhaṃ{1} pajahato ālokasaññāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, uddhaccaṃ pajahato avikkhepavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, vicikicchaṃ pajahato dhammavavatthānavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, avijjaṃ pajahato ñāṇavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, aratiṃ pajahato pāmojjavasena{2} jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "nīvaraṇe{3} pajahato paṭhamajjhānavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, vitakkavicāre pajahato dutiyajjhānavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, pītiṃ pajahato tatiyajjhānavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, sukhadukkhe pajahato catutthajjhānavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. thinamiddhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. pāmujjavasena – syā"},
+    {"type": "footnote", "text": "3. nīvaraṇaṃ – PTS, sī"}
+   ]},
+  {"pageNum": 58,
+   "entries": [
+    {"type": "paragraph", "text": "rūpasaññaṃ paṭighasaññaṃ nānattasaññaṃ pajahato ākiñcaññāyatanasamāpattivasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, ākāsānañcāyatanasaññaṃ pajahato viññāṇañcāyatanasamāpattivasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, viññāṇañcāyatanasaññaṃ pajahato ākiñcaññāyatanasamāpattivasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, ākiñcaññāyatanasaññaṃ pajahato nevasaññānāsaññāyatanasamāpattivasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "niccasaññaṃ pajahato aniccānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, sukhasaññaṃ pajahato dukkhānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, attasaññaṃ pajahato anattānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, nandiṃ pajahato nibbidānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, rāgaṃ pajahato virāgānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, samudayaṃ pajahato nirodhānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, ādānaṃ pajahato paṭinissaggānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, ghanasaññaṃ{1} pajahato khayānupassanāvasena jātā dhammā aññamañña nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, āyūhanaṃ{2} pajahato vayānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, dhuvasaññaṃ pajahato vipariṇāmānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā,"}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ghānasaññaṃ – PTS"},
+    {"type": "footnote", "text": "2. āyuhanaṃ – syā, PTS"}
+   ]},
+  {"pageNum": 60,
+   "entries": [
+    {"type": "paragraph", "text": "nimittaṃ pajahato animittānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, paṇidhiṃ pajahato appaṇihitānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, abhinivesaṃ pajahato suññatānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, sārādānābhinivesaṃ pajahato adhipaññādhammavipassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, sammohābhinivesaṃ pajahato yathābhūtañāṇadassanavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, ālayābhinivesaṃ pajahato ādīnuvānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, appaṭisaṅkhaṃ pajahato paṭisaṅkhānupassanāvasena jātā dhammā aññamaññaṃ nāti vattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, saññogābhinivesaṃ pajahato vivaṭṭanānupassanāvasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "diṭṭhekaṭṭhe kilese pajahato sotāpattimaggavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, oḷārike kilese pajahato sakadāgāmimaggavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, aṇusahagate kilese pajahato anāgāmimaggavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā, sabbakilese pajahato arahattamaggavasena jātā dhammā aññamaññaṃ nātivattantīti tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "evaṃ tattha jātānaṃ dhammānaṃ anativattanaṭṭhena bhāvanā."}
+   ],
+   "footnotes": []},
+  {"pageNum": 62,
+   "entries": [
+    {"type": "paragraph", "text": "kathaṃ indriyānaṃ ekarasaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "kāmacchandaṃ pajahato nekkhammavasena pañcindriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā, byāpādaṃ pajahato abyāpādavasena pañcindriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā -pe- sabbakilese pajahato arahattamaggavasena pañcindriyāni ekarasā hontīti indriyānaṃ ekarasaṭṭhena bhāvanā,"},
+    {"type": "paragraph", "text": "evaṃ indriyānaṃ ekarasaṭṭhena bhāvanā"},
+    {"type": "paragraph", "text": "kathaṃ tadupagaviriyavāhanaṭṭhena bhāvanā,"},
+    {"type": "paragraph", "text": "kāmacchandaṃ pajahanto{1} nekkhammavasena viriyaṃ{2} vāhetīti tadupagaviriyavāhanaṭṭhena bhāvanā, byāpādaṃ pajahanto{1} abyāpādavasena viriyaṃ{2} vāhetīti tadupagaviriyavāhanaṭṭhena bhāvanā -pe- sabbakilese pajahanto arahattamaggavasena viriyaṃ{2} vāhetīti tadupagaviriyavāhanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "evaṃ tadupagaviriyavāhanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "kathaṃ āsevanaṭṭhena bhāvanā:"},
+    {"type": "paragraph", "text": "kāmacchandaṃ pajahanto{1} nekkhammaṃ āsevatīti āsevanaṭṭhena bhāvanā, byāpādaṃ pajahanto abyāpādaṃ āsevatīti āsevanaṭṭhena bhāvanā -pe- sabbakilese pajahanto arahattamaggaṃ āsevatīti āsevanaṭṭhena bhāvanā."},
+    {"type": "paragraph", "text": "evaṃ āsevanaṭṭhena bhāvanā. imā catasso bhāvanā."},
+    {"type": "paragraph", "text": "rūpaṃ passanto bhāveti, vedanaṃ passanto bhāveti, saññaṃ passanto bhāveti, saṅkhāre passanto bhāveti, viññāṇaṃ passanto bhāveti. cakkhuṃ -pe- jarāmaraṇaṃ -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena passanto bhāveti."},
+    {"type": "paragraph", "text": "ye ye dhammā bhāvitā honti, te te dhammā ekarasā honti. taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati: **“ime dhammā bhāvetabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇa”**nti."},
+    {"type": "centered", "text": "bhāvetabbaniddeso", "level": 1},
+    {"type": "centered", "text": "catuttho bhāṇavāro.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pajahato – machasaṃ, syā"},
+    {"type": "footnote", "text": "2. vīriyaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 64,
+   "entries": [
+    {"type": "centered", "text": "(6)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ‘ime dhammā sacchikātabbā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko dhammo sacchikātabbo: akuppā cetovimutti."},
+    {"type": "paragraph", "text": "dve dhammā sacchikātabbā: vijjā ca vimutti ca."},
+    {"type": "paragraph", "text": "tayo dhammā sacchikātabbā: tisso vijjā."},
+    {"type": "paragraph", "text": "cattāro dhammā sacchikātabbā: cattāri sāmaññaphalāni."},
+    {"type": "paragraph", "text": "pañca dhammā sacchikātabbā: pañca dhammakkhandhā."},
+    {"type": "paragraph", "text": "cha dhammā sacchikātabbā: cha abhiññā."},
+    {"type": "paragraph", "text": "satta dhammā sacchikātabbā: satta khīṇāsavabalāni."},
+    {"type": "paragraph", "text": "aṭṭha dhammā sacchikātabbā: aṭṭha vimokkhā."},
+    {"type": "paragraph", "text": "nava dhammā sacchikātabbā: nava anupubbanirodhā."},
+    {"type": "paragraph", "text": "dasa dhammā sacchikātabbā: dasa asekkhā dhammā."},
+    {"type": "centered", "text": "(7)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "“sabbaṃ bhikkhave, sacchikātabbaṃ, kiñca bhikkhave, sabbaṃ sacchikātabbaṃ:"},
+    {"type": "paragraph", "text": "cakkhuṃ{1} bhikkhave, sacchikātabbaṃ, rūpā sacchikātabbā, cakkhuviññāṇaṃ sacchikātabbaṃ, cakkhusamphasso sacchikātabbo, yampidaṃ.{2} cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi sacchikātabbaṃ."},
+    {"type": "paragraph", "text": "sotaṃ sacchikātabbaṃ, saddā sacchikātabbā -pe- ghānaṃ sacchikātabbaṃ, gandhā sacchikātabbā -pe- jivhā sacchikātabbā, rasā sacchikātabbā -pe- kāyo sacchikātabbo, phoṭṭhabbā sacchikātabbā -pe- mano sacchikātabbo, dhammā sacchikātabbā, manoviññāṇaṃ sacchikātabbaṃ, manosamphasso sacchikātabbo, yampidaṃ{2} manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi sacchikātabbaṃ.{a}", "native": "සොතං සච්ඡිකාතබ්බං, සද්දා සච්ඡිකාතබ්බා -පෙ- ඝානං සච්ඡිකාතබ්බං, ගන්ධා සච්ඡිකාතබ්බා -පෙ- ජිව්හා සච්ඡිකාතබ්බා, රසා සච්ඡිකාතබ්බා -පෙ- කායො සච්ඡිකාතබ්බො, ඵොට්ඨබ්බා සච්ඡිකාතබ්බා -පෙ- මනො සච්ඡිකාතබ්බො, ධම්මා සච්ඡිකාතබ්බා, මනොවිඤ්ඤාණං සච්ඡිකාතබ්බං, මනොසම්ඵස්සො සච්ඡිකාතබ්බො, යම්පිදං{2} මනොසම්ඵස්සපච්චයා උප්පජ්ජති වෙදයිතං සුඛං වා දුක්ඛං වා අදුක්ඛමසුඛං වා, තම්පි සච්ඡිකාතබ්බං.{a}"},
+    {"type": "paragraph", "text": "rūpaṃ passanto sacchikaroti, vedanaṃ passanto sacchikaroti, saññaṃ passanto sacchikaroti, saṅkhāre passanto sacchikaroti, viññāṇaṃ passanto sacchikaroti, cakkhuṃ -pe- jarāmaraṇaṃ -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena passanto sacchikaroti."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cakkhu – machasaṃ"},
+    {"type": "footnote", "text": "2. yadidaṃ – PTS"},
+    {"type": "footnote", "text": "a. vedanāsaṃyutta > aniccavagge > sattamaṃ", "native": "a. වෙදනාසංයුත්ත > අනිච්චවග්ගෙ > සත්තමං"}
+   ]},
+  {"pageNum": 66,
+   "entries": [
+    {"type": "paragraph", "text": "ye ye dhammā sacchikatā honti, te te dhammā phassitā honti, taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati “ime dhammā sacchikātabbā’ti sotāvadhānaṃ, taṃ pajānanā paññā sutamaye ñāṇa”nti."},
+    {"type": "centered", "text": "sacchikātabba niddeso.", "level": 1},
+    {"type": "centered", "text": "(8)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ “ime dhammā hānabhāgiyā, ime dhammā ṭhitibhāgiyā, ime dhammā visesabhāgiyā, ime dhammā nibbedhabhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "paṭhamassa jhānassa{1} lābhiṃ kāmasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati ṭhitibhāgiyo dhammo. avitakkasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "dutiyassa jhānassa{2} lābhiṃ vitakkasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. upekkhāsukhasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "tatiyassa jhānassa{3} lābhiṃ pītisukhasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. adukkhamasukhasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "catutthassa jhānassa{4} lābhiṃ upekkhāsukhasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. ākāsānañcāyatanasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paṭhamajjhānassa – syā, PTS"},
+    {"type": "footnote", "text": "2. dutiyajjhānassa – syā, PTS"},
+    {"type": "footnote", "text": "3. tatiyajjhānassa – syā, PTS"},
+    {"type": "footnote", "text": "4. catutthajjhānassa – syā, PTS"}
+   ]},
+  {"pageNum": 68,
+   "entries": [
+    {"type": "paragraph", "text": "ākāsānañcāyatanassa lābhiṃ rūpasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. viññāṇañcāyatanasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "viññāṇañcāyatanassa lābhiṃ ākāsānañcāyatanasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. ākiñcaññāyatanasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā, nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "ākiñcaññāyatanassa lābhiṃ viññāṇañcāyatanasahagatā saññāmanasikārā samudācaranti, hānabhāgiyo dhammo. tadanudhammatā sati santiṭṭhati, ṭhitibhāgiyo dhammo. nevasaññānāsaññāyatanasahagatā saññāmanasikārā samudācaranti, visesabhāgiyo dhammo. nibbidāsahagatā saññāmanasikārā samudācaranti virāgūpasaṃhitā. nibbedhabhāgiyo dhammo."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: “ime dhammā hānabhāgiyā, ime dhammā ṭhitibhāgiyā, ime dhammā visesabhāgiyā, ime dhammā nibbedhabhāgiyā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇanti.”"},
+    {"type": "centered", "text": "hānabhāgiyacatukka niddeso.", "level": 1},
+    {"type": "centered", "text": "(9)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ “sabbe saṅkhārā aniccā, sabbe saṅkhārā dukkhā, sabbe dhammā anattā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ.”"},
+    {"type": "paragraph", "text": "‘rūpaṃ aniccaṃ khayaṭṭhena, dukkhaṃ bhayaṭṭhena, anattā asārakaṭṭhenā’ti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇaṃ."},
+    {"type": "paragraph", "text": "vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ -pe- cakkhuṃ -pe- jarāmaraṇaṃ aniccaṃ khayaṭṭhena dukkhaṃ bhayaṭṭhena, anattā asārakaṭṭhenā’ti sotāvadhānaṃ. taṃpajānanā paññā sutamaye ñāṇaṃ. taṃ ñātaṭṭhena ñāṇaṃ, pajānaṭṭhena paññā. tena vuccati: “sabbe saṅkhārā aniccā, sabbe saṅkhārā dukkhā, sabbe dhammā anattā’ti sotāvadhānaṃ, taṃ pajānanā paññā sutamaye ñāṇaṃ.”"},
+    {"type": "centered", "text": "lakkhaṇattikanidedaso.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 70,
+   "entries": [
+    {"type": "centered", "text": "(10)", "level": 2, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ ‘idaṃ dukkhaṃ ariyasaccaṃ, idaṃ dukkhasamudayo ariyasaccaṃ, idaṃ dukkhanirodho{1} ariyasaccaṃ, idaṃ dukkhanirodhagāminīpaṭipadā ariyasacca’nti sotāvadhānaṃ. taṃpajānanā paññā sutamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "tattha katamaṃ dukkhaṃ ariyasaccaṃ: jātipi dukkhā jarāpi dukkhā maraṇampi dukkhaṃ sokaparidevadukkhadomanassupāyāsāpi dukkhā appiyehi sampayogo dukkho piyehi vippayogo dukkho yampicchaṃ na labhati tampi dukkhaṃ saṅkhittena pañcupādānakkhandhā{2} dukkhā."},
+    {"type": "paragraph", "text": "tattha katamā jāti: yā tesaṃ tesaṃ sattānaṃ tamhi sattanikāye jāti sañjāti okkanti abhinibbatti khandhānaṃ pātubhāvo āyatanānaṃ paṭilābho, ayaṃ vuccati jāti."},
+    {"type": "paragraph", "text": "tattha katamā jarā: yā tesaṃ tesaṃ sattānaṃ tamhi tamhi satta nikāye jarā jīraṇatā khaṇḍiccaṃ pāliccaṃ valittacatā āyuno saṃhāni indriyānaṃ paripāko, ayaṃ vuccati jarā."},
+    {"type": "paragraph", "text": "tattha katamaṃ maraṇaṃ: yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ maccu maraṇaṃ kālakiriyā khandhānaṃ bhedo kalebarassa{3} nikkhepo jīvitindriyassa upacchedo, idaṃ vuccati maraṇaṃ."},
+    {"type": "paragraph", "text": "tattha katamo soko: yo ñātibyasanena vā phuṭṭhassa bhogabyasanena vā phuṭṭhassa rogabyasanena vā phuṭṭhassa sīlabyasanena vā phuṭṭhassa diṭṭhibyasanena vā phuṭṭhassa aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa soko socanā socitattaṃ anto soko anto parisoko cetaso parijjhāyanā domanassaṃ sokasallaṃ, ayaṃ vuccati soko."},
+    {"type": "paragraph", "text": "tattha katamo paridevo: yo ñātibyasanena vā phuṭṭhassa bhogabyasanena vā phuṭṭhassa rogabyasanena vā phuṭṭhassa sīlabyasanena vā phuṭṭhassa diṭṭhibyasanena vā phuṭṭhassa aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa ādevo paridevo ādevanā paridevanā ādevitattaṃ paridevitattaṃ vācā palāpo vippalāpo lālappo lālappanā lālappitattaṃ, ayaṃ vuccati paridevo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. dukkhanirodhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. khandhāpi – PTS"},
+    {"type": "footnote", "text": "3. kaḷebarassa – machasaṃ, syā"}
+   ]},
+  {"pageNum": 72,
+   "entries": [
+    {"type": "paragraph", "text": "tattha katamaṃ dukkhaṃ: yaṃ kāyikaṃ asātaṃ, kāyikaṃ dukkhaṃ, kāyasamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ, kāyasamphassajā asātā dukkhā vedanā, idaṃ vuccati dukkhaṃ."},
+    {"type": "paragraph", "text": "tattha katamaṃ domanassaṃ: yaṃ cetasikaṃ asātaṃ cetasikaṃ dukkhaṃ, cetosamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ, cetosamphassajā asātā dukkhā vedanā, idaṃ vuccati domanassaṃ."},
+    {"type": "paragraph", "text": "tattha katamo upāyāso: yo ñātibyasanena vā phuṭṭhassa bhogabyasanena vā phuṭṭhassa rogabyasanena vā phuṭṭhassa sīlabyasanena vā phuṭṭhassa diṭṭhibyasanena vā phuṭṭhassa aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa āyāso upāyāso{1} āyāsitattaṃ upāyāsitattaṃ. ayaṃ vuccati upāyāso."},
+    {"type": "paragraph", "text": "tattha katamo appiyehi sampayogo dukkho: idha yāssa{2} te honti aniṭṭhā akantā amanāpā rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti anatthakāmā ahitakāmā aphāsukāmā ayogakkhemakāmā, yā tehi{3} saṅgati samāgamo samodhānaṃ missībhāvo, ayaṃ vuccati appiyehi sampayogo dukkho."},
+    {"type": "paragraph", "text": "tattha katamo piyehi vippayogo dukkho: idha yāssa{2} te honti, iṭṭhā kantā manāpā rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti atthakāmā hitakāmā phāsukāmā yogakkhemakāmā mātā vā pitā vā bhātā vā bhaginīvā mittā vā amaccā vā ñātī vā sālohitā vā{4} yā tehi{3} asaṅgati asamāgamo asamodhānaṃ amissībhāvo, ayaṃ vuccati piyehi vippayogo dukkho."},
+    {"type": "paragraph", "text": "tattha katamaṃ yampicchaṃ na labhati tampi dukkhaṃ: jātidhammānaṃ sattānaṃ evaṃ icchā uppajjati: ‘aho vata mayaṃ na jātidhammā assāma, na ca vata no jāti āgaccheyyā’ti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati tampi dukkhaṃ. jarādhammānaṃ sattānaṃ -pe- vyādhidhammānaṃ sattānaṃ -pe- maraṇadhammānaṃ sattānaṃ -pe- sokaparidevadukkhadomanassupāyāsadhammānaṃ sattānaṃ evaṃ icchā uppajjati: ‘ahovata mayaṃ na sokaparideva dukkhadomanassupāyāsadhammā assāma, na ca vata no sokaparidevadukkhadomanassupāyāsā āgaccheyyu’nti. na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati tampi dukkhaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ‘āyāsanā upayāsanā’ iti – machasaṃ, PTS"},
+    {"type": "footnote", "text": "2. yassa – machasaṃ"},
+    {"type": "footnote", "text": "3. tehi saddhiṃ – machasaṃ"},
+    {"type": "footnote", "text": "4. mittāmaccā vā ñātisālohitā vā – visu"}
+   ]},
+  {"pageNum": 74,
+   "entries": [
+    {"type": "paragraph", "text": "tattha katame{1}. saṅkhittena pañcupādānakkhandhā dukkhā: seyyathīdaṃ{2} rūpūpādānakkhandho vedanūpādānakkhandho saññūpādānakkhandho saṅkhārūpādānakkhandho viññāṇupādānakkhandho, ime vuccanti saṅkhittena pañcupādānakkhandhā dukkhā. idaṃ vuccati dukkhaṃ ariyasaccaṃ."},
+    {"type": "centered", "text": "dukkhasaccaniddeso.", "level": 1},
+    {"type": "paragraph", "text": "tattha katamaṃ dukkhasamudayo{3} ariyasaccaṃ:"},
+    {"type": "paragraph", "text": "yāyaṃ taṇhā ponobhavikā{4} nandirāgasahagatā tatra tatrābhinandinī, seyyathīdaṃ:{2} kāmataṇhā bhavataṇhā vibhavataṇhā. sā kho panesā taṇhā kattha uppajjamānā uppajjati, kattha nivisamānā nivisati: yaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivisamānā nivisati."},
+    {"type": "paragraph", "text": "kiñca loke piyarūpaṃ sātarūpaṃ: cakkhuṃ{5} loke piyarūpaṃ sātarūpaṃ etthesā taṇhā uppajjamānā uppajjati, ettha nivisamānā nivisati. sotaṃ loke -pe- ghānaṃ loke -pe- jivhā loke -pe- kāyo loke -pe- mano loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivisamānā nivisati."},
+    {"type": "paragraph", "text": "rūpaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivisamānā nivisati, saddā loke -pe- dhammā loke -pe- cakkhuviññāṇaṃ loke -pe- manoviññāṇaṃ loke -pe- cakkhusamphasso loke -pe- manosamphasso loke -pe- cakkhusamphassajā vedanā loke -pe- manosamphassajā vedanā loke -pe- rūpasaññā loke -pe- dhammasaññā loke -pe- rūpasañcetanā loke -pe- dhammasañcetanā loke -pe- rūpataṇhā loke -pe- dhammataṇhā loke -pe- rūpavitakko loke -pe- dhammavitakko loke -pe- rūpavicāro loke -pe- dhammavicāro loke piyarūpaṃ sātarūpaṃ etthesā taṇhā uppajjamānā uppajjati, ettha nivisamānā nivisati, idaṃ vuccati dukkhasamudayo{3} ariyasaccaṃ."},
+    {"type": "centered", "text": "samudayasaccaniddeso.", "level": 1},
+    {"type": "paragraph", "text": "tattha katamaṃ dukkhanirodho{6} ariyasaccaṃ:"},
+    {"type": "paragraph", "text": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo, sā kho panesā taṇhā kattha pahīyamānā{7} pahīyati, kattha nirujjhamānā nirujjhati: yaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahīyamānā pahīyati, ettha nirujjhamānā nirujjhati."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. katamā – PTS"},
+    {"type": "footnote", "text": "2. seyyathīdaṃ – machasaṃ"},
+    {"type": "footnote", "text": "3. dukkhasamudayaṃ – machasaṃ"},
+    {"type": "footnote", "text": "4. ponobhavikā – syā"},
+    {"type": "footnote", "text": "5. cakkhu – machasaṃ"},
+    {"type": "footnote", "text": "6. dukkhanirodhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "7. pahiyyamānā – syā"}
+   ]},
+  {"pageNum": 76,
+   "entries": [
+    {"type": "paragraph", "text": "kiñca loke piyarūpaṃ sātarūpaṃ: cakkhuṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahīyamānā pahīyati, ettha nirujjhamānā nirujjhati -pe- dhammavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahīyamānā pahīyati, ettha nirujjhamānā nirujjhati. idaṃ vuccati dukkha nirodho ariyasaccaṃ."},
+    {"type": "centered", "text": "nirodhasaccaniddeso.", "level": 1},
+    {"type": "paragraph", "text": "tattha katamaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ:"},
+    {"type": "paragraph", "text": "ayameva ariyo aṭṭhaṅgiko maggo seyyathīdaṃ: sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."},
+    {"type": "paragraph", "text": "tattha katamā sammādiṭṭhi: dukkhe ñāṇaṃ, dukkhasamudaye ñāṇaṃ, dukkhanirodhe ñāṇaṃ, dukkhanirodhagāminiyā paṭipadāya ñāṇaṃ, ayaṃ vuccati sammādiṭṭhi."},
+    {"type": "paragraph", "text": "tattha katamo sammāsaṅkappo: nekkhammasaṅkappo, avyāpādasaṅkappo, avihiṃsāsaṅkappo ayaṃ vuccati sammāsaṅkappo."},
+    {"type": "paragraph", "text": "tattha katamā sammāvācā: musāvādā veramaṇī, pisunāvācā veramaṇī, pharusāvācā veramaṇī, samphappalāpā veramaṇī, ayaṃ vuccati sammāvācā."},
+    {"type": "paragraph", "text": "tattha katamo sammākammanto: pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesu micchācārā veramaṇī, ayaṃ vuccati sammākammanto."},
+    {"type": "paragraph", "text": "tattha katamo sammā ājīvo: idha ariyasāvako micchā ājīvaṃ pahāya sammāājīvena jīvikaṃ{1} kappeti, ayaṃ vuccati sammāājīvo."},
+    {"type": "paragraph", "text": "tattha katamo sammāvāyāmo: idha bhikkhu anuppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ anuppādāya chandaṃ janeti, vāyamati, viriyaṃ ārabhati, cittaṃ paggaṇhāti, padahati, uppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ pahānāya chandaṃ janeti -pe- anuppannānaṃ kusalānaṃ dhammānaṃ uppādāya -pe- uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṃ janeti, vāyamati, viriyaṃ ārabhati, cittaṃ paggaṇhāti, padahati, ayaṃ vuccati sammāvāyāmo."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. vijitaṃ – PTS"}
+   ]},
+  {"pageNum": 78,
+   "entries": [
+    {"type": "paragraph", "text": "tattha katamā sammāsati: idha bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ, vedanāsu vedanānupassī -pe- citte cittānupassī -pe- dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ. ayaṃ vuccati sammāsati."},
+    {"type": "paragraph", "text": "tattha katamo sammāsamādhi: idha bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ{1}, upasampajjaviharati, vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati, pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno sukhaṃ ca kāyena paṭisaṃvedeti, yaṃ taṃ ariyā ācikkhanti upekkhako satimā sukhavihārī’ti taṃ tatiyaṃ jhānaṃ{2} upasampajja viharati, sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati, ayaṃ vuccati sammāsamādhi. idaṃ vuccati dukkhanirodhagāminī paṭipadā ariyasaccaṃ."},
+    {"type": "centered", "text": "maggasaccaniddeso", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati: “idaṃ dukkhaṃ ariyasaccaṃ, idaṃ dukkhasamudayo ariyasaccaṃ, idaṃ dukkhanirodho ariyasaccaṃ, idaṃ dukkhanirodhagāminī paṭipadā ariyasaccanti sotāvadhānaṃ, taṃpajānanā paññā sutamaye ñāṇanti.”"},
+    {"type": "paragraph", "text": "evaṃ sotāvadhāne paññā sutamaye ñāṇaṃ."},
+    {"type": "centered", "text": "catusaccaniddeso.", "level": 1},
+    {"type": "centered", "text": "sutamayañāṇaniddeso.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paṭhamajjhānaṃ – syā, PTS, sīmu"},
+    {"type": "footnote", "text": "2. sukhavihārīti tatiyajjhānaṃ – bahūsu"}
+   ]},
+  {"pageNum": 80,
+   "entries": [
+    {"type": "heading", "text": "2. sīlamayañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ sutvāna saṃvare paññā sīlamaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "pañca sīlāni: pariyantapārisuddhisīlaṃ, apariyantapārisuddhisīlaṃ, paripuṇṇapārisuddhisīlaṃ, aparāmaṭṭhapārisuddhisīlaṃ, paṭippassaddhipārisuddhisīlanti.{1}"},
+    {"type": "paragraph", "text": "tattha katamaṃ pariyantapārisuddhisīlaṃ: anupasampannānaṃ pariyantasikkhāpadānaṃ idaṃ pariyantapārisuddhisīlaṃ."},
+    {"type": "paragraph", "text": "katamaṃ apariyantapārisuddhisīlaṃ: upasampannānaṃ apariyantasikkhāpadānaṃ idaṃ apariyantapārisuddhi sīlaṃ."},
+    {"type": "paragraph", "text": "katamaṃ paripuṇṇapārisuddhisīlaṃ: puthujjanakalyāṇakānaṃ kusaladhamme yuttānaṃ sekkhapariyante{2} paripūrakārīnaṃ kāye ca jīvite ca anapekkhānaṃ pariccattajīvitānaṃ idaṃ paripuṇṇapārisuddhisīlaṃ."},
+    {"type": "paragraph", "text": "katamaṃ aparāmaṭṭhapārisuddhi sīlaṃ: sattannaṃ sekkhānaṃ{3} idaṃ aparāmaṭṭhapārisuddhisīlaṃ."},
+    {"type": "paragraph", "text": "katamaṃ paṭippassaddhi pārisuddhi sīlaṃ: tathāgatasāvakānaṃ khīṇāsavānaṃ, paccekabuddhānaṃ, tathāgatānaṃ arahantānaṃ sammāsambuddhānaṃ, idaṃ paṭippassaddhi pārisuddhisīlaṃ."},
+    {"type": "paragraph", "text": "atthi sīlaṃ pariyantaṃ{4}, atthi sīlaṃ apariyantaṃ."},
+    {"type": "paragraph", "text": "tattha katamaṃ taṃ sīlaṃ pariyantaṃ: atthi sīlaṃ lābhapariyantaṃ, atthi sīlaṃ yasapariyantaṃ, atthi sīlaṃ ñātipariyantaṃ. atthi sīlaṃ aṅgapariyantaṃ, atthi sīlaṃ jīvitapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ lābhapariyantaṃ: idhekacco lābhahetu lābhapaccayā lābhakāraṇā yathāsamādinnaṃ sikkhāpadaṃ vītikkamati, idaṃ taṃ sīlaṃ lābhapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ yasapariyantaṃ: idhekacco yasahetu yasapaccayā yasakāraṇā yathāsamādinnaṃ sikkhāpadaṃ vītikkamati, idaṃ taṃ sīlaṃ yasapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ ñātipariyantaṃ: idhekacco ñātihetu ñātipaccayā ñātikāraṇā yathāsamādinnaṃ sikkhāpadaṃ vītikkamati, idaṃ taṃ sīlaṃ ñātipariyantaṃ"}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sīlaṃ – PTS"},
+    {"type": "footnote", "text": "2. asekkhapariyante – syā; sekhapariyante – __sīsi__"},
+    {"type": "footnote", "text": "3. sekhāna – __vasi__"},
+    {"type": "footnote", "text": "4. sapariyantaṃ – visu"}
+   ]},
+  {"pageNum": 82,
+   "entries": [
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ aṅgapariyantaṃ: idhekacco aṅgahetu aṅgapaccayā aṅgakāraṇā yathāsamādinnaṃ sikkhāpadaṃ vītikkamati, idaṃ taṃ sīlaṃ aṅgapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ jīvitapariyantaṃ: idhekacco jīvitahetu jīvitapaccayā jīvitakāraṇā yathāsamādinnaṃ sikkhāpadaṃ vītikkamati, idaṃ taṃ sīlaṃ jīvitapariyantaṃ."},
+    {"type": "paragraph", "text": "evarūpāni sīlāni khaṇḍāni chiddāni sabalāni kammāsāni, na bhujissāni, na viññuppasatthāni, parāmaṭṭhāni, na samādhisaṃvattanikāni,{1} na avippaṭisāravatthukāni, na pāmojjavatthukāni,{2} na pītivatthukāni, na passaddhivatthukāni, na sukhavatthukāni, na samādhivatthukāni, na yathābhūtañāṇadassanavatthukāni, na ekantanibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattanti. idaṃ taṃ sīlaṃ pariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ apariyantaṃ: atthi sīlaṃ na lābhapariyantaṃ, atthi sīlaṃ na yasapariyantaṃ, atthi sīlaṃ na ñātipariyantaṃ, atthi sīlaṃ na aṅgapariyantaṃ, atthi sīlaṃ na jīvitapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃsīlaṃ na lābhapariyantaṃ: idhekacco lābhahetu lābhapaccayā lābhakāraṇā yathāsamādinnasikkhāpada{3} vītikkamāya cittampi na uppādeti, kiṃ so vītikkamissati. idaṃ taṃ sīlaṃ na lābhapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ na yasapariyantaṃ: idhekacco yasahetu yasapaccayā yasakaraṇā yathāsamādinnasikkhāpadavītikkamāya cittampi na uppādeti, kiṃ so vītikkamissati. idaṃ taṃ sīlaṃ na yasapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ na ñātipariyantaṃ: idhekacco ñātihetu ñātipaccayā ñātikāraṇā yathāsamādinnasikkhāpadavītikkamāya cittampi na uppādeti, kiṃ so vītikkamissati. idaṃ taṃ sīlaṃ na ñāti pariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ na aṅgapariyantaṃ: idhekacco aṅgahetu aṅgapaccayā aṅgakaraṇā yathāsamādinnasikkhāpadavītikkamāya cittampi na uppādeti, kiṃ so vītikkamissati. idaṃ taṃ sīlaṃ na aṅgapariyantaṃ."},
+    {"type": "paragraph", "text": "katamaṃ taṃ sīlaṃ na jīvitapariyantaṃ: idhekacco jīvitahetu jīvitapaccayā jīvitakāraṇā yathāsamādinnasikkhāpadavītikkamāya cittampi na uppādeti, kiṃ so vītikkamissati. idaṃ taṃ sīlaṃ na jīvitapariyantaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. asamādhisaṃvattanikāni – machasaṃ, syā"},
+    {"type": "footnote", "text": "2. na pāmujjavatathukāni – syā"},
+    {"type": "footnote", "text": "3. yathāsamādinnaṃ sikkhāpadaṃ – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 84,
+   "entries": [
+    {"type": "paragraph", "text": "evarūpāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni avippaṭisāravatthukāni pāmojjavatthukāni pītivatthukāni passaddhivatthukāni sukhavatthukāni samādhivatthukāni yathābhūtañāṇadassanavatthukāni ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti. idaṃ taṃ sīlaṃ apariyantaṃ."},
+    {"type": "paragraph", "text": "kiṃ sīlaṃ, kati sīlāni, kiṃsamuṭṭhānaṃ sīlaṃ, katidhammasamodhānaṃ sīlaṃ:"},
+    {"type": "paragraph", "text": "**kiṃsīlanti:** cetanā sīlaṃ, cetasikaṃ sīlaṃ, saṃvaro sīlaṃ, avītikkamo sīlaṃ."},
+    {"type": "paragraph", "text": "**katisīlānīti:** tīṇi sīlāni: kusalasīlaṃ, akusalasīlaṃ, abyākata sīlaṃ."},
+    {"type": "paragraph", "text": "**kiṃsamuṭṭhānaṃ sīlanti:** kusalacittasamuṭṭhānaṃ kusalasīlaṃ, akusalacittasamuṭṭhānaṃ akusalasīlaṃ, abyākatacittasamuṭṭhānaṃ abyākatasīlaṃ."},
+    {"type": "paragraph", "text": "**katidhammasamodhānaṃ sīlanti:** saṃvarasamodhānaṃ sīlaṃ, avītikkamasamodhānaṃ sīlaṃ, tathābhāve jātacetanāsamodhānaṃ sīlaṃ."},
+    {"type": "paragraph", "text": "pāṇātipātaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. adinnādānaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. kāmesu micchācāraṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ, musāvādaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. pisunaṃ vācaṃ{1} saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ, pharusaṃ vācaṃ{2} saṃvaraṭṭhena sīlaṃ. avītikkamaṭṭhena sīlaṃ. samphappalāpaṃ saṃvaraṭṭhena sīlaṃ, abhijjhaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. byāpādaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. micchādiṭṭhiṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhenasīlaṃ."},
+    {"type": "paragraph", "text": "nekkhammena kāmacchandaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ. abyāpādena byāpādaṃ saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ, alokasaññāya thīnamiddhaṃ{3} -pe- avikkhepaṭṭhena uddhaccaṃ -pe- dhammavavatthānena vicikicchaṃ -pe- ñāṇena avijjaṃ -pe- pāmojjena{4} aratiṃ -pe-"}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pisunā vācaṃ-vasi, pisuṇaṃ – syā, PTS"},
+    {"type": "footnote", "text": "2. pharusāvācaṃ-vasi, pharusavācaṃ – syā, PTS"},
+    {"type": "footnote", "text": "3. thinamiddhaṃ – machasaṃ"},
+    {"type": "footnote", "text": "4. pāmujjena – __vasi__, syā"}
+   ]},
+  {"pageNum": 86,
+   "entries": [
+    {"type": "paragraph", "text": "paṭhamena jhānena{1} nīvaraṇe{2} -pe- dutiyena jhānena vitakkavicāre -pe- tatiyena jhānena pītiṃ -pe- catutthena jhānena sukhadukkhaṃ -pe- ākāsānañcāyatanasamāpattiyā rūpasaññaṃpaṭighasaññaṃ nānattasaññaṃ -pe- viññāṇañcāyatanasamāpattiyā ākāsānañcāyatanasaññaṃ -pe- ākiñcaññāyatanasamāpattiyā viññāṇañcāyatanasaññaṃ -pe- nevasaññānāsaññāyatanasamāpattiyā ākiñcaññāyatanasaññaṃ -pe-"},
+    {"type": "paragraph", "text": "aniccānupassanāya niccasaññaṃ -pe- dukkhānupassanāya sukhasaññaṃ -pe- anattānupassanāya attasaññaṃ -pe- nibbidānupassanāya nandiṃ -pe- virāgānupassanāya rāgaṃ -pe- nirodhānupassanāya samudayaṃ -pe- paṭinissaggānupassanāya ādānaṃ -pe- khayānupassanāya ghanasaññaṃ -pe-{3} vayānupassanāya āyūhanaṃ{4} -pe- vipariṇāmānupassanāya dhuvasaññaṃ -pe- animittānupassanāya nimittaṃ -pe- appaṇihitānupassanāya paṇidhiṃ -pe- suññatānupassanāya abhinivesaṃ -pe- adhipaññādhammavipassanāya sārādānābhinivesaṃ{5} -pe- yathābhūtañāṇadassanena sammohābhinivesaṃ -pe- ādīnavānupassanāya ālayābhinivesaṃ -pe- paṭisaṅkhānupassanāya appaṭisaṅkhaṃ -pe- vivaṭṭānupassanāya saññogābhinivesaṃ -pe-."},
+    {"type": "paragraph", "text": "sotāpattimaggena diṭṭhekaṭṭhe kilese -pe- sakadāgāmimaggena oḷārike kilese -pe- anāgāmimaggena aṇusahagate kilese -pe- arahattamaggena sabbakilese saṃvaraṭṭhena sīlaṃ, avītikkamaṭṭhena sīlaṃ."},
+    {"type": "paragraph", "text": "pañca sīlāni: pāṇātipātassa pahānaṃ sīlaṃ, veramaṇī sīlaṃ, cetanā sīlaṃ, saṃvaro sīlaṃ, avītikkamo sīlaṃ, evarūpāni sīlāni cittassa avippaṭisārāya saṃvattanti, pāmojjāya{6} saṃvattanti, pītiyā saṃvattanti, passaddhiyā saṃvattanti, somanassāya saṃvattanti, āsevanāya saṃvattanti, bhāvanāya saṃvattanti, bahulīkammāya saṃvattanti, alaṅkārāya saṃvattanti, parikkhārāya saṃvattanti, parivārāya saṃvattanti, pāripūriyā saṃvattanti, ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti."},
+    {"type": "paragraph", "text": "evarūpānaṃ sīlānaṃ saṃvarapārisuddhi adhisīlaṃ, saṃvarapārisuddhiyā ṭhitaṃ cittaṃ na vikkhepaṃ{7} gacchati, avikkhepapārisuddhi adhicittaṃ, saṃvarapārisuddhiṃ sammā passati, avikkhepapārisuddhiṃ sammā passati, dassanapārisuddhiṃ adhipaññā, yo tattha saṃvaraṭṭho ayaṃ adhisīlasikkhā, yo tattha avikkhepaṭṭho ayaṃ adhicittasikkhā, yo tattha dassanaṭṭho ayaṃ adhipaññāsikkhā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paṭhamajjhānena – syā, PTS"},
+    {"type": "footnote", "text": "2. nīvaraṇaṃ – PTS"},
+    {"type": "footnote", "text": "3. ghāṇasaññaṃ – __vasi__"},
+    {"type": "footnote", "text": "4. āyuhanaṃ – syā"},
+    {"type": "footnote", "text": "5. sārāgābhinivesaṃ – PTS"},
+    {"type": "footnote", "text": "6. pāmujjāya – __vasi__, syā"},
+    {"type": "footnote", "text": "7. avikkhepaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 88,
+   "entries": [
+    {"type": "paragraph", "text": "imā tisso sikkhāyo āvajjanto sikkhati, jānanto sikkhati, passanto sikkhati, paccavekkhanto sikkhati, cittaṃ adhiṭṭhahanto sikkhati, saddhāya adhimuccanto sikkhati, viriyaṃ paggaṇhanto sikkhati, satiṃ upaṭṭhapento sikkhati, cittaṃ samādahanto sikkhati, paññāya pajānanto sikkhati, abhiññeyyaṃ abhijānanto sikkhati, pariññeyyaṃ parijānanto sikkhati, pahātabbaṃ pajahanto sikkhati, bhāvetabbaṃ bhāvento sikkhati,{*} sacchikātabbaṃ sacchikaronto sikkhati."},
+    {"type": "paragraph", "text": "pañca sīlāni: adinnādānassa pahānaṃ -pe- kāmesu micchācārassa -pe- musāvādassa -pe- pisunāya vācāya -pe- pharusāya vācāya -pe- samphappalāpassa -pe- abhijjhāya -pe- vyāpādassa -pe- micchādiṭṭhiyā -pe-"},
+    {"type": "paragraph", "text": "nekkhammena kāmacchandassa -pe- abyāpādena byāpādassa -pe- ālokasaññāya thīnamiddhassa{1} -pe- avikkhepena uddhaccassa -pe- dhammavavatthānena vicikicchāya -pe- ñāṇena avijjāya -pe- pāmojjena{2} aratiyā -pe-"},
+    {"type": "paragraph", "text": "paṭhamena jhānena{3} nīvaraṇānaṃ -pe- dutiyena jhānena vitakkavicārānaṃ -pe- tatiyena jhānena pītiyā -pe- catutthena jhānena sukhadukkhānaṃ -pe- ākāsānañcāyatanasamāpattiyā rūpasaññāya paṭighasaññāya nānattasaññāya -pe- viññāṇañcāyatanasamāpattiyā ākāsānañcāyatanasaññāya -pe- ākiñcaññāyatanasamāpattiyā viññāṇañcāyatanasaññāya -pe- nevasaññānāsaññāyatanasamāpattiyā ākiñcaññāyatanasaññāya -pe-"},
+    {"type": "paragraph", "text": "aniccānupassanāya niccasaññāya -pe- dukkhānupassanāya sukhasaññāya -pe- anattānupassanāya attasaññāya -pe- nibbidānupassanāya nandiyā -pe- virāgānupassanāya rāgassa -pe- nirodhānupassanāya samudayassa -pe- paṭinissaggānupassanāya ādānassa -pe- khayānupassanāya ghanasaññāya{4} -pe- vayānupassanāya āyūhanassa{5} -pe- vipariṇāmānupassanāya dhuvasaññāya -pe- animittānupassanāya nimittassa -pe- appaṇihitānupassanāya paṇidhiyā -pe- suññatānupassanāya abhinivesassa -pe- adhipaññādhammavipassanāya sārādānābhinivesassa{6} -pe- yathābhūtañāṇadassanena sammohābhinivesassa -pe- ādīnavānupassanāya ālayābhinivesassa -pe- paṭisaṅkhānupassanāya appaṭisaṅkhāya -pe- vivaṭṭānupassanāya saññogābhinivesassa -pe-"}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. thīnamiddhassa – machasaṃ"},
+    {"type": "footnote", "text": "2. pāmujjena – syā, __vasi__"},
+    {"type": "footnote", "text": "3. paṭhamajjhānena (iccādi) – syā, PTS"},
+    {"type": "footnote", "text": "4. ghānasaññāya – __vasi__"},
+    {"type": "footnote", "text": "5. āyuhanassa – syā"},
+    {"type": "footnote", "text": "6. sārāgābhinivesassa – PTS"},
+    {"type": "footnote", "text": "*. bhāvetabba - sacchikātabbapadāni machasaṃ potthake viparītāni dissanti."}
+   ]},
+  {"pageNum": 90,
+   "entries": [
+    {"type": "paragraph", "text": "sotāpattimaggena diṭṭhekaṭṭhānaṃ kilesānaṃ -pe- sakadāgāmimaggena oḷārikānaṃ kilesānaṃ -pe- anāgāmimaggena aṇusahagatānaṃ kilesānaṃ -pe- arahattamaggena sabbakilesānaṃ pahānaṃ sīlaṃ, veramaṇī sīlaṃ, cetanā sīlaṃ, saṃvaro sīlaṃ, avītikkamo sīlaṃ. evarūpāni sīlāni, cittassa avippaṭisārāya saṃvattanti, pāmojjāya saṃvattanti, pītiyā saṃvattanti, passaddhiyā saṃvattanti, somanassāya saṃvattanti, āsevanāya saṃvattanti, bhāvanāya saṃvattanti, bahulīkammāya saṃvattanti, alaṅkārāya saṃvattanti, parikkhārāya saṃvattanti, parivārāya saṃvattanti, pāripūriyā saṃvattanti, ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti."},
+    {"type": "paragraph", "text": "evarūpānaṃ sīlānaṃ saṃvarapārisuddhi adhisīlaṃ, saṃvarapārisuddhiyā ṭhitaṃ cittaṃ na vikkhepaṃ{1} gacchati, avikkhepapārisuddhi adhicittaṃ, saṃvarapārisuddhiṃ sammā passati, avikkhepapārisuddhiṃ sammā passati, dassanapārisuddhi adhipaññā, yo tattha saṃvaraṭṭho ayaṃ adhisīlasikkhā, yo tattha avikkhepaṭṭho ayaṃ adhicittasikkhā, yo tattha dassanaṭṭho ayaṃ adhipaññāsikkhā."},
+    {"type": "paragraph", "text": "imā tisso sikkhāyo āvajjanto sikkhati, jānanto sikkhati, passanto sikkhati, paccavekkhanto sikkhati, cittaṃ adhiṭṭhahanto sikkhati, saddhāya adhimuccanto sikkhati, viriyaṃ{2} paggaṇhanto sikkhati, satiṃ upaṭṭhapento sikkhati, cittaṃ samādahanto sikkhati, paññāya pajānanto sikkhati, abhiññeyyaṃ abhijānanto sikkhati, pariññeyyaṃ parijānanto sikkhati, pahātabbaṃ pajahanto sikkhati, bhāvetabbaṃ bhāvento sikkhati, sacchikātabbaṃ sacchikaronto sikkhati."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati: “sutvāna saṃvare paññā sīlamaye ñāṇaṃ.”"},
+    {"type": "centered", "text": "sīlamayañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "3. samādhibhāvanāmayañāṇaṃ", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ:"},
+    {"type": "paragraph", "text": "eko samādhi cittassa ekaggatā."},
+    {"type": "paragraph", "text": "dve samādhī: lokiyo samādhi, lokuttaro samādhi."},
+    {"type": "paragraph", "text": "tayo samādhī: savitakkasavicāro samādhi, avitakkavicāramatto samādhi, avitakkaavicāro samādhi."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. avikkhepaṃ – machasaṃ"},
+    {"type": "footnote", "text": "2. vīriyaṃ – machasaṃ"}
+   ]},
+  {"pageNum": 92,
+   "entries": [
+    {"type": "paragraph", "text": "cattāro samādhī: hānabhāgiyo samādhi, ṭhitibhāgiyo samādhi, visesabhāgiyo samādhi, nibbedhabhāgiyo samādhi."},
+    {"type": "paragraph", "text": "pañca samādhī: pītipharaṇatā, sukhapharaṇatā, upekkhāpharaṇatā, alokapharaṇatā, paccavekkhananimittaṃ."},
+    {"type": "paragraph", "text": "cha samādhī: buddhānussativasena cittassekaggatā avikkhepo samādhi, dhammānussativasena cittassekaggatā avikkhepo samādhi, saṅghānussativasena cittassekaggatā avikkhepo samādhi, sīlānussativasena cittassekaggatā avikkhepo samādhi, cāgānussativasena cittassekaggatā avikkhepo samādhi, devatānussativasena cittassekaggatā avikkhepo samādhi."},
+    {"type": "paragraph", "text": "satta samādhī: samādhikusalatā, samādhissa samāpattikusalatā samādhissa ṭhitikusalatā, samādhissa vuṭṭhānakusalatā, samādhissa kallatākusalatā,{1} samādhissa gocarakusalatā, samādhissa abhinīhārakusalatā."},
+    {"type": "paragraph", "text": "aṭṭha samādhī: paṭhavīkasiṇa{2}vasena cittassekaggatā avikkhepo samādhi, āpokasiṇavasena -pe- tejokasiṇavasena -pe- vāyokasiṇavasena -pe- nīlakasiṇavasena -pe- pītakasiṇavasena -pe- lohitakasiṇavasena -pe- odātakasiṇavasena cittassekaggatā avikkhepo samādhi."},
+    {"type": "paragraph", "text": "nava samādhī: rūpāvacaro samādhi atthi hīno, atthi majjhimo, atthi paṇīto. arūpāvacaro samādhi atthi hīno, atthi majjhimo atthi paṇīto. suññato samādhi, animitto samādhi, appaṇihito samādhi."},
+    {"type": "paragraph", "text": "dasa samādhī: uddhumātakasaññāvasena cittassekaggatā avikkhepo samādhi, vinīlakasaññāvasena -pe-, vipubbakasaññāvasena -pe- vicchiddakasaññāvasena -pe- vikkhāyitakasaññāvasena -pe- vikkhittakasaññāvasena -pe- hatavikkhittakasaññāvasena -pe- lohitakasaññāvasena -pe- puḷavakasaññāvasena -pe- aṭṭhikasaññāvasena cittassekaggatā avikkhepo samādhi ime pañcapaññāsa samādhi."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. kalyatā kusalatā – machasaṃ, PTS; kallitakusalatā – syā; kallakusalatā – __vasi__"},
+    {"type": "footnote", "text": "2. pathavīkasiṇa – machasaṃ"}
+   ]},
+  {"pageNum": 94,
+   "entries": [
+    {"type": "paragraph", "text": "api ca pañcavīsati samādhissa samādhiṭṭhā; pariggahaṭṭhena samādhi, parivāraṭṭhena samādhi, paripūraṭṭhena samādhi, ekaggaṭṭhena samādhi, avikkhepaṭṭhena samādhi, avisāraṭṭhena samādhi, anāvilaṭṭhena samādhi, aniñjanaṭṭhena samādhi, vimuttaṭṭhena samādhi, ekattupaṭṭhānavasena cittassa ṭhitattā samādhi, samaṃ esatīti samādhi, visamaṃ nesatīti samādhi, samaṃ esitattā samādhi, visamaṃ nesitattā samādhi, samaṃ ādiyatīti samādhi, visamaṃ anādiyatīti samādhi, samaṃ ādinnattā samādhi, visamaṃ anādinnattā samādhi, samaṃ paṭipajjatīti samādhi, visamaṃ nappaṭipajjatīti samādhi, samaṃ paṭipannattā samādhi, visamaṃ nappaṭipannattā samādhi, samaṃ jhāyatīti samādhi, visamaṃ jhāpetīti samādhi, samaṃ jhātattā samādhi, visamaṃ jhāpitattā samādhi, samo ca hito ca sukho cāti samādhi. ime pañcavīsati samādhissa samādhiṭṭhā."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati: “saṃvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṃ.”"},
+    {"type": "centered", "text": "samādhibhāvanāmayañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "4. dhammaṭṭhitiñāṇaṃ", "level": 1, "noAudio": true},
+    {"type": "paragraph", "text": "kathaṃ paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "avijjā saṅkhārānaṃ uppādaṭṭhiti ca, pavattaṭṭhiti ca, nimittaṭṭhiti ca, āyūhanaṭṭhiti ca, saññogaṭṭhiti ca, paḷibodhaṭṭhiti ca, samudayaṭṭhiti ca, hetuṭṭhiti ca, paccayaṭṭhiti ca. imehi navahākārehi avijjā paccayo, saṅkhārā paccayasamuppannā. ubhopete dhammā paccayasamuppannā’ti paccayapariggahe paññā dhammaṭṭhiti ñāṇaṃ."},
+    {"type": "paragraph", "text": "atītampi addhānaṃ anāgatampi addhānaṃ avijjā saṅkhārānaṃ uppādaṭṭhiti ca, pavattaṭṭhiti ca, nimittaṭṭhiti ca, āyūhanaṭṭhiti ca, saññogaṭṭhiti ca, paḷibodhaṭṭhiti ca, samudayaṭṭhiti ca, hetuṭṭhiti ca, paccayaṭṭhiti ca. imehi navahākārehi avijjā paccayo, saṅkhārā paccayasamuppannā, ubhopete dhammā paccayasamuppannā’ti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."}
+   ],
+   "footnotes": []},
+  {"pageNum": 96,
+   "entries": [
+    {"type": "paragraph", "text": "saṅkhārā viññāṇassa -pe- viññāṇaṃ nāmarūpassa -pe- nāmarūpaṃ saḷāyatanassa -pe- saḷāyatanaṃ phassassa -pe- phasso vedanāya -pe- vedanā taṇhāya -pe- taṇhā upādānassa -pe- upādānaṃ bhavassa -pe- bhavo jātiyā -pe- jāti jarāmaraṇassa uppādaṭṭhiti ca, pavattaṭṭhiti ca, nimittaṭṭhiti ca, āyūhanaṭṭhiti ca, saññogaṭṭhiti ca, paḷibodhaṭṭhiti ca, samudayaṭṭhiti ca, hetuṭṭhiti ca, paccayaṭṭhiti ca, imehi navahākārehi jāti paccayo, jarāmaraṇaṃ paccayasamuppannaṃ. ubhopete dhammā paccayasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "atītampi addhānaṃ anāgatampi addhānaṃ jāti jarāmaraṇassa uppādaṭṭhiti ca, pavattaṭṭhiti ca, nimittaṭṭhiti ca, āyūhanaṭṭhiti ca, saññogaṭṭhiti ca, paḷibodhaṭṭhiti ca, samudayaṭṭhiti ca, hetuṭṭhiti ca, paccayaṭṭhiti ca, imehi navahākārehi jāti paccayo, jarāmaraṇaṃ paccayasamuppannaṃ, ubhopete dhammā paccayasamuppannā’ti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "avijjā hetu, saṅkhārā hetusamuppannā, ubhopete dhammā hetusamuppannāti paccayapariggahe paññā dhammaṭṭhiti ñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ avijjā hetu, saṅkhārā hetusamuppannā, ubhopete dhammā hetusamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "saṅkhārā hetu, viññāṇaṃ hetusamuppannaṃ -pe- viññāṇaṃ hetu, nāmarūpaṃ hetusamuppannaṃ -pe- nāmarūpaṃ hetu, saḷāyatanaṃ hetusamuppannaṃ -pe- saḷāyatanaṃ hetu, phasso hetusamuppanno -pe- phasso hetu, vedanā hetusamuppannā -pe- vedanā hetu, taṇhā hetusamuppannā -pe- taṇhā hetu, upādānaṃ hetusamuppannaṃ -pe- upādānaṃ hetu, bhavo hetusamuppanno -pe- bhavo hetu, jāti hetusamuppannā -pe- jāti hetu, jarāmaraṇaṃ hetusamuppannaṃ. ubhopete dhammā hetusamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ jāti hetu, jarāmaraṇaṃ hetusamuppannaṃ, ubhopete dhammā hetusamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "avijjā paṭicca, saṅkhārā paṭiccasamuppannā. ubhopete dhammā paṭiccasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ avijjā paṭicca, saṅkhārā paṭiccasamuppannā. ubhopete dhammā paṭiccasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."}
+   ],
+   "footnotes": []},
+  {"pageNum": 98,
+   "entries": [
+    {"type": "paragraph", "text": "saṅkhārā paṭicca, viññāṇaṃ paṭiccasamuppannaṃ, -pe- viññāṇaṃ paṭicca, nāmarūpaṃ paṭiccasamuppannaṃ -pe- nāmarūpaṃ paṭicca, saḷāyatanaṃ paṭiccasamuppannaṃ -pe- saḷāyatanaṃ paṭicca, phasso paṭiccasamuppannaṃ -pe- phasso paṭicca, vedanā paṭiccasamuppannā -pe- vedanā paṭicca, taṇhā paṭiccasamuppannā -pe- taṇhā paṭicca, upādānaṃ paṭiccasamuppannaṃ -pe- upādānaṃ paṭicca, bhavo paṭiccasamuppanno -pe- bhavo paṭicca, jāti paṭiccasamuppannā -pe- jāti paṭicca, jarā maraṇaṃ paṭiccasamuppannaṃ, ubhopete dhammā paṭiccasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ jāti paṭicca, jarāmaraṇaṃ paṭiccasamuppannaṃ, ubhopete dhammā paṭiccasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "avijjā paccayo, saṅkhārā paccayasamuppannā, ‘ubhopete dhammā paccayasamuppannā’ti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ avijjā paccayo, saṅkhārā paccayasamuppannā, ubhopete dhammā paccayasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "saṅkhārā paccayo,{1} viññāṇaṃ paccayasamuppannaṃ -pe- viññāṇaṃ paccayo, nāmarūpaṃ paccayasamuppannaṃ -pe- nāmarūpaṃ paccayo, saḷāyatanaṃ paccayasamuppannaṃ -pe- saḷāyatanaṃ paccayo, phasso paccayasamuppanno -pe- phasso paccayo, vedanā paccayasamuppannā -pe- vedanā paccayo, taṇhā paccayasamuppannā -pe- taṇhā paccayo, upādānaṃ paccayasamuppannaṃ -pe- upādānaṃ paccayo, bhavo paccayasamuppanno -pe- bhavo paccayo, jāti paccayasamuppannā -pe- jāti paccayo, jarāmaraṇaṃ paccayasamuppannaṃ, ubhopete dhammā paccayasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ. atītampi addhānaṃ anāgatampi addhānaṃ jāti paccayo, jarāmaraṇaṃ paccayasamuppannaṃ, ubhopete dhammā paccayasamuppannāti paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "paragraph", "text": "purimakammabhavasmiṃ moho avijjā, āyūhanā{2} saṅkhārā, nikanti taṇhā, upagamanaṃ upādānaṃ, cetanā bhavo, ime pañca dhammā purimakammabhavasmiṃ idha paṭisandhiyā paccayā."},
+    {"type": "paragraph", "text": "idha paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ, pasādo āyatanaṃ, phuṭṭho phasso, vedayitaṃ vedanā, ime pañca dhammā idhūpapattibhavasmiṃ pure katassa kammassa paccayā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paccayā – machasaṃ, __vasi__"},
+    {"type": "footnote", "text": "2. āyuhanā – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 100,
+   "entries": [
+    {"type": "paragraph", "text": "idha paripakkattā āyatanānaṃ moho avijjā, āyūhanā saṅkhārā, nikanti taṇhā, upagamanaṃ upādānaṃ, cetanā bhavo, ime pañca dhammā idha kammabhavasmiṃ āyatiṃ paṭisandhiyā paccayā."},
+    {"type": "paragraph", "text": "āyatiṃ{1} paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ, pasādo āyatanaṃ, phuṭṭho phasso, vedayitaṃ vedanā, ime pañca dhammā āyatiṃ upapattibhavasmiṃ idha katassa kammassa paccayā."},
+    {"type": "paragraph", "text": "iti ime{2} catusaṅkhepe tayo addhe vīsatiyā ākārehi tisandhiṃ paṭiccasamuppādaṃ jānāti, passati, aññāti, paṭivijjhati. taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati: paccayapariggahe paññā dhammaṭṭhitiñāṇaṃ."},
+    {"type": "centered", "text": "dhammaṭṭhitiñāṇaniddeso", "level": 1},
+    {"type": "heading", "text": "5. sammasanañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ atītānāgatapaccuppannānaṃ dhammānaṃ saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ:"},
+    {"type": "paragraph", "text": "yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre vā santike vā, sabbaṃ rūpaṃ aniccato vavattheti, ekaṃ sammasanaṃ. dukkhato vavattheti, ekaṃ sammasanaṃ, anattato vavattheti, ekaṃ sammasanaṃ."},
+    {"type": "paragraph", "text": "yā kāci vedanā -pe- yā kāci saññā -pe- ye keci saṅkhārā -pe- yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ aniccato vavattheti, ekaṃ sammasanaṃ. dukkhato vavattheti, ekaṃ sammasanaṃ. anattato vavattheti, ekaṃ sammasanaṃ."},
+    {"type": "paragraph", "text": "cakkhuṃ -pe- jarāmaraṇaṃ atītānāgatapaccuppannaṃ aniccato vavattheti, ekaṃ sammasanaṃ. dukkhato vavattheti, ekaṃ sammasanaṃ. anattato vavattheti, ekaṃ sammasanaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. āyati – syā, __vasī__"},
+    {"type": "footnote", "text": "2. itime – syā"}
+   ]},
+  {"pageNum": 102,
+   "entries": [
+    {"type": "paragraph", "text": "rūpaṃ atītānāgatapaccuppannaṃ aniccaṃ khayaṭṭhena, dukkhaṃ bhayaṭṭhena, anattā asārakaṭṭhenā’ti saṅkhipitthā vavatthāne paññā sammasane ñāṇaṃ, ‘vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ -pe- cakkhuṃ -pe- jarāmaraṇaṃ atītānāgatapaccuppannaṃ aniccaṃ khayaṭṭhena, dukkhaṃ bhayaṭṭhena, anattā asārakaṭṭhenā’ti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "rūpaṃ atītānāgatapaccuppannaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhamma’nti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ, ‘vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ -pe- cakkhuṃ -pe- jarāmaraṇaṃ atītānāgatapaccuppannaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhamma’nti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "jātipaccayā jarāmaraṇaṃ, asati jātiyā natthi jarāmaraṇa’nti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ, atītampi addhānaṃ anāgatampi addhānaṃ jātipaccayā jarāmaraṇaṃ, asati jātiyā natthi jarāmaraṇa’nti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "bhavapaccayā jāti, asati -pe- upādānapaccayā bhavo, asati -pe- taṇhāpaccayā upādānaṃ, asati -pe- vedanāpaccayā taṇhā, asati -pe- phassapaccayā vedanā, asati -pe- saḷāyatanapaccayā phasso, asati -pe- nāmarūpapaccayā saḷāyatanaṃ, asati -pe- viññāṇapaccayā nāmarūpaṃ, asati -pe- saṅkhārapaccayā viññāṇaṃ, asati saṅkhāresu -pe- avijjāpaccayā saṅkhārā, asati avijjāya natthi saṅkhārā’ti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘atītampi addhānaṃ anāgatampi addhānaṃ avijjāpaccayā saṅkhārā, asati avijjāya natthi saṅkhārā’ti saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati. ‘atītānāgatapaccuppannānaṃ dhammānaṃ saṅkhipitvā vavatthāne paññā sammasane ñāṇaṃ’."},
+    {"type": "centered", "text": "sammasanañāṇaniddeso.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 104,
+   "entries": [
+    {"type": "heading", "text": "6. udayabbayañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ paccuppannānaṃ dhammānaṃ viparināmānupassane paññā udayabbayānupassane ñāṇaṃ:"},
+    {"type": "paragraph", "text": "jātaṃ rūpaṃ paccuppannaṃ, tassa nibbattilakkhaṇaṃ udayo, vipariṇāma lakkhaṇaṃ vayo, anupassanā ñāṇaṃ."},
+    {"type": "paragraph", "text": "jātā vedanā -pe- jātā saññā -pe- jātā saṅkhārā -pe- jātaṃ viññāṇaṃ -pe- jātaṃ cakkhu -pe- jāto bhavo paccuppanno, tassa nibbattilakkhaṇaṃ udayo, vipariṇāmalakkhaṇaṃ vayo, anupassanā ñāṇaṃ."},
+    {"type": "paragraph", "text": "pañcannaṃ khandhānaṃ udayaṃ passanto kati lakkhaṇāni passati, vayaṃ passanto kati lakkhaṇāni passati, udayabbayaṃ passanto kati lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "pañcannaṃ khandhānaṃ udayaṃ passanto pañca vīsati lakkhaṇāni passati, vayaṃ passanto pañcavīsati lakkhaṇāni passati, udayabbayaṃ passanto paññāsa lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "rūpakkhandhassa udayaṃ passanto kati lakkhaṇāni passati, vayaṃ passanto kati lakkhaṇāni passati, udayabbayaṃ passanto kati lakkhaṇāni passati. vedanākkhandhassa -pe- saññākkhandhassa -pe- saṅkhārakkhandhassa -pe- viññāṇakkhandhassa udayaṃ passanto kati lakkhaṇāni passati, vayaṃ passanto kati lakkhaṇāni passati, udayabbayaṃ passanto kati lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "rūpakkhandhassa udayaṃ passanto pañca lakkhaṇāni passati, vayaṃ passanto pañca lakkhaṇāni passati, udayabbayaṃ passanto dasa lakkhaṇāni passati. vedanākkhandhassa -pe- saññākkhandhassa -pe- saṅkhārakkhandhassa -pe- viññāṇakkhandhassa udayaṃ passanto pañca lakkhaṇāni passati, vayaṃ passanto pañca lakkhaṇāni passati, udayabbayaṃ passanto dasa lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "rūpakkhandhassa udayaṃ passanto katamāni pañca lakkhaṇāni passati: ‘avijjāsamudayā rūpasamudayo’ti paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati, ‘taṇhāsamudayā rūpasamudayo’ti paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati, ‘kammasamudayā rūpasamudayo’ti paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati, ‘āhārasamudayā rūpasamudayo’ti paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati, nibbattilakkhaṇaṃ passantopi rūpakkhandhassa udayaṃ passati. rūpakkhandhassa udayaṃ passanto imāni pañca lakkhaṇāni passati."}
+   ],
+   "footnotes": []},
+  {"pageNum": 106,
+   "entries": [
+    {"type": "paragraph", "text": "vayaṃ passanto katamāni pañcalakkhaṇāni passati: avijjānirodhā rūpanirodho’ti paccayanirodhaṭṭhena rūpakkhandhassa vayaṃ passati, ‘taṇhānirodhā rūpanirodho’ti paccayanirodhaṭṭhena rūpakkhandhassa vayaṃ passati, ‘kammanirodhā rūpanirodho’ti paccayanirodhaṭṭhena rūpakkhandhassa vayaṃ passati, ‘āhāranirodhā rūpanirodho’ti paccayanirodhaṭṭhena rūpakkhandhassa vayaṃ passati, vipariṇāmalakkhaṇaṃ passantopi rūpakkhandhassa vayaṃ passati, rūpakkhandhassa vayaṃ passanto imāni pañca lakkhaṇāni passati:"},
+    {"type": "paragraph", "text": "udayabbayaṃ passanto imāni dasa lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "vedanākkhandhassa udayaṃ passanto katamāni pañca lakkhaṇāni passati. ‘avijjāsamudayā vedanāsamudayo’ti paccayasamudayaṭṭhena vedanākkhandhassa udayaṃ passati, ‘taṇhāsamudayā vedanāsamudayo’ti paccayasamudayaṭṭhena vedanākkhandhassa udayaṃ passati, ‘kammasamudayā vedanāsamudayo’ti paccayasamudayaṭṭhena vedanākkhandhassa udayaṃ passati, ‘phassasamudayā vedanāsamudayo’ti paccayasamudayaṭṭhena vedanākkhandhassa udayaṃ passati, nibbattilakkhaṇaṃ passantopi vedanākkhandhassa udayaṃ passati. vedanākkhandhassa udayaṃ passanto imāni pañca lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "vayaṃ passanto katamāni pañcalakkhaṇāni passati: ‘avijjānirodhā vedanānirodho’ti paccayanirodhaṭṭhena vedanākkhandhassa vayaṃ passati, ‘taṇhānirodhā vedanānirodho’ti paccayanirodhaṭṭhena vedanākkhandhassa vayaṃ passati, ‘kammanirodhā vedanānirodho’ti paccayanirodhaṭṭhena vedanākkhandhassa vayaṃ passati, phassanirodhā vedanānirodho’ti paccayanirodhaṭṭhena vedanākkhandhassa vayaṃ passati, vipariṇāmalakkhaṇaṃ passantopi vedanākkhandhassa vayaṃ passati. vedanākkhandhassa vayaṃ passanto imāni pañca lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "udayabbayaṃ passanto imāni dasa lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "saññākkhandhassa -pe- saṅkhārakkhandhassa -pe- viññāṇakkhandhassa udayaṃ passanto katamāni pañca lakkhaṇāni passati. ‘avijjāsamudayā viññāṇasamudayo’ti paccayasamudayaṭṭhena viññāṇakkhandhassa udayaṃ passati, ‘taṇhāsamudayā viññāṇasamudayo’ti paccayasamudayaṭṭhena viññāṇakkhandhassa udayaṃ passati, ‘kammasamudayā viññāṇasamudayo’ti paccayasamudayaṭṭhena viññāṇakkhandhassa udayaṃ passati, ‘nāmarūpasamudayā viññāṇasamudayo’ti paccayasamudayaṭṭhena viññāṇakkhandhassa udayaṃ passati, nibbattilakkhaṇaṃ passantopi viññāṇakkhandhassa udayaṃ passati. viññāṇakkhandhassa udayaṃ passanto imāni pañca lakkhaṇāni passati."}
+   ],
+   "footnotes": []},
+  {"pageNum": 108,
+   "entries": [
+    {"type": "paragraph", "text": "vayaṃ passanto katamāni pañca lakkhaṇāni passati: ‘avijjānirodhā viññāṇanirodho’ti paccayanirodhaṭṭhena viññāṇakkhandhassa vayaṃ passati, ‘taṇhānirodhā viññāṇanirodho’ti paccayanirodhaṭṭhena viññāṇakkhandhassa vayaṃ passati, ‘kammanirodhā viññāṇanirodho’ti paccayanirodhaṭṭhena viññāṇakkhandhassa vayaṃ passati, ‘nāmarūpanirodhā viññāṇanirodho’ti paccayanirodhaṭṭhena viññāṇakkhandhassa vayaṃ passati, vipariṇāmalakkhaṇaṃ passantopi viññāṇakkhandhassa vayaṃ passati. viññāṇakkhandhassa vayaṃ passanto imāni pañcalakkhaṇāni passati."},
+    {"type": "paragraph", "text": "udayabbayaṃ passanto imāni dasa lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "pañcannaṃ khandhānaṃ udayaṃ passanto imāni pañcavīsati lakkhaṇāni passati. vayaṃ passanto imāni pañcavīsati lakkhaṇāni passati. udayabbayaṃ passanto imāni paññāsa{1} lakkhaṇāni passati."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ pajānanaṭṭhena paññā. tena vuccati: paccuppannānaṃ dhammānaṃ viparināmānupassane paññā udayabbayānupassane ñāṇaṃ."},
+    {"type": "paragraph", "text": "rūpakkhandho āhārasamudayo,{2} vedanā saññā saṅkhārā{3} tayo khandhā phassasamudayā, viññāṇakkhandho nāmarūpasamudayo{4}."},
+    {"type": "centered", "text": "udayabbayañāṇaniddeso", "level": 1},
+    {"type": "heading", "text": "7. bhaṅgānupassanāñāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ ārammaṇaṃ paṭisaṅkhā bhaṅgānupassane paññā vipassane ñāṇaṃ:"},
+    {"type": "paragraph", "text": "rūpārammaṇatā cittaṃ uppajjitvā bhijjati, taṃ ārammaṇaṃ paṭisaṅkhā tassa cittassa bhaṅgaṃ anupassati."},
+    {"type": "paragraph", "text": "**anupassatī**ti kathaṃ anupassati: aniccato anupassati, no niccato. dukkhato anupassati, no sukhato. anattato anupassati, no attato. nibbindati, no nandati. virajjati, no rajjati. nirodheti, no samudeti paṭinissajjati, no ādiyati."},
+    {"type": "paragraph", "text": "aniccato anupassanto niccasaññaṃ pajahati, dukkhato anupassanto sukhasaññaṃ pajahati, anattato anupassanto attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paññasaṃ – syā"},
+    {"type": "footnote", "text": "2. rūpakkhandhā āhārasamudayā – syā"},
+    {"type": "footnote", "text": "3. ... saṅkhārāti sesā – __vasi__, syā"},
+    {"type": "footnote", "text": "4. ciññāṇakkhandhā nāmarūpasamudayā – __vasi__, syā"}
+   ]},
+  {"pageNum": 110,
+   "entries": [
+    {"type": "paragraph", "text": "vedanārammaṇatā -pe- saññārammaṇatā -pe- saṅkhārārammaṇatā -pe- viññāṇārammaṇatā -pe- cakkhārammaṇatā{1} -pe- jarāmaraṇārammaṇatā cittaṃ uppajjitvā bhijjati, taṃ ārammaṇaṃ paṭisaṅkhā tassa cittassa bhaṅgaṃ anupassati."},
+    {"type": "paragraph", "text": "**anupassatī**ti kathaṃ anupassati: aniccato anupassati, no niccato. dukkhato anupassati, no sukhato. anattato anupassati, no attato. nibbindati, no nandati. virajjati, no rajjati. nirodheti, no samudeti. paṭinissajjati, no ādiyati."},
+    {"type": "paragraph", "text": "aniccato anupassanto niccasaññaṃ pajahati, dukkhato anupassanto sukhasaññaṃ pajahati, anattato anupassanto attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati."},
+    {"type": "gatha", "text": "1. vatthusaṅkamanā ceva saññāya{2} ca vivaṭṭanā\nāvajjanābalaṃ ceva paṭisaṅkhā vipassanā.", "level": 1},
+    {"type": "gatha", "text": "2. ārammaṇaṃ{3} anvayena ubho ekavavatthanā\nnirodhe adhimuttatā{4} cayalakkhaṇavipassanā.", "level": 1},
+    {"type": "gatha", "text": "3. ārammaṇañca paṭisaṅkhā bhaṅgañca anupassati\nsuññato ca upaṭṭhānaṃ adhipaññāvipassanā.", "level": 1},
+    {"type": "gatha", "text": "4. kusalo tīsu anupassanāsu catasso ca{5} vipassanāsu\ntayo upaṭṭhānakusalatā nānādiṭṭhisu na kampatī’ti.", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati: ‘ārammaṇaṃ paṭisaṅkhā bhaṅgānupassane paññā vipassane ñāṇaṃ."},
+    {"type": "centered", "text": "bhaṅgānupassanāñāṇanidedaso.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cakkhu, cakkhuṃ – sabbattha"},
+    {"type": "footnote", "text": "2. paññāya – machasaṃ, visu, PTS"},
+    {"type": "footnote", "text": "3. ārammaṇā – __vasi__, PTS; ārammaṇavasenāpi – visu"},
+    {"type": "footnote", "text": "4. avimuttatā – PTS"},
+    {"type": "footnote", "text": "5. catusuca – syā; catusu ca – PTS"}
+   ]},
+  {"pageNum": 112,
+   "entries": [
+    {"type": "heading", "text": "8. ādīnavañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ:"},
+    {"type": "paragraph", "text": "‘uppādo bhaya’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ. ‘pavattaṃ bhaya’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ, ‘nimittaṃ bhaya’nti -pe- ‘āyūhanā{1} bhaya’nti -pe- ‘paṭisandhi bhaya’nti -pe- ‘gati bhaya’nti -pe- ‘nibbatti bhaya’nti -pe- ‘upapatti bhaya’nti -pe- ‘jāti bhaya’nti -pe- ‘jarā bhaya’nti -pe- ‘vyādhi bhaya’nti -pe- ‘maraṇaṃ bhaya’nti -pe- ‘soko bhaya’nti -pe- ‘paridevo bhaya’nti -pe- ‘upāyāso bhaya’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘anuppādo khema’nti santipade ñāṇaṃ, ‘appavattaṃ khema’nti santipade ñāṇaṃ -pe- anupāyāso khema’nti santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo bhayaṃ, anuppādo khema’nti santipade ñāṇaṃ, ‘pavattaṃ bhayaṃ, appavattaṃ khema’nti santipade ñāṇaṃ -pe- ‘upāyāso bhayaṃ, anupāyāso khema’nti, santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "’uppādo dukkha’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ, ‘pavattaṃ dukkha’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ -pe- ‘upāyāso dukkha’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "paragraph", "text": "anuppādo sukha’nti santipade ñāṇaṃ, ‘appavattaṃ sukha’nti santipade ñāṇaṃ -pe- ‘anupāyāso sukha’nti santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo dukkhaṃ, anuppādo sukha’nti santipade ñāṇaṃ, ‘pavattaṃ dukkhaṃ, appavattaṃ sukha’nti santipade ñāṇaṃ -pe- ‘upāyāso dukkhaṃ, anupāyāso sukha’nti santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo sāmisa’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ, ‘pavattaṃ sāmisa’nti bhayatupaṭṭhāne paññā -pe- ‘upāyāso sāmisa’nti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘anuppādo nirāmisa’nti santipade ñāṇaṃ, ‘appavattaṃ nirāmisa’nti santipade ñāṇaṃ, -pe- ‘anupāyāso nirāmisa’nti santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo sāmisaṃ, anuppādo nirāmisa’nti santipade ñāṇaṃ, ‘pavattaṃ sāmisaṃ, appavattaṃ nirāmisa’nti santipade ñāṇaṃ -pe- ‘upāyāso sāmisaṃ, anupāyāso nirāmisa’nti santipade ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. āyūhanā – machasaṃ, syā, PTS"}
+   ]},
+  {"pageNum": 114,
+   "entries": [
+    {"type": "paragraph", "text": "‘uppādo saṅkhārā’ti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ, ‘pavattaṃ saṅkhārā’ti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ -pe- ‘upāyāso saṅkhārā’ti bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘anuppādo nibbāna’nti santipade ñāṇaṃ, ‘appavattaṃ nibbāna’nti santipade ñāṇaṃ, -pe- ‘anupāyāso nibbāna’nti santipade ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo saṅkhārā, anuppādo nibbāna’nti santipade ñāṇaṃ, ‘pavattaṃ saṅkhārā appavattaṃ nibbāna’nti santipade ñāṇaṃ -pe- ‘upāyāso saṅkhārā, anupāyāso nibbāna’nti santipade ñāṇaṃ."},
+    {"type": "gatha", "text": "1. uppādañca pavattañca nimittaṃ dukkhanti passati\nāyūhanaṃ paṭisandhiṃ ñāṇaṃ ādīnave idaṃ", "level": 1},
+    {"type": "gatha", "text": "2. anuppādaṃ appavattaṃ animittaṃ sukhanti ca\nanāyūhanaṃ appaṭisandhiṃ{1} ñāṇaṃ santipade idaṃ", "level": 1},
+    {"type": "gatha", "text": "3. idaṃ ādīnave ñāṇaṃ pañcaṭṭhānesu jāyati\npañcaṭṭhāne santipade dasa ñāṇe pajānāti,\ndvinnaṃ ñāṇānaṃ kusalatā nānādiṭṭhisu na kampatī’ti.", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati. bhayatupaṭṭhāne paññā ādīnave ñāṇaṃ."},
+    {"type": "centered", "text": "ādīnavañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "9. muñcitukamyatāñāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ:"},
+    {"type": "paragraph", "text": "uppādaṃ{2} muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ.{3} muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, nimittaṃ muñcitukamyatā -pe- āyūhanaṃ muñcitukamyatā -pe- paṭisandhiṃ muñcitukamyatā -pe- gatiṃ muñcitukamyatā -pe- nibbattiṃ muñcitukamyatā -pe- upapattiṃ muñcitukamyatā -pe- jātiṃ muñcitukamyatā -pe- jaraṃ muñcitukamyatā -pe- vyādhiṃ muñcitukamyatā -pe- maraṇaṃ muñcitukamyatā -pe- sokaṃ muñcitukamyatā -pe- paridevaṃ muñcitukamyatā -pe- upāyāsaṃ muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. anāyūhappaṭisandhi – visu"},
+    {"type": "footnote", "text": "2. uppādamuñci. . . – syā"},
+    {"type": "footnote", "text": "3. pavattamuñcitu..... (icacādi) – syā"}
+   ]},
+  {"pageNum": 116,
+   "entries": [
+    {"type": "paragraph", "text": "‘uppādo dukkha’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. ‘pavattaṃ dukkha’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, -pe- ‘upāyāso dukkha’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo bhaya’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. ‘pavattaṃ bhaya’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, -pe- upāyāso bhaya’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo sāmisa’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. ‘pavattaṃ sāmisa’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, -pe- ‘upāyāso sāmisa’nti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."},
+    {"type": "paragraph", "text": "‘uppādo saṅkhārā’ti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. ‘pavattaṃ saṅkhārā’ti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, -pe- ‘upāyāso saṅkhārā’ti muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ."},
+    {"type": "paragraph", "text": "uppādo saṅkhārā, te saṅkhāre ajjhupekkhatīti saṅkhārupekkhā. ye ca saṅkhārā yā ca upekkhā ubhopete saṅkhārā, te saṅkhāre ajjhupekkhatīti saṅkhārupekkhā."},
+    {"type": "paragraph", "text": "pavattaṃ saṅkhārā -pe- nimittaṃ saṅkhārā -pe- āyūhanā saṅkhārā -pe- paṭisandhi saṅkhārā -pe- gati saṅkhārā -pe- nibbatti saṅkhārā -pe- upapatti saṅkhārā -pe- jāti saṅkhārā -pe- jarā saṅkhārā -pe- byādhi saṅkhārā -pe- maraṇaṃ saṅkhārā -pe- soko saṅkhārā -pe- paridevo saṅkhārā -pe- upāyāso saṅkhārā, te saṅkhāre ajjhupekkhatīti saṅkhārupekkhā. ye ca saṅkhārā yā ca upekkhā ubhopete saṅkhārā, te saṅkhāre ajjhupekkhatīti saṅkhārupekkhā."},
+    {"type": "paragraph", "text": "katīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti: aṭṭhahākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti."},
+    {"type": "paragraph", "text": "puthujjanassa katīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti, sekkhassa katīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti, vītarāgassa katīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti:"}
+   ],
+   "footnotes": []},
+  {"pageNum": 118,
+   "entries": [
+    {"type": "paragraph", "text": "puthujjanassa dvīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti, sekkhassa tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti, vītarāgassa tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti:"},
+    {"type": "paragraph", "text": "puthujjanassa katamehi dvīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti, puthujjano saṅkhārupekkhaṃ abhinandati vā, vipassati vā puthujjanassa imehi dvīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti."},
+    {"type": "paragraph", "text": "sekkhassa katamehi tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti: sekkho saṅkhārupekkhaṃ abhinandati vā vipassati vā paṭisaṅkhāya vā phalasamāpattiṃ samāpajjati, sekkhassa imehi tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti."},
+    {"type": "paragraph", "text": "vītarāgassa katamehi tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti: vītarāgo saṅkhārupekkhā vipassati vā, paṭisaṅkhāya vā phalasamāpattiṃ samāpajjati, tadajjhupekkhitvā suññatavihārena vā animittavihārena vā appaṇihitavihārena vā viharati; vītarāgassa imehi tīhākārehi saṅkhārupekkhāya cittassa abhinīhāro hoti."},
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca saṅkhārupekkhāya cittassa abhinīhāro ekattaṃ hoti: puthujjanassa saṅkhārupekkhaṃ abhinandato cittaṃ kilissati, bhāvanāya paripantho hoti, paṭivedhassa antarāyo hoti, āyatiṃ paṭisandhiyā paccayo hoti, sekkhassapi saṅkhārupekkhaṃ abhinandato cittaṃ kilissati, bhāvanāya paripantho hoti, uttariṃ paṭivedhassa antarāyo hoti, āyatiṃ paṭisandhiyā paccayo hoti. evaṃ puthujjanassa ca sekkhassa ca saṅkhārupekkhāya cittassa abhinīhāro ekattaṃ hoti abhinandanaṭṭhena."},
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro ekattaṃ hoti: puthujjano saṅkhārupekkhaṃ aniccatopi dukkhatopi anattatopi vipassati, sekkhopi saṅkhārupekkhaṃ aniccatopi dukkhatopi anattatopi vipassati. vītarāgopi saṅkhārupekkhaṃ aniccatopi dukkhatopi anattatopi vipassati evaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro ekattaṃ hoti abhinīhāraṭṭhena."},
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti: puthujjanassa saṅkhārupekkhā kusalā hoti, sekkhassa saṅkhārupekkhā kusalā hoti, vītarāgassa saṅkhārupekkhā avyākatā hoti. evaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti kusalābyākataṭṭhena."}
+   ],
+   "footnotes": []},
+  {"pageNum": 120,
+   "entries": [
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti: puthujjanassa saṅkhārupekkhā kiñci kāle suviditā hoti, kiñci kāle na suviditā hoti, sekkhassapi saṅkhārupekkhā kiñci kāle suviditā hoti, kiñci kāle na suviditā hoti, vītarāgassa saṅkhārupekkhā accantaṃ suviditā hoti. evaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti viditaṭṭhena ca aviditaṭṭhena ca."},
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti: puthujjano saṅkhārupekkhaṃ{1}, atittattā vipassati, sekkhopi saṅkhārupekkhaṃ{1} atittattā vipassati, vītarāgo saṅkhārupekkhaṃ tittattā vipassati. evaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti tittaṭṭhena ca atittaṭṭhena ca."},
+    {"type": "paragraph", "text": "kathaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti: puthujjano saṅkhārupekkhaṃ tiṇṇaṃ saṃyojanānaṃ pahānāya sotāpattimaggaṃ paṭilābhatthāya vipassati, sekkho saṅkhārupekkhaṃ tiṇṇaṃ saṃyojanānaṃ pahīnattā uttaripaṭilābhatthāya vipassati, vītarāgo saṅkhārupekkhaṃ sabbakilesānaṃ pahīnattā diṭṭhadhammasukhavihāratthāya vipassati. evaṃ puthujjanassa ca sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa anīhāro nānattaṃ hoti pahīnaṭṭhena ca appahīnaṭṭhena ca."},
+    {"type": "paragraph", "text": "kathaṃ sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti: sekkho saṅkhārupekkhaṃ abhinandati vā, vipassati vā, paṭisaṅkhāya vā, phalasamāpattiṃ samāpajjati; vītarāgo saṅkhārupekkhaṃ vipassati vā, paṭisaṅkhāya vā phalasamāpattiṃ samāpajjati, tadajjhupekkhitvā suññatavihārena vā animittavihārena vā appaṇihitavihārena vā viharati. evaṃ sekkhassa ca vītarāgassa ca saṅkhārupekkhāya cittassa abhinīhāro nānattaṃ hoti vihārasamāpattaṭṭhena."},
+    {"type": "paragraph", "text": "kati saṅkhārupekkhā samathavasena uppajjanti, kati saṅkhārupekkhā vipassanāvasena uppajjanti: aṭṭhasaṅkhārupekkhā samathavasena uppajjanti, dasa saṅkhārupekkhā vipassanāvayena uppajjanti."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. saṅkhārupekkhā – syā"}
+   ]},
+  {"pageNum": 122,
+   "entries": [
+    {"type": "paragraph", "text": "katamā aṭṭha saṅkhārupekkhā samathavasena uppajjanti: paṭhamaṃ jhānaṃ{1} paṭilābhatthāya nīvaraṇe paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, dutiyaṃ jhānaṃ paṭilābhatthāya vitakkavicāre paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, tatiyaṃ jhānaṃ paṭilābhatthāya pītiṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, catutthaṃ jhānaṃ paṭilābhatthāya sukhadukkhe paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, ākāsānañcāyatanasamāpattiṃ paṭilābhatthāya rūpasaññaṃ paṭighasaññaṃ nānattasaññaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, viññāṇañcāyatanasamāpattiṃ paṭilābhatthāya ākāsānañcāyatanasaññaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, ākiñcaññāyatanasamāpattiṃ paṭilābhatthāya viññāṇañcāyatana saññaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya ākiñcaññāyatana saññaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. imā aṭṭha saṅkhārupekkhā samathavasena uppajjanti."},
+    {"type": "paragraph", "text": "katamā dasa saṅkhārupekkhā vipassanāvasena uppajjanti: sotāpattimaggaṃ paṭilābhatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ{2} paṭisandhiṃ gatiṃ nibbattiṃ upapattiṃ jātiṃ jaraṃ vyādhiṃ maraṇaṃ sokaṃ paridevaṃ upāyāsaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, sotāpattiphalasamāpattatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ -pe- upāyāsaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ, sakadāgāmimaggaṃ paṭilābhatthāya -pe- sakadāgāmiphalasamāpattatthāya -pe- anāgāmimaggaṃ paṭilābhatthāya -pe- anāgāmiphalasamāpattatthāya -pe- arahattamaggaṃ paṭilābhatthāya -pe- arahattaphalasamāpattatthāya -pe- suññatavihārasamāpattatthāya -pe- animittavihārasamāpattatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ gatiṃ nibbattiṃ upapattiṃ jātiṃ jaraṃ vyādhiṃ maraṇaṃ sokaṃ paridevaṃ upāyāsaṃ paṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ. imā dasa saṅkhārupekkhā vipassanāvasena uppajjanti."},
+    {"type": "paragraph", "text": "kati saṅkhārupekkhā kusalā, kati akusalā, kati abyākatā: paṇṇarasa saṅkhārupekkhā kusalā, tisso saṅkhārupekkhā abyākatā. natthi saṅkhārupekkhā akusalā."},
+    {"type": "gatha", "text": "1. “paṭisaṅkhāsantiṭṭhanā paññā aṭṭha cittassa gocarā\nputhujjanassa dve honti tayo sekkhassa gocarā\ntayo ca vītarāgassa yehi cittaṃ vivaṭṭati.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paṭhamajjhānaṃ – PTS"},
+    {"type": "footnote", "text": "2. āyūhanaṃ – syā, PTS"}
+   ]},
+  {"pageNum": 124,
+   "entries": [
+    {"type": "gatha", "text": "2. aṭṭha samādhissa paccayā dasa ñāṇassa gocarā\naṭṭhārasa saṅkhārupekkhā tiṇṇaṃ vimokkhāna paccayā.", "level": 1},
+    {"type": "gatha", "text": "3. ime aṭṭhārasākārā paññā yassa paricitā{1}\nkusalo saṅkhārupekkhāsu nānādiṭṭhisu na kampatī”ti.", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati ‘muñcitukamyatāpaṭisaṅkhāsantiṭṭhanā paññā saṅkhārupekkhāsu ñāṇaṃ’."},
+    {"type": "centered", "text": "saṅkhārupekkhāñāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "10. gotrabhūñāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ bahiddhā vuṭṭhānavivaṭṭane paññā gotrabhū ñāṇaṃ:"},
+    {"type": "paragraph", "text": "uppādaṃ abhibhuyyatīti gotrabhū, pavattaṃ abhibhuyyatīti gotrabhū, nimittaṃ abhibhuyyatīti gotrabhū, āyūhanaṃ abhibhuyyatīti gotrabhū, paṭisandhiṃ abhibhuyyatīti gotrabhū, gatiṃ abhibhuyyatīti gotrabhū, nibbattiṃ abhibhuyyatīti gotrabhū, upapattiṃ abhibhuyyatīti gotrabhū, jātiṃ abhibhuyyatīti gotrabhū, jaraṃ abhibhuyyatīti gotrabhū, vyādhiṃ abhibhuyyatīti gotrabhū, maraṇaṃ abhibhuyyatīti gotrabhū, sokaṃ abhibhuyyatīti gotrabhū, paridevaṃ abhibhuyyatīti gotrabhū, upāyāsaṃ abhibhuyyatīti gotrabhū, bahiddhā saṅkhāranimittaṃ abhibhuyyatīti gotrabhū."},
+    {"type": "paragraph", "text": "anuppādaṃ pakkhandatīti gotrabhū, appavattaṃ pakkhandatīti gotrabhū -pe- nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū."},
+    {"type": "paragraph", "text": "uppādaṃ abhibhuyyitvā anuppādaṃ pakkhandatīti gotrabhū, pavattā abhibhuyyitvā appavattaṃ pakkhandatīti gotrabhū, nimittaṃ abhibhuyyitvā animittaṃ pakkhandatīti gotrabhū -pe- bahiddhā saṅkhāra nimittaṃ abhibhuyyitvā nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū."},
+    {"type": "paragraph", "text": "uppādā vuṭṭhātīti gotrabhū, pavattā vuṭṭhātīti gotrabhū, nimittā vuṭṭhātīti gotrabhū, āyūhanā vuṭṭhātīti gotrabhū, paṭisandhiyā vuṭṭhātīti gotrabhū, gatiyā vuṭṭhātīti gotrabhū, nibbattiyā vuṭṭhātīti gotrabhū, upapattiyā vuṭṭhātīti gotrabhū, jātiyā vuṭṭhātīti gotrabhū, jarāya vuṭṭhātīti gotrabhū byādhimhā vuṭṭhātīti gotrabhū, maraṇā vuṭṭhātīti gotrabhū, sokā vuṭṭhātīti gotrabhū, paridevā vuṭṭhātīti gotrabhū, upāyāsā vuṭṭhātīti gotrabhū, bahiddhā saṅkhāranimittā vuṭṭhātīti gotrabhū."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paricavītā – machasaṃ"}
+   ]},
+  {"pageNum": 126,
+   "entries": [
+    {"type": "paragraph", "text": "anuppādaṃ pakkhandatīti gotrabhū, appavattaṃ pakkhandatīti gotrabhū, -pe- nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū,"},
+    {"type": "paragraph", "text": "uppādā vuṭṭhahitvā anuppādaṃ pakkhandatīti gotrabhū, pavattā vuṭṭhahitvā appavattaṃ pakkhandatīti gotrabhū, nimittā vuṭṭhahitvā animittaṃ pakkhandatīti gotrabhū, āyūhanā vuṭṭhahitvā anāyūhanaṃ pakkhandatīti gotrabhū, paṭisandhiyā vuṭṭhahitvā appaṭi sandhiṃ pakkhandatīti gotrabhū, gatiyā vuṭṭhahitvā agatiṃ pakkhandatīti gotrabhū, nibbattiyā vuṭṭhahitvā anibbattiṃ pakkhandatīti gotrabhū, upapattiyā vuṭṭhahitvā anupapattiṃ pakkhandatīti gotrabhū, jātiyā vuṭṭhahitvā ajātiṃ pakkhandatīti gotrabhū, jarāya vuṭṭhahitvā ajaraṃ pakkhandatīti gotrabhū, byādhimhā vuṭṭhahitvā abyādhiṃ pakkhandatīti gotrabhū, maraṇā vuṭṭhahitvā amaraṇaṃ pakkhandatīti gotrabhū, sokā vuṭṭhahitvā asokaṃ pakkhandatīti gotrabhū, paridevā vuṭṭhahitvā aparidevaṃ pakkhandatīti gotrabhū, upāyāsā vuṭṭhahitvā anupāyāsaṃ pakkhandatīti gotrabhū, bahiddhāsaṅkhāranimittā vuṭṭhahitvā nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū."},
+    {"type": "paragraph", "text": "uppādā vivaṭṭatīti gotrabhū, pavattā vivaṭṭatīti gotrabhū, -pe- bahiddhā saṅkhāranimittā vivaṭṭatīti gotrabhū."},
+    {"type": "paragraph", "text": "anuppādaṃ pakkhandatīti gotrabhū, appavattaṃ pakkhandatīti gotrabhū, -pe- nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū,"},
+    {"type": "paragraph", "text": "uppādā vivaṭṭitvā anuppādaṃ pakkhandatīti gotrabhū, pavattā vivaṭṭitvā appavattaṃ pakkhandatīti gotrabhū, -pe- bahiddhā saṅkhāranimittā vivaṭṭitvā nirodhaṃ nibbānaṃ pakkhandatīti gotrabhū."},
+    {"type": "paragraph", "text": "kati gotrabhūdhammā samathavasena uppajjanti, kati gotrabhūdhammā vipassanā vasena uppajjanti: aṭṭha gotrabhūdhammā samathavasena uppajjanti, dasa gotrabhūdhammā vipassanāvasena uppajjanti."},
+    {"type": "paragraph", "text": "katame{1} aṭṭha gotrabhūdhammā samathavasena uppajjanti: paṭhamaṃ jhānaṃ{2} paṭilābhatthāya nīvaraṇe abhibhuyyatīti gotrabhū, dutiyaṃ jhānaṃ paṭilābhatthāya vitakkavicāre abhibhuyyatīti gotrabhū, tatiyaṃ jhānaṃ paṭilābhatthāya pītiṃ abhibhuyyatīti gotrabhū, catutthaṃ jhānaṃ paṭilābhatthāya sukhadukkhe abhibhuyyatīti gotrabhū, ākāsānañcāyatanasamāpattiṃ paṭilābhatthāya rūpasaññaṃ paṭighasaññaṃ nānattasaññaṃ abhibhuyyatīti gotrabhū, viññāṇañcāyatanasamāpattiṃ paṭilābhatthāya ākāsānañcāyatanasaññaṃ abhibhuyyatīti gotrabhū, ākiñcaññāyatanasamāpattiṃ paṭilābhatthāya viññāṇañcāyatanasaññaṃ ābhibhuyyatīti gotrabhū, nevasaññānāsaññāyatanasamāpattiṃ paṭilābhatthāya ākiñcaññāyatanasaññaṃ abhibhuyyatīti gotrabhū. ime aṭṭha gotrabhūdhammā samathavasena uppajjanti."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. katamā – sī.mopa"},
+    {"type": "footnote", "text": "2. paṭhamajjhānaṃ – PTS, sī.mopa"}
+   ]},
+  {"pageNum": 128,
+   "entries": [
+    {"type": "paragraph", "text": "katame dasa gotrabhūdhammā vipassanāvasena uppajjanti: sotā, pattimaggaṃ paṭilābhatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ gatiṃ nibbattiṃ upapattiṃ jātiṃ jaraṃ byādhiṃ maraṇaṃ sokaṃ paridevaṃ upāyāsaṃ bahiddhāsaṅkhāranimittaṃ abhibhuyyatīti gotrabhū, sotāpattiphalasamāpattatthāya uppādaṃ pavattaṃ nimittaṃ āyuhanaṃ paṭisandhiṃ -pe- sakadāgāmimaggaṃ paṭilābhatthāya -pe- sakadāgāmiphalasamāpattatthāya -pe- anāgāmimaggaṃ paṭilābhatthāya -pe- anāgāmiphalasamāpattatthāya -pe- arahattamaggaṃ paṭilābhatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ gatiṃ nibbattiṃ upapattiṃ jātiṃ jaraṃ byādhiṃ maraṇaṃ sokaṃ paridevaṃ upāyāsaṃ bahiddhāsaṅkhāranimittaṃ abhibhuyyatīti gotrabhū, arahattaphalasamāpattatthāya -pe- suññatavihārasamāpattatthāya -pe- animittavihārasamāpattatthāya uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ -pe- abhibhuyyatīti gotrabhū, ime dasa gotrabhūdhammā vipassanāvasena uppajjanti."},
+    {"type": "paragraph", "text": "kati gotrabhūdhammā kusalā, kati akusalā, kati abyākatā, pannarasa gotrabhūdhammā kusalā, tayo gotrabhūdhammā abyākatā, natthi gotrabhūdhammā akusalā."},
+    {"type": "gatha", "text": "1. “sāmisañca nirāmisaṃ paṇihitañca appaṇihitaṃ\nsuññatañca visaññuttaṃ vuṭṭhitañca avuṭṭhitaṃ", "level": 1},
+    {"type": "gatha", "text": "2. aṭṭha samādhissa paccayā dasa ñāṇassa gocarā\naṭṭhārasa gotrabhūdhammā tiṇṇaṃ vimokkhāna paccayā,", "level": 1},
+    {"type": "gatha", "text": "3. ime aṭṭhārasākārā paññā yassa paricitā\nkusalo vivaṭṭe vuṭṭhāne nānādiṭṭhisu na kampatī’ti", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: “bahiddhāvuṭṭhānavivaṭṭane paññā gotrabhū ñāṇaṃ”"},
+    {"type": "centered", "text": "gotrabhūñāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "11. maggañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ dubhato vuṭṭhāna vivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."}
+   ],
+   "footnotes": []},
+  {"pageNum": 130,
+   "entries": [
+    {"type": "paragraph", "text": "abhiniropanaṭṭhena sammāsaṅkappo micchāsaṅkappā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "pariggahaṭṭhena sammāvācā micchāvācāya vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "samuṭṭhānaṭṭhena sammākammanto micchākammantā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "vodānaṭṭhena sammā ājīvo micchāājīvā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "paggahaṭṭhena sammāvāyāmo micchāvāyāmā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "upaṭṭhānaṭṭhena sammāsati micchāsatiyā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: ‘dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "avikkhepaṭṭhena sammāsamādhi micchāsamādhito vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhāna vivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "sakadāgāmimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi oḷārikā kāmarāgasaññojanā paṭighasaññojanā oḷārikā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "paragraph", "text": "anāgāmimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi aṇusahagatā kāmarāgasaññojanā paṭighasaññojanā, aṇusahagatā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ’."}
+   ],
+   "footnotes": []},
+  {"pageNum": 132,
+   "entries": [
+    {"type": "paragraph", "text": "arahattamaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi rūparāgā arūparāgā mānā uddhaccā avijjāyamānānusayā bhavarāgānusayā avijjānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, tena vuccati: dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ."},
+    {"type": "gatha", "text": "1. “ajātaṃ jhāpeti{1} jātena jhānaṃ{2} tena pavuccati\njhānavimokkhe{3} kusalatā nānādiṭṭhisu na kampati{4}", "level": 1},
+    {"type": "gatha", "text": "2. samādahitvā yathā ce vipassati\nvipassamāno tathā ce samādahe\nvipassanā ca samatho tadā ahu\nsamānabhāgā yuganandhā vattare.", "level": 1},
+    {"type": "gatha", "text": "3. dukkhā saṅkhārā sukho nirodhoti dassanaṃ\ndubhato vuṭṭhitā paññā phasseti amataṃ padaṃ", "level": 1},
+    {"type": "gatha", "text": "4. vimokkhacariyaṃ jānāti nānattekatta{5} kovido\ndvinnaṃ ñāṇānaṃ kusalatā nānādiṭṭhisu na kampatī”ti,", "level": 1},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati “dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṃ.”"},
+    {"type": "centered", "text": "maggañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "12. phalañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ payogapaṭippassaddhipaññā phale ñāṇaṃ."},
+    {"type": "paragraph", "text": "sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayoga{6} paṭippassaddhattā uppajjati sammādiṭṭhi, maggassetaṃ phalaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ñāpeti – PTS"},
+    {"type": "footnote", "text": "2. ñāṇaṃ – PTS"},
+    {"type": "footnote", "text": "3. ñāṇavimokkhe – PTS"},
+    {"type": "footnote", "text": "4. na kampatīti – syā"},
+    {"type": "footnote", "text": "5. nānattekante – PTS"},
+    {"type": "footnote", "text": "6. tappayoga – visu"}
+   ]},
+  {"pageNum": 134,
+   "entries": [
+    {"type": "paragraph", "text": "abhiniropanaṭṭhena sammāsaṅkappo micchāsaṅkappā vuṭṭhāti tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayoga{1} paṭippassaddhattā uppajjati sammāsaṅkappo, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "pariggahaṭṭhena sammāvācā micchāvācāya vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. taṃpayogapaṭippassaddhattā uppajjati sammāvācā, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "samuṭṭhānaṭṭhena sammākammanto micchākammantā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayogapaṭippassaddhattā uppajjati sammākammanto. maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "vodānaṭṭhena sammāājīvo micchāājīvā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayogapaṭippassaddhattā uppajjati sammāājīvo, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "paggahaṭṭhena sammāvāyāmo micchāvāyāmā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayoga{1} paṭippassaddhattā uppajjati sammāvāyāmo. maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "upaṭṭhānaṭṭhena sammāsati micchāsatiyā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayogavippassaddhattā uppajjati sammāsati, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "avikkhepaṭṭhena sammāsamādhi micchāsamādhito vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. taṃpayogapaṭippassaddhattā uppajjati sammāsamādhi, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "sakadāgāmimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi oḷārikā kāmarāgasaṃyojanā paṭighasaṃyojanā oḷārikā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. taṃpayogapaṭippassaddhattā uppajjati sammāsamādhi, maggassetaṃ phalaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. tappayoga..... – visu"}
+   ]},
+  {"pageNum": 136,
+   "entries": [
+    {"type": "paragraph", "text": "anāgāmimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi aṇusahagatā kāmarāga saññojanā paṭighasaññojanā aṇusahagatā kāmarāgānusayā paṭighānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayogapaṭippassaddhattā uppajjati sammāsamādhi, maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "arahattamaggakkhaṇe dassanaṭṭhena sammādiṭṭhi -pe- avikkhepaṭṭhena sammāsamādhi rūparāgā arūparāgā mānā uddhaccā avijjāya, mānānusayā bhavarāgānusayā avijjānusayā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti, taṃpayogapaṭippassaddhattā uppajjati sammāsaṅkappo maggassetaṃ phalaṃ."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: payogapaṭippassaddhipaññā phale ñāṇaṃ."},
+    {"type": "centered", "text": "phalañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "13. vimuttiñāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ chinnavaṭṭamanupassane{1} paññā vimuttiñāṇaṃ:"},
+    {"type": "paragraph", "text": "sotāpattimaggena sakkāyadiṭṭhi vicikicchā sīlabbata parāmāso, diṭṭhānusayo vicikicchānusayo, attano cittassa upakkilesā sammāsamucchinnā honti, imehi pañcahi upakkilesehi sapariyuṭṭhānehi cittaṃ vimuttaṃ hoti suvimuttaṃ. taṃvimutti ñātaṭṭhena ñāṇaṃ, pajānaṭṭhena paññā. tena vuccati: chinnavaṭṭamanupassane{1} paññā vimutti ñāṇaṃ."},
+    {"type": "paragraph", "text": "sakadāgāmimaggena oḷārikaṃ kāmarāgasaññojanaṃ, paṭighasaññojanaṃ oḷāriko kāmarāgānusayo paṭighānusayo attano cittassa upakkilesā sammā samucchinnā honti, imehi catūhi upakkilesehi pariyuṭṭhānehi cittaṃ vimuttaṃ hoti suvimuttaṃ. taṃvimutti ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati. ‘chinnavaṭṭamanupassane paññā vimutti ñāṇaṃ."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. chinnavaṭumānupassane – machasaṃ; jinna manupassane – syā, PTS"}
+   ]},
+  {"pageNum": 138,
+   "entries": [
+    {"type": "paragraph", "text": "anāgāmimaggena aṇusahagataṃ aṇusahagataṃ kāmarāgasaññojanaṃ paṭighasaññojanaṃ aṇusahagato kāmarāgānusayo paṭighānusayo attano cittassa upakkilesā sammā samucchinnā honti, imehi catūhi upakkilesehi sapariyuṭṭhānehi cittaṃ vimuttaṃ hoti sumuttaṃ. taṃvimutti ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: ‘chinnavaṭṭamanupassane paññā vimutti ñāṇaṃ."},
+    {"type": "paragraph", "text": "arahattamaggena rūparāgo arūparāgo māno uddhaccaṃ avijjā mānānusayo bhavarāgānusayo avijjānusayo attano cittassa upakkilesā sammā samucchinnā honti, imehi aṭṭhahi upakkilesehi sapariyuṭṭhānehi cittaṃ vimuttaṃ hoti suvimuttaṃ, taṃvimutti ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: ‘chinnavaṭṭamanupassane paññā vimuttiñāṇaṃ.’"},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā, tena vuccati: chinnavaṭṭamanupassane paññā vimuttiñāṇaṃ."},
+    {"type": "centered", "text": "vimuttiñāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "14. paccavekkhanañāṇaṃ", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ tadā samudāgate{1} dhamme passane{2} paññā paccavekkhane ñāṇaṃ:"},
+    {"type": "paragraph", "text": "sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi tadā samudāgatā.{3} abhiniropanaṭṭhena sammāsaṅkappo tadā samudāgato, pariggahaṭṭhena sammāvācā tadā samudāgatā, samuṭṭhānaṭṭhena sammākammanto tadā samudāgato, vodānaṭṭhena sammāājīvo tadā samudāgato, paggahaṭṭhena sammāvāyāmo tadā samudāgato, upaṭṭhānaṭṭhena sammāsati tadā samudāgatā, avikkhepaṭṭhena sammāsamādhi tadā samudāgato."},
+    {"type": "paragraph", "text": "upaṭṭhānaṭṭhena satisambojjhaṅgo tadā samudāgato, pavicayaṭṭhena dhammavicayasambojjhaṅgo tadā samudāgato, paggahaṭṭhena viriyasambojjhaṅgo tadā samudāgato, pharaṇaṭṭhena pītisambojjhaṅgo tadā samudāgato, upasamaṭṭhena passaddhisambojjhaṅgo tadā samudāgato, avikkhepaṭṭhena samādhisambojjhaṅgo tadā samudāgato, paṭisaṅkhānaṭṭhena upekkhāsambojjhaṅgo tadā samudāgato."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. samupāgate – syā"},
+    {"type": "footnote", "text": "2. vipassane – PTS"},
+    {"type": "footnote", "text": "3. samupagatā – syā"}
+   ]},
+  {"pageNum": 140,
+   "entries": [
+    {"type": "paragraph", "text": "assaddhiye akampiyaṭṭhena saddhābalaṃ tadā samudāgataṃ, kosajje akampiyaṭṭhena viriyabalaṃ tadā samudāgataṃ, pamāde akampiyaṭṭhena satibalaṃ tadā samudāgataṃ uddhacce akampiyaṭṭhena samādhibalaṃ tadā samudāgataṃ avijjāya akampiyaṭṭhena paññābalaṃ tadā samudāgataṃ."},
+    {"type": "paragraph", "text": "ādhimokkhaṭṭhena saddhindriyaṃ tadāsamudāgataṃ, paggahaṭṭhena viriyindriyaṃ tadā samudāgataṃ, upaṭṭhānaṭṭhena satindriyaṃ tadā samudāgataṃ avikkhepaṭṭhena samādhindriyaṃ tadā samudāgataṃ, dassanaṭṭhena paññindriyaṃ tadā samudāgataṃ."},
+    {"type": "paragraph", "text": "ādhipateyyaṭṭhena indriyā tadā samudāgatā, akampiyaṭṭhena balā tadā samudāgatā niyyānaṭṭhena bojjhaṅgā tadā samudāgatā, hetuṭṭhena{1} maggo tadā samudāgato, upaṭṭhānaṭṭhena satipaṭṭhānā tadā samudāgatā, padahanaṭṭhena sammappadhānā tadā samudāgatā, ijjhanaṭṭhena iddhipādā tadā samudāgatā, tathaṭṭhena saccā tadā samudāgatā, avikkhepaṭṭhena samatho tadā samudāgato, anupassanaṭṭhena vipassanā tadā samudāgatā, ekarasaṭṭhena samathavipassanā tadā samudāgatā, anativattanaṭṭhena yuganandhaṃ tadā samudāgataṃ, saṃvaraṭṭhena sīlavisuddhi tadā samudāgatā, avikkhepaṭṭhena cittavisuddhi tadā samudāgatā, dassanaṭṭhena diṭṭhivisuddhi tadā samudāgatā, vimuttaṭṭhena vimokkhā tadā samudāgatā, paṭivedhaṭṭhena vijjā tadā samudāgatā, pariccāgaṭṭhena vimutti tadā samudāgatā, samucchedaṭṭhena khaye ñāṇaṃ tadā samudāgataṃ."},
+    {"type": "paragraph", "text": "chando mūlaṭṭhena tadā samudāgato, manasikāro samuṭṭhānaṭṭhena tadā samudāgato, phasso samodhānaṭṭhena tadā samudāgato, vedanā samosaraṇaṭṭhena tadā samudāgatā, samādhi pamukhaṭṭhena tadā samudāgato, sati ādhipateyyaṭṭhena tadā samudāgatā, paññā taduttaraṭṭhena tadā samudāgatā, vimutti sāraṭṭhena tadā samudāgatā, amatogadhaṃ nibbānaṃ pariyosānaṭṭhena tadā samudāgataṃ, vuṭṭhahitvā paccavekkhati. ime dhammā tadā samudāgatā."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. hetaṭṭhena – syā"}
+   ]},
+  {"pageNum": 142,
+   "entries": [
+    {"type": "paragraph", "text": "sotāpattiphalakkhaṇe dassanaṭṭhena sammādiṭṭhi tadā samudāgatā. abhiniropanaṭṭhena sammāsaṅkappo tadā samudāgato -pe- paṭipassaddhaṭṭhena{1} anuppāde ñāṇaṃ tadā samudāgataṃ. chando mūlaṭṭhena tadā samudāgato, manasikāro samuṭṭhānaṭṭhena tadā samudāgato, phasso samodhānaṭṭhena tadā samudāgato, vedanā samosaraṇaṭṭhena tadā samudāgatā, paññā taduttaraṭṭhena tadā samudāgatā, vimutti sāraṭṭhena tadā samudāgatā, amatogadhaṃ nibbānaṃ pariyosānaṭṭhena tadā samudāgataṃ, vuṭṭhahitvā paccavekkhati. ime dhammā tadā samudāgatā."},
+    {"type": "paragraph", "text": "sakadāgāmimaggakkhaṇe -pe- sakadāgāmiphalakkhaṇe -pe- anāgāmimaggakkhaṇe -pe- anāgāmiphalakkhaṇe -pe- arahattamaggakkhaṇe dassanaṭṭhena sammādiṭṭhi tadā samudāgatā, -pe- samucchedaṭṭhena khaye ñāṇaṃ tadā samudāgataṃ. chando mūlaṭṭhena tadā samudāgato, -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena tadā samudāgataṃ, vuṭṭhahitvā paccavekkhati. ime dhammā tadā samudāgatā."},
+    {"type": "paragraph", "text": "arahattaphalakkhaṇe dassanaṭṭhena sammādiṭṭhi tadā samudāgatā. -pe- paṭippassaddhaṭṭhena1 anuppāde ñāṇaṃ tadā samudāgataṃ. chando mūlaṭṭhena tadā samudāgato, -pe- amatogadhaṃ nibbānaṃ pariyosānaṭṭhena tadā samudāgataṃ, vuṭṭhahitvā paccavekkhati. ime dhammā tadā samudāgatā."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena{2} ñāṇaṃ, pajānanaṭṭhena paññā. tena vuccati tadā samudāgate dhamme passane{3} paññā paccavekkhane ñāṇaṃ.’"},
+    {"type": "centered", "text": "paccivekkhanañāṇaniddeso.", "level": 1},
+    {"type": "heading", "text": "15. vatthunānattañāṇaṃ.", "level": 1},
+    {"type": "paragraph", "text": "kathaṃ ajjhattavavatthāne paññā vatthunānatte ñāṇaṃ:"},
+    {"type": "paragraph", "text": "kathaṃ ajjhattadhamme vavattheti:"},
+    {"type": "paragraph", "text": "cakkhuṃ ajjhattaṃ vavattheti, sotaṃ ajjhattaṃ vavattheti, ghānaṃ ajjhattaṃ vavattheti, jivhaṃ ajjhattaṃ vavattheti, kāyaṃ ajjhattaṃ vavattheti, manaṃ ajjhattaṃ vavattheti."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. paṭipassaddhaṭṭhena – PTS"},
+    {"type": "footnote", "text": "2. taññātaṭṭhena – PTS"},
+    {"type": "footnote", "text": "3. vipassane – PTS"}
+   ]},
+  {"pageNum": 144,
+   "entries": [
+    {"type": "paragraph", "text": "kathaṃ cakkhuṃ ajjhattaṃ vavattheti: cakkhuṃ avijjāsambhūta’nti vavattheti, cakkhuṃ taṇhāsambhuta’nti vavattheti, cakkhuṃ kammasambhūta’nti vavattheti, cakkhuṃ āhārasambhūta’nti vavattheti, ‘cakkhuṃ catunnaṃ mahābhūtānaṃ upādāyā’ti vavattheti, ‘cakkhuṃ uppanna’nti vavattheti, ‘cakkhuṃ samudāgatanti vavattheti, ‘cakkhuṃ ahutvā sambhūtaṃ. hutvā na bhavissatī’ti vavattheti, cakkhuṃ antavantato vavattheti, cakkhuṃ addhuvaṃ asassataṃ viparināmadhamma’nti vavattheti, ‘cakkhuṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhamma’nti vavattheti."},
+    {"type": "paragraph", "text": "cakkhuṃ aniccato vavattheti, no niccato, dukkhato vavattheti, no sukhato; anattato vavattheti, no attato, nibbindati, no nandati, virajjati, no rajjati, nirodheti, no samudeti; paṭinissajjati, no ādiyati aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati. evaṃ cakkhuṃ ajjhattaṃ vavattheti."},
+    {"type": "paragraph", "text": "kathaṃ sotaṃ ajjhattaṃ vavattheti: ‘sotaṃ avijjāsambhūta’nti vavattheti, -pe- evaṃ sotaṃ ajjhattaṃ vavattheti."},
+    {"type": "paragraph", "text": "kathaṃ ghānaṃ ajjhattaṃ vavattheti ghānaṃ avijjāsambhūta’nti vavattheti, -pe- evaṃ ghānaṃ ajjhattaṃ vavattheti."},
+    {"type": "paragraph", "text": "kathaṃ jivhaṃ ajjhattaṃ vavattheti: ‘jivhā avijjāsambhūtā’ti vavattheti, ‘jivhā taṇhāsambhūtā’ti vavattheti, jivhā kammasambhūtā’ti vavattheti, ‘jivhā āhārasambhūtā’ti vavattheti, ‘jivhā catuttaṃ mahābhūtānaṃ upādāyā’ti vavattheti, jivhā uppannā’ti vavattheti, ‘jivhā samudāgatā’ti vavattheti, ‘jivhā ahutvā sambhūtā hutvā na bhavissatī’ti vavattheti, ‘jivhā antavantato vavattheti, jivhā addhuvā asassatā vipariṇāmadhammā’ti vavattheti, jivhā aniccā saṅkhatā paṭiccasamujjinnā khayadhammā vayadhammā virāgadhammā nirodha dhammā’ti vavattheti."}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. __ajjhattaṃ dhamme – syā, PTS__"}
+   ]},
+  {"pageNum": 146,
+   "entries": [
+    {"type": "paragraph", "text": "jivhā aniccato vavattheti no niccato, -pe- paṭinissajjati no ādiyati. aniccato vavatthento niccasaññaṃ pajahati, -pe- paṭinissajjanto ādānaṃ pajahati, evaṃ jivhaṃ ajjhattaṃ vavattheti."},
+    {"type": "paragraph", "text": "kathaṃ kāyaṃ ajjhattaṃ vavattheti: ‘kāyo avijjāsambhūto’ti vavattheti, kāyo taṇhāsambhūto’ti vavattheti, ‘kāyo kammasambhūto’ti vavattheti, ‘kāyo āhārasambhūto’ti vavattheti, kāyo catunnaṃ mahābhūtānaṃ upādāyā’ti vavattheti, kāyo uppanno’ti vavattheti, kāyo samudāgato’ti vavattheti, kāyo ahutvā sambhūto, hutvā na bhavissatī’ti vavattheti, kāyaṃ antavantato vavattheti, ‘kāyo addhuvo asassato viparināmadhammāti vavattheti, kāyo anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo nirodhadhammo’ti vavattheti, kāyaṃ aniccato vavattheti, no niccato: dukkhato vavattheti, no sukhato -pe- paṭinissajjati, no ādiyati, aniccato vavatthento, niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati -pe- paṭinissajjanto ādānaṃ pajahati, evaṃ kāyaṃ ajjhattaṃ vavattheti."},
+    {"type": "paragraph", "text": "kathaṃ manaṃ ajjhattaṃ vavattheti, ‘mano avijjāsambhūto’ti vavattheti, mano taṇhāsambhūto’ti vavattheti, mano kammasambhūto’ti vavattheti, mano āhārasambhūto’ti vavattheti, mano uppanno’ti vavattheti, mano samudāgato’ti vavattheti, ‘mano ahutvā sambhūto, hutvā na bhavissatī’ti vavattheti, manaṃ antavantato vavattheti, mano addhuvo asassato viparināmadhammo’ti vavattheti, ‘mano anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo virāgadhammo nirodhadhammo’ti vavattheti, manaṃ aniccato vavattheti no niccato: dukkhato vavattheti no sukhato, anattato vavattheti, no attato, nibbindati, no nandati: virajjati, no rajjati: nirodheti, no samudeti: paṭinissajjati, no ādiyati. aniccato vavatthento niccasaññaṃ pajahati, dukkhato vavatthento sukhasaññaṃ pajahati, anattato vavatthento attasaññaṃ pajahati, nibbindanto nandiṃ pajahati, virajjanto rāgaṃ pajahati, nirodhento samudayaṃ pajahati, paṭinissajjanto ādānaṃ pajahati, evaṃ manaṃ ajjhattaṃ vavattheti, evaṃ ajjhattadhamme{1} vavattheti."},
+    {"type": "paragraph", "text": "taṃ ñātaṭṭhena ñāṇaṃ, pajānanaṭṭhena paññā tena vuccati: ‘ajjhattavavatthāne paññā vatthunānatte ñāṇaṃ’,"},
+    {"type": "centered", "text": "vatthunānattañāṇa niddeso.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ajjhattaṃ dhamme – syā, PTS"}
+   ]}
+ ]
+}

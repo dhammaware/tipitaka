@@ -1,0 +1,159 @@
+{
+ "schema": 2,
+ "id": "kn-pv-3-9",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 9",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ có sự Quyết Đoán Sái Quấy là thứ chín.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 9",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "508. “Ngươi có tràng hoa, có đội mão, có vòng xuyến, các phần thân thể của ngươi có chất bôi thơm là trầm hương, ngươi có sắc diện tươi tỉnh, ngươi chói sáng tựa như màu sắc của mặt trời.",
+   "verse_no": 508,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "509. Các tùy tùng nam của ngươi thuộc tập thể không phải nhân loại, các hầu cận nữ của ngươi là mười ngàn thiếu nữ.",
+   "verse_no": 509,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "510. Các cô ấy có mang các vòng xuyến bằng vàng, được điểm trang với vòng hoa đội đầu bằng vàng. Ngươi có đại oai lực, có dáng vóc khiến nổi da gà, ngươi tự mình rứt ra rồi ngấu nghiến các miếng thịt lưng của mình.",
+   "verse_no": 510,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "511. Vậy ác hạnh gì đã được làm, bởi thân bởi khẩu bởi ý? Do quả thành tựu của nghiệp gì mà ngươi lại tự mình rứt ra rồi ngấu nghiến các miếng thịt lưng của mình?”",
+   "verse_no": 511,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "512. “Trong cuộc sống ở thế gian, tôi đã cư xử bằng sự đâm thọc và lời nói dối, bằng sự gian trá và lừa gạt đem lại điều không lợi ích cho bản thân.",
+   "verse_no": 512,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "513. Tại nơi ấy, sau khi đi đến tập thể vào thời điểm (xác định) sự thật đã được thiết lập, tôi đã không đếm xỉa đến phương thức có sự lợi ích, tôi đã hành xử theo điều sai trái.",
+   "verse_no": 513,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "514. Như thế, kẻ nào là người nói xấu sau lưng, kẻ ấy ngấu nghiến bản thân, giống như tôi hôm nay ngấu nghiến các miếng thịt lưng của mình.",
+   "verse_no": 514,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "515. Thưa ngài Nārada, việc này đây đã được ngài đích thân nhìn thấy. Những người có lòng thương xót, tốt lành có thể nói rằng: ‘Chớ nói đâm thọc và chớ nói lời dối trá, đúng vậy ngươi chớ là kẻ nói xấu sau lưng.’”",
+   "verse_no": 515,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ có sự Quyết Đoán Sái Quấy là thứ chín.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

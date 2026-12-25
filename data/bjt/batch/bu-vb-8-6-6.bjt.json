@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-6-6",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   534,
+   536
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p534-1",
+   "marker": "1",
+   "page": 534,
+   "native": "කොකනුදෙ – කත්ථචි",
+   "latin": "kokanude – katthaci"
+  },
+  {
+   "id": "p536-1",
+   "marker": "1",
+   "page": 536,
+   "native": "පටිග්ගහෙත්වා – සීමු1, __සී1__",
+   "latin": "paṭiggahetvā – sīmu1, __sī1__"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 7
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 6. 6.",
+   "latin": "8. 6. 6.",
+   "content_hash": "6f3495bd3547d197f564271a96f7f3d8121418e6cecfe280a083896c07583b6e",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 534,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා භග්ගෙසු විහරති සුංසුමාරගිරෙ භෙසකලාවනෙ මිගදායෙ. තෙන ඛො පන සමයෙන භික්ඛූ කොකනදෙ පාසාදෙ සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙන්ති. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති. “කථං හි නාම සමණා සක්යපුත්තියා සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙස්සන්ති සෙය්යථාපි ගිහී කාමභොගිනො”ති.",
+   "latin": "1. tena samayena buddho bhagavā bhaggesu viharati suṃsumāragire bhesakalāvane migadāye. tena kho pana samayena bhikkhū kokanade pāsāde sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍenti. manussā ujjhāyanti khīyanti vipācenti. “kathaṃ hi nāma samaṇā sakyaputtiyā sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessanti seyyathāpi gihī kāmabhogino”ti.",
+   "content_hash": "c67dfa6451853243a23be8970b6bd08a182f63ed679489b4f083fac52ccc2738",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      32
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      40,
+      70
+     ],
+     "latin": [
+      50,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 536,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. අස්සොසුං ඛො භික්ඛූ තෙසං මනුස්සානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං. යෙ තෙ භික්ඛූ අප්පිච්ඡා -පෙ- තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති. “කථං හි නාම භික්ඛූ සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙස්සන්ති ති -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛූ සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම තෙ භික්ඛවෙ මොඝපුරිසා සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "2. assosuṃ kho bhikkhū tesaṃ manussānaṃ ujjhāyantānaṃ khīyantānaṃ vipācentānaṃ. ye te bhikkhū appicchā -pe- te ujjhāyanti khīyanti vipācenti. “kathaṃ hi nāma bhikkhū sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessanti ti -pe- saccaṃ kira bhikkhave bhikkhū sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍentīti. saccaṃ bhagavā. vigarahi buddho bhagavā -pe- kathaṃ hi nāma te bhikkhave moghapurisā sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessanti. netaṃ bhikkhave appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "86250705f3b84062bdbdd99eae6ff37240f8b335a6f5f32ff2721c6692c8b2f0",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 536,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "71f7d454407775568c6d50162b8ea8faf2c2b8635e6601666308fb97ffe4ee1f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      58
+     ],
+     "latin": [
+      0,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 536,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. න සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙතබ්බං. යො අනාදරියං පටිච්ච සසිත්ථකං පත්තධොවනං අන්තරඝරෙ ඡඩ්ඩෙති, ආපත්ති දුක්කටස්ස.",
+   "latin": "3. na sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍetabbaṃ. yo anādariyaṃ paṭicca sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍeti, āpatti dukkaṭassa.",
+   "content_hash": "d71a33e6d98ea3e81fc4ef87019d284e1ead6df5858c8d8009bd1f6527eb5ba8",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 536,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, උද්ධරිත්වා වා භින්දිත්වා වා පටිග්ගහෙ වා නීහරිත්වා වා ඡඩ්ඩෙති, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, uddharitvā vā bhinditvā vā paṭiggahe vā nīharitvā vā chaḍḍeti, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "f2dde1a00d20ac06e9f84e7abd1f2208c715b1b5262f85ad7c3bf30b5965acd2",
+   "note_refs": [
+    {
+     "ref": "p536-1",
+     "native_offset": 90,
+     "latin_offset": 93
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 536,
+    "entry": 4
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "ඡට්ඨසික්ඛාපදං.",
+   "latin": "chaṭṭhasikkhāpadaṃ.",
+   "content_hash": "d01cbe6c9473b34397c482978245ec38b32eae00ff579a828d053c7a2210cf5b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

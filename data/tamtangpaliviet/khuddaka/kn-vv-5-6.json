@@ -1,0 +1,175 @@
+{
+ "schema": 2,
+ "id": "kn-vv-5-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 6",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "720f31dd51993dbb280b5b22cef1216d80adfe1abea8dfdb7108e042d44b27e9",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung do Việc Nên Làm.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. 6",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "927. “Thiên cung này cao, có cây trụ bằng ngọc ma-ni, ở xung quanh mười hai do-tuần, có bảy trăm ngôi nhà mái nhọn cao sang với các cây cột làm bằng ngọc bích, được trải lót bằng vàng, xinh đẹp.",
+   "verse_no": 927,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "928. Ở nơi ấy, ngươi trú ngụ, ngươi uống, và ngươi ăn. Có các cây đàn vīṇā thuộc cõi Trời phát ra âm thanh ngọt ngào, có các vị nếm thuộc cõi Trời, ở đây có năm loại dục lạc, và có các phụ nữ trang phục bằng vàng nhảy múa.",
+   "italic": [
+    "vīṇā"
+   ],
+   "verse_no": 928,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "929. Do điều gì ngươi có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho ngươi ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho ngươi?",
+   "verse_no": 929,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "930. Hỡi Thiên nhân có đại oai lực, ta hỏi ngươi: ‘Khi là con người, ngươi đã làm việc phước thiện gì? Do điều gì mà ngươi có oai lực được rực sáng như vầy, và màu da của ngươi chiếu sáng khắp các phương?’”",
+   "verse_no": 930,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "931. Vị Thiên tử ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Được hỏi câu hỏi, vị ấy đã giải thích quả báo này là của nghiệp nào:",
+   "verse_no": 931,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "932. “Các việc phước thiện là những việc nên được thực hiện bởi người sáng trí, bởi người có sự nhận thức ở nơi chư Phật là những vị đã thực hành đúng đắn, là nơi mà vật đã được bố thí có quả báo lớn.",
+   "verse_no": 932,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "933. Quả thật vì sự lợi ích của tôi, đức Phật đã từ khu rừng đi đến ngôi làng. Sau khi khởi tâm tịnh tín ở Ngài, tôi đã đi đến cõi Trời Ba Mươi Ba.",
+   "verse_no": 933,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "934. Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.",
+   "verse_no": 934,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "935. Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”",
+   "verse_no": 935,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "Thiên Cung do Việc Nên Làm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

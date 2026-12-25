@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-5-3",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   522
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 13
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 5. 3.",
+   "latin": "8. 5. 3.",
+   "content_hash": "1dd27a091c7848defc51182cec3c5c32e74b8b384ef12dbee5afc8e6f66a78bf",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ සකබළෙන මුඛෙන බ්යාහරන්ති -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū sakabaḷena mukhena byāharanti -pe-",
+   "content_hash": "026635a95164ee4ec3be6701dd25368e1d6bd7dcc4291bfa7ccde24096493d87",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සකබළෙන මුඛෙන බ්යාහරිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na sakabaḷena mukhena byāharissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "2f2f5cf0cac7e8d10f94a842a1e4db694e5204cbfae565cdfd0b4ba9f4061edf",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      45
+     ],
+     "latin": [
+      0,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සකබළෙන මුඛෙන බ්යාහරිතබ්බං. යො අනාදරියං පටිච්ච සකබළෙන මුඛෙන බ්යාහරති ආපත්ති දුක්කටස්ස.",
+   "latin": "na sakabaḷena mukhena byāharitabbaṃ. yo anādariyaṃ paṭicca sakabaḷena mukhena byāharati āpatti dukkaṭassa.",
+   "content_hash": "fab5354baa1376776b3ed8e64958ef21cd5536862b0b2e915da650078fce8875",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 17
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 522,
+    "entry": 18
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "තතියසික්ඛාපදං.",
+   "latin": "tatiyasikkhāpadaṃ.",
+   "content_hash": "c28e29da2293eb5944809d529db4da1d5e0c0726b50f12f58947d84f1f4d03f0",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

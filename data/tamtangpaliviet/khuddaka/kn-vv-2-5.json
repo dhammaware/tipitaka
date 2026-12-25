@@ -1,0 +1,198 @@
+{
+ "schema": 2,
+ "id": "kn-vv-2-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 5",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "943cab0155090e3854280ab9b15821f27729908a3fda0809d0624ac32aa9e76a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Bhadditthī.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 5",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "204-205. “Này người nữ thông minh tuyệt vời, nàng đội ở trên đầu vòng hoa gồm nhiều bông hoa của cây mandārava; những cây này không có ở các tập thể (chư Thiên) khác. Chúng được bao bọc bởi các tua nhụy gồm nhiều màu sắc đậm nhạt (khác nhau): màu xanh, màu vàng, màu đen, và màu đỏ tía, rồi màu đỏ tươi.",
+   "italic": [
+    "mandārava"
+   ],
+   "verse_no": 204,
+   "verse_to": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "206. Này cô nàng có danh tiếng, do việc (phước thiện) nào mà nàng đã được sanh lên cõi Trời Ba Mươi Ba? Này nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”[5]",
+   "verse_no": 206,
+   "footnotes": [
+    5
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "207. “Người ta đã biết về con là ‘Bhadditthī,’ nữ cư sĩ ở thành Kimbilā, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ.",
+   "verse_no": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "208. Con đã bố thí y phục, vật thực, chỗ nằm ngồi, đèn đuốc, với tâm ý thanh tịnh ở những con người chính trực.",
+   "verse_no": 208,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "209. Vào ngày mười bốn, ngày mười lăm, ngày mồng tám của mỗi nửa tháng, và những ngày phụ trội của nửa tháng là có sự thọ trì tốt đẹp về tám yếu tố (tám giới).",
+   "verse_no": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "210. Con đã hành trì ngày trai giới, luôn luôn thu thúc trong các giới. Con cư ngụ ở tòa lâu đài, có sự tự kiềm chế, có sự san sẻ.",
+   "verse_no": 210,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "211. Con kiêng chừa việc giết hại mạng sống, và thu thúc về việc nói dối, việc trộm cắp, việc tà hạnh, và xa lánh việc uống chất say.",
+   "verse_no": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "212. Con được vui thích ở năm điều học, là người thông hiểu các Chân Lý Cao Thượng, là nữ cư sĩ của đấng Hữu Nhãn Gotama có danh tiếng.",
+   "verse_no": 212,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "213. Và con đã dâng vật thực đến các tỳ khưu, những vị có lòng thương tưởng đến điều lợi ích tối thượng, đến hai vị đại hiền trí khổ hạnh (Sāriputta và Moggallāna). Có sự an trú đã được tạo lập, có việc thiện đã được thực hiện, đã chết từ nơi ấy, con lang thang đến (khu vườn) Nandana, có hào quang của chính mình.",
+   "verse_no": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "214. Con đã thường xuyên hành trì ngày trai giới gồm tám yếu tố đem lại sự an lạc vô lượng. Có sự an trú đã được tạo lập, có việc thiện đã được thực hiện, đã chết từ nơi ấy, con lang thang đến (khu vườn) Nandana, có hào quang của chính mình.”",
+   "verse_no": 214,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "center",
+   "vi": "Thiên Cung của Bhadditthī.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 5,
+   "vi": "Ba câu kệ 204-206 là lời của đức Phật hỏi vị tiên nữ (Sđd. 110).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,134 @@
+{
+ "schema": 2,
+ "id": "kn-thig-48",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "48.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "7c3a8742cf0576f45a483675d50ec2d0bf12039395967d4297119c6cb5fa3c49",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của ba mươi vị tỳ khưu ni trưởng lão.",
+ "group_no": 5,
+ "group_title_vi": "5. NHÓM NĂM",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "48.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "117. “Sau khi cầm lấy những cái chày, những người thanh niên giã thóc. Trong khi nuôi dưỡng các con và vợ, những người thanh niên tìm kiếm tài sản.",
+   "verse_no": 117,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "118. ‘Các cô hãy thực hành lời dạy của đức Phật, sau khi làm điều ấy thì không phải hối tiếc. Các cô hãy nhanh chóng rửa các bàn chân rồi hãy ngồi xuống ở một góc. Được gắn liền với sự bình lặng của tâm, các cô hãy thực hành lời dạy của đức Phật.’",
+   "verse_no": 118,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "119. Sau khi lắng nghe lời nói, lời chỉ dạy của vị ni Paṭācārā ấy, (ba mươi) vị ni ấy đã nhanh chóng rửa các bàn chân rồi ngồi xuống ở một góc. Được gắn liền với sự bình lặng của tâm, các cô đã thực hành lời dạy của đức Phật.",
+   "verse_no": 119,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "120. Vào canh thứ nhất của đêm, họ đã nhớ lại đời sống trước đây. Vào canh giữa của đêm, họ đã làm trong sạch Thiên nhãn. Vào canh cuối của đêm, họ đã phá tan khối đống tăm tối (vô minh).",
+   "verse_no": 120,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "121. Sau khi đứng lên, họ đã (đi đến gặp và đã) đảnh lễ các bàn chân (của vị ni Paṭācārā và thưa rằng): ‘Các lời chỉ dạy của ni sư đã được thực hành. Chúng tôi sẽ tôn vinh và sẽ sống (với ni sư), tựa như chư Thiên cõi Ba Mươi đối với vị Trời Inda không bị đánh bại ở chiến trường. Chúng tôi có ba Minh, không còn lậu hoặc.’”",
+   "verse_no": 121,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Các tỳ khưu ni trưởng lão số lượng ba mươi vị đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của ba mươi vị tỳ khưu ni trưởng lão.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

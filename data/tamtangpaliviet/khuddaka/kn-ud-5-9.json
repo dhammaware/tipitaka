@@ -1,0 +1,83 @@
+{
+ "schema": 2,
+ "id": "kn-ud-5-9",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 9. KINH NHẠO BÁNG",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_04.htm",
+  "source_anchor": "05",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "355196a94464f01ea080fdea0e0e85dab00d7c17db3982adf517e775f41dab4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. 9. KINH NHẠO BÁNG",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn đi du hành ở xứ sở của những người Kosala cùng với đại chúng tỳ khưu. Vào lúc bấy giờ, nhiều thanh niên Bà-la-môn đi ngang qua ở nơi không xa đức Thế Tôn có vẻ đang nhạo báng. Đức Thế Tôn đã nhìn thấy nhiều thanh niên Bà-la-môn đang đi ngang qua ở nơi không xa có vẻ đang nhạo báng.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Những kẻ bị lẫn lộn, làm ra vẻ người sáng suốt, có lời phát biểu thuộc lãnh vực của lời nói (mà không hiểu nghĩa), có miệng há rộng theo như chúng muốn; điều gì dẫn dắt chúng thì chúng không biết.”",
+   "italic": [
+    "Những kẻ bị lẫn lộn, làm ra vẻ người sáng suốt, có lời phát biểu thuộc lãnh vực của lời nói (mà không hiểu nghĩa), có miệng há rộng theo như chúng muốn; điều gì dẫn dắt chúng thì chúng không biết"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

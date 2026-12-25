@@ -1,0 +1,252 @@
+# Chốt chặn công khai: chữ BJT chỉ được có ở trang của bài trong data/bjt/PUBLISH.txt, và ở trang đọc /pali/bjt/ của các bài đã nạp vào data/pali/bjt/.
+# Soi mọi tệp chữ trong site/ theo ba lớp: dấu hiệu của bộ dựng, chữ Sinhala, cụm 4 chữ liền nhau trùng với nguồn BJT.
+# Kho công khai không có HTML gốc và pdf-text.json của bản dịch ngài Indacanda: không có nguồn thô thì bỏ qua phép kiểm này.
+import os as _os, sys as _sys
+_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'tamtangpaliviet')
+if not (_os.path.isdir(_os.path.join(_DATA, 'source', 'raw')) and _os.path.exists(_os.path.join(_DATA, 'pdf-text.json'))):
+    print('BỎ QUA: kho này không có nguồn thô của bản dịch ngài Indacanda (HTML gốc, pdf-text.json)')
+    _sys.exit(0)
+import glob
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unicodedata
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bjt_page
+import bjt_translit as T
+import pali_build_pages
+import search_index
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+N = 4
+MARKERS = ('bjt-part', 'ed-bjt', 'data-pali=', 'id="psw"')
+SINHALA = re.compile('[\u0D80-\u0DFF]')
+BINARY = ('.png', '.jpg', '.ico', '.woff', '.woff2')
+
+
+def read(path):
+    with open(path, encoding='utf-8') as f:
+        return f.read()
+
+
+def words(text):
+    return re.findall(r'[^\W\d_]+', unicodedata.normalize('NFC', text).replace('ṁ', 'ṃ').casefold())
+
+
+def grams(text):
+    w = words(text)
+    return {tuple(w[i:i + N]) for i in range(len(w) - N + 1)}
+
+
+def strings(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, (dict, list)):
+        for v in value.values() if isinstance(value, dict) else value:
+            yield from strings(v)
+
+
+def source_grams():
+    out = set()
+    for path in glob.glob(os.path.join(ROOT, 'data/bjt/source/vp-*.json')):
+        for page in json.loads(read(path))['pages']:
+            for part in ('entries', 'footnotes'):
+                for e in page['pali'].get(part) or []:
+                    out |= grams(T.strip_marks(T.transliterate(e['text'], strict=False))[0])
+    return out
+
+
+def own_grams(text_id):
+    # Câu Pāli nằm sẵn trong bản dịch Việt (kể cả chú thích) và bản Mahāsaṅgīti của bài thì không phải BJT lọt ra.
+    path = os.path.join(ROOT, 'data/tamtangpaliviet/vinaya/%s.json' % text_id)
+    if not os.path.exists(path):
+        return set()
+    item, out = json.loads(read(path)), set()
+    for s in strings(item):
+        out |= grams(s)
+    if item.get('pali_source'):
+        segs = json.loads(read(os.path.join(ROOT, 'data/tamtangpaliviet/pali/%s.json' % item['pali_source']['id'])))['segments']
+        out |= grams(' '.join(segs.values()))
+    return out
+
+
+SOURCE = source_grams()
+
+
+# Bài Mahāsaṅgīti đã nạp, mọi bộ: {'dn16': tệp dữ liệu, 'mn1': …}
+MS_FILES = {os.path.basename(p)[:-len('.json')]: p for p in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True)}
+MS_PAGES = os.path.join('site', 'pali', 'ms', 'sutta')
+
+
+def ms_grams(unit):
+    # Trang Mahāsaṅgīti có nhiều câu trùng lời với BJT: chữ có sẵn trong dữ liệu Mahāsaṅgīti của chính bài thì không phải BJT lọt sang.
+    # Chỉ gọi cho trang nằm dưới site/pali/ms/sutta/ và chỉ mục tìm của chính các trang ấy.
+    # Mã bài đứng sau trong trang nhiều bài có dạng <trang>#<bài>: chỉ miễn chữ của đúng bài ấy.
+    path = MS_FILES.get(re.split('[/#]', unit)[-1].split('--')[0])
+    return grams(' '.join(json.loads(read(path)).values())) if path else set()
+
+
+def leaks(text, text_id, is_page, ms=False):
+    found = [m for m in MARKERS if is_page and m in text]
+    if SINHALA.search(html.unescape(text)):
+        found.append('chữ Sinhala')
+    hit = grams(re.sub(r'<[^>]+>', ' ', html.unescape(text))) & SOURCE
+    if hit:
+        hit -= own_grams(text_id) | (ms_grams(text_id) if ms else set())
+        # trang nhiều bài (Trung Bộ): kể cả chữ Mahāsaṅgīti của các bài đứng sau, theo đúng mã bài ghi trong trang
+        for unit in re.findall(r'<div class="ut" id="(mn\d+)">', text) if ms and is_page else ():
+            hit -= ms_grams(unit)
+    return found + [' '.join(g) for g in sorted(hit)[:3]]
+
+
+def index_leaks(root, allowed, pitaka='vinaya'):
+    # Chỉ mục tìm kiếm gom chữ của mọi bài nên soi từng bài một: lớp BJT chỉ được có ở bài đã mở, chữ còn lại soi như trang thường.
+    out = []
+    for text_id, rows in search_index.load(root, pitaka).items():
+        if text_id not in allowed and any(layer == 'bjt' for _, layer, _ in rows):
+            out.append(text_id + ': lớp BJT của bài chưa mở')
+        out += ['%s: %s' % (text_id, x) for x in leaks(' | '.join(t for _, layer, t in rows if layer != 'bjt' or text_id not in allowed), text_id, False, search_index.edition_of(pitaka) == 'ms')]
+    return out
+
+
+def scan(root):
+    allowed = bjt_page.published(root)
+    pali = {os.path.join('site', 'pali', 'bjt', 'sutta', unit + '.html') for unit in pali_build_pages.bjt_units()}
+    pali |= {os.path.join('site', 'pali', 'bjt', 'vinaya', p['id'] + '.html') for p in pali_build_pages.load('pages-bjt.json')['pages'] if p['pitaka'] == 'vinaya'}      # trang Tạng Luật /pali/bjt/vinaya/
+    pali |= {os.path.normpath(f) for p in search_index.PARTS if search_index.edition_of(p) == 'bjt' for f in search_index.all_files(root, p)}      # chỉ mục tìm của chính các trang ấy, kể cả tệp con của chỉ mục đã chia
+    out, count = [], 0
+    for folder, _, names in os.walk(os.path.join(root, 'site')):
+        for name in names:
+            path = os.path.join(folder, name)
+            if name.endswith(BINARY):
+                continue
+            count += 1
+            if os.path.relpath(path, root) in pali:
+                continue
+            text_id = os.path.splitext(name)[0]
+            # chỉ đúng trang đọc của bài được phép mới miễn soi
+            if text_id in allowed and os.path.relpath(path, root) == os.path.join('site', 'vi', 'vinaya', text_id + '.html'):
+                continue
+            pitaka = next((p for p in search_index.PARTS if os.path.relpath(path, root) == search_index.index_file(p)), None)
+            if pitaka:
+                found = index_leaks(root, allowed, pitaka)
+            else:
+                found = leaks(read(path), text_id, name.endswith('.html'), os.path.relpath(folder, root) == MS_PAGES)
+            if found:
+                out.append((os.path.relpath(path, root), found))
+    return out, count
+
+
+# 1. site/ đang có: ngoài danh sách không trang nào có chữ BJT; bài trong danh sách thì có thật
+assert len(SOURCE) > 50000, 'nguồn BJT đọc thiếu, phép soi không đáng tin'
+found, count = scan(ROOT)
+assert not found, found
+assert count > 300, 'soi thiếu tệp: %d' % count
+for text_id in bjt_page.published(ROOT):
+    assert 'bjt-part' in read(os.path.join(ROOT, 'site/vi/vinaya/%s.html' % text_id)), 'bài trong danh sách nhưng trang chưa có BJT: ' + text_id
+
+# 2. phép soi phải bắt được: dấu hiệu, chữ Sinhala, và chữ BJT trần không có dấu hiệu nào
+plain = read(os.path.join(ROOT, 'site/vi/vinaya/bu-vb-4-1.html'))
+sample = json.loads(read(os.path.join(ROOT, 'data/bjt/sample/bu-vb-1.bjt.json')))['blocks']
+line = next(b for b in sample if len(b['latin'].split()) > 8)
+assert not leaks(plain, 'bu-vb-4-1', True)
+assert leaks(plain + '<span class="bjt-part">x</span>', 'bu-vb-4-1', True)
+assert leaks(plain + line['native'], 'bu-vb-4-1', True)
+assert leaks(plain + '<p>' + line['latin'] + '</p>', 'bu-vb-4-1', True)
+assert leaks(json.dumps([line['latin']], ensure_ascii=False), 'tree', False)
+# lời Mahāsaṅgīti trùng BJT chỉ được miễn ở đúng trang của bài ấy; nơi khác, dù tệp mang cùng tên, vẫn bị bắt
+assert {'dn16', 'mn1'} <= set(MS_FILES) and len(MS_FILES) == len(glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True))
+for unit in ('dn16', 'mn1'):
+    segments = ' '.join(json.loads(read(MS_FILES[unit])).values())
+    assert leaks(segments, unit, True) and not leaks(segments, unit, True, ms=True), unit
+    assert leaks(segments, 'dn1', True, ms=True), 'miễn nhầm sang bài khác: ' + unit
+# trang nhiều bài: miễn thêm đúng bài có ghi trong trang, không miễn cho bài khác
+second = '<div class="ut" id="mn111">' + ' '.join(json.loads(read(MS_FILES['mn111'])).values())
+assert not leaks(second, 'mn110', True, ms=True) and leaks(second.replace('mn111', 'mn112'), 'mn110', True, ms=True) and leaks(second, 'mn110', True)
+
+
+# 3. bộ dựng trên bản chép tạm, lần lượt từng bài trong danh sách trắng
+def item_of(text_id):
+    return json.loads(read(os.path.join(ROOT, 'data/tamtangpaliviet/vinaya/%s.json' % text_id)))
+
+
+def page_of(root, text_id):
+    return os.path.join(root, 'site/vi/vinaya/%s.html' % text_id)
+
+
+def build(root, text_id, publish):
+    """Dựng một bài với danh sách trắng cho sẵn (None: không có tệp). Trả về (mã thoát, lời báo, trang hoặc None)."""
+    path = os.path.join(root, 'data/bjt/PUBLISH.txt')
+    if os.path.exists(path):
+        os.remove(path)
+    if publish is not None:
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(publish)
+    page = page_of(root, text_id)
+    if os.path.exists(page):
+        os.remove(page)
+    r = subprocess.run([sys.executable, '-I', os.path.join(root, 'tools/tamtang_build_page.py'),
+                        os.path.join(root, 'data/tamtangpaliviet/vinaya/%s.json' % text_id)], capture_output=True, text=True)
+    text = read(page) if os.path.exists(page) else None
+    if text is not None:
+        os.remove(page)
+    return r.returncode, r.stdout + r.stderr, text
+
+
+opened = sorted(bjt_page.published(ROOT))
+with tempfile.TemporaryDirectory() as td:
+    for d in ('tools', 'data', 'site'):
+        shutil.copytree(os.path.join(ROOT, d), os.path.join(td, d))
+    # bỏ mọi trang được phép có BJT, để phép soi bên dưới chỉ thấy trang vừa dựng
+    for text_id in opened:
+        os.remove(page_of(td, text_id))
+    for text_id in opened:
+        code, out, page = build(td, text_id, text_id + '\n')
+        assert code == 0 and page == read(page_of(ROOT, text_id)), 'trang trong kho khác bản dựng lại: %s %s' % (text_id, out)
+
+        # tệp xếp vẫn còn nhưng danh sách trống
+        code, out, page = build(td, text_id, '# chưa mở bài nào\n')
+        assert code != 0 and page is None, 'bài ngoài danh sách phải bị từ chối: ' + text_id
+
+        for publish in (None, text_id + ' bu-vb-1\n'):
+            code, out, page = build(td, text_id, publish)
+            assert code != 0 and page is None, (text_id, publish, out)
+
+        align = os.path.join(td, 'data/bjt/align/%s.json' % text_id)
+        os.rename(align, align + '.bak')
+        code, out, page = build(td, text_id, text_id + '\n')
+        assert code != 0 and page is None, 'thiếu tệp xếp phải dừng: ' + text_id
+        os.rename(align + '.bak', align)
+    build(td, opened[0], '# chưa mở bài nào\n')
+    # chỉ mục cũ còn chữ BJT của bài đã rút thì phép soi phải bắt được; dựng lại từ các trang còn lại thì sạch
+    found, _ = scan(td)
+    assert [f[0] for f in found] == [search_index.INDEX], found
+    search_index.write(td)
+    found, _ = scan(td)
+    assert not found, found
+    # chữ BJT nằm sai lớp trong chỉ mục cũng phải bắt được
+    index = search_index.load(td)
+    index['bu-vb-4-1'].append([999, 'vi', line['latin']])
+    with open(os.path.join(td, search_index.INDEX), 'w', encoding='utf-8') as f:
+        f.write(search_index.dump(index))
+    assert scan(td)[0], 'phải bắt được chữ BJT ghi nhầm lớp trong chỉ mục'
+    # chép nguyên một trang Mahāsaṅgīti sang chỗ khác, giữ tên tệp: vẫn phải bắt được
+    search_index.write(td)
+    copy = os.path.join(td, 'site/vi/sutta/dn16.html')
+    shutil.copy(os.path.join(td, MS_PAGES, 'dn16.html'), copy)
+    assert [f[0] for f in scan(td)[0]] == [os.path.relpath(copy, td)], 'chữ Mahāsaṅgīti trùng BJT ngoài /pali/ms/sutta/ phải bị bắt'
+
+# 4. gọi thẳng bộ nạp với bài ngoài danh sách cũng bị từ chối
+try:
+    bjt_page.load(ROOT, 'bu-vb-4-1', 1)
+except SystemExit as e:
+    assert 'PUBLISH.txt' in str(e), e
+else:
+    raise AssertionError('bjt_page.load phải từ chối bài ngoài danh sách')
+print('ĐẠT (%d tệp trong site/, %d bài được mở)' % (count, len(opened)))

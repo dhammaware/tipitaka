@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-1-10",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   494
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 12
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 1. 10.",
+   "latin": "8. 1. 10.",
+   "content_hash": "35c5ffd2bfeaed682714f213a2eab341b61ff940b1c9a9fcaa29faa14fb89874",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ උක්ඛිත්තකාය අන්තරඝරෙ නිසීදන්ති. -පෙ-",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena chabbaggiyā bhikkhū ukkhittakāya antaraghare nisīdanti. -pe-",
+   "content_hash": "5df43bb4b29db420de9c46d8fc1c70b80ee687184605143652a64c4ad945f6eb",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“න උක්ඛිත්තකාය අන්තරඝරෙ නිසීදිස්සාමීති සික්ඛා කරණීයා”ති.",
+   "latin": "“na ukkhittakāya antaraghare nisīdissāmīti sikkhā karaṇīyā”ti.",
+   "content_hash": "92185dc818ae0d86168fbe679ee2b11245fb99f6b0786f4ba76b2543b778cea8",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      56
+     ],
+     "latin": [
+      0,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න උක්ඛිත්තකාය අන්තරඝරෙ නිසීදිතබ්බං. යො අනාදරියං පටිච්ච එකතො වා උභතො වා උක්ඛිපිත්වා අන්තරඝරෙ නිසීදති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na ukkhittakāya antaraghare nisīditabbaṃ. yo anādariyaṃ paṭicca ekato vā ubhato vā ukkhipitvā antaraghare nisīdati āpatti dukkaṭassa.",
+   "content_hash": "ab83c3f2c9e3e88f5f1e4ffc25a4dbaaad0245161004954d2ca2ce7c33814d7b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, වාසූපගතස්ස, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, vāsūpagatassa, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "66a7dd41963c1db30fc9954e3eb5b4aac0a071520c11a3c5a52d8b9623c91522",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 17
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "දසමසික්ඛාපදං.",
+   "latin": "dasamasikkhāpadaṃ.",
+   "content_hash": "bbddd4ddb7e25335117793bd826ab74e461b451c0d012900b726efecc7acd430",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 494,
+    "entry": 18
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "පරිමණ්ඩලවග්ගො පඨමො.",
+   "latin": "parimaṇḍalavaggo paṭhamo.",
+   "content_hash": "9511d37934e44c40a2744d9fe2cdb0b9b70d3a11c8ec0f4b422dbfe3ffd4b733",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

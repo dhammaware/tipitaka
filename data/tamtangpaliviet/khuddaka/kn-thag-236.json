@@ -1,0 +1,199 @@
+{
+ "schema": 2,
+ "id": "kn-thag-236",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "236.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Cūḷapanthaka.",
+ "group_no": 10,
+ "group_title_vi": "10. NHÓM MƯỜI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "236.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "557. “Ngu đần đã là phần số của tôi; trước đây tôi đã bị xem thường. Và người anh trai đã đuổi tôi đi: ‘Giờ đây, ngươi hãy đi về nhà.’",
+   "verse_no": 557,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "558. Bị đuổi đi bởi người anh trai tại cánh cổng của tu viện thuộc về hội chúng, với tâm trí buồn bã, tôi đây đã đứng ở nơi ấy, trông mong lời giáo huấn.",
+   "verse_no": 558,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "559. Đức Thế Tôn đã đi đến nơi ấy, đã sờ vào đầu của tôi, sau khi nắm tôi bằng cánh tay, rồi đã dẫn tôi vào tu viện thuộc về hội chúng.",
+   "verse_no": 559,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "560. Vì lòng thương tưởng đến tôi, bậc Đạo Sư đã trao cho miếng giẻ chùi chân (nói rằng): ‘Hãy (ngồi xuống) ở một bên rồi chú tâm vào vật trong sạch này cho đến khi đã được chú tâm vững chắc.’",
+   "verse_no": 560,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "561. Sau khi lắng nghe lời nói của Ngài, được thích thú ở lời giáo huấn, tôi đã an trú. Tôi đã thực hành về định nhằm đạt đến mục đích tối thượng.",
+   "verse_no": 561,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "562. Có Thiên nhãn đã được trong sạch, tôi biết được đời sống trong thời quá khứ. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.",
+   "verse_no": 562,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "563. Sau khi hóa hiện bản thân thành một ngàn người, Panthaka đã ngồi ở Ambavana (vườn xoài) đáng yêu cho đến khi có sự thông báo về thời gian.",
+   "verse_no": 563,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "564. Sau đó, bậc Đạo Sư đã phái sứ giả thông báo về thời gian cho tôi. Khi thời gian đã được thông báo, tôi đã đi đến bằng đường không trung.",
+   "verse_no": 564,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "565. Sau khi đảnh lễ hai bàn chân của bậc Đạo Sư, tôi đã ngồi xuống ở một bên. Sau khi biết tôi đã ngồi xuống, khi ấy bậc Đạo Sư đã thọ nhận.",
+   "verse_no": 565,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "566. Là nơi dâng cúng của tất cả thế gian, là vị thọ nhận các vật hiến cúng, là thửa ruộng phước báu của loài người, Ngài đã thọ nhận vật cúng dường.”",
+   "verse_no": 566,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Cūḷapanthaka đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Cūḷapanthaka.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

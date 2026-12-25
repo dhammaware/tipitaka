@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-3-11",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-3-4.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "0bae69496b3bdc424b0fdb1ce8f1285a4eba4ccddd48baa0c7ac34a47ca18957",
+  "pages": [
+   456,
+   458,
+   460
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p456-1",
+   "marker": "1",
+   "page": 456,
+   "native": "චසද්දො කත්ථචිපි න දිස්සතෙ.",
+   "latin": "casaddo katthacipi na dissate."
+  },
+  {
+   "id": "p456-2",
+   "marker": "2",
+   "page": 456,
+   "native": "එතදවොච – සීමු",
+   "latin": "etadavoca – sīmu"
+  },
+  {
+   "id": "p460-1",
+   "marker": "1",
+   "page": 460,
+   "native": "ධම්මකම්මසඤ්ඤිනො – සීමු, සබ්බත්ථ",
+   "latin": "dhammakammasaññino – sīmu, sabbattha"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "3. 11.",
+   "latin": "3. 11.",
+   "content_hash": "7dfdb9249f0e95861c4d6fa9963d7365b1617333801bd75ab79944e2267d58c7",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "දුතියසඞ්ඝභෙදසික්ඛාපදං",
+   "latin": "dutiyasaṅghabhedasikkhāpadaṃ",
+   "content_hash": "61bd01340641be7b8b631379bb2a2b1fcad95d3e08215ef0614c0b00fe79a2d5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා රාජගහෙ විහරති වෙළුවනෙ කලන්දකනිවාපෙ. තෙන ඛො පන සමයෙන දෙවදත්තො සඞ්ඝභෙදාය පරක්කමති චක්කභෙදාය. භික්ඛූ එවමාහංසු: අධම්මවාදී දෙවදත්තො, අවිනයවාදී දෙවදත්තො. කථං හි නාම දෙවදත්තො සඞ්ඝභෙදාය පරක්කමිස්සති චක්කභෙදායාති. එවං වුත්තෙ කොකාලිකො ච කටමොරකතිස්සකො ඛණ්ඩදෙවියා පුත්තො සමුද්දදත්තො ච තෙ භික්ඛූ එතදවොචුං. මා ආයස්මන්තො එවං අවචුත්ථ: ධම්මවාදී දෙවදත්තො, විනයවාදී දෙවදත්තො, අම්හාකඤ්ච දෙවදත්තො ඡන්දඤ්ච රුචිඤ්ච ආදාය වොහරති, ජානාති. නො භාසති, අම්හාකම්පෙතං ඛමතීති. යෙ තෙ භික්ඛූ අප්පිච්ඡා තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම භික්ඛූ දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා”ති. අථ ඛො තෙ භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං -පෙ- “සච්චං කිර භික්ඛවෙ භික්ඛූ දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා”ති “සච්චං භගවා.” විගරහි බුද්ධො භගවා -පෙ- “කථං හි නාම තෙ භික්ඛවෙ මොඝපුරිසා දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "1. tena samayena buddho bhagavā rājagahe viharati veḷuvane kalandakanivāpe. tena kho pana samayena devadatto saṅghabhedāya parakkamati cakkabhedāya. bhikkhū evamāhaṃsu: adhammavādī devadatto, avinayavādī devadatto. kathaṃ hi nāma devadatto saṅghabhedāya parakkamissati cakkabhedāyāti. evaṃ vutte kokāliko ca kaṭamorakatissako khaṇḍadeviyā putto samuddadatto ca te bhikkhū etadavocuṃ. mā āyasmanto evaṃ avacuttha: dhammavādī devadatto, vinayavādī devadatto, amhākañca devadatto chandañca ruciñca ādāya voharati, jānāti. no bhāsati, amhākampetaṃ khamatīti. ye te bhikkhū appicchā te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma bhikkhū devadattassa saṅghabhedāya parakkamantassa anuvattakā bhavissanti vaggavādakā”ti. atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ -pe- “saccaṃ kira bhikkhave bhikkhū devadattassa saṅghabhedāya parakkamantassa anuvattakā bhavissanti vaggavādakā”ti “saccaṃ bhagavā.” vigarahi buddho bhagavā -pe- “kathaṃ hi nāma te bhikkhave moghapurisā devadattassa saṅghabhedāya parakkamantassa anuvattakā bhavissanti vaggavādakā. netaṃ bhikkhave appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "ba3f87d53e006c9b29f6058612713d3b8338e75295737646d890b7e4ecc76dbc",
+   "note_refs": [
+    {
+     "ref": "p456-1",
+     "native_offset": 251,
+     "latin_offset": 307
+    },
+    {
+     "ref": "p456-1",
+     "native_offset": 297,
+     "latin_offset": 360
+    },
+    {
+     "ref": "p456-2",
+     "native_offset": 308,
+     "latin_offset": 372
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      25,
+      31
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      39,
+      46
+     ],
+     "latin": [
+      50,
+      58
+     ]
+    },
+    {
+     "native": [
+      77,
+      85
+     ],
+     "latin": [
+      99,
+      108
+     ]
+    },
+    {
+     "native": [
+      241,
+      250
+     ],
+     "latin": [
+      296,
+      305
+     ]
+    },
+    {
+     "native": [
+      284,
+      295
+     ],
+     "latin": [
+      345,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“තස්සෙව ඛො පන භික්ඛුස්ස භික්ඛූ හොන්ති අනුවත්තකා වග්ගවාදකා එකො වා ද්වෙ වා තයො වා, තෙ එවං වදෙය්යුං: “මා ආයස්මන්තො එතං භික්ඛුං කිඤ්චි අවචුත්ථ, ධම්මවාදී චෙසො භික්ඛු විනයවාදී චෙසො භික්ඛු අම්හාකං චෙසො භික්ඛු ඡන්දඤ්ච රුචිඤ්ච ආදාය වොහරති, ජානාති නො භාසති අම්හාකම්පෙතං ඛමතී”ති. තෙ භික්ඛූ භික්ඛූහි එවමස්සු වචනීයා: “මා ආයස්මන්තො එවං අවචුත්ථ, න චෙසො භික්ඛු ධම්මවාදී, න චෙ සො භික්ඛු විනයවාදී, මායස්මන්තානම්පි සඞ්ඝභෙදො රුච්චිත්ථ, සමෙතායස්මන්තානං සඞ්ඝෙන, සමග්ගො හි සඞ්ඝො සම්මොදමානො අවිවදමානො එකුද්දෙසො ඵාසු විහරතී’ති. එවඤ්ච තෙ භික්ඛූ භික්ඛූහි වුච්චමානා තථෙව පග්ගණ්හෙය්යුං, තෙ භික්ඛූ භික්ඛූහි යාව තතියං සමනුභාසිතබ්බා තස්ස පටිනිස්සග්ගාය. යාව තතියඤ්චෙ සමනුභාසියමානා නං පටිනිස්සජෙය්යුං, ඉච්චෙතං කුසලං, නො චෙ පටිනිස්සජ්ජෙය්යුං, සඞ්ඝාදිසෙසො”ති.",
+   "latin": "“tasseva kho pana bhikkhussa bhikkhū honti anuvattakā vaggavādakā eko vā dve vā tayo vā, te evaṃ vadeyyuṃ: “mā āyasmanto etaṃ bhikkhuṃ kiñci avacuttha, dhammavādī ceso bhikkhu vinayavādī ceso bhikkhu amhākaṃ ceso bhikkhu chandañca ruciñca ādāya voharati, jānāti no bhāsati amhākampetaṃ khamatī”ti. te bhikkhū bhikkhūhi evamassu vacanīyā: “mā āyasmanto evaṃ avacuttha, na ceso bhikkhu dhammavādī, na ce so bhikkhu vinayavādī, māyasmantānampi saṅghabhedo ruccittha, sametāyasmantānaṃ saṅghena, samaggo hi saṅgho sammodamāno avivadamāno ekuddeso phāsu viharatī’ti. evañca te bhikkhū bhikkhūhi vuccamānā tatheva paggaṇheyyuṃ, te bhikkhū bhikkhūhi yāva tatiyaṃ samanubhāsitabbā tassa paṭinissaggāya. yāva tatiyañce samanubhāsiyamānā naṃ paṭinissajeyyuṃ, iccetaṃ kusalaṃ, no ce paṭinissajjeyyuṃ, saṅghādiseso”ti.",
+   "content_hash": "707f898427449a20d478cbc1b3aa420bf94906ab5490e3defbc9a00a51df80ec",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      720
+     ],
+     "latin": [
+      0,
+      803
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. තස්සෙව ඛො පනාති තස්ස සඞ්ඝභෙදකස්ස භික්ඛුනො.",
+   "latin": "2. tasseva kho panāti tassa saṅghabhedakassa bhikkhuno.",
+   "content_hash": "f89658d1a7b342543f605088fe04ca0a78d7f5a39cfbec04519fbbc811858683",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 456,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛූ හොන්තීති අඤ්ඤෙ භික්ඛූ හොන්ති.",
+   "latin": "bhikkhū hontīti aññe bhikkhū honti.",
+   "content_hash": "8c2303bda00aae78356f8895a61ac507d202ae67560c6d8d7dfe22f316373cee",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනුවත්තකාති යංදිට්ඨිකො හොති යංඛන්තිකො යංරුචිකො, තෙපි තංදිට්ඨිකා හොන්ති තංඛන්තිකා තංරුචිකා.",
+   "latin": "anuvattakāti yaṃdiṭṭhiko hoti yaṃkhantiko yaṃruciko, tepi taṃdiṭṭhikā honti taṃkhantikā taṃrucikā.",
+   "content_hash": "6c5478ef60ccb17c9c709751a33786942bfc200a29ca2684ad22943e11708eda",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "වග්ගවාදකාති තස්ස වණ්ණාය පක්ඛාය ඨිතා හොන්ති.",
+   "latin": "vaggavādakāti tassa vaṇṇāya pakkhāya ṭhitā honti.",
+   "content_hash": "14c31857d8d153cd520545017d299f9bae686b4e595b3818481cc913ca296e84",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "එකො වා ද්වෙ වා තයො වාති එකො වා හොති ද්වෙ වා තයො වා. තෙ එවං වදෙය්යුං: “මා ආයස්මන්තො එතං භික්ඛුං කිඤ්චි අවචුත්ථ, ධම්මවාදී චෙසො භික්ඛු විනයවාදී චෙසො භික්ඛු, අම්හාකඤ්චෙසො භික්ඛු ඡන්දඤ්ච රුචිඤ්ච ආදාය වොහරති, ජානාති නො භාසති, අම්හාකපෙතං ඛමතී”ති.",
+   "latin": "eko vā dve vā tayo vāti eko vā hoti dve vā tayo vā. te evaṃ vadeyyuṃ: “mā āyasmanto etaṃ bhikkhuṃ kiñci avacuttha, dhammavādī ceso bhikkhu vinayavādī ceso bhikkhu, amhākañceso bhikkhu chandañca ruciñca ādāya voharati, jānāti no bhāsati, amhākapetaṃ khamatī”ti.",
+   "content_hash": "3349a9bdac7af46410784c234f47f856e0b0f3ac8d9abaa853acdcbbf739908a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      21
+     ],
+     "latin": [
+      0,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තෙ භික්ඛූති යෙ තෙ අනුවත්තකා භික්ඛූ.",
+   "latin": "te bhikkhūti ye te anuvattakā bhikkhū.",
+   "content_hash": "d2788cd5fd508395efc8d56f007cc8a4ca69c7bdd2be32c202f4f630eb4950f2",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛූහීති අඤ්ඤෙහි භික්ඛූහි, යෙ පස්සන්ති, යෙ සුණන්ති, තෙහි වත්තබ්බා: “මා ආයස්මන්තො එවං අවචුත්ථ. න චෙසො භික්ඛු ධම්මවාදී, න චෙසො භික්ඛු විනයවාදී, මා ආයස්මන්තානම්පි සඞ්ඝභෙදො රුච්චිත්ථ සමෙතායස්මන්තානං සඞ්ඝෙන, සමග්ගො හි සඞ්ඝො සම්මොදමානො අවිවදමානො එකුද්දෙසො ඵාසු විහරතී”ති. දුතියම්පි වත්තබ්බා. තතියම්පි වත්තබ්බා. සචෙ පටිනිස්සජන්ති, ඉච්චෙතං කුසලං, නො චෙ පටිනිස්සජන්ති, ආපත්ති දුක්කටස්ස. සුත්වා න වදන්ති, ආපත්ති දුක්කටස්ස. තෙ භික්ඛූ සඞ්ඝමජ්ඣම්පි ආකඩ්ඪිත්වා වත්තබ්බා:- “මා ආයස්මන්තො එවං අවචුත්ථ, න චෙසො භික්ඛු ධම්මවාදී, න චෙසො භික්ඛු විනයවාදී, මා ආයස්මන්තානම්පි සඞ්ඝභෙදො රුච්චිත්ථ, සමෙතායස්මන්තානං සඞ්ඝෙන. සමග්ගො හි සඞ්ඝො සම්මොදමානො අවිවදමානො එකුද්දෙසො ඵාසු විහරතී”ති. දුතියම්පි වත්තබ්බා. තතියම්පි වත්තබ්බා. සචෙ පටිනිස්සජන්ති, ඉච්චෙතං කුසලං. නො චෙ පටිනිස්සජන්ති, ආපත්ති දුක්කටස්ස. තෙ භික්ඛූ භික්ඛූහි සමනුභාසිතබ්බා, එවඤ්ච පන භික්ඛවෙ සමනුභාසිතබ්බා. ව්යත්තෙන භික්ඛුනා පටිබලෙන සඞ්ඝො ඤාපෙතබ්බො:",
+   "latin": "bhikkhūhīti aññehi bhikkhūhi, ye passanti, ye suṇanti, tehi vattabbā: “mā āyasmanto evaṃ avacuttha. na ceso bhikkhu dhammavādī, na ceso bhikkhu vinayavādī, mā āyasmantānampi saṅghabhedo ruccittha sametāyasmantānaṃ saṅghena, samaggo hi saṅgho sammodamāno avivadamāno ekuddeso phāsu viharatī”ti. dutiyampi vattabbā. tatiyampi vattabbā. sace paṭinissajanti, iccetaṃ kusalaṃ, no ce paṭinissajanti, āpatti dukkaṭassa. sutvā na vadanti, āpatti dukkaṭassa. te bhikkhū saṅghamajjhampi ākaḍḍhitvā vattabbā:- “mā āyasmanto evaṃ avacuttha, na ceso bhikkhu dhammavādī, na ceso bhikkhu vinayavādī, mā āyasmantānampi saṅghabhedo ruccittha, sametāyasmantānaṃ saṅghena. samaggo hi saṅgho sammodamāno avivadamāno ekuddeso phāsu viharatī”ti. dutiyampi vattabbā. tatiyampi vattabbā. sace paṭinissajanti, iccetaṃ kusalaṃ. no ce paṭinissajanti, āpatti dukkaṭassa. te bhikkhū bhikkhūhi samanubhāsitabbā, evañca pana bhikkhave samanubhāsitabbā. vyattena bhikkhunā paṭibalena saṅgho ñāpetabbo:",
+   "content_hash": "0d4e03d718632b80b932ecf8aa4d8f2deb81053e8ca7f5b2311e85cebe4accb1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සුණාතු මෙ භන්තෙ සඞ්ඝො. ඉත්ථන්නාමො ච ඉත්ථන්නාමො ච භික්ඛූ ඉත්ථන්නාමස්ස භික්ඛුනො සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා වග්ගවාදකා. තෙ තං වත්ථුං න පටිනිස්සජන්ති. යදි සඞ්ඝස්ස පත්තකල්ලං, සඞ්ඝො ඉත්ථන්නාමඤ්ච ඉත්ථන්නාමඤ්ච භික්ඛූ සමනුභාසෙය්ය තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. එසා ඤත්ති.",
+   "latin": "“suṇātu me bhante saṅgho. itthannāmo ca itthannāmo ca bhikkhū itthannāmassa bhikkhuno saṅghabhedāya parakkamantassa anuvattakā vaggavādakā. te taṃ vatthuṃ na paṭinissajanti. yadi saṅghassa pattakallaṃ, saṅgho itthannāmañca itthannāmañca bhikkhū samanubhāseyya tassa vatthussa paṭinissaggāya. esā ñatti.",
+   "content_hash": "f9c45de0075ca4a7f427384371181565f2d253c3815b6c5341ee5b2f369e43fb",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 458,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සුණාතු මෙ භන්තෙ සඞ්ඝො. ඉත්ථන්නාමො ච ඉත්ථන්නාමො ච භික්ඛූ ඉත්ථන්නාමස්ස භික්ඛුනො සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා වග්ගවාදකා. තෙ තං වත්ථුං න පටිනිස්සජන්ති. සඞ්ඝො ඉත්ථන්නාමඤ්ච ඉත්ථන්නාමඤ්ච භික්ඛූ සමනුභාසති තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. යස්සායස්මතො ඛමති ඉත්ථන්නාමස්ස ච ඉත්ථන්නාමස්ස ච භික්ඛූනං සමනුභාසනා තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. සො තුණ්හස්ස, යස්ස නක්ඛමති, සො භාසෙය්ය. “දුතියම්පි එතමත්ථං වදාමි -පෙ- තතියම්පි එතමත්ථං වදාමි -පෙ-",
+   "latin": "suṇātu me bhante saṅgho. itthannāmo ca itthannāmo ca bhikkhū itthannāmassa bhikkhuno saṅghabhedāya parakkamantassa anuvattakā vaggavādakā. te taṃ vatthuṃ na paṭinissajanti. saṅgho itthannāmañca itthannāmañca bhikkhū samanubhāsati tassa vatthussa paṭinissaggāya. yassāyasmato khamati itthannāmassa ca itthannāmassa ca bhikkhūnaṃ samanubhāsanā tassa vatthussa paṭinissaggāya. so tuṇhassa, yassa nakkhamati, so bhāseyya. “dutiyampi etamatthaṃ vadāmi -pe- tatiyampi etamatthaṃ vadāmi -pe-",
+   "content_hash": "dc645fc5e7f77717f558587145a021347a4e2cbdde5b8d49c495938be3defdc6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සමනුභට්ඨා සඞ්ඝෙන ඉත්ථන්නාමො ච ඉත්ථන්නාමො ච භික්ඛූ තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. ඛමති සඞ්ඝස්ස, තස්මා තුණ්හී, එවමෙතං ධාරයාමී”ති.",
+   "latin": "“samanubhaṭṭhā saṅghena itthannāmo ca itthannāmo ca bhikkhū tassa vatthussa paṭinissaggāya. khamati saṅghassa, tasmā tuṇhī, evametaṃ dhārayāmī”ti.",
+   "content_hash": "52dc1ceffc5154a07a3011f1d026624917ba3d6bf6cc6e15125b92e0ee41e6b7",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඤත්තියා දුක්කටං, ද්වීහි කම්මවාචාහි ථුල්ලච්චයා, කම්මවාචාපරියොසානෙ ආපත්ති සඞ්ඝාදිසෙසස්ස. සඞ්ඝාදිසෙසං අජ්ඣාපජ්ජන්තානං ඤත්තියා දුක්කටං ද්වීහි කම්මවාචාහි ථුල්ලච්චයා පටිප්පස්සම්භන්ති. ද්වෙ තයො එකතො සමනුභාසිතබ්බා. තදුත්තරි න සමනුභාසිතබ්බා.",
+   "latin": "ñattiyā dukkaṭaṃ, dvīhi kammavācāhi thullaccayā, kammavācāpariyosāne āpatti saṅghādisesassa. saṅghādisesaṃ ajjhāpajjantānaṃ ñattiyā dukkaṭaṃ dvīhi kammavācāhi thullaccayā paṭippassambhanti. dve tayo ekato samanubhāsitabbā. taduttari na samanubhāsitabbā.",
+   "content_hash": "b62250d003113ddc109bf70169bb2eb6df91377be8fa6c83232f715caae4e693",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සඞ්ඝාදිසෙසොති -පෙ- තෙනපි වුච්චති සඞ්ඝාදිසෙසොති.",
+   "latin": "saṅghādisesoti -pe- tenapi vuccati saṅghādisesoti.",
+   "content_hash": "9dcd34ba1a9ee9677a1334821c03d3bde434e5d0483ef889b6dea76b6e4a390a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      11
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. ධම්මකම්මෙ ධම්මකම්මසඤ්ඤී න පටිනිස්සජන්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස. ධම්මකම්මෙ වෙමතිකා න පටිනිස්සජන්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස. ධම්මකම්මෙ අධම්මකම්මසඤ්ඤී න පටිනිස්සජන්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස. අධම්මකම්මෙ ධම්මකම්මසඤ්ඤී, ආපත්ති දුක්කටස්ස. අධම්මකම්මෙ වෙමතිකා ආපත්ති දුක්කටස්ස. අධම්මකම්මෙ අධම්මකම්මසඤ්ඤී ආපත්ති දුක්කටස්ස.",
+   "latin": "3. dhammakamme dhammakammasaññī na paṭinissajanti, āpatti saṅghādisesassa. dhammakamme vematikā na paṭinissajanti, āpatti saṅghādisesassa. dhammakamme adhammakammasaññī na paṭinissajanti, āpatti saṅghādisesassa. adhammakamme dhammakammasaññī, āpatti dukkaṭassa. adhammakamme vematikā āpatti dukkaṭassa. adhammakamme adhammakammasaññī āpatti dukkaṭassa.",
+   "content_hash": "6c5215332e0fc489efe176e0df06f607d236bce3d9adae8abfc0799b1e3bb21b",
+   "note_refs": [
+    {
+     "ref": "p460-1",
+     "native_offset": 26,
+     "latin_offset": 31
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අනාපත්ති අසමනුභාසන්තානං, පටිනිස්සජ්ජන්තානං, උම්මත්තකානං, ඛිත්තචිත්තානං, වෙදනාට්ටානං, ආදිකම්මිකානන්ති.",
+   "latin": "4. anāpatti asamanubhāsantānaṃ, paṭinissajjantānaṃ, ummattakānaṃ, khittacittānaṃ, vedanāṭṭānaṃ, ādikammikānanti.",
+   "content_hash": "af6627d84b7c646b4637c0d7c2668d37e7db550528809211a921832f854ab29b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 460,
+    "entry": 5
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "දුතියසඞ්ඝභෙද සික්ඛාපදං නිට්ඨිතං.",
+   "latin": "dutiyasaṅghabheda sikkhāpadaṃ niṭṭhitaṃ.",
+   "content_hash": "6aee5663c58031845f0aa27e022b66026398217978ec03dcad8e241777aecaa2",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-6-4",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   532
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 6. 4.",
+   "latin": "8. 6. 4.",
+   "content_hash": "18c6741db162c2715895d8deef5a09529826f14d9455d8d2d7b040ccbd098aef",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ ඔට්ඨනිල්ලෙහකං භුඤ්ජන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū oṭṭhanillehakaṃ bhuñjanti -pe-",
+   "content_hash": "a4c81c81ad07a97af77aadd6d683ef8938f4eb566df6cf03b208a9df59479141",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න ඔට්ඨනිල්ලෙහකං භුඤ්ජිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na oṭṭhanillehakaṃ bhuñjissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "771efb057c8aa63a06af45e71b749f6f369d40aff5def5bf2eae84a312a6e3c2",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      45
+     ],
+     "latin": [
+      0,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න ඔට්ඨනිල්ලෙහකං භුඤ්ජිතබ්බං. යො අනාදරියං පටිච්ච ඔට්ඨනිල්ලෙහකං භුඤ්ජති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na oṭṭhanillehakaṃ bhuñjitabbaṃ. yo anādariyaṃ paṭicca oṭṭhanillehakaṃ bhuñjati āpatti dukkaṭassa.",
+   "content_hash": "04137f59213b69b0c1be4d96ab24850f6c5909bb1292736f7d465450f420ee98",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 532,
+    "entry": 11
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "චතුත්ථසික්ඛාපදං.",
+   "latin": "catutthasikkhāpadaṃ.",
+   "content_hash": "1fac468fb5514cc7c28c1b026b4c2b73cd2aa2197e3fcf63a73a4a894836844f",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

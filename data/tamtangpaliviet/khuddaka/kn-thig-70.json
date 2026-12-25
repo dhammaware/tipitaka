@@ -1,0 +1,474 @@
+{
+ "schema": 2,
+ "id": "kn-thig-70",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "70.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "85bac592fc224a92037b02cba902962ced5a9a36dce957a8e06cb9ffd75368b8",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Subhā, con gái người thợ rèn.",
+ "group_no": 13,
+ "group_title_vi": "13. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "70.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "337. Tôi đã được nghe Giáo Pháp trước đây lúc còn trẻ tuổi, có y phục tinh khiết. Tôi đây, không bị xao lãng, đã có sự lãnh hội về các Sự Thật.",
+   "verse_no": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "338. Nhờ vậy, tôi đã đạt đến sự không thích thú lớn lao về tất cả các loại dục. Sau khi nhìn thấy nỗi sợ hãi về bản ngã, tôi ao ước chỉ mỗi việc xuất ly.",
+   "verse_no": 338,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "339. Tôi đã lìa bỏ đám đông thân quyến, các nô lệ và những người hầu, các làng mạc ruộng đất phì nhiêu, các vật đáng yêu đã được vui thích.",
+   "verse_no": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "340. Sau khi dứt bỏ của cải không phải là ít, tôi đã xuất gia. Với niềm tin như thế, tôi đã xuất ly ở trong Chánh Pháp khéo được công bố. Việc này[12] là không thích đáng đối với tôi, bởi vì tôi ước nguyện trạng thái không sở hữu.",
+   "verse_no": 340,
+   "footnotes": [
+    12
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "341. Người nào đã quăng bỏ vàng bạc không nên tiếp nhận trở lại. Bạc hay vàng không đưa đến sự giác ngộ, không đưa đến sự thanh tịnh. Việc này là không thích hợp với Sa-môn, việc này không là tài sản thánh thiện.",
+   "verse_no": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "342. Việc này là lòng tham, là sự say đắm, sự mê muội, sự tăng trưởng nhơ bẩn, có sự nguy hiểm, có nhiều phiền toái, và ở đây không có sự vững chắc, bền lâu.",
+   "verse_no": 342,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "343. Ở đây, loài người bị tham đắm, và bị xao lãng, có tâm ý bị ô nhiễm. Bị đối chọi lẫn nhau, những kẻ phàm phu gây nên sự xung đột.",
+   "verse_no": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "344. Sự giết chóc, giam cầm, tai họa, mất mát, sầu muộn, than vãn, nhiều sự bất hạnh được nhìn thấy đối với những người bị đắm chìm trong các dục.",
+   "verse_no": 344,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "345. Các người là thân quyến, tại sao lại lôi kéo tôi đây vào trong các dục, như là những kẻ thù vậy? Các người phải biết rằng tôi đã được xuất gia, có sự nhìn thấy nỗi sợ hãi trong các dục.",
+   "verse_no": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "346. Các lậu hoặc không được cạn kiệt nhờ vào vàng khối hay vàng ròng. Các dục là những kẻ thù, những kẻ giết người, là đối nghịch, là những sự trói buộc vào các mũi tên (luyến ái, sân hận, si mê).",
+   "verse_no": 346,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "347. Các người là thân quyến, tại sao lại lôi kéo tôi đây vào trong các dục, như là những kẻ thù vậy? Các người phải biết rằng tôi đã được xuất gia, đầu cạo, trùm lên y hai lớp.",
+   "verse_no": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "348. Đồ ăn do đã đứng (chờ đợi), sự khất thực, và y may bằng vải quăng bỏ, việc này quả là thích hợp với tôi, là (những) vật nâng đỡ cho người sống không nhà.",
+   "verse_no": 348,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "349. Các dục, thuộc về cõi trời và thuộc về loài người, đã bị chối từ bởi các vị đại ẩn sĩ. Ở chốn an toàn, các vị ấy đã được hoàn toàn giải thoát, các vị ấy đã đạt đến sự an lạc không bị dao động.",
+   "verse_no": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "350. Tôi đây đã tiếp xúc với các dục, chỗ nương tựa ở nơi chúng không được tìm thấy. Các dục là những kẻ thù, những kẻ giết người, những sự khổ đau, tương tự như những đống lửa.",
+   "verse_no": 350,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "351. (Các dục) ấy là sự trở ngại, là nỗi sợ hãi, có sự phá hoại, có gai nhọn. Sự ham muốn là vô cùng khập khiễng, là sự bôi bẩn, là nguyên nhân lớn tạo ra sự mê muội.",
+   "verse_no": 351,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "352. Các dục là sự khuấy rối, có dáng vóc ghê rợn, tương tự cái đầu con rắn; những kẻ nào là ngu dốt, bị mù lòa, những kẻ phàm phu thì ưa thích.",
+   "verse_no": 352,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "353. Bởi vì bị gắn bó với đám lầy của các dục, nhiều người ngu dốt ở thế gian không biết về việc chấm dứt sanh tử.",
+   "verse_no": 353,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "354. Vì nguyên nhân các dục, nhiều người, quả nhiên bằng nhiều lối, thực hành con đường dẫn đến cảnh giới khổ đau, đem lại bệnh tật cho bản thân.",
+   "verse_no": 354,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "355. Như vậy, các dục là sự sản sanh ra kẻ thù, là sự thiêu đốt, liên quan đến phiền não, là mồi nhử của thế gian cần được buộc trói lại, là sự trói buộc vào cái chết.",
+   "verse_no": 355,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "356. Các dục là (nguyên nhân tạo ra) các sự điên cuồng, các sự tâng bốc, các sự kích động của tâm, là lưới bẫy đã được giăng ra bởi Ma Vương, đem lại phiền não cho các chúng sanh.",
+   "verse_no": 356,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "357. Các dục có những điều bất lợi vô hạn, có nhiều khổ đau, là các chất độc mạnh, có ít khoái lạc, là những yếu tố gây nên khuấy rối, có sự tiêu diệt các thành phần trong sạch.",
+   "verse_no": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "358. Sau khi đã gây nên điều bất hạnh như thế ấy, có nguyên nhân là các dục, tôi sẽ không quay trở lại việc ấy nữa, luôn luôn thỏa thích Niết Bàn.",
+   "verse_no": 358,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "359. Sau khi vượt qua sự khuấy rối của các dục, có sự mong mỏi trạng thái mát mẻ, không bị xao lãng, tôi sẽ an trú trong sự cạn kiệt các điều ràng buộc.",
+   "verse_no": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "360. Tôi sẽ đi theo Đạo Lộ không có sầu muộn, xa lìa luyến ái, an toàn, thánh thiện, có tám chi phần, thẳng tắp ấy, nhờ nó mà các bậc đại ẩn sĩ đã được vượt qua.",
+   "verse_no": 360,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "361. ‘Các vị hãy nhìn xem Subhā này, con gái người thợ rèn, đã đứng vững ở trong Giáo Pháp. Sau khi tiến đến sự không còn dục vọng, nàng tham thiền ở cội cây.[13]",
+   "verse_no": 361,
+   "footnotes": [
+    13
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "362. Đã được xuất gia đến hôm nay là ngày thứ tám, có niềm tin, có sự chói sáng của Chánh Pháp, được hướng dẫn bởi vị ni Uppalavaṇṇā, nàng có ba Minh, có sự chiến thắng Thần Chết.",
+   "verse_no": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "363. Nàng đây là người (nô lệ đã được) tự do, không còn nợ nần, là vị tỳ khưu ni, có các giác quan đã được tu tập, đã tách rời mọi điều ràng buộc, có phận sự đã làm xong, không còn lậu hoặc.’",
+   "verse_no": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "364. Vị chúa tể của các sanh linh Sakka, cùng với hội chúng chư Thiên, bằng thần thông đã đi đến gặp và lễ bái Subhā, con gái người thợ rèn.”",
+   "verse_no": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Trưởng lão ni Subhā, con gái người thợ rèn, đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Subhā, con gái người thợ rèn.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "center",
+   "vi": "Nhóm Hai Mươi được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 12,
+   "vi": "Việc này tức là việc thọ nhận vàng bạc (ND).",
+   "italic": []
+  },
+  {
+   "n": 13,
+   "vi": "Ba câu kệ 361 - 363 là lời của đức Phật, câu kệ 364 là của các vị kết tập (ThigA., 229).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,381 @@
+{
+ "schema": 2,
+ "id": "kn-thig-68",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "68.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Ni Kệ (Therīgāthāpāḷi)",
+  "volume": "31b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31b/Thig_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "85bac592fc224a92037b02cba902962ced5a9a36dce957a8e06cb9ffd75368b8",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 15,
+    "kind": "extra_space",
+    "before": "Làng mạc, thị trấn , thành phố , các kinh đô nào?’",
+    "after": "Làng mạc, thị trấn, thành phố, các kinh đô nào?’",
+    "find": "thị trấn , thành phố , các",
+    "replace": "thị trấn, thành phố, các",
+    "note": "Hai dấu cách thừa trước dấu phẩy; bỏ dấu cách, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 68,
+     "text": "katamaṃ gāmaṃ nigamaṃ nagaraṃ rājadhāniyo"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão ni Cāpā.",
+ "group_no": 13,
+ "group_title_vi": "13. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "68.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "291. “‘Trước đây, người ấy đã là vị (đạo sĩ) có gậy ở bàn tay. Bây giờ, người ấy là thợ săn thú rừng. Vì tham ái, người ấy đã không thể đi đến bờ kia từ đầm lầy ghê rợn.[7]",
+   "verse_no": 291,
+   "footnotes": [
+    7
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "292. Trong khi nghĩ rằng tôi là vô cùng cởi mở, Cāpā đã chọc giỡn đứa con trai. Sau khi cắt đứt sự trói buộc của Cāpā, tôi sẽ xuất gia lại lần nữa.’",
+   "verse_no": 292,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "293. ‘Ôi vị đại anh hùng, xin chàng chớ giận thiếp! Ôi vị đại hiền trí, xin chàng chớ giận thiếp! Bởi vì sự thanh tịnh không có cho người bị sự giận dữ chế ngự, từ đâu mà có được sự khổ hạnh?’",
+   "verse_no": 293,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "294. ‘Tôi sẽ rời khỏi Nālā. Ai sẽ sống ở nơi đây, tại Nālā, trong khi cô, với sắc đẹp nữ nhân, trói buộc các Sa-môn có cuộc sống theo Giáo Pháp?’",
+   "verse_no": 294,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "295. ‘Chàng Kāḷa ơi, chàng hãy đến, chàng hãy quay về, chàng hãy thọ hưởng các dục lạc giống như trước đây. Thiếp và những người nào là thân quyến của thiếp sẽ chịu sự sai khiến của chàng.’",
+   "verse_no": 295,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "296. ‘Chỉ cần một phần tư của điều ấy, giống như lời nàng nói với ta, điều ấy quả thật là quý hóa cho người đàn ông đã say đắm nàng.’",
+   "verse_no": 296,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "297. ‘Chàng Kāḷa ơi, (thiếp) tựa như chồi non của cây takkārī đã được đơm hoa ở trên đỉnh núi, tựa như giống dây leo dāḷima đã được nở rộ hoa, tựa như cây hoa kèn ở bên trong hòn đảo.",
+   "italic": [
+    "takkārī",
+    "dāḷima"
+   ],
+   "verse_no": 297,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "298. (Thiếp) có tay chân được bôi trầm hương màu vàng, mặc loại vải Kāsī thượng hạng, trong khi thiếp đây đang có sắc đẹp, bởi vì ai chàng nỡ bỏ thiếp ra đi?’",
+   "italic": [
+    "Kāsī"
+   ],
+   "verse_no": 298,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "299. ‘Giống y như người thợ bẫy chim muốn bắt con chim, nàng muốn trói buộc ta bằng sắc đẹp hấp dẫn. Nàng sẽ không cám dỗ được ta.’",
+   "verse_no": 299,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "300. ‘Chàng Kāḷa ơi, còn kết quả đứa con trai này của thiếp là do chàng đã tạo ra. Trong khi thiếp đây có con trai, bởi vì ai chàng nỡ bỏ thiếp ra đi?’",
+   "verse_no": 300,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "301. ‘Các bậc có trí tuệ lìa bỏ những đứa con trai, rồi các thân quyến, sau đến tài sản. Các bậc đại anh hùng xuất gia, tựa như con voi đã ra đi sau khi giật đứt sự trói buộc.’",
+   "verse_no": 301,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "302. ‘Giờ đây, bằng cây gậy hoặc bằng con dao, thiếp có thể làm đứa con trai này của chàng té ngã ở trên mặt đất. Vì sự lo âu cho con trai, chàng không ra đi.’",
+   "verse_no": 302,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "303. ‘Này cô nàng tồi tệ, nếu nàng cho đứa con trai đến những con chó rừng, đến những con chó hoang, do việc đã làm đối với đứa con trai, nàng cũng sẽ không làm cho ta quay trở lại.’",
+   "verse_no": 303,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "304. ‘Đã thế thì thưa bậc đạo hạnh, giờ đây thì hãy như vậy đi. Này chàng Kāḷa, chàng sẽ đi đâu? Làng mạc, thị trấn, thành phố, các kinh đô nào?’",
+   "verse_no": 304,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "305. ‘Trước đây, bọn ta đã có đồ chúng, không phải là các Sa-môn, nhưng nghĩ là Sa-môn. Bọn ta đã lang thang từ làng này đến làng khác, đến các thành phố, đến các kinh đô.",
+   "verse_no": 305,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "306. Bởi vì đức Phật Thế Tôn ấy, ở cạnh dòng sông Nerañjarā, thuyết giảng Giáo Pháp nhằm việc dứt bỏ tất cả khổ đau cho các sanh linh. Ta sẽ đi đến gặp vị ấy; vị ấy sẽ là bậc Đạo Sư của ta.’",
+   "verse_no": 306,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "307. ‘Chàng nên thuật lại với đấng Bảo Hộ Thế Gian vô thượng về sự kính lễ bây giờ (của thiếp), và sau khi đã hướng bên phải nhiễu quanh, chàng nên trình lên vật cúng dường (của thiếp).’",
+   "verse_no": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "308. ‘Điều ấy quả là khả dĩ đối với bọn ta, giống như lời nàng nói với ta. Ta sẽ thuật lại với đấng Bảo Hộ Thế Gian vô thượng về sự kính lễ bây giờ (của nàng), và sau khi đã hướng bên phải nhiễu quanh, ta sẽ trình lên vật cúng dường (của nàng).’",
+   "verse_no": 308,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "309. Ngay sau đó, Kāḷa ra đi về phía dòng sông Nerañjarā. Vị ấy đã nhìn thấy đấng Toàn Giác đang thuyết giảng về vị thế Bất Tử, ...",
+   "verse_no": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "310. ... về Khổ, về sự sanh lên của Khổ, về sự vượt qua Khổ, và về Thánh Đạo tám chi phần đưa đến sự yên lặng của Khổ.[8]",
+   "verse_no": 310,
+   "footnotes": [
+    8
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "311. Sau khi đảnh lễ hai bàn chân của Ngài, sau khi hướng bên phải nhiễu quanh Ngài, sau khi trình lên (vật cúng dường) của Cāpā, vị ấy đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”",
+   "verse_no": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Trưởng lão ni Cāpā đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão ni Cāpā.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 7,
+   "vi": "Sau khi quán xét về sự thành tựu của bản thân, trưởng lão ni Cāpā đã thốt lên lời cảm thán thuật lại cuộc trao đổi giữa nàng với chồng là Upaka lúc hai người vẫn còn ở đời sống tại gia. Upaka là vị đạo sĩ lõa thể mà đức Phật đã gặp trên đường đi đến Migadāya để hóa độ năm vị đạo sĩ Koṇḍañña. Sau khi từ giã đức Phật, Upaka đã gặp và say đắm Cāpā. Hai người nên duyên vợ chồng và có một đứa con trai. Sau khi Upaka xuất gia theo đức Phật, Cāpā đã gởi con cho ông ngoại rồi cũng xuất gia trở thành tỳ khưu ni và đã chứng đắc quả vị A-la-hán. Trong câu chuyện trên, Upaka được vợ gọi là Kāḷa, màu đen, vì màu da của Upaka sạm đen (ThigA., 209-215). Hai câu kệ 291 và 292 là lời của Upaka nói về bản thân.",
+   "italic": []
+  },
+  {
+   "n": 8,
+   "vi": "Câu kệ 310 giống câu kệ 186.",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

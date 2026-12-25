@@ -1,0 +1,133 @@
+# Đồng bộ định kỳ bản gốc BJT từ pathnirvana/tipitaka.lk (điều kiện 1 trong thư Path Nirvana 20/12/2026).
+# Mỗi tuần kéo lại các tệp trong data/bjt/SCOPE.txt (Luật, đi với bản Việt) và data/pali/bjt/SCOPE.txt (phần đã nạp cho /pali/).
+# Có tệp đổi thì mở MỘT PR nháp gắn cho-su-duyet cho cả hai phần; không tự gộp.
+# Không đổi thì không làm gì. Chỉ đọc kho của họ, không cần khoá.
+name: bjt-sync
+on:
+  schedule:
+    - cron: '17 21 * * 0'   # Chủ nhật 21:17 UTC = thứ Hai 04:17 giờ Việt Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kéo kho nguồn (chỉ các tệp trong phạm vi)
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/pathnirvana/tipitaka.lk.git /tmp/tipitaka.lk
+          cd /tmp/tipitaka.lk
+          git sparse-checkout set --no-cone /LICENSE.md $(sed 's/#.*//; /^[[:space:]]*$/d; s#^#/public/static/text/#; s#$#.json#' "$GITHUB_WORKSPACE/data/bjt/SCOPE.txt" "$GITHUB_WORKSPACE/data/pali/bjt/SCOPE.txt")
+      - name: Chép nguyên bản và ghi MANIFEST
+        run: python3 -I tools/bjt_sync.py /tmp/tipitaka.lk
+      - name: Chỉ tiếp tục nếu có tệp nguồn đổi
+        id: diff
+        run: |
+          if git diff --quiet -- 'data/bjt/source/vp-*.json' && [ -z "$(git ls-files --others --exclude-standard 'data/bjt/source/vp-*.json')" ]; then
+            echo "changed=no" >> "$GITHUB_OUTPUT"
+            git checkout -- data/bjt/source/MANIFEST.json data/bjt/source/LICENSE-tipitaka.lk.md
+          else
+            echo "changed=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Chạy kiểm thử trên bản mới
+        if: steps.diff.outputs.changed == 'yes'
+        run: |
+          python3 -I tools/test_bjt_sync.py
+          python3 -I tools/test_bjt_translit.py
+          # Bản mới có thể làm các bài mẫu đổi; test_bjt_extract báo lỗi ở bước sau để Sư thấy trong PR.
+          python3 -I tools/test_bjt_extract.py || echo "test_bjt_extract không đạt trên bản mới: xem PR"
+      # Dựng lại mọi bài trong data/bjt/PUBLISH.txt trong cùng PR. Có bài cần rà tay thì giữ nguyên mọi trang và ghi vào PR.
+      - name: Dựng lại các bài trong PUBLISH.txt
+        if: steps.diff.outputs.changed == 'yes'
+        run: |
+          set +e
+          python3 -I tools/bjt_refresh.py > /tmp/refresh.txt 2>&1
+          echo "REFRESH_CODE=$?" >> "$GITHUB_ENV"
+          cat /tmp/refresh.txt
+      # Phần /pali/: tệp gốc không nằm trong kho, nên so mã băm cột Pāli với MANIFEST. Nguồn chỉ sửa bản dịch tiếng Sinhala thì bỏ qua.
+      - name: So phần đã nạp cho /pali/
+        id: pali
+        run: |
+          set -euo pipefail
+          python3 -I tools/pali_load_bjt.py changed /tmp/tipitaka.lk > /tmp/pali-changed.txt
+          if grep -q . /tmp/pali-changed.txt; then echo "changed=yes" >> "$GITHUB_OUTPUT"; else echo "changed=no" >> "$GITHUB_OUTPUT"; fi
+      # Tệp kê vị trí bài tính trên trọn chánh tạng, nên lúc này mới kéo đủ. Hỏng bước nào thì giữ nguyên dữ liệu cũ và ghi vào PR.
+      - name: Nạp lại phần /pali/
+        if: steps.pali.outputs.changed == 'yes'
+        run: |
+          set +e
+          (
+            set -e
+            git -C /tmp/tipitaka.lk sparse-checkout add '/public/static/text/*.json' '/e2e/legacy/goldens/tree.json'
+            python3 -I tools/pali_page_manifest.py refresh bjt /tmp/tipitaka.lk
+            python3 -I tools/pali_load_bjt.py load /tmp/tipitaka.lk
+            python3 -I tools/test_pali_load_bjt.py
+            python3 -I tools/test_pali_page_manifest.py
+          ) > /tmp/pali.txt 2>&1
+          CODE=$?
+          echo "PALI_CODE=$CODE" >> "$GITHUB_ENV"
+          cat /tmp/pali.txt
+          if [ "$CODE" != "0" ]; then git checkout -- data/pali; git clean -fdq data/pali; fi
+      - name: Mở PR nháp
+        if: steps.diff.outputs.changed == 'yes' || steps.pali.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VINAYA: ${{ steps.diff.outputs.changed }}
+          PALI: ${{ steps.pali.outputs.changed }}
+        run: |
+          set -euo pipefail
+          B="bjt-sync/$(date -u +%Y-%m-%d)"
+          git config user.name "DhammaWare"
+          git config user.email "dev@dhammaware.org"
+          git checkout -b "$B"
+          if [ "$VINAYA" = "yes" ]; then
+            git add data/bjt/source
+            if [ "$REFRESH_CODE" = "0" ]; then
+              git add data/bjt/sample data/bjt/batch data/bjt/align data/concordance site/vi/vinaya
+            fi
+          fi
+          git add data/pali
+          if git diff --cached --quiet; then
+            echo "Nguồn đã đổi nhưng chưa nạp lại được phần nào. Xem nhật ký bước Nạp lại phần /pali/."
+            exit 1
+          fi
+          git commit -m "[CF-Pages-Skip] Đồng bộ bản gốc BJT từ pathnirvana/tipitaka.lk ($(git -C /tmp/tipitaka.lk rev-parse --short HEAD))" -m "Tài-khoản: tk1"
+          git push origin "$B"
+          {
+            echo "Bản gốc BJT có tệp đổi so với lần kéo trước (điều kiện 1 của Path Nirvana)."
+            echo
+            echo "Commit nguồn: $(git -C /tmp/tipitaka.lk rev-parse HEAD)"
+            if [ "$VINAYA" = "yes" ]; then
+              echo
+              echo '**Luật, đi với bản Việt.** Tệp đổi:'
+              git diff --stat HEAD~1 -- data/bjt/source | sed 's/^/    /'
+              echo
+              echo "Các bài đang mở (PUBLISH.txt):"
+              if [ "$REFRESH_CODE" != "0" ]; then
+                echo "CHƯA dựng lại được, xin đừng gộp trước khi rà tay."
+              fi
+              sed 's/^/    /' /tmp/refresh.txt
+              echo
+              echo "Việc cần làm trước khi gộp: chạy tools/bjt_p2_report.py (bốn kiểm tra, REPORTS.md) và xem lại ba bài mẫu còn lại, tệp neo."
+            fi
+            if [ "$PALI" = "yes" ]; then
+              echo
+              echo '**Phần đã nạp cho /pali/.** Tệp có chữ Pāli đổi:'
+              sed 's/^/    /' /tmp/pali-changed.txt
+              if [ "$PALI_CODE" != "0" ]; then
+                echo
+                echo "CHƯA nạp lại được, dữ liệu cũ giữ nguyên, cần rà tay:"
+              fi
+              echo
+              sed 's/^/    /' /tmp/pali.txt
+            fi
+            echo
+            echo "Workflow này không tự gộp."
+          } > /tmp/body.md
+          gh pr create --draft --base main --head "$B" --title "Đồng bộ bản gốc BJT ($(date -u +%Y-%m-%d))" --body-file /tmp/body.md --label cho-su-duyet || gh pr create --draft --base main --head "$B" --title "Đồng bộ bản gốc BJT ($(date -u +%Y-%m-%d))" --body-file /tmp/body.md

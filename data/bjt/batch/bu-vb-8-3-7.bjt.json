@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-3-7",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   508
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p508-1",
+   "marker": "1",
+   "page": 508,
+   "native": "අතික්කන්තෙපි – මඡසං",
+   "latin": "atikkantepi – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 3. 7.",
+   "latin": "8. 3. 7.",
+   "content_hash": "de4046cb660e99f8ae0479774936c5b3cb03877ffcebcd880a1bf508978aa7de",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ අසක්කච්චං පිණ්ඩපාතං පටිගණ්හන්ති ඡඩ්ඩෙතුකාමා විය -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū asakkaccaṃ piṇḍapātaṃ paṭigaṇhanti chaḍḍetukāmā viya -pe-",
+   "content_hash": "cbfed7ac344d8b47442d52b9421882241ab829b2b750ae18be46deb180f7d8df",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සක්කච්චං පිණ්ඩපාතං පටිග්ගහෙස්සාමීති සික්ඛා කරණීයා”ති.",
+   "latin": "“sakkaccaṃ piṇḍapātaṃ paṭiggahessāmīti sikkhā karaṇīyā”ti.",
+   "content_hash": "d7de533242fb0091ecd0d79dafb752c81b5d86c18153560248f224b88c74f7a0",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      51
+     ],
+     "latin": [
+      0,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සක්කච්චං පිණ්ඩපාතො පටිග්ගහෙතබ්බො. යො අනාදරියං පටිච්ච අසක්කච්චං පිණ්ඩපාතං පටිගණ්හාති ඡඩ්ඩෙතුකාමො විය ආපත්ති දුක්කටස්ස.",
+   "latin": "sakkaccaṃ piṇḍapāto paṭiggahetabbo. yo anādariyaṃ paṭicca asakkaccaṃ piṇḍapātaṃ paṭigaṇhāti chaḍḍetukāmo viya āpatti dukkaṭassa.",
+   "content_hash": "0f5f73a87ca57f7302c581a8ec6022db03a8a58e7e7d203c71ca1fe6c7145eb7",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 508,
+    "entry": 5
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "සත්තමසික්ඛාපදං.",
+   "latin": "sattamasikkhāpadaṃ.",
+   "content_hash": "0bd2fa9d1364df57d3030472104fa68ee7df2773163a05f7f6cd110835fb3d44",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

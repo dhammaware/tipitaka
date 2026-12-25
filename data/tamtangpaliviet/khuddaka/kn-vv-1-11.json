@@ -1,0 +1,159 @@
+{
+ "schema": 2,
+ "id": "kn-vv-1-11",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 11",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "943cab0155090e3854280ab9b15821f27729908a3fda0809d0624ac32aa9e76a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Người Vợ Chung Thủy.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "1. 11",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "93. “Những chim cò, chim công, chim thiên nga, và những con chim cu có giọng hót dễ thương thuộc cõi Trời bay quanh quẩn ở cung điện đáng yêu này, nơi được rải rắc bông hoa, được tô điểm nhiều màu sắc, được lai vãng bởi nhiều tiên nam tiên nữ.",
+   "verse_no": 93,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "94. Hỡi nàng tiên có đại oai lực, nàng ngụ ở nơi ấy, đang biến hóa thần thông thành ra nhiều dáng vóc. Và nàng có các tiên nữ này nhảy múa, ca hát, làm trò tiêu khiển ở xung quanh.",
+   "verse_no": 94,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "95. Hỡi cô nàng có đại oai lực, nàng đã đạt được thần thông của chư Thiên. Khi là con người nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?”",
+   "verse_no": 95,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "96. Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Được hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:",
+   "verse_no": 96,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "97. “Tôi, khi là con người ở cõi nhân loại, đã là người vợ chung thủy, không tơ tưởng người khác. Giống như người mẹ đang bảo vệ đứa con trai, mặc dầu giận dữ tôi cũng đã không nói lời thô lỗ.",
+   "verse_no": 97,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "98. Vững trú ở sự chân thật, từ bỏ lời dối trá, ưa thích việc bố thí, có bản tính nhân hậu, có tâm tịnh tín, tôi đã trân trọng dâng cúng vật thí dồi dào về cơm ăn và nước uống.",
+   "verse_no": 98,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "99. Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.",
+   "verse_no": 99,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "100. Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”",
+   "verse_no": 100,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Thiên Cung của Người Vợ Chung Thủy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

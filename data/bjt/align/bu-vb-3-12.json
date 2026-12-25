@@ -1,0 +1,77 @@
+{
+ "text_id": "bu-vb-3-12",
+ "bjt": "data/bjt/batch/bu-vb-3-12.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 8 đến 13: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k2": [
+    "nghi lỗi nguồn BJT: anācaraṃ ācarati, có lẽ là anācāraṃ; giữ nguyên"
+   ],
+   "k3": [
+    "nghi lỗi nguồn BJT: evañca so bhikkhuṃ, có lẽ là bhikkhu; kusalaṃ noce (dính chữ, thiếu dấu phẩy), có lẽ là kusalaṃ, no ce; paṭinissajeyya, 3. 10. hàng 14 là paṭinissajjeyya; giữ nguyên"
+   ],
+   "k4": [
+    "nghi lỗi nguồn BJT: bhikkhū paneva, có lẽ là bhikkhu paneva như hàng 3; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "4cf9c950ef38e166"],
+   [1, 1, "7ea70bf6abcea7ba"]
+  ],
+  "k2": [
+   [2, 160, "c7b4cd4ff41fa4c1"]
+  ],
+  "k3": [
+   [3, 87, "1a9d2c090a8638d6"]
+  ],
+  "k4": [
+   [4, 13, "5bade016b8996cc6"]
+  ],
+  "k5": [
+   [5, 4, "c60fc3ea1c82e2e1"]
+  ],
+  "k6": [
+   [6, 3, "933af6964fb809f6"]
+  ],
+  "k7": [
+   [7, 34, "b1ef2ed6fb1e6c4d"]
+  ],
+  "k8": [
+   [8, 6, "a53e39b5923f7f7e"]
+  ],
+  "k9": [
+   [9, 107, "c2993c28f2cc330c"]
+  ],
+  "k10": [
+   [10, 30, "7184113e66785af7"]
+  ],
+  "k11": [
+   [11, 39, "ef714eebd77a3e65"]
+  ],
+  "k12": [
+   [12, 21, "76c894ff96f6c12a"]
+  ],
+  "k13": [
+   [13, 16, "1e9662959827f8fa"]
+  ],
+  "k14": [
+   [14, 5, "9dcd34ba1a9ee967"]
+  ],
+  "k15": [
+   [15, 34, "032b7c33e2fbfe13"]
+  ],
+  "k16": [
+   [16, 6, "c0c6c5872a023ec1"]
+  ],
+  "k17": [
+   [17, 2, "50ba52d11a30b92b"]
+  ]
+ }
+}

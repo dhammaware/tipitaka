@@ -1,0 +1,403 @@
+{
+ "schema": 2,
+ "id": "kn-ud-1-10",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 10. KINH BĀHIYA",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_03.htm",
+  "source_anchor": "01",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "273bd6ec649d665eb974db84628b9afa9872e3f1ec0dba9384c0f6f829a130c5",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 19,
+    "kind": "typo",
+    "before": "“Này các tỳ khưu, Bāhiya Dārucīriya là vị sáng suốt đã thực hành Pháp tuần tự đốī với Giáo Pháp, và đã không quấy rầy Ta với sự việc liên quan đến Giáo Pháp.",
+    "after": "“Này các tỳ khưu, Bāhiya Dārucīriya là vị sáng suốt đã thực hành Pháp tuần tự đối với Giáo Pháp, và đã không quấy rầy Ta với sự việc liên quan đến Giáo Pháp.",
+    "find": "đốī",
+    "replace": "đối",
+    "note": "Nguồn dùng chữ ī của Pāli thay cho í; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 146,
+     "text": "paccapādi dhammassānudhammaṃ"
+    }
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "1. 10. KINH BĀHIYA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Vào lúc bấy giờ, Bāhiya Dārucīriya[2] cư ngụ tại Suppāraka, ở bờ biển, được tôn vinh, được cung kính, được sùng bái, được cúng dường, được nể nang, có nhận được các vật dụng là y phục, vật thực, chỗ trú ngụ, và thuốc men chữa bệnh. Khi ấy, Bāhiya Dārucīriya trong lúc thiền tịnh ở nơi thanh vắng có ý nghĩ suy tầm như vầy đã khởi lên: “Những ai là các bậc A-la-hán ở thế gian, hoặc đã đạt đến A-la-hán đạo, ta là một vị trong số các vị ấy.”",
+   "footnotes": [
+    2
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Khi ấy, có vị Thiên nhân, trước đây là thân nhân cùng huyết thống của Bāhiya Dārucīriya, có lòng thương tưởng, có sự mong mỏi điều lợi ích, sau khi bằng tâm biết được ý nghĩ suy tầm của Bāhiya Dārucīriya, đã đi đến gặp Bāhiya Dārucīriya, sau khi đến đã nói với Bāhiya Dārucīriya điều này: “Này Bāhiya, ngươi hiển nhiên không phải là vị A-la-hán, hoặc đã đạt đến A-la-hán đạo. Thậm chí ở ngươi không có đường lối thực hành ấy, nhờ nó ngươi có thể trở thành vị A-la-hán, hoặc đạt đến A-la-hán đạo.” “Vậy ở thế gian luôn cả chư Thiên có vị nào là bậc A-la-hán hoặc đã đạt đến A-la-hán đạo?” “Này Bāhiya, ở những xứ sở ở phía bắc có thành phố tên là Sāvatthi. Ở nơi ấy, hiện nay có đức Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác ấy cư ngụ. Này Bāhiya, chính đức Thế Tôn ấy không những là bậc A-la-hán mà còn thuyết giảng Pháp đưa đến phẩm vị A-la-hán nữa.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Khi ấy, Bāhiya Dārucīriya bị làm cho chấn động bởi vị Thiên nhân ấy ngay lập tức đã rời khỏi Suppāraka, và đã đi đến thành Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika; toàn bộ cuộc hành trình chỉ trú lại một đêm. Vào lúc bấy giờ, nhiều vị tỳ khưu đang đi kinh hành ở ngoài trời. Khi ấy, Bāhiya Dārucīriya đã đi đến gặp các vị tỳ khưu ấy, sau khi đến đã nói với các vị tỳ khưu ấy điều này: “Thưa các ngài, hiện nay đức Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác ấy ngụ ở đâu? Chúng tôi có ước muốn diện kiến đức Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác ấy.” “Này Bāhiya, đức Thế Tôn đã đi vào trong xóm nhà để khất thực.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "2. Khi ấy, Bāhiya Dārucīriya với vẻ vội vã đã rời khỏi Jetavana rồi đi vào thành Sāvatthi và đã nhìn thấy đức Thế Tôn, với vẻ đáng mến, khơi dậy niềm tin, có giác quan an tịnh, tâm ý an tịnh, đã đạt đến sự rèn luyện và tịnh lặng tối thượng, loài long tượng đã được huấn luyện, đã được hộ trì, có giác quan đã được kiểm soát, đang đi khất thực ở thành Sāvatthi, sau khi nhìn thấy đã đi đến gần đức Thế Tôn, sau khi đến đã cúi xuống đê đầu ở bàn chân của đức Thế Tôn và đã nói điều này: “Thưa Ngài, xin đức Thế Tôn hãy giảng Pháp cho tôi, xin bậc Thiện Thệ hãy giảng Pháp cho tôi, việc ấy có thể đem lại cho tôi sự lợi ích, sự an lạc lâu dài.”",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Khi được nói như vậy, đức Thế Tôn đã nói với Bāhiya Dārucīriya điều này: “Này Bāhiya, giờ không phải là lúc, chúng tôi đã đi vào trong xóm nhà để khất thực.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Đến lần thứ nhì, Bāhiya Dārucīriya đã nói với đức Thế Tôn điều này: “Thưa Ngài, điều này quả là khó biết được đối với các sự nguy hiểm cho mạng sống của đức Thế Tôn, hay là các sự hiểm nguy cho mạng sống của tôi. Thưa Ngài, xin đức Thế Tôn hãy giảng Pháp cho tôi, xin bậc Thiện Thệ hãy giảng Pháp cho tôi, việc ấy có thể đem lại cho tôi sự lợi ích, sự an lạc lâu dài.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Đến lần thứ nhì, đức Thế Tôn đã nói với Bāhiya Dārucīriya điều này: “Này Bāhiya, giờ không phải là lúc, chúng tôi đã đi vào trong xóm nhà để khất thực.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Đến lần thứ ba, Bāhiya Dārucīriya đã nói với đức Thế Tôn điều này: “Thưa Ngài, điều này quả là khó biết được đối với các sự nguy hiểm cho mạng sống của đức Thế Tôn, hay là các sự hiểm nguy cho mạng sống của tôi. Thưa Ngài, xin đức Thế Tôn hãy giảng Pháp cho tôi, xin bậc Thiện Thệ hãy giảng Pháp cho tôi, việc ấy có thể đem lại cho tôi sự lợi ích, sự an lạc lâu dài.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "“Này Bāhiya, như thế thì ngươi nên học tập như vầy: ‘Trong việc thấy sẽ là thuần túy việc thấy, trong việc nghe sẽ là thuần túy việc nghe, trong việc cảm giác sẽ là thuần túy việc cảm giác, trong việc nhận thức sẽ là thuần túy việc nhận thức.’ Này Bāhiya, ngươi nên học tập theo đúng như vậy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Này Bāhiya, khi nào đối với ngươi, trong việc thấy sẽ là thuần túy việc thấy, trong việc nghe sẽ là thuần túy việc nghe, trong việc cảm giác sẽ là thuần túy việc cảm giác, trong việc nhận thức sẽ là thuần túy việc nhận thức, này Bāhiya, khi ấy ngươi không là với điều ấy. Này Bāhiya, khi nào ngươi không là với điều ấy, này Bāhiya khi ấy ngươi không là trong đó. Này Bāhiya, khi nào ngươi không là trong đó, này Bāhiya khi ấy ngươi đương nhiên không là ở đây, không là ở kia, không là ở khoảng giữa của cả hai. Chính điều này là sự chấm dứt của khổ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "3. Khi ấy, với lời giảng Pháp tóm tắt này của đức Thế Tôn ngay khi ấy tâm của Bāhiya Dārucīriya không còn chấp thủ và đã được giải thoát khỏi các lậu hoặc.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Khi ấy, sau khi giáo huấn cho Bāhiya Dārucīriya với lời giáo huấn tóm tắt này, đức Thế Tôn đã ra đi.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Sau đó, trong khi đức Thế Tôn ra đi không bao lâu, một con bò cái với con bê non đã húc ngã và đã đoạt lấy mạng sống của Bāhiya Dārucīriya.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Sau đó, đức Thế Tôn sau khi đi khất thực ở thành Sāvatthi, sau bữa ăn trong khi đi khất thực trở về cùng với nhiều vị tỳ khưu, sau khi đi ra khỏi thành đã nhìn thấy Bāhiya Dārucīriya đã từ trần, sau khi nhìn thấy đã bảo các vị tỳ khưu rằng: “Này các tỳ khưu, hãy mang thi thể của Bāhiya Dārucīriya đặt lên cáng khiêng đi và hỏa thiêu. Và hãy xây dựng bảo tháp cho vị này. Này các tỳ khưu, vị đồng Phạm hạnh của các ngươi đã từ trần.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "“Bạch Ngài, xin vâng.” Các vị tỳ khưu ấy nghe theo đức Thế Tôn đã đặt thi thể của Bāhiya Dārucīriya lên cáng rồi khiêng đi và hỏa thiêu, và sau khi xây dựng bảo tháp cho vị này đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Khi đã ngồi xuống ở một bên, các vị tỳ khưu ấy đã nói với đức Thế Tôn điều này: “Bạch Ngài, thi thể của Bāhiya Dārucīriya đã được thiêu đốt, và bảo tháp đã được xây dựng cho vị này. Cảnh giới tái sanh của vị ấy là gì? Đời sau của vị ấy là gì?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "“Này các tỳ khưu, Bāhiya Dārucīriya là vị sáng suốt đã thực hành Pháp tuần tự đối với Giáo Pháp, và đã không quấy rầy Ta với sự việc liên quan đến Giáo Pháp. Này các tỳ khưu, Bāhiya Dārucīriya đã viên tịch Niết Bàn.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "4. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "verse",
+   "vi": "“Nơi nào nước và đất, lửa, gió không bám chắc, nơi ấy các vì sao không lấp lánh, mặt trời không chói sáng, nơi ấy mặt trăng không chiếu sáng, nơi ấy sự tối tăm không tìm thấy.",
+   "lines": [
+    "“Nơi nào nước và đất, lửa, gió không bám chắc,",
+    "nơi ấy các vì sao không lấp lánh, mặt trời không chói sáng,",
+    "nơi ấy mặt trăng không chiếu sáng, nơi ấy sự tối tăm không tìm thấy."
+   ],
+   "italic": [
+    "Nơi nào nước và đất, lửa, gió không bám chắc,",
+    "nơi ấy các vì sao không lấp lánh, mặt trời không chói sáng,",
+    "nơi ấy mặt trăng không chiếu sáng, nơi ấy sự tối tăm không tìm thấy"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "verse",
+   "vi": "Và vào lúc bậc hiền trí, vị Bà-la-môn tự mình hiểu biết bằng trí tuệ, khi ấy được giải thoát khỏi sắc, khỏi vô sắc, khỏi hạnh phúc và khổ đau.”",
+   "lines": [
+    "Và vào lúc bậc hiền trí, vị Bà-la-môn tự mình hiểu biết bằng trí tuệ,",
+    "khi ấy được giải thoát khỏi sắc, khỏi vô sắc, khỏi hạnh phúc và khổ đau.”"
+   ],
+   "italic": [
+    "Và vào lúc bậc hiền trí, vị Bà-la-môn tự mình hiểu biết bằng trí tuệ,",
+    "khi ấy được giải thoát khỏi sắc, khỏi vô sắc, khỏi hạnh phúc và khổ đau"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Lời cảm hứng này đã được Thế Tôn nói lên, tôi đã nghe thế ấy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Phẩm Giác Ngộ là thứ nhất.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY LÀ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Ba chuyện về giác ngộ, cây si, các vị trưởng lão ấy, với vị Kassapa, ở Pāvā, vị Saṅgāmaji, các đạo sĩ bện tóc, với vị Bāhiya, chúng là mười bài Kinh.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 2,
+   "vi": "Bāhiya Dārucīriya nghĩa là vị được sanh ra ở vương quốc Bāhiya và chuyên mặc y phục làm bằng vỏ (cīra) của cây cối (dāru).",
+   "italic": [
+    "cīra",
+    "dāru"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

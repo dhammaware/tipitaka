@@ -1,0 +1,200 @@
+{
+ "schema": 2,
+ "id": "kn-pv-3-7",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 7",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 2,
+    "kind": "typo",
+    "before": "ngươi đã làm việc gì trong kiếp sống trước dây?”",
+    "after": "ngươi đã làm việc gì trong kiếp sống trước đây?”",
+    "find": "kiếp sống trước dây",
+    "replace": "kiếp sống trước đây",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 92,
+     "text": "kimakāsi purimāya jātiyā"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Người Thợ Săn Thú là thứ bảy.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 7",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "487. “Đang tuổi thanh xuân, được tôn vinh bởi các người nam người nữ, ngươi chói sáng với các loại dục lạc vào ban đêm, và chịu đựng khổ hình vào ban ngày; ngươi đã làm việc gì trong kiếp sống trước đây?”",
+   "verse_no": 487,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "488. “Ở thành Rājagaha đáng yêu, nơi Giribbaja xinh xắn, tôi trước đây đã là người thợ săn tàn bạo, có bàn tay vấy máu.",
+   "verse_no": 488,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "489. Có tâm ý độc ác đối với các loài sinh vật không gây hại, đối với các chúng sanh thông thường, khi ấy tôi đã đi đó đây, vô cùng tàn bạo, thích thú trong việc hãm hại kẻ khác, không tự kiềm chế.",
+   "verse_no": 489,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "490. Tôi đây có người bạn tâm huyết là nam cư sĩ có đức tin. Trong khi thương xót đến tôi, vị ấy cũng đã cản ngăn lần này đến lần khác:",
+   "verse_no": 490,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "491. ‘Này bạn thân, bạn chớ tạo nghiệp ác, chớ đi đến cảnh giới khổ đau. Nếu bạn mong muốn sự an lạc sau khi chết, bạn hãy lánh xa việc giết hại mạng sống, việc không tự kiềm chế.’",
+   "verse_no": 491,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "492. Sau khi lắng nghe lời nói của vị ấy, người có lòng mong mỏi hạnh phúc, có lòng thương tưởng đến điều lợi ích (cho tôi), (tuy nhiên) là người thích thú việc ác trong thời gian dài, không có sự sáng suốt, tôi đã không làm theo toàn bộ lời khuyên bảo.",
+   "verse_no": 492,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "493. Vị ấy, có trí thông minh bao la, vì lòng thương xót đã quy định thêm cho tôi về sự tự kiềm chế: ‘Nếu bạn giết hại các sanh mạng vào ban ngày, thì bạn hãy có sự tự kiềm chế vào ban đêm.’",
+   "verse_no": 493,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "494. Tôi đây, sau khi giết chết các mạng sống vào ban ngày, đã lánh xa, đã tự kiềm chế vào ban đêm. (Giờ đây) vào ban đêm tôi hoàn toàn hài lòng, vào ban ngày tôi đi đến khổ cảnh, bị nhai nghiến.",
+   "verse_no": 494,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "495. Do nghiệp thiện ấy, tôi hưởng thụ (dục lạc) không thuộc loài người vào ban đêm, vào ban ngày các con chó vừa mới bị đánh đập chạy đến gần (tôi) để nhai nghiến khắp mọi chỗ.",
+   "verse_no": 495,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "496. Và những vị nào thường xuyên đeo đuổi, luôn luôn gắn bó vào lời dạy của đấng Thiện Thệ, tôi nghĩ rằng những người ấy chứng đắc trọn vẹn chính trạng thái Bất Tử, vị thế không còn tạo tác.”",
+   "verse_no": 496,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Người Thợ Săn Thú là thứ bảy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

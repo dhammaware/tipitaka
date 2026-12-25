@@ -1,0 +1,139 @@
+{
+ "schema": 2,
+ "id": "kn-pv-3-4",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 4",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Vỏ Trấu là thứ tư.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 4",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "454. “Một người ăn các vỏ trấu của hạt lúa sāli, thêm một người khác nữa, và người đàn bà này ăn thịt và máu của mình, còn ngươi ăn phân dơ bẩn, ghê tởm; đây là quả thành tựu của việc gì?”",
+   "italic": [
+    "sāli"
+   ],
+   "verse_no": 454,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "455. “Người này trước đây đã hãm hại mẹ, còn người này lại là thương buôn gian xảo, người này sau khi ăn (vụng) các miếng thịt đã lừa gạt bằng lời nói dối.",
+   "verse_no": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "456. Tôi, khi là con người ở cõi nhân loại, đã là nữ gia chủ, có quyền cai quản toàn bộ gia đình. Trong khi có của cải, tôi đã cất giấu và chẳng bố thí bất cứ vật gì trong số đó.",
+   "verse_no": 456,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "457. Tôi đã che đậy bằng cách nói dối rằng: ‘Không có vật ấy trong nhà của tôi. Nếu vật ấy có và tôi thu giấu nó, thì phân hãy là thức ăn của tôi.’",
+   "verse_no": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "458. Do quả thành tựu của cả hai, của nghiệp ấy và của việc nói dối, bữa ăn gồm gạo sāli có mùi thơm biến đổi thành phân cho tôi.",
+   "italic": [
+    "sāli"
+   ],
+   "verse_no": 458,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "459. Các nghiệp không phải là không kết quả, bởi vì nghiệp không bị tiêu hoại; tôi ăn và uống phân có mùi thối tha đã sanh dòi.”",
+   "verse_no": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Vỏ Trấu là thứ tư.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

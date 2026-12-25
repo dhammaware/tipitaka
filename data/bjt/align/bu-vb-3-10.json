@@ -1,0 +1,157 @@
+{
+ "text_id": "bu-vb-3-10",
+ "bjt": "data/bjt/batch/bu-vb-3-10.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 8 đến 13: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k2": [
+    "khối chia 2 hàng",
+    "nghi lỗi nguồn BJT: kaṭamodakatissakaṃ, ngay trên là kaṭamorakatissako; cakkabhedanti.” hai chỗ (dấu đóng đặt sai), có lẽ là cakkabheda”nti.; thiếu dấu mở trước etha mayaṃ thứ nhì; giữ nguyên"
+   ],
+   "k3": [
+    "khối chia 2 hàng",
+    "nghi lỗi nguồn BJT: vaṇṇavādī”. (dấu đóng sớm), hàng 10 không có; vīriyārambhassa và viriyārambhāya viết khác nhau trong một hàng; giữ nguyên"
+   ],
+   "k9": [
+    "nghi lỗi nguồn BJT: thiếu dấu đóng sau saññāpessāmāti và dấu mở trước sakkā kho; giữ nguyên"
+   ],
+   "k11": [
+    "nghi lỗi nguồn BJT: aparisaṅkitanti. thiếu dấu đóng ngoặc kép (dấu mở ở “alaṃ); giữ nguyên"
+   ],
+   "k12": [
+    "nghi lỗi nguồn BJT: phuseyyā”ti. imāni (dấu đóng giữa lời nói, lẫn kép với đơn); chú thích 1 trang 450 ghi ahiṇahaparivitakkavasena, có lẽ là abhiṇhaparivitakkavasena; giữ nguyên"
+   ],
+   "k13": [
+    "nghi lỗi nguồn BJT: “saccaṃ bhagavā” vigarahi thiếu dấu chấm; giữ nguyên"
+   ],
+   "k14": [
+    "nghi lỗi chú thích nguồn BJT: chú thích 1 trang 452 ghi dị bản paṭinissajjeyya, trùng với chính văn; giữ nguyên"
+   ],
+   "k25": [
+    "nghi lỗi nguồn BJT: tatiyampi vattabbo sace thiếu dấu chấm; giữ nguyên"
+   ],
+   "k26": [
+    "nghi lỗi nguồn BJT: dutiyampi vattabbo tatiyampi thiếu dấu chấm; giữ nguyên"
+   ],
+   "k30": [
+    "nghi lỗi nguồn BJT: saṅgho ayaṃ thiếu dấu chấm; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "26fb6b9ec889d6dc"],
+   [1, 1, "6d50e36a914a1c78"]
+  ],
+  "k2": [
+   [2, 61, "a3b8cd70e7270323"]
+  ],
+  "k3": [
+   [2, 24, "a3b8cd70e7270323"]
+  ],
+  "k4": [
+   [3, 12, "db9781487dc93f5b"]
+  ],
+  "k5": [
+   [4, 9, "cd0e9e5d16c57c06"]
+  ],
+  "k6": [
+   [5, 9, "27a9300680a05d20"]
+  ],
+  "k7": [
+   [6, 9, "4a4b255aad231054"]
+  ],
+  "k8": [
+   [7, 10, "a20532f498001133"]
+  ],
+  "k9": [
+   [8, 26, "e4d8af66be959dbd"]
+  ],
+  "k10": [
+   [9, 43, "11da28fb35f83b16"]
+  ],
+  "k11": [
+   [10, 104, "0551995407af3756"]
+  ],
+  "k12": [
+   [11, 84, "00f96b87b92d1248"]
+  ],
+  "k13": [
+   [12, 65, "aa9c95968963575e"]
+  ],
+  "k14": [
+   [13, 66, "3902dbcfde7f0f5e"]
+  ],
+  "k15": [
+   [14, 6, "beb7eab742a647bb"]
+  ],
+  "k16": [
+   [15, 7, "f68a15e5f6a5c783"]
+  ],
+  "k17": [
+   [16, 6, "a47d0852fb35568c"]
+  ],
+  "k18": [
+   [17, 14, "bc291973c26c049a"]
+  ],
+  "k19": [
+   [18, 4, "2db068b4a8489705"]
+  ],
+  "k20": [
+   [19, 2, "3d22bfb25fb059ba"]
+  ],
+  "k21": [
+   [20, 2, "e1586f09b51bbc61"]
+  ],
+  "k22": [
+   [21, 3, "6c555a323e7ecdcc"]
+  ],
+  "k23": [
+   [22, 6, "841c01ceec081ab3"]
+  ],
+  "k24": [
+   [23, 3, "933af6964fb809f6"]
+  ],
+  "k25": [
+   [24, 46, "996051c95f1468c2"]
+  ],
+  "k26": [
+   [25, 53, "f8da610f1b5ec567"]
+  ],
+  "k27": [
+   [26, 28, "6e10fb8be8c9f7b9"]
+  ],
+  "k28": [
+   [27, 37, "5d0aecebf0717535"]
+  ],
+  "k29": [
+   [28, 4, "dc16b11204cfbe2e"]
+  ],
+  "k30": [
+   [29, 40, "7481f465e2539cf4"]
+  ],
+  "k31": [
+   [30, 13, "a16b8953a0f4677c"]
+  ],
+  "k32": [
+   [31, 16, "1e9662959827f8fa"]
+  ],
+  "k33": [
+   [32, 5, "9dcd34ba1a9ee967"]
+  ],
+  "k34": [
+   [33, 31, "21755cd8e2b0d27d"]
+  ],
+  "k35": [
+   [34, 6, "97ead54dc0d18949"]
+  ],
+  "k36": [
+   [35, 2, "47438c88465c40e6"]
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "schema": 2,
+ "id": "kn-thag-228",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "228.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Sarabhaṅga.",
+ "group_no": 7,
+ "group_title_vi": "7. NHÓM BẢY",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "228.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "487. “Sau khi bẻ gãy những cây sậy bằng hai bàn tay, sau khi làm cốc liêu, tôi đã cư ngụ. Do việc ấy, tên của tôi đã được thừa nhận là ‘Sarabhaṅga’ (Người bẻ sậy).",
+   "verse_no": 487,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "488. Giờ đây, đối với tôi không được phép bẻ gãy các cây sậy bằng hai bàn tay. Các điều học đã được quy định cho chúng tôi bởi đức Gotama có danh tiếng.",
+   "verse_no": 488,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "489. Sarabhaṅga tôi đã không nhìn thấy đầy đủ toàn bộ căn bệnh trước đây, căn bệnh này đây đã được nhìn thấy nhờ vào lời nói của bậc Thượng Thiên.",
+   "verse_no": 489,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "490. Bằng chính đạo lộ nào (đức Phật) Vipassī đã đi, bằng chính đạo lộ nào (đức Phật) Sikhī, Vessabhū, Kakusandha, Koṇāgamana, Kassapa (đã đi), đức Gotama đã đi bằng đạo lộ ấy.",
+   "verse_no": 490,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "491. Bảy vị Phật có tham ái đã lìa, không còn chấp thủ, đã đi sâu vào sự cạn kiệt, Giáo Pháp này đã được thuyết giảng bởi các vị là hiện thân của Giáo Pháp như thế ấy.",
+   "verse_no": 491,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "492. Vì lòng thương tưởng đối với các sanh mạng, bốn Chân Lý cao thượng là Khổ, Tập, Đạo, Diệt là sự hoàn toàn cạn kiệt của khổ.",
+   "verse_no": 492,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "493. Là nơi mà nỗi khổ đau vô cùng tận ở sự luân hồi ngừng xoay chuyển. Do sự tan rã của thân này, và do sự hoàn toàn cạn kiệt của mạng sống, không có sự tái sanh khác nữa, tôi đã khéo được giải thoát về mọi mặt.”",
+   "verse_no": 493,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Sarabhaṅga đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Sarabhaṅga.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC NHÓM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "“Vị trưởng lão Sundarasamudda, vị trưởng lão Lakuṇṭabhaddiya, vị trưởng lão Bhadda, và vị Sopāka, vị đại ẩn sĩ Sarabhaṅga, ở nhóm bảy có năm vị trưởng lão và ba mươi lăm câu kệ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Nhóm Bảy được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

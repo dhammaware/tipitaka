@@ -1,0 +1,191 @@
+{
+ "schema": 2,
+ "id": "kn-vv-4-5",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 5",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Người Nữ Bố Thí Cháo Chua.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 5",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "720. “Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.",
+   "italic": [
+    "osadhī"
+   ],
+   "verse_no": 720,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "721. Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?",
+   "verse_no": 721,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "722. Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”",
+   "verse_no": 722,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "723. Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Được hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:",
+   "verse_no": 723,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "724. “Ở Bārāṇasī, tôi đã dâng đến đức Phật, đấng thân quyến của mặt trời, món cháo chua nấu chung với táo và đã được gia vị với dầu ăn.",
+   "verse_no": 724,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "725. Với tâm ý thanh tịnh ở con người chính trực, tôi đã dâng cúng (món cháo) đã được trộn với loại tiêu dài, với củ tỏi, và với (rễ cỏ) lāmañjaka.",
+   "italic": [
+    "lāmañjaka"
+   ],
+   "verse_no": 725,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "726. Người phụ nữ nào hành xử vị thế chánh hậu của đức vua Chuyển Luân, có vẻ kiều diễm ở toàn bộ các phần cơ thể, và được xem là hoàn hảo đối với người chồng, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.",
+   "verse_no": 726,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "727. Một trăm con voi, một trăm con ngựa, một trăm xe lừa kéo, một trăm ngàn thiếu nữ có các bông hoa tai bằng ngọc ma-ni đã được trau chuốt, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.",
+   "verse_no": 727,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "728. Một trăm con voi giống Hi-mã-lạp, có ngà như gọng xe, vững chãi, có chuông vàng, là loài long tượng có trang phục với yên cương bằng vàng, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.",
+   "verse_no": 728,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "729. Người nào có thể hành xử vương quyền ở nơi đây, thậm chí đối với bốn châu lục, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.”",
+   "verse_no": 729,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "center",
+   "vi": "Thiên Cung của Người Nữ Bố Thí Cháo Chua.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

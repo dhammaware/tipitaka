@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "id": "kn-thag-239",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "239.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 11,
+    "kind": "typo",
+    "before": "Vỉ hiền trí nên dứt bỏ tham ái, nên phá tan các lậu hoặc luôn cả gốc rễ, nên sống đã được giải thoát;",
+    "after": "Vị hiền trí nên dứt bỏ tham ái, nên phá tan các lậu hoặc luôn cả gốc rễ, nên sống đã được giải thoát;",
+    "find": "Vỉ hiền trí",
+    "replace": "Vị hiền trí",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 162,
+     "text": "taṇhaṃ pajaheyya muni"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Gotama khác.",
+ "group_no": 10,
+ "group_title_vi": "10. NHÓM MƯỜI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "239.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "587. “Nên nhận thức về mục đích của mình, nên xem xét lời Phật dạy, và điều nào ở thế gian này có thể thích hợp đối với người đã đạt đến bản thể Sa-môn.",
+   "verse_no": 587,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "588. Ở đây, bạn hữu tốt lành, sự thọ trì rộng rãi các việc học tập, và sự vâng lời đối với các bậc thầy; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 588,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "589. Sự tôn kính đối với chư Phật, sự tôn trọng Giáo Pháp đúng theo thực thể, và sự cung kính Hội Chúng; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 589,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "590. Được gắn bó với hạnh kiểm và hành xứ, sự nuôi mạng được trong sạch không bị chê trách, và sự chín chắn của tâm; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 590,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "591. Hạnh kiểm và sự kiêng cữ, oai nghi tạo niềm tin, và sự gắn bó vào tăng thượng tâm; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 591,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "592. Các trú xứ ở rừng, xa vắng, có các tiếng động ít ỏi, đáng được vị hiền trí lui tới; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 592,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "593. Giới hạnh, và sự học rộng, sự khảo sát các pháp đúng theo bản thể, sự lãnh hội về các Sự Thật; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 593,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "594. Và nên tu tập về ‘vô thường,’ tưởng về vô ngã, và tưởng về tử thi, và không thích thú đối với thế gian; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 594,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "595. Và nên tu tập các chi phần đưa đến giác ngộ, các nền tảng của thần thông, các quyền, các lực, Thánh Đạo tám chi phần; điều này là thích hợp đối với vị Sa-môn.",
+   "verse_no": 595,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "596. Vị hiền trí nên dứt bỏ tham ái, nên phá tan các lậu hoặc luôn cả gốc rễ, nên sống đã được giải thoát; điều này là thích hợp đối với vị Sa-môn.”",
+   "verse_no": 596,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Gotama đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Gotama khác.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC NHÓM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "“Vị trưởng lão Kāḷudāyī ấy, vị Ekavihārī, và vị Kappina, vị Cūḷapanthaka, vị Kappa, vị Upasena, và vị Gotama, bảy vị trưởng lão này ở nhóm mười, và ở đây có bảy mươi câu kệ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "center",
+   "vi": "Nhóm Mười được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-5",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-4.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "87e2c54d36afce95ad4e4e03384d35116212c393ac1a10d337b610340d4a80cc",
+  "pages": [
+   498
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p498-1",
+   "marker": "*",
+   "page": 498,
+   "native": "“ඡබ්බග්ගියෙ භික්ඛූ අනෙකපරියායෙන විගරහිත්වා” මඡසං අධිකං.",
+   "latin": "“chabbaggiye bhikkhū anekapariyāyena vigarahitvā” machasaṃ adhikaṃ."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "5.",
+   "latin": "5.",
+   "content_hash": "540dd397b2d380dcc3f59796c4facc43379929f1a3b5e6cc9a218274391b635b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "නිස්සග්ගියකණ්ඩො",
+   "latin": "nissaggiyakaṇḍo",
+   "content_hash": "515d600fe1f3b0285868dd69197a93018e56f5f3306913b495008f9d8822c4ff",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො තිංස නිස්සග්ගියා පාචිත්තියා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto tiṃsa nissaggiyā pācittiyā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "41db85a5e11616684e1a0bac5e1d345a8e28c40905b56e2eb4b3003b3edffade",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

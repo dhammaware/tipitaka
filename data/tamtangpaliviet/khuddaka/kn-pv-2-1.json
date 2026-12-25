@@ -1,0 +1,342 @@
+{
+ "schema": 2,
+ "id": "kn-pv-2-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 1",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "26ffdcdccd5b1890bba915770750fae07a3721ec10b717d0e9c0ec6c2b8aff98",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Saṃsāramocaka là thứ nhất.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. PHẨM UBBARĪ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "2. 1",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "95. “Này cô nàng lòi cả xương sườn, gầy guộc, nàng là ai mà đứng ở nơi đây, lõa lồ, có vóc dáng xấu xí, ốm o, nổi đầy gân?”",
+   "verse_no": 95,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "96. “Thưa ngài đại đức, con là nữ ngạ quỷ bị đọa đày, thuộc cõi Dạ-ma. Sau khi làm nghiệp ác, từ nơi đây con đã đi đến thế giới ngạ quỷ.”",
+   "verse_no": 96,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "97. “Vậy ác hạnh gì đã được làm, bởi thân bởi khẩu bởi ý? Do quả thành tựu của nghiệp gì mà từ nơi đây nàng đã đi đến thế giới ngạ quỷ?”",
+   "verse_no": 97,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "98. “Thưa ngài, cha và mẹ hoặc luôn cả các thân quyến đã không có lòng thương tưởng đến con, họ không khuyến khích con rằng: ‘Con hãy dâng vật thí đến các Sa-môn và Bà-la-môn với tâm tịnh tín.’",
+   "verse_no": 98,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "99. Từ đây cho đến năm trăm năm, con lang thang, lõa lồ như thế này, trong khi bị ngấu nghiến bởi cơn đói và cơn khát; điều này là quả báo của nghiệp ác của con.",
+   "verse_no": 99,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "100. Thưa chủ nhân, con xin đảnh lễ ngài với tâm tịnh tín. Thưa bậc sáng trí, có đại oai lực, xin ngài hãy thương xót con. Xin ngài hãy bố thí bất cứ vật gì rồi chỉ định việc ấy là dành cho con. Thưa ngài đại đức, xin ngài hãy giải thoát con khỏi cảnh giới khổ đau.”",
+   "verse_no": 100,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "101. Sau khi đáp lại rằng: ‘Tốt lắm,’ vị Sāriputta ấy, bậc có lòng thương tưởng, đã dâng đến các vị tỳ khưu vắt cơm, mảnh vải cỡ bằng bàn tay, và tô nước uống, rồi đã chỉ định sự cúng dường là dành cho nữ ngạ quỷ ấy.",
+   "verse_no": 101,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "102. Khi được chỉ định thì quả thành tựu đã được sanh lên ngay lập tức: vật thực, y phục, nước uống; quả báo này là do sự cúng dường.",
+   "verse_no": 102,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "103. Do đó, nàng ấy (nữ ngạ quỷ) trở nên sạch sẽ, có y phục tinh khiết, có sự trang phục bằng vải hạng nhất của xứ Kāsī, có các đồ trang sức và các tấm vải nhiều màu sắc, đã đi đến gặp vị Sāriputta.",
+   "verse_no": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "104. “Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.",
+   "italic": [
+    "osadhī"
+   ],
+   "verse_no": 104,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "105. Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?",
+   "verse_no": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "106. Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”",
+   "verse_no": 106,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "107. “Bậc hiền trí, đấng bi mẫn ở thế gian, đã nhìn thấy con đây bị khổ sở, vàng vọt, ốm o, đói ăn, lõa lồ, có làn da nứt nẻ.",
+   "verse_no": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "108. Ngài đã dâng đến các vị tỳ khưu vắt cơm, mảnh vải cỡ bằng bàn tay, và tô nước uống, rồi đã chỉ định sự cúng dường là dành cho con.",
+   "verse_no": 108,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "109. Xin ngài hãy nhìn xem quả báo của vắt cơm: Con thọ dụng bữa ăn có nhiều hương vị trong một ngàn năm, là người có dục lạc theo như ước muốn.",
+   "verse_no": 109,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "110-111. Xin ngài hãy nhìn xem quả thành tựu của mảnh vải cỡ bằng bàn tay là như thế nào: Thưa ngài, các vải mặc ở lãnh thổ của đức vua Nanda nhiều chừng nào, thì các vải vóc và các y phục bằng tơ lụa, sợi len, sợi lanh, và bông vải của con còn nhiều hơn thế ấy.",
+   "verse_no": 110,
+   "verse_to": 111,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "112. Chúng dư thừa và có trị giá cao, hơn nữa chúng treo lủng lẳng ở không trung; con đây chỉ khoác vào cái nào thích ý.",
+   "verse_no": 112,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "113. Xin ngài hãy nhìn xem quả thành tựu của tô nước uống là như thế nào: Có các hồ sen sâu thẳm, hình chữ nhật, đã khéo được hóa hiện ra.",
+   "verse_no": 113,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "114. Có nước trong, có những bến bãi xinh đẹp, mát mẻ, có mùi thơm, được che phủ bởi nhiều loại sen hồng và sen xanh, tràn ngập nước và phấn hoa.",
+   "verse_no": 114,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "115. Con đây hưởng lạc, nô đùa, vui sướng, không có sự sợ hãi từ bất cứ đâu. Thưa ngài, con đi đến để đảnh lễ bậc hiền trí, đấng bi mẫn ở thế gian.”",
+   "verse_no": 115,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Saṃsāramocaka là thứ nhất.[7]",
+   "footnotes": [
+    7
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 7,
+   "vi": "Tựa đề của câu chuyện này đúng ra phải là Saṃsāramocakapetivatthu - Chuyện Nữ Ngạ Quỷ Saṃsāramocaka.",
+   "italic": [
+    "Saṃsāramocakapetivatthu"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,311 @@
+{
+ "note": "Sửa lỗi kỹ thuật theo thư cho phép của Tỳ khưu Indacanda 21/12/2026 và lời Sư dặn 21/12/2026 12:53 (LICENSE-NOTE.md điều 7). Áp ở lớp nạp (tamtang_ingest_vinaya.py); tệp HTML gốc giữ nguyên. find phải xuất hiện đúng một lần trong khối.",
+ "fixes": [
+  {
+   "id": "bu-vb-2-3",
+   "unit": 166,
+   "kind": "joined_words",
+   "find": "hoảnghốt",
+   "replace": "hoảng hốt",
+   "note": "Nguồn gõ dính hai chữ; tách ra, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-8-7-9",
+   "unit": 7,
+   "kind": "joined_words",
+   "find": "rơivào",
+   "replace": "rơi vào",
+   "note": "Nguồn gõ dính hai chữ; tách ra, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-4-1",
+   "unit": 34,
+   "kind": "joined_words",
+   "find": "điềuhọc",
+   "replace": "điều học",
+   "note": "Nguồn gõ dính hai chữ; tách ra, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-front-v1",
+   "unit": 57,
+   "kind": "joined_words",
+   "find": "địnhcăn",
+   "replace": "định căn",
+   "note": "Nguồn gõ dính hai chữ; tách ra, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-6-1-7",
+   "unit": 24,
+   "kind": "typo",
+   "find": "Kkhông",
+   "replace": "Không",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-2-2",
+   "unit": 187,
+   "kind": "typo",
+   "find": "c ỏ",
+   "replace": "cỏ",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-1",
+   "unit": 2,
+   "kind": "typo",
+   "find": "Chắn chắn",
+   "replace": "Chắc chắn",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bi-vb-4-6-2",
+   "unit": 2,
+   "kind": "repeated_word",
+   "find": "đã đã",
+   "replace": "đã",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-2-1",
+   "unit": 186,
+   "kind": "repeated_word",
+   "find": "vào vào",
+   "replace": "vào",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-3-2",
+   "unit": 82,
+   "kind": "repeated_word",
+   "find": "vào vào",
+   "replace": "vào",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 10,
+   "kind": "repeated_word",
+   "find": "là là",
+   "replace": "là",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 15,
+   "kind": "repeated_word",
+   "find": "đến đến",
+   "replace": "đến",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-3-3",
+   "unit": 19,
+   "kind": "repeated_word",
+   "find": "được được",
+   "replace": "được",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-6-1-8",
+   "unit": 54,
+   "kind": "repeated_word",
+   "find": "và và",
+   "replace": "và",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-6-6-3",
+   "unit": 2,
+   "kind": "repeated_word",
+   "find": "với với",
+   "replace": "với",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-8-2-9",
+   "unit": 4,
+   "kind": "repeated_word",
+   "find": "với với",
+   "replace": "với",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-8-2-10",
+   "unit": 4,
+   "kind": "repeated_word",
+   "find": "với với",
+   "replace": "với",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bi-vb-1-1",
+   "unit": 12,
+   "kind": "extra_space",
+   "find": "năm )",
+   "replace": "năm)",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bi-vb-2-9",
+   "unit": 16,
+   "kind": "extra_space",
+   "find": "thullaccaya .",
+   "replace": "thullaccaya.",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bi-vb-4-2-3",
+   "unit": 15,
+   "kind": "extra_space",
+   "find": "trò ,",
+   "replace": "trò,",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-3-4",
+   "unit": 2,
+   "kind": "extra_space",
+   "find": "gia đình .",
+   "replace": "gia đình.",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-6-1-2",
+   "unit": 22,
+   "kind": "extra_space",
+   "find": "bò ,",
+   "replace": "bò,",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-6-3-5",
+   "unit": 1,
+   "kind": "extra_space",
+   "find": "5 .ĐIỀU",
+   "replace": "5. ĐIỀU",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-8-7-15",
+   "unit": 14,
+   "kind": "extra_space",
+   "find": "y )",
+   "replace": "y)",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-8-7-15",
+   "unit": 24,
+   "kind": "extra_space",
+   "find": "y )",
+   "replace": "y)",
+   "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-front-v1",
+   "unit": 330,
+   "kind": "repeated_word",
+   "find": "tội tội",
+   "replace": "tội",
+   "note": "Sư xác nhận 21/12/2026: thừa một chữ \"tội\" (\"tội tăng tàn\").",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-front-v2",
+   "unit": 237,
+   "kind": "repeated_word",
+   "find": "tội tội",
+   "replace": "tội",
+   "note": "Sư xác nhận 21/12/2026: thừa một chữ \"tội\" (\"tội tăng tàn\").",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bi-vb-front",
+   "unit": 193,
+   "kind": "repeated_word",
+   "find": "tội tội",
+   "replace": "tội",
+   "note": "Sư xác nhận 21/12/2026: thừa một chữ \"tội\" (\"tội tăng tàn\").",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "bu-vb-2-1",
+   "unit": 142,
+   "kind": "joined_words",
+   "find": "...bị điên",
+   "replace": "... bị điên",
+   "note": "Dính chữ sau dấu ba chấm (PDF tr. 79 cũng vậy; ba câu cùng dạng ở các đoạn 124, 133, 139 có dấu cách). Thêm một dấu cách, không đổi chữ nào, theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bu-vb-2-3",
+   "unit": 17,
+   "kind": "space_after_bracket",
+   "find": "“ Quán xét về vô thường",
+   "replace": "“Quán xét về vô thường",
+   "note": "Dấu cách thừa sau dấu ngoặc mở; bỏ dấu cách, không đổi chữ nào (PDF tr. 157 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bu-vb-2-3",
+   "unit": 104,
+   "kind": "joined_words",
+   "find": "thullaccaya.”(7)",
+   "replace": "thullaccaya.” (7)",
+   "note": "Thiếu dấu cách trước số chuyện; thêm một dấu cách, không đổi chữ nào (PDF tr. 177 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bu-vb-2-4",
+   "unit": 198,
+   "kind": "space_after_bracket",
+   "find": "“ Trú xá",
+   "replace": "“Trú xá",
+   "note": "Dấu cách thừa sau dấu ngoặc mở; bỏ dấu cách, không đổi chữ nào (PDF tr. 235 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bu-vb-3-1",
+   "unit": 144,
+   "kind": "joined_words",
+   "find": "gắng sức,không",
+   "replace": "gắng sức, không",
+   "note": "Dính chữ sau dấu phẩy; thêm một dấu cách, không đổi chữ nào (PDF tr. 283 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bu-vb-3-9",
+   "unit": 44,
+   "kind": "joined_words",
+   "find": "Sa-môn,ngươi",
+   "replace": "Sa-môn, ngươi",
+   "note": "Dính chữ sau dấu phẩy; thêm một dấu cách, không đổi chữ nào (PDF tr. 447 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+   "date": "2026-12-24"
+  }
+ ]
+}

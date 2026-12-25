@@ -1,0 +1,156 @@
+{
+ "schema": 2,
+ "id": "kn-iti-1-3-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 3. 6. KINH BỐ THÍ VÀ SAN SẺ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_06.htm",
+  "source_anchor": "1.3",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "9c2d19e9363d67575b8c01c379b90bbb80ca100991904acbf0597154c1a06b89",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "text_no": 26,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "1. 3. 6. KINH BỐ THÍ VÀ SAN SẺ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[26]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. “Này các tỳ khưu, nếu chúng sinh có thể biết về quả thành tựu của sự bố thí và san sẻ giống như Ta biết, họ không thể thụ hưởng khi chưa bố thí, và sự ô nhiễm của bỏn xẻn không thể chiếm cứ tâm của họ và tồn tại. Cho dầu là miếng thức ăn cuối cùng, vắt thức ăn cuối cùng của họ, họ không thể ăn khi chưa san sẻ phần đó nếu có người thọ nhận (phần san sẻ) của họ. Này các tỳ khưu, và bởi vì chúng sinh không biết về quả thành tựu của sự bố thí và san sẻ giống như Ta biết, cho nên họ thụ hưởng khi chưa bố thí, và sự ô nhiễm của bỏn xẻn chiếm cứ tâm của họ và tồn tại.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "2. “Nếu chúng sinh có thể biết như vậy, giống như điều bậc Đại Ẩn Sĩ đã nói: Quả thành tựu của sự san sẻ là có quả báu to lớn.",
+   "italic": [
+    "Nếu chúng sinh có thể biết như vậy, giống như điều bậc Đại Ẩn Sĩ đã nói: Quả thành tựu của sự san sẻ là có quả báu to lớn"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. Họ có thể xua đi sự ô nhiễm của bỏn xẻn bằng tâm ý thanh tịnh, có thể bố thí hợp thời đến các bậc Thánh nhân; vật đã bố thí ở các vị ấy có quả báu to lớn.",
+   "italic": [
+    "Họ có thể xua đi sự ô nhiễm của bỏn xẻn bằng tâm ý thanh tịnh, có thể bố thí hợp thời đến các bậc Thánh nhân; vật đã bố thí ở các vị ấy có quả báu to lớn"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "4. Và sau khi bố thí thức ăn, là vật cúng dường đến các bậc xứng đáng cúng dường, nhiều thí chủ, từ trần khỏi bản thể nhân loại ở nơi đây, đi đến cõi Trời.",
+   "italic": [
+    "Và sau khi bố thí thức ăn, là vật cúng dường đến các bậc xứng đáng cúng dường, nhiều thí chủ, từ trần khỏi bản thể nhân loại ở nơi đây, đi đến cõi Trời"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "5. Và những người ấy đã đi đến cõi Trời. Là những người có ước muốn về dục, họ vui hưởng tại nơi ấy. Những người không bỏn xẻn hưởng thụ quả thành tựu của sự san sẻ.”",
+   "italic": [
+    "Và những người ấy đã đi đến cõi Trời. Là những người có ước muốn về dục, họ vui hưởng tại nơi ấy. Những người không bỏn xẻn hưởng thụ quả thành tựu của sự san sẻ"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

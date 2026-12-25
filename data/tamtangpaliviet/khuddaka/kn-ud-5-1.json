@@ -1,0 +1,156 @@
+{
+ "schema": 2,
+ "id": "kn-ud-5-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 1. KINH ĐỨC VUA",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_04.htm",
+  "source_anchor": "05",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "355196a94464f01ea080fdea0e0e85dab00d7c17db3982adf517e775f41dab4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "PHẨM SOṆA - THỨ NĂM",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "5. 1. KINH ĐỨC VUA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đức vua Pasenadi xứ Kosala cùng với hoàng hậu Mallikā đã đi lên tầng trên của tòa lâu đài cao quý. Khi ấy, đức vua Pasenadi xứ Kosala đã nói với hoàng hậu Mallikā điều này:",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Này Mallikā, đối với nàng có ai khác đáng yêu hơn là bản thân không?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "“Tâu đại vương, đối với thiếp không có ai khác đáng yêu hơn là bản thân. Tâu đại vương, ngược lại đối với ngài có ai khác đáng yêu hơn là bản thân không?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "“Này Mallikā, đối với trẫm cũng vậy, không có ai khác đáng yêu hơn là bản thân.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "2. Sau đó, đức vua Pasenadi xứ Kosala từ tòa lâu đài đã đi xuống rồi đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên đức vua Pasenadi xứ Kosala đã nói với đức Thế Tôn điều này:",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "“Bạch Ngài, ở đây trẫm cùng với hoàng hậu Mallikā đã đi lên tầng trên của tòa lâu đài cao quý rồi trẫm đã nói với hoàng hậu Mallikā điều này: ‘Này Mallikā, đối với nàng có ai khác đáng yêu hơn là bản thân không?’ Khi được nói như vậy, hoàng hậu Mallikā đã nói với trẫm điều này: ‘Tâu đại vương, đối với thiếp không có ai khác đáng yêu hơn là bản thân. Tâu đại vương, ngược lại đối với ngài có ai khác đáng yêu hơn là bản thân không?’ Khi được nói như vậy, trẫm đã nói với hoàng hậu Mallikā điều này: ‘Này Mallikā, đối với trẫm cũng vậy, không có ai khác đáng yêu hơn là bản thân.’”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "3. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "“Sau khi đi vòng quanh tất cả các phương bằng tâm, vẫn không đạt được người đáng yêu hơn bản thân ở bất cứ đâu. Tương tự như vậy, bản thân của những người khác là đáng yêu đối với chính họ; vì thế người yêu mến bản thân không nên hãm hại người khác.”",
+   "italic": [
+    "Sau khi đi vòng quanh tất cả các phương bằng tâm, vẫn không đạt được người đáng yêu hơn bản thân ở bất cứ đâu. Tương tự như vậy, bản thân của những người khác là đáng yêu đối với chính họ; vì thế người yêu mến bản thân không nên hãm hại người khác"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

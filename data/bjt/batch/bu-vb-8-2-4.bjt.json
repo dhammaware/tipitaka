@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-2-4",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   498
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 2. 4.",
+   "latin": "8. 2. 4.",
+   "content_hash": "6ac2da95b08363b745e8f2802948bc760df42045b5d2c13a691cc9e7c59aa67a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ උච්චාසද්දං මහාසද්දං කරොන්තා අන්තරඝරෙ නිසීදන්ති. -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū uccāsaddaṃ mahāsaddaṃ karontā antaraghare nisīdanti. -pe-",
+   "content_hash": "6834dde1ea17694692437571103bd4ec823cb09b2a150b95db08e37c73561884",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අප්පසද්දො අන්තරඝරෙ නිසීදිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "appasaddo antaraghare nisīdissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "4e853d5a3a07a4c6cb53e080060b0bea915bbd581d5e12a6e6ab1230a2a44274",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      48
+     ],
+     "latin": [
+      0,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අප්පසද්දෙන අන්තරඝරෙ නිසීදිතබ්බං, යො අනාදරියං පටිච්ච උච්චාසද්දං මහාසද්දං කරොන්තො අන්තරඝරෙ නිසීදති ආපත්ති දුක්කටස්ස.",
+   "latin": "appasaddena antaraghare nisīditabbaṃ, yo anādariyaṃ paṭicca uccāsaddaṃ mahāsaddaṃ karonto antaraghare nisīdati āpatti dukkaṭassa.",
+   "content_hash": "f3817352fc0e8929de630df2ec781ec8aadc6750d1bcd6c749294fd11c67f8a6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 498,
+    "entry": 5
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "චතුත්ථ සික්ඛාපදං.",
+   "latin": "catuttha sikkhāpadaṃ.",
+   "content_hash": "5c8a768a4736ad933b4078c1b33307b1a1350e9082d43e455978951e37638e07",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

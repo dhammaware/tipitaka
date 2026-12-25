@@ -1,0 +1,396 @@
+{
+ "schema": 2,
+ "id": "kn-thag-254",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "254.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Bhaddiya.",
+ "group_no": 16,
+ "group_title_vi": "16. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "254.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "842. “Các tấm vải mềm mại đã được tôi khoác lên khi ngồi ở cổ con voi, cơm gạo sāli với nước xốt thịt tinh khiết đã được tôi thọ dụng.",
+   "italic": [
+    "sāli"
+   ],
+   "verse_no": 842,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "843. Kẻ ấy, hôm nay, hiền thiện, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 843,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "844. Vị mặc y may bằng vải bị quăng bỏ, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 844,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "845. Vị chuyên đi khất thực, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 845,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "846. Vị chỉ sử dụng ba y, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 846,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "847. Vị đi khất thực tuần tự theo từng nhà, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 847,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "848. Vị chỉ một chỗ ngồi (khi thọ thực), kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 848,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "849. Vị thọ thực trong bình bát, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 849,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "850. Vị không ăn vật thực dâng sau, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 850,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "851. Vị ngụ ở rừng, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 851,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "852. Vị ngụ ở gốc cây, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 852,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "853. Vị ở ngoài trời, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 853,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "854. Vị ngụ ở mộ địa, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 854,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "855. Vị ngụ chỗ ở theo chỉ định, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 855,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "856. Vị chuyên về oai nghi ngồi (không nằm), kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 856,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "857. Vị có ít ham muốn, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 857,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "858. Vị tự hoan hỷ, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 858,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "859. Vị sống tách ly, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 859,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "860. Vị không giao tiếp, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 860,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "861. Vị có sự nỗ lực tinh tấn, kiên trì, thích thú với vật được bỏ vào bình bát do sự khất thực, tham thiền, không chấp thủ, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 861,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "862. Sau khi từ bỏ chiếc đĩa cân nặng một trăm pala bằng vàng có khắc nhiều hình ảnh, tôi đã cầm lấy cái bình bát bằng đất sét; đây là lễ phong vương thứ nhì.[2]",
+   "italic": [
+    "pala"
+   ],
+   "verse_no": 862,
+   "footnotes": [
+    2
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "863. Được bảo vệ bởi những kẻ cầm gươm ở tay, tôi đã sống, lo sợ, trong thành trì có tường cao bao quanh, có vọng gác và cổng thành vững chắc.",
+   "verse_no": 863,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "864. Vị ấy, hôm nay, hiền thiện, không hốt hoảng, có sự sợ hãi và khiếp đảm đã được dứt bỏ, đã đi sâu vào khu rừng, tham thiền, là Bhaddiya, con trai bà Godhā.",
+   "verse_no": 864,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "865. Sau khi đã đứng vững ở giới uẩn, trong khi tu tập niệm và tuệ, tôi đã đạt được sự cạn kiệt tất cả các điều ràng buộc theo tuần tự.”",
+   "verse_no": 865,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Bhaddiya Kāḷigodhāyaputta đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Bhaddiya.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 2,
+   "vi": "Câu kệ 862 giống câu kệ 97.",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

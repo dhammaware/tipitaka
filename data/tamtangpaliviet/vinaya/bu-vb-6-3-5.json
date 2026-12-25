@@ -1,0 +1,356 @@
+{
+ "schema": 2,
+ "id": "bu-vb-6-3-5",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "6. 3. 5 .ĐIỀU HỌC VỀ CHO Y",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập II",
+  "volume": 2,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/02/02_02.html",
+  "source_anchor": null,
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "45704cd3db9128db79e304ade7a4aada113d7b54c6061b4fd5ed45b91321964b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 1,
+    "kind": "extra_space",
+    "before": "5 .ĐIỀU HỌC VỀ CHO Y",
+    "after": "5. ĐIỀU HỌC VỀ CHO Y",
+    "find": "5 .ĐIỀU",
+    "replace": "5. ĐIỀU",
+    "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "6. 3. 5. ĐIỀU HỌC VỀ CHO Y",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, có vị tỳ khưu nọ đi khất thực ở con đường nọ trong thành Sāvatthī. Có vị tỳ khưu ni nọ cũng đi khất thực ở con đường ấy. Khi ấy, vị tỳ khưu ấy đã nói với vị tỳ khưu ni ấy điều này: - “Này sư tỷ, hãy đi. Vật thực được bố thí ở chỗ kia.” Vị ni ấy cũng đã nói như vầy: - “Thưa ngài, hãy đi. Vật thực được bố thí ở chỗ kia.” Do sự gặp gỡ thường xuyên, họ đã trở nên thân thiết.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, y của hội chúng được chia ra. Khi ấy, vị tỳ khưu ni ấy sau khi đi việc giáo giới đã đi đến gặp vị tỳ khưu ấy, sau khi đến đã đảnh lễ vị tỳ khưu ấy rồi đứng ở một bên. Vị tỳ khưu ấy đã nói với vị tỳ khưu ni ấy đang đứng một bên điều này: - “Này sư tỷ, đây là phần chia y của tôi; chị nên nhận lấy.” - “Thưa ngài, xin vâng. Y của tôi đã tàn tệ.” Khi ấy, vị tỳ khưu ấy đã cho y đến vị tỳ khưu ni ấy. Ngay cả y của vị tỳ khưu ấy cũng đã tàn tệ. Các tỳ khưu đã nói với vị tỳ khưu ấy điều này: - “Này đại đức, bây giờ hãy làm y của đại đức đi.” Khi ấy, vị tỳ khưu ấy đã kể lại sự việc ấy cho các tỳ khưu.",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Các tỳ khưu ít ham muốn, ―(như trên)― các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao tỳ khưu lại cho y đến tỳ khưu ni?” ―(như trên)―",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "- “Này tỳ khưu, nghe nói ngươi cho y đến tỳ khưu ni, có đúng không vậy?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "- “Bạch Thế Tôn, đúng vậy.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "- “Này tỳ khưu, là nữ thân quyến của ngươi hay không phải là nữ thân quyến?”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "- “Bạch Thế Tôn, không phải là nữ thân quyến.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "- “Này kẻ rồ dại, người nam không phải là thân quyến không biết điều gì thích hợp hay không thích hợp, điều gì đúng hay không đúng đối với người nữ không phải là thân quyến. Này kẻ rồ dại, vì sao ngươi lại cho y đến tỳ khưu ni không phải là thân quyến vậy? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào cho y đến tỳ khưu ni không phải là thân quyến thì phạm tội pācittiya.”",
+   "italic": [
+    "Vị tỳ khưu nào cho y đến tỳ khưu ni không phải là thân quyến thì phạm tội pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Và điều học này đã được đức Thế Tôn quy định cho các tỳ khưu như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, các tỳ khưu trong lúc ngần ngại không đưa y ra trao đổi với các tỳ khưu ni. Các tỳ khưu ni phàn nàn, phê phán, chê bai rằng: - “Vì sao các ngài đại đức lại không đưa y ra trao đổi với chúng tôi?” Các tỳ khưu đã nghe được các tỳ khưu ni ấy phàn nàn, phê phán, chê bai. Sau đó, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã nói Pháp thoại rồi bảo các tỳ khưu rằng: - “Này các tỳ khưu, ta cho phép đưa ra trao đổi với năm hạng là tỳ khưu, tỳ khưu ni, cô ni tu tập sự, sa di, sa di ni. Này các tỳ khưu, ta cho phép đưa ra trao đổi với năm hạng này. Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "italic": [
+    "Này các tỳ khưu, ta cho phép đưa ra trao đổi với năm hạng là tỳ khưu, tỳ khưu ni, cô ni tu tập sự, sa di, sa di ni. Này các tỳ khưu, ta cho phép đưa ra trao đổi với năm hạng này"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào cho y đến tỳ khưu ni không phải là thân quyến thì phạm tội pācittiya ngoại trừ sự trao đổi.”",
+   "italic": [
+    "Vị tỳ khưu nào cho y đến tỳ khưu ni không phải là thân quyến thì phạm tội pācittiya",
+    "ngoại trừ sự trao đổi."
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "5. Vị nào: là bất cứ vị nào ―(như trên)―",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Tỳ khưu: ―(như trên)― Vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "(Người nữ) không phải là thân quyến nghĩa là người nữ không có liên hệ họ hàng cho đến bảy thế hệ tổ tiên từ dòng bên mẹ hoặc từ dòng bên cha.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Tỳ khưu ni nghĩa là người nữ đã được tu lên bậc trên ở cả hai hội chúng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Y nghĩa là bất cứ loại y nào thuộc về sáu loại y (có kích thước) tối thiểu cần phải chú nguyện để dùng chung.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Ngoại trừ sự trao đổi: trừ ra sự trao đổi, vị cho (y) thì phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Không phải là nữ thân quyến, nhận biết không phải là nữ thân quyến, vị cho y thì phạm tội pācittiya ngoại trừ sự trao đổi. Không phải là nữ thân quyến, có sự hoài nghi, vị cho y thì phạm tội pācittiya ngoại trừ sự trao đổi. Không phải là nữ thân quyến, (lầm) tưởng là nữ thân quyến, vị cho y thì phạm tội pācittiya ngoại trừ sự trao đổi.",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Vị cho y đến cô ni tu lên bậc trên ở một hội chúng thì phạm tội dukkaṭa ngoại trừ sự trao đổi. Là nữ thân quyến, (lầm) tưởng không phải là nữ thân quyến, phạm tội dukkaṭa. Là nữ thân quyến, có sự hoài nghi, phạm tội dukkaṭa. Là nữ thân quyến, nhận biết là nữ thân quyến thì vô tội.",
+   "italic": [
+    "dukkaṭa",
+    "dukkaṭa",
+    "dukkaṭa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Với vị (tỳ khưu ni) là nữ thân quyến, sự trao đổi vật lớn bằng vật nhỏ hoặc vật nhỏ bằng vật lớn, vị tỳ khưu ni lấy do sự thân thiết, vị ni lấy trong một thời hạn, vị cho vật dụng khác ngoại trừ y, (cho đến) cô ni tu tập sự, (cho đến) sa di ni, vị bị điên, vị vi phạm đầu tiên thì vô tội.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Điều học về cho y là thứ năm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,237 @@
+{
+ "schema": 2,
+ "id": "kn-thag-241",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "241.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Sīlava.",
+ "group_no": 12,
+ "group_title_vi": "12. NHÓM MƯỜI HAI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "12. NHÓM MƯỜI HAI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "241.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "608. “Ở đây, nên học tập chủ yếu về giới, bởi vì ở thế gian này, giới đã được học tập kỹ lưỡng, đã được thực hành, đem lại mọi sự thành tựu.",
+   "verse_no": 608,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "609. Bậc thông minh nên hộ trì giới trong khi ước nguyện ba điều hạnh phúc: sự khen ngợi, sự đạt được tài sản, và sự vui sướng ở cõi trời sau khi chết.",
+   "verse_no": 609,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "610. Bởi vì người có giới đạt được nhiều bạn bè do sự tự kiềm chế; trái lại người có giới tồi, trong khi làm điều xấu xa, bị các bạn bè xa lánh.",
+   "verse_no": 610,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "611. Người có giới tồi nhận chịu sự mất thể diện và tiếng xấu, còn người có giới luôn luôn đạt được thể diện, danh thơm, và sự khen ngợi.",
+   "verse_no": 611,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "612. Giới là gốc, là điểm tựa, và là nguồn sanh ra các điều tốt đẹp, đứng đầu tất cả các pháp; vì thế nên làm cho giới được trong sạch.",
+   "verse_no": 612,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "613. Giới là sự ngăn chặn, sự thu thúc, sự hứng khởi của tâm, và là điểm khởi đầu của tất cả chư Phật; vì thế nên làm cho giới được trong sạch.",
+   "verse_no": 613,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "614. Giới là sức mạnh không thể sánh bằng, giới là vũ khí tối thượng, giới là vật trang sức hạng nhất, giới là tấm áo giáp phi thường.",
+   "verse_no": 614,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "615. Giới là cây cầu có năng lực vĩ đại, giới là hương thơm vô thượng, giới là vật thoa hạng nhất, nhờ vào giới mà thổi khắp các phương.",
+   "verse_no": 615,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "616. Giới quả là vật dự phòng cao cả, giới là hành trang tối thượng, giới là vật chuyên chở hạng nhất, nhờ vào giới mà đi khắp các phương.",
+   "verse_no": 616,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "617. Kẻ ngu si, không chuyên chú ở các giới, nhận chịu sự quở trách ngay ở đời này và bị rầu rĩ ở đọa xứ sau khi chết, bị rầu rĩ ở khắp mọi nơi.",
+   "verse_no": 617,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "618. Người sáng trí, khéo chuyên chú vào các giới, nhận lãnh danh thơm ngay ở đời này và được tươi vui ở cõi trời sau khi chết, được tươi vui ở khắp mọi nơi.",
+   "verse_no": 618,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "619. Ở đây chỉ có giới là cao cả, tuy nhiên người có trí tuệ là tối thượng, ở giữa loài người và chư Thiên sự chiến thắng là nhờ vào giới và trí tuệ.”",
+   "verse_no": 619,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Sīlava đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Sīlava.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

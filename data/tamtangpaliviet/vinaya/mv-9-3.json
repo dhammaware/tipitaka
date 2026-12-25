@@ -1,0 +1,2501 @@
+{
+ "schema": 2,
+ "id": "mv-9-3",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "IX. CHƯƠNG CAMPĀ:",
+ "chapter_no": 9,
+ "chapter_vi": "IX. CHƯƠNG CAMPĀ:",
+ "part_no": 3,
+ "closing_title_vi": null,
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Đại Phẩm, tập II (Mahāvaggapāḷi)",
+  "volume": 5,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_05_Mv_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   323,
+   363
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "fd3f1d99a0a7cdb0da9f9ea0f5cce6b4a67baab0b47220e91dc76c1aab1fe6e1",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "body",
+   "vi": "1. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 1,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "2. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 2,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "3. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 3,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "4. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 4,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "5. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 5,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "6. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 6,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "7. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 7,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "8. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 8,
+   "pdf_page": 323,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "9. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 9,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "10. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 10,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "11. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 11,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "12. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 12,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "13. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 13,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "14. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 14,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "15. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 15,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "16. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 16,
+   "pdf_page": 325,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "17. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 17,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "18. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 18,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "19. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 19,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "20. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 20,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "21. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 21,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "22. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 22,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "23. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 23,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "24. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 24,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "25. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 25,
+   "pdf_page": 327,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "26. Này các tỳ khưu, trường hợp vị tỳ khưu là ngu si, thiếu kinh nghiệm, phạm nhiều tội, không có giới hạn (về tội), sống thân cận với các gia chủ bằng những giao thiệp không đúng đắn với hàng tại gia. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là ngu si, thiếu kinh nghiệm, phạm nhiều tội, không có giới hạn (về tội), sống thân cận với các gia chủ bằng những giao thiệp không đúng đắn với hàng tại gia, vậy chúng ta hãy thực hiện hành sự chỉ dạy đến vị này.” Các vị ấy thực hiện hành sự chỉ dạy đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 26,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "27. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự chỉ dạy sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự chỉ dạy đến vị này.” Các vị ấy thực hiện hành sự chỉ dạy đến vị ấy - sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên tương tợ phần dưới].",
+   "para_no": 27,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "28. Này các tỳ khưu, trường hợp vị tỳ khưu là vị làm hư hỏng các gia đình và có hạnh kiểm xấu xa. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị làm hư hỏng các gia đình và có hạnh kiểm xấu xa, vậy chúng ta hãy thực hiện hành sự xua đuổi đến vị này.” Các vị ấy thực hiện hành sự xua đuổi đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 28,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "29. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự xua đuổi phe nhóm sai Pháp, vậy chúng ta hãy thực hiện hành sự xua đuổi đến vị này.” Các vị ấy thực hiện hành sự xua đuổi đến vị ấy - sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 29,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "30. Này các tỳ khưu, trường hợp vị tỳ khưu mắng nhiếc nói xấu các gia chủ. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này mắng nhiếc nói xấu các gia chủ, vậy chúng ta hãy thực hiện hành sự hòa giải đến vị này.” Các vị ấy thực hiện hành sự hòa giải đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 30,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "31. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự hòa giải sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự hòa giải đến vị này.” Các vị ấy thực hiện hành sự hòa giải đến vị ấy - sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 31,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "32. Này các tỳ khưu, trường hợp vị tỳ khưu sau khi phạm tội lại không muốn nhìn nhận tội. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này sau khi phạm tội lại không muốn nhìn nhận tội, vậy chúng ta hãy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 32,
+   "pdf_page": 329,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "33. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự án treo về việc không nhìn nhận tội sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 33,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "34. Này các tỳ khưu, trường hợp vị tỳ khưu sau khi phạm tội lại không muốn sửa chữa lỗi. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này sau khi phạm tội lại không muốn sửa chữa lỗi, vậy chúng ta hãy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 34,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "35. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự án treo về việc không sửa chữa lỗi sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 35,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "36. Này các tỳ khưu, trường hợp vị tỳ khưu không muốn từ bỏ tà kiến ác. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này không muốn từ bỏ tà kiến ác, vậy chúng ta hãy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 36,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "37. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thực hiện hành sự án treo về việc không từ bỏ tà kiến ác sai Pháp theo phe nhóm, vậy chúng ta hãy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 37,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "38. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách.",
+   "para_no": 38,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "39. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 39,
+   "pdf_page": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "40. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 40,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "41. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 41,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "42. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 42,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "43. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 43,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "44. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách.",
+   "para_no": 44,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "45. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 45,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "46. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 46,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "47. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 47,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "48. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 48,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "49. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 49,
+   "pdf_page": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "50. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách.",
+   "para_no": 50,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "51. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 51,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "52. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 52,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "53. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 53,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "54. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 54,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "55. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 55,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "56. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách.",
+   "para_no": 56,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "57. Nếu ở đó, các tỳ khưu bàn như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 57,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "58. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 58,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "59. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 59,
+   "pdf_page": 335,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "60. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 60,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "61. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 61,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "62. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách.",
+   "para_no": 62,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "63. Nếu ở đó, các tỳ khưu bàn như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 63,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "64. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách có vẻ ngoài đúng Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 64,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "65. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 65,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "66. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách sai Pháp có sự hợp nhất, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 66,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "67. Vị ấy lại từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu cũng (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự khiển trách đúng Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 67,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "68. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự chỉ dạy, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự chỉ dạy.",
+   "para_no": 68,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "69. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự chỉ dạy, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự chỉ dạy, vậy chúng ta hãy thu hồi hành sự chỉ dạy cho vị này.” Các vị ấy thu hồi hành sự chỉ dạy cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 69,
+   "pdf_page": 337,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "70. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự chỉ dạy sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự chỉ dạy cho vị này.” Các vị ấy thu hồi hành sự chỉ dạy cho vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 70,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "71. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự xua đuổi, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự xua đuổi.",
+   "para_no": 71,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "72. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự xua đuổi, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự xua đuổi, vậy chúng ta hãy thu hồi hành sự xua đuổi cho vị này.” Các vị ấy thu hồi hành sự xua đuổi cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 72,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "73. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự xua đuổi sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự xua đuổi cho vị này.” Các vị ấy thu hồi hành sự xua đuổi cho vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 73,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "74. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự hòa giải, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự hòa giải.",
+   "para_no": 74,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "75. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự hòa giải, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự hòa giải, vậy chúng ta hãy thu hồi hành sự hòa giải cho vị này.” Các vị ấy thu hồi hành sự hòa giải cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 75,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "76. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự hòa giải sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự hòa giải cho vị này.” Các vị ấy thu hồi hành sự hòa giải cho vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 76,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "77. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không nhìn nhận tội, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không nhìn nhận tội.",
+   "para_no": 77,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "78. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không nhìn nhận tội, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không nhìn nhận tội, vậy chúng ta hãy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 78,
+   "pdf_page": 339,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "79. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự án treo về việc không nhìn nhận tội sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị ấy sai Pháp sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 79,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "80. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không sửa chữa lỗi, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không sửa chữa lỗi.",
+   "para_no": 80,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "81. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không sửa chữa lỗi, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không sửa chữa lỗi, vậy chúng ta hãy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 81,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "82. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự án treo về việc không sửa chữa lỗi sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 82,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "83. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không từ bỏ tà kiến ác, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không từ bỏ tà kiến ác.",
+   "para_no": 83,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "84. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không từ bỏ tà kiến ác, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không từ bỏ tà kiến ác, vậy chúng ta hãy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 84,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "85. Vị ấy từ trú xứ ấy đi đến trú xứ khác. Tại nơi ấy, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này đã được hội chúng thu hồi hành sự án treo về việc không từ bỏ tà kiến ác sai Pháp theo phe nhóm, vậy chúng ta hãy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị ấy sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. [Nên thực hiện sự luân phiên].",
+   "para_no": 85,
+   "pdf_page": 341,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "86. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, cãi cọ, tranh luận, nói chuyện nhảm nhí, và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp theo phe nhóm.",
+   "para_no": 86,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "87. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.”",
+   "para_no": 87,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "88. Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm sai Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 88,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "89. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy sai Pháp có sự hợp nhất.",
+   "para_no": 89,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "90. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.”",
+   "para_no": 90,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "91. Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất sai Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 91,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "92. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy đúng Pháp theo phe nhóm.",
+   "para_no": 92,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "93. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.”",
+   "para_no": 93,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "94. Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 94,
+   "pdf_page": 343,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "95. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "para_no": 95,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "96. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.”",
+   "para_no": 96,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "97. Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 97,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "98. Này các tỳ khưu, trường hợp vị tỳ khưu là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị thường gây nên các sự xung đột, ―(như trên)― và tranh tụng ở hội chúng, vậy chúng ta hãy thực hiện hành sự khiển trách đến vị này.” Các vị ấy thực hiện hành sự khiển trách đến vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 98,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "99. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.”",
+   "para_no": 99,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "100. Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 100,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "101. Này các tỳ khưu, trường hợp vị tỳ khưu là ngu si, thiếu kinh nghiệm, phạm nhiều tội, không có giới hạn (về tội), sống thân cận với các gia chủ bằng những giao thiệp không đúng đắn với hàng tại gia. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là ngu si, thiếu kinh nghiệm, phạm nhiều tội, không có giới hạn (về tội), sống thân cận với các gia chủ bằng những giao thiệp không đúng đắn với hàng tại gia, vậy chúng ta hãy thực hiện hành sự chỉ dạy đến vị này.” Các vị ấy thực hiện hành sự chỉ dạy đến vị ấy sai Pháp theo phe nhóm ―nt― sai Pháp có sự hợp nhất ―nt― đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 101,
+   "pdf_page": 345,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "102. Này các tỳ khưu, trường hợp vị tỳ khưu là vị làm hư hỏng các gia đình và có hạnh kiểm xấu xa. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này là vị làm hư hỏng các gia đình và có hạnh kiểm xấu xa, vậy chúng ta hãy thực hiện hành sự xua đuổi đến vị này.” Các vị ấy thực hiện hành sự xua đuổi đến vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 102,
+   "pdf_page": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "103. Này các tỳ khưu, trường hợp vị tỳ khưu mắng nhiếc nói xấu các gia chủ. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này mắng nhiếc nói xấu các gia chủ, vậy chúng ta hãy thực hiện hành sự hòa giải đến vị này.” Các vị ấy thực hiện hành sự hòa giải đến vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự có vẻ ngoài đúng Pháp có sự hợp nhất, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 103,
+   "pdf_page": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "104. Này các tỳ khưu, trường hợp vị tỳ khưu sau khi phạm tội lại không muốn nhìn nhận tội. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này sau khi phạm tội lại không muốn nhìn nhận tội, vậy chúng ta hãy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không nhìn nhận tội đến vị ấy sai Pháp theo phe nhóm ―nt― sai Pháp có sự hợp nhất ―nt― đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 104,
+   "pdf_page": 347,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "105. Này các tỳ khưu, trường hợp vị tỳ khưu sau khi phạm tội lại không muốn sửa chữa lỗi. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này sau khi phạm tội lại không muốn sửa chữa lỗi, vậy chúng ta hãy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không sửa chữa lỗi đến vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 105,
+   "pdf_page": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "106. Này các tỳ khưu, trường hợp vị tỳ khưu không muốn từ bỏ tà kiến ác. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, vị tỳ khưu này không muốn từ bỏ tà kiến ác, vậy chúng ta hãy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị này.” Các vị ấy thực hiện hành sự án treo về việc không từ bỏ tà kiến ác đến vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 106,
+   "pdf_page": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "107. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp theo phe nhóm. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm sai Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 107,
+   "pdf_page": 349,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "108. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy sai Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất sai Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 108,
+   "pdf_page": 351,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "109. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy đúng Pháp theo phe nhóm. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 109,
+   "pdf_page": 351,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "110. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp theo phe nhóm. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự phe nhóm có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 110,
+   "pdf_page": 351,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "111. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự khiển trách. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự khiển trách, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự khiển trách, vậy chúng ta hãy thu hồi hành sự khiển trách cho vị này.” Các vị ấy thu hồi hành sự khiển trách cho vị ấy có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp.",
+   "para_no": 111,
+   "pdf_page": 353,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "112. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự chỉ dạy, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự chỉ dạy. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự chỉ dạy, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự chỉ dạy, vậy chúng ta hãy thu hồi hành sự chỉ dạy cho vị này.” Các vị ấy thu hồi hành sự chỉ dạy cho vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 112,
+   "pdf_page": 353,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "113. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự xua đuổi, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự xua đuổi. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự xua đuổi, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự xua đuổi, vậy chúng ta hãy thu hồi hành sự xua đuổi cho vị này.” Các vị ấy thu hồi hành sự xua đuổi cho vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất.",
+   "para_no": 113,
+   "pdf_page": 353,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "pdf_page": 355,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "114. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự hòa giải, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự hòa giải. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự hòa giải, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự hòa giải, vậy chúng ta hãy thu hồi hành sự hòa giải cho vị này.” Các vị ấy thu hồi hành sự chỉ dạy cho vị ấy sai Pháp theo phe nhóm ―nt― sai Pháp có sự hợp nhất ―nt― đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp theo phe nhóm ―nt― hợp nhất có vẻ ngoài đúng Pháp. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 114,
+   "pdf_page": 355,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "115. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không nhìn nhận tội, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không nhìn nhận tội. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không nhìn nhận tội, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không nhìn nhận tội, vậy chúng ta hãy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không nhìn nhận tội cho vị ấy sai Pháp theo phe nhóm ―nt― sai Pháp có sự hợp nhất ―nt― đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 115,
+   "pdf_page": 355,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "116. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không sửa chữa lỗi, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không sửa chữa lỗi. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không sửa chữa lỗi, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không sửa chữa lỗi, vậy chúng ta hãy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không sửa chữa lỗi cho vị ấy sai Pháp theo phe nhóm ―nt― sai Pháp có sự hợp nhất ―nt― đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp theo phe nhóm ―nt― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 116,
+   "pdf_page": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "117. Này các tỳ khưu, trường hợp được hội chúng thực hiện hành sự án treo về việc không từ bỏ tà kiến ác, vị tỳ khưu làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, rồi thỉnh cầu sự thu hồi hành sự án treo về việc không từ bỏ tà kiến ác. Nếu ở đó, các vị tỳ khưu (bàn bạc) như vầy: “Này các đại đức, được hội chúng thực hiện hành sự án treo về việc không từ bỏ tà kiến ác, vị tỳ khưu này làm phận sự đúng đắn, trở nên thu thúc, làm bổn phận để sửa đổi, giờ thỉnh cầu sự thu hồi hành sự án treo về việc không từ bỏ tà kiến ác, vậy chúng ta hãy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị này.” Các vị ấy thu hồi hành sự án treo về việc không từ bỏ tà kiến ác cho vị ấy sai Pháp theo phe nhóm ―(như trên)― sai Pháp có sự hợp nhất ―(như trên)― đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp theo phe nhóm ―(như trên)― có vẻ ngoài đúng Pháp có sự hợp nhất. Hội chúng ngụ ở đó tranh cãi rằng: “Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại.” Này các tỳ khưu, ở đó các tỳ khưu nào đã nói như vầy: “Hành sự hợp nhất có vẻ ngoài đúng Pháp” và các tỳ khưu nào đã nói như vầy: “Hành sự chưa được thực hiện, hành sự đã được làm sai, hành sự cần được làm lại,” trong trường hợp này các vị tỳ khưu ấy là các vị nói đúng Pháp. Năm trường hợp này đã được tóm lược lại.",
+   "para_no": 117,
+   "pdf_page": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "center",
+   "vi": "Dứt chương Campā là thứ chín.",
+   "pdf_page": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 357,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "center",
+   "vi": "Trong chương này có ba mươi sáu sự kiện.",
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC CHƯƠNG NÀY:",
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "1. Đức Thế Tôn đã ngự ở xứ Campā, câu chuyện làng Vāsabha, vị đã thực hiện sự nỗ lực liên quan đến điều mong muốn của các vị vãng lai.",
+   "italic": [
+    "Đức Thế Tôn đã ngự ở xứ Campā, câu chuyện làng Vāsabha, vị đã thực hiện sự nỗ lực liên quan đến điều mong muốn của các vị vãng lai"
+   ],
+   "para_no": 1,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "2. Sau khi biết rằng: “Các vị đã biết làm,” từ đó đã không thể hiện sự nỗ lực. (Nghĩ rằng): “Vị không làm bị treo tội,” vị ấy đã đi đến gặp đấng Chiến Thắng.",
+   "italic": [
+    "Sau khi biết rằng: “Các vị đã biết làm,” từ đó đã không thể hiện sự nỗ lực. (Nghĩ rằng): “Vị không làm bị treo tội,” vị ấy đã đi đến gặp đấng Chiến Thắng"
+   ],
+   "para_no": 2,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "3. Hành sự phe nhóm sai Pháp, và hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, có vẻ ngoài đúng Pháp theo phe nhóm.",
+   "italic": [
+    "Hành sự phe nhóm sai Pháp, và hợp nhất sai Pháp, hành sự phe nhóm đúng Pháp, có vẻ ngoài đúng Pháp theo phe nhóm"
+   ],
+   "para_no": 3,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "4. Hợp nhất có vẻ ngoài đúng Pháp, một vị treo tội mỗi một vị, và một vị treo tội hai vị, (treo tội) một số vị, chỉ một vị treo tội cả hội chúng.",
+   "italic": [
+    "Hợp nhất có vẻ ngoài đúng Pháp, một vị treo tội mỗi một vị, và một vị treo tội hai vị, (treo tội) một số vị, chỉ một vị treo tội cả hội chúng"
+   ],
+   "para_no": 4,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "5. Hai vị cũng vậy, một số vị cũng thế, và hội chúng treo tội hội chúng. Bậc Toàn Tri quý cao sau khi nghe được đã cấm đoán: “Là sai Pháp.”",
+   "italic": [
+    "Hai vị cũng vậy, một số vị cũng thế, và hội chúng treo tội hội chúng. Bậc Toàn Tri quý cao sau khi nghe được đã cấm đoán: “Là sai Pháp.”"
+   ],
+   "para_no": 5,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "6. Về hành sự thiếu lời đề nghị có lời tuyên bố, và thiếu lời tuyên bố có lời đề nghị.",
+   "italic": [
+    "Về hành sự thiếu lời đề nghị có lời tuyên bố, và thiếu lời tuyên bố có lời đề nghị"
+   ],
+   "para_no": 6,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "7. Và thiếu cả hai phần, lại còn không thuộc về Pháp, không theo Luật, nghịch với bậc Đạo Sư, có thể sửa đổi, không đáng được duy trì.",
+   "italic": [
+    "Và thiếu cả hai phần, lại còn không thuộc về Pháp, không theo Luật, nghịch với bậc Đạo Sư, có thể sửa đổi, không đáng được duy trì"
+   ],
+   "para_no": 7,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "8. (Hành sự) sai Pháp phe nhóm, có sự hợp nhất, hai có vẻ đúng pháp, và đức Như Lai cho phép về (hành sự) đúng Pháp có sự hợp nhất.",
+   "italic": [
+    "(Hành sự) sai Pháp phe nhóm, có sự hợp nhất, hai có vẻ đúng pháp, và đức Như Lai cho phép về (hành sự) đúng Pháp có sự hợp nhất"
+   ],
+   "para_no": 8,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "9. Nhóm bốn vị, nhóm năm vị, nhóm mười vị, và hai mươi vị, và nhóm hơn hai mươi vị, hội chúng có năm hình thức như thế.",
+   "italic": [
+    "Nhóm bốn vị, nhóm năm vị, nhóm mười vị, và hai mươi vị, và nhóm hơn hai mươi vị, hội chúng có năm hình thức như thế"
+   ],
+   "para_no": 9,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "10. Trừ ra sự tu bậc trên, và hành sự Pavāraṇā, cùng với hành sự giải tội, là thuộc về hành sự với nhóm bốn vị.",
+   "italic": [
+    "Trừ ra sự tu bậc trên, và hành sự Pavāraṇā, cùng với hành sự giải tội, là thuộc về hành sự với nhóm bốn vị"
+   ],
+   "para_no": 10,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "11. Trừ đi hai hành sự là việc tu lên bậc trên ở các xứ trung tâm và sự giải tội, còn tất cả hành sự là thuộc về hành sự liên quan đến nhóm năm vị.",
+   "italic": [
+    "Trừ đi hai hành sự là việc tu lên bậc trên ở các xứ trung tâm và sự giải tội, còn tất cả hành sự là thuộc về hành sự liên quan đến nhóm năm vị"
+   ],
+   "para_no": 11,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "12. Trừ ra mỗi sự giải tội, là các tỳ khưu nào thuộc nhóm có mười vị. Hội chúng hai mươi vị là nhóm thực hiện tất cả các hành sự, có liên quan đến hành sự ở tất cả các nơi.",
+   "italic": [
+    "Trừ ra mỗi sự giải tội, là các tỳ khưu nào thuộc nhóm có mười vị. Hội chúng hai mươi vị là nhóm thực hiện tất cả các hành sự, có liên quan đến hành sự ở tất cả các nơi"
+   ],
+   "para_no": 12,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "13. Tỳ khưu ni, cô ni tu tập sự, sa di, sa di ni, vị đã xả bỏ (sự học tập), vị phạm tội cực nặng, vị bị án treo về việc không nhận thấy tội.",
+   "italic": [
+    "Tỳ khưu ni, cô ni tu tập sự, sa di, sa di ni, vị đã xả bỏ (sự học tập), vị phạm tội cực nặng, vị bị án treo về việc không nhận thấy tội"
+   ],
+   "para_no": 13,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "14. (Vị bị án treo) về việc không sửa chữa (lỗi), về tà kiến, kẻ vô căn, kẻ trộm tướng mạo (tỳ khưu), ngoại đạo, loài thú, kẻ giết mẹ, và cha.",
+   "italic": [
+    "(Vị bị án treo) về việc không sửa chữa (lỗi), về tà kiến, kẻ vô căn, kẻ trộm tướng mạo (tỳ khưu), ngoại đạo, loài thú, kẻ giết mẹ, và cha"
+   ],
+   "para_no": 14,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "15. (Kẻ giết) A-la-hán, làm nhơ tỳ khưu ni, chia rẽ, làm chảy máu (đức Phật), kẻ lưỡng căn, vị thuộc nhóm cộng trú khác, ở ranh giới khác, với thần thông.",
+   "italic": [
+    "(Kẻ giết) A-la-hán, làm nhơ tỳ khưu ni, chia rẽ, làm chảy máu (đức Phật), kẻ lưỡng căn, vị thuộc nhóm cộng trú khác, ở ranh giới khác, với thần thông"
+   ],
+   "para_no": 15,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "16. Vị mà hội chúng thực hiện hành sự. Hai mươi bốn việc này là đã bị cấm đoán bởi đấng Toàn Giác bởi vì các việc này là không đầy đủ nhóm.",
+   "italic": [
+    "Vị mà hội chúng thực hiện hành sự. Hai mươi bốn việc này là đã bị cấm đoán bởi đấng Toàn Giác bởi vì các việc này là không đầy đủ nhóm"
+   ],
+   "para_no": 16,
+   "pdf_page": 359,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "17. Hoặc là vị đang chịu hình phạt pārivāsa là vị thứ tư mà ban cho hình phạt pārivāsa, đưa về lại (hình phạt) ban đầu, hình phạt mānatta, sự giải tội, thì không phải là hành sự, và không phải là việc làm.",
+   "italic": [
+    "Hoặc là vị đang chịu hình phạt pārivāsa là vị thứ tư mà ban cho hình phạt pārivāsa, đưa về lại (hình phạt) ban đầu, hình phạt mānatta, sự giải tội, thì không phải là hành sự, và không phải là việc làm"
+   ],
+   "para_no": 17,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "18. Vị xứng đáng sự đưa về lại (hình phạt) ban đầu, hình phạt mānatta, và luôn cả vị xứng đáng sự giải tội, không thể là những vị thực hiện hành sự, năm hạng đã được bậc Toàn Giác giảng giải.",
+   "italic": [
+    "Vị xứng đáng sự đưa về lại (hình phạt) ban đầu, hình phạt mānatta, và luôn cả vị xứng đáng sự giải tội, không thể là những vị thực hiện hành sự, năm hạng đã được bậc Toàn Giác giảng giải"
+   ],
+   "para_no": 18,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "body",
+   "vi": "19. Tỳ khưu ni, cô ni tu tập sự, sa di, và sa di ni, vị đã xả bỏ (điều học), vị phạm tội cực nặng, vị bị điên, bị loạn trí, bị thọ khổ hành hạ, không nhìn nhận tội.",
+   "italic": [
+    "Tỳ khưu ni, cô ni tu tập sự, sa di, và sa di ni, vị đã xả bỏ (điều học), vị phạm tội cực nặng, vị bị điên, bị loạn trí, bị thọ khổ hành hạ, không nhìn nhận tội"
+   ],
+   "para_no": 19,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "20. Vị không sửa chữa (lỗi), về tà kiến, kẻ vô căn, luôn cả kẻ lưỡng căn, vị thuộc nhóm cộng trú khác, về ranh giới, ở không trung, và hành sự là của vị này.",
+   "italic": [
+    "Vị không sửa chữa (lỗi), về tà kiến, kẻ vô căn, luôn cả kẻ lưỡng căn, vị thuộc nhóm cộng trú khác, về ranh giới, ở không trung, và hành sự là của vị này"
+   ],
+   "para_no": 20,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "21. Sự phản đối của mười tám hạng người này là không có giá trị, sự phản đối của vị tỳ khưu trong sạch là có giá trị.",
+   "italic": [
+    "Sự phản đối của mười tám hạng người này là không có giá trị, sự phản đối của vị tỳ khưu trong sạch là có giá trị"
+   ],
+   "para_no": 21,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "22. Đối với vị trong sạch, là đã bị mời ra sai, còn vị ngu si là đã được mời ra đúng. Kẻ vô căn, kẻ trộm tướng mạo (tỳ khưu), kẻ đi theo ngoại đạo, thú vật.",
+   "italic": [
+    "Đối với vị trong sạch, là đã bị mời ra sai, còn vị ngu si là đã được mời ra đúng. Kẻ vô căn, kẻ trộm tướng mạo (tỳ khưu), kẻ đi theo ngoại đạo, thú vật"
+   ],
+   "para_no": 22,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "23. Kẻ giết mẹ, cha, A-la-hán, kẻ làm ô uế, chia rẽ hội chúng, và luôn cả kẻ làm chảy máu (đức Phật), và kẻ nào là lưỡng căn.",
+   "italic": [
+    "Kẻ giết mẹ, cha, A-la-hán, kẻ làm ô uế, chia rẽ hội chúng, và luôn cả kẻ làm chảy máu (đức Phật), và kẻ nào là lưỡng căn"
+   ],
+   "para_no": 23,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "24. Mười một hạng người này không đáng sự nhận vào. (Kẻ có) cánh tay, bàn chân, hoặc cả hai, lỗ tai, lỗ mũi, hoặc cả hai (bị đứt).",
+   "italic": [
+    "Mười một hạng người này không đáng sự nhận vào. (Kẻ có) cánh tay, bàn chân, hoặc cả hai, lỗ tai, lỗ mũi, hoặc cả hai (bị đứt)"
+   ],
+   "para_no": 24,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "25. Kẻ có ngón tay, móng, và gân, tay liền ngón, gù lưng, và lùn tịt, có bướu cổ, bị đóng dấu, roi vọt, kẻ bị cáo thị tầm nã, và kẻ có chân bị phù.",
+   "italic": [
+    "Kẻ có ngón tay, móng, và gân, tay liền ngón, gù lưng, và lùn tịt, có bướu cổ, bị đóng dấu, roi vọt, kẻ bị cáo thị tầm nã, và kẻ có chân bị phù"
+   ],
+   "para_no": 25,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "body",
+   "vi": "26. Kẻ có bệnh trầm trọng, bôi nhọ tập thể, bị chột mắt, và tứ chi bị co rút, bị què, bị liệt nửa thân, đi khập khiễng, già yếu, bị mù, câm, và điếc.",
+   "italic": [
+    "Kẻ có bệnh trầm trọng, bôi nhọ tập thể, bị chột mắt, và tứ chi bị co rút, bị què, bị liệt nửa thân, đi khập khiễng, già yếu, bị mù, câm, và điếc"
+   ],
+   "para_no": 26,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "27. Bị mù và câm, bị mù và điếc, và luôn cả bị câm và điếc, bị mù câm và điếc, các trường hợp này là ba mươi hai không thiếu sót.",
+   "italic": [
+    "Bị mù và câm, bị mù và điếc, và luôn cả bị câm và điếc, bị mù câm và điếc, các trường hợp này là ba mươi hai không thiếu sót"
+   ],
+   "para_no": 27,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "28. Việc nhận vào của các vị ấy đã được đấng Toàn Giác giảng giải. (Tội) cần phải nhìn nhận, cần phải sửa đổi, (tà kiến) cần phải từ bỏ không tìm thấy.",
+   "italic": [
+    "Việc nhận vào của các vị ấy đã được đấng Toàn Giác giảng giải. (Tội) cần phải nhìn nhận, cần phải sửa đổi, (tà kiến) cần phải từ bỏ không tìm thấy"
+   ],
+   "para_no": 28,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "29. Các hành sự án treo dành cho vị ấy có bảy trường hợp là sai Pháp. Đã vi phạm, rồi chấp nhận, cũng có bảy trường hợp sai Pháp.",
+   "italic": [
+    "Các hành sự án treo dành cho vị ấy có bảy trường hợp là sai Pháp. Đã vi phạm, rồi chấp nhận, cũng có bảy trường hợp sai Pháp"
+   ],
+   "para_no": 29,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "body",
+   "vi": "30. Đã vi phạm, không chấp nhận, có bảy hành sự hoàn toàn đúng Pháp. Có sự hiện diện, có sự tra hỏi, với sự thú nhận là các nguyên nhân.",
+   "italic": [
+    "Đã vi phạm, không chấp nhận, có bảy hành sự hoàn toàn đúng Pháp. Có sự hiện diện, có sự tra hỏi, với sự thú nhận là các nguyên nhân"
+   ],
+   "para_no": 30,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "body",
+   "vi": "31. Cách hành xử Luật bằng sự ghi nhớ, khi không điên cuồng, theo tội, khiển trách, và chỉ dạy, xua đuổi, hòa giải, án treo, và hình phạt parivāsa.",
+   "italic": [
+    "Cách hành xử Luật bằng sự ghi nhớ, khi không điên cuồng, theo tội, khiển trách, và chỉ dạy, xua đuổi, hòa giải, án treo, và hình phạt parivāsa"
+   ],
+   "para_no": 31,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "body",
+   "vi": "32. Việc đưa về lại (hình phạt) ban đầu, hình phạt mānatta, sự giải tội, sự tu bậc trên là tương tợ như thế ấy, việc khác lại thực hiện cho tội khác, mười sáu trường hợp này là sai Pháp.",
+   "italic": [
+    "Việc đưa về lại (hình phạt) ban đầu, hình phạt mānatta, sự giải tội, sự tu bậc trên là tương tợ như thế ấy, việc khác lại thực hiện cho tội khác, mười sáu trường hợp này là sai Pháp"
+   ],
+   "para_no": 32,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "33. Việc ấy thì hành xử việc ấy, việc ấy cho vị ấy, mười sáu trường hợp này là hoàn toàn đúng Pháp. Nếu thay đổi lại từng điều một thì mười sáu trường hợp này là sai Pháp.",
+   "italic": [
+    "Việc ấy thì hành xử việc ấy, việc ấy cho vị ấy, mười sáu trường hợp này là hoàn toàn đúng Pháp. Nếu thay đổi lại từng điều một thì mười sáu trường hợp này là sai Pháp"
+   ],
+   "para_no": 33,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "34. Theo nguồn gốc ấy từng đôi từng đôi (áp dụng) cho vị ấy, thì chúng cũng là mười sáu trường hợp đúng Pháp. Về sự luân phiên theo từng nguồn gốc một, đấng Chiến Thắng đã nói: “Là sai Pháp.”",
+   "italic": [
+    "Theo nguồn gốc ấy từng đôi từng đôi (áp dụng) cho vị ấy, thì chúng cũng là mười sáu trường hợp đúng Pháp. Về sự luân phiên theo từng nguồn gốc một, đấng Chiến Thắng đã nói: “Là sai Pháp.”"
+   ],
+   "para_no": 34,
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "35. Hội chúng đã thực hiện hành sự khiển trách cho vị gây nên các sự xung đột, là hành sự phe nhóm sai Pháp nên vị ấy đã đi đến trú xứ khác.",
+   "italic": [
+    "Hội chúng đã thực hiện hành sự khiển trách cho vị gây nên các sự xung đột, là hành sự phe nhóm sai Pháp nên vị ấy đã đi đến trú xứ khác"
+   ],
+   "para_no": 35,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "36. Tại đó, họ đã thực hiện (hành sự) khiển trách sai pháp có sự hợp nhất đến vị ấy. Ở một nơi khác, họ đã thực hiện (hành sự) khiển trách theo phe nhóm đúng Pháp đến vị ấy.",
+   "italic": [
+    "Tại đó, họ đã thực hiện (hành sự) khiển trách sai pháp có sự hợp nhất đến vị ấy. Ở một nơi khác, họ đã thực hiện (hành sự) khiển trách theo phe nhóm đúng Pháp đến vị ấy"
+   ],
+   "para_no": 36,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "37. Tương tợ, họ đã thực hiện (hành sự) có vẻ ngoài đúng Pháp theo phe nhóm rồi có sự hợp nhất, sai Pháp có sự hợp nhất, và đúng Pháp theo phe nhóm nữa.",
+   "italic": [
+    "Tương tợ, họ đã thực hiện (hành sự) có vẻ ngoài đúng Pháp theo phe nhóm rồi có sự hợp nhất, sai Pháp có sự hợp nhất, và đúng Pháp theo phe nhóm nữa"
+   ],
+   "para_no": 37,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "38. Và có vẻ ngoài đúng Pháp theo phe nhóm, và luôn cả các trường hợp này có sự hợp nhất. Sau khi thực hiện theo từng nguồn gốc một, vị có sự khéo léo có thể buộc thành sự luân phiên.",
+   "italic": [
+    "Và có vẻ ngoài đúng Pháp theo phe nhóm, và luôn cả các trường hợp này có sự hợp nhất. Sau khi thực hiện theo từng nguồn gốc một, vị có sự khéo léo có thể buộc thành sự luân phiên"
+   ],
+   "para_no": 38,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "body",
+   "vi": "39. Sự chỉ dạy là dành cho vị ngu si, thiếu kinh nghiệm, về (hành sự) xua đuổi đối với vị làm hư hỏng các gia đình, và thực hiện hành sự hòa giải đến vị mắng nhiếc.",
+   "italic": [
+    "Sự chỉ dạy là dành cho vị ngu si, thiếu kinh nghiệm, về (hành sự) xua đuổi đối với vị làm hư hỏng các gia đình, và thực hiện hành sự hòa giải đến vị mắng nhiếc"
+   ],
+   "para_no": 39,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "40. Về vị không nhìn nhận (tội) và không sửa chữa (lỗi), và vị nào không từ bỏ tà kiến, hành sự án treo của các vị ấy đã được giảng giải bởi vị Hướng Dẫn đoàn xe.",
+   "italic": [
+    "Về vị không nhìn nhận (tội) và không sửa chữa (lỗi), và vị nào không từ bỏ tà kiến, hành sự án treo của các vị ấy đã được giảng giải bởi vị Hướng Dẫn đoàn xe"
+   ],
+   "para_no": 40,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "41. Các câu hỏi về các hành sự hướng dẫn ở phần trên nên áp dụng vào hành sự khiển trách. Đối với chính những điều ấy, vị làm bổn phận nghiêm chỉnh đúng đắn, đã thỉnh cầu.",
+   "italic": [
+    "Các câu hỏi về các hành sự hướng dẫn ở phần trên nên áp dụng vào hành sự khiển trách. Đối với chính những điều ấy, vị làm bổn phận nghiêm chỉnh đúng đắn, đã thỉnh cầu"
+   ],
+   "para_no": 41,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "42. Sự thu hồi đối với các hành sự ấy và với phần hướng dẫn hành sự ở dưới, về các hành sự ở nơi này ở nơi kia, và (hội chúng) ngụ ở nơi đó tranh cãi.",
+   "italic": [
+    "Sự thu hồi đối với các hành sự ấy và với phần hướng dẫn hành sự ở dưới, về các hành sự ở nơi này ở nơi kia, và (hội chúng) ngụ ở nơi đó tranh cãi"
+   ],
+   "para_no": 42,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "43. “Chưa được làm, và luôn cả đã được làm sai, cần phải được làm lại,” và cũng trong việc thu hồi hành sự, các tỳ khưu ấy là các vị nói đúng Pháp.",
+   "italic": [
+    "“Chưa được làm, và luôn cả đã được làm sai, cần phải được làm lại,” và cũng trong việc thu hồi hành sự, các tỳ khưu ấy là các vị nói đúng Pháp"
+   ],
+   "para_no": 43,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "44. Sau khi nhìn thấy sự hư hỏng, sự khiếm khuyết, (và) sự thành tựu hành sự, bậc Đại Hiền Sĩ đã nói về sự thu hồi, ví như nhà phẫu thuật chỉ dạy về phương thuốc trị bệnh.”",
+   "italic": [
+    "Sau khi nhìn thấy sự hư hỏng, sự khiếm khuyết, (và) sự thành tựu hành sự, bậc Đại Hiền Sĩ đã nói về sự thu hồi, ví như nhà phẫu thuật chỉ dạy về phương thuốc trị bệnh"
+   ],
+   "para_no": 44,
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

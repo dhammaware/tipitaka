@@ -1,0 +1,143 @@
+{
+ "schema": 2,
+ "id": "kn-thag-201",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "201.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Sumana.",
+ "group_no": 5,
+ "group_title_vi": "5. NHÓM NĂM",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "201.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "330. “Điều nào trong số các pháp (tu tập) mà vị thầy tế độ, trong lúc mong mỏi cho con, đã hỗ trợ cho con (là người) đang ước ao sự Bất Tử, điều cần phải thực hiện ấy đã được con thực hiện.",
+   "verse_no": 330,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "331. Giáo Pháp đã được đạt đến, đã được chứng ngộ bởi bản thân, không phải việc nghe nói suông. Có trí tuệ trong sạch, không còn hoài nghi, con tuyên bố trong sự hiện diện của thầy.",
+   "verse_no": 331,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "332. Có Thiên nhãn đã được trong sạch, con biết được đời sống trong thời quá khứ. Mục đích của bản thân đã được con thành tựu, lời dạy của đức Phật đã được thực hành.",
+   "verse_no": 332,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "333. Trong khi con không bị xao lãng, các việc học tập về lời giáo huấn của thầy đã khéo được lắng nghe. Tất cả các lậu hoặc của con đã được cạn kiệt, giờ đây không còn tái sanh nữa.",
+   "verse_no": 333,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "334. Thầy đã chỉ dạy cho con sự hành trì của bậc Thánh, có lòng thương tưởng, đã hỗ trợ con. Lời giáo huấn của thầy không phải rỗng không, con là người học trò đã được học tập.”[8]",
+   "verse_no": 334,
+   "footnotes": [
+    8
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Sumana đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Sumana.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 8,
+   "vi": "Trưởng lão Sumana trình lên vị thầy tế độ về sự thành tựu của bản thân.",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

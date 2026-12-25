@@ -1,0 +1,537 @@
+{
+ "schema": 2,
+ "id": "kn-thag-257",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "257.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 18,
+    "kind": "typo",
+    "before": "Họ tôn sùng và học tập tất cả cảc nghề nghiệp thủ công, không an tịnh nội tâm;",
+    "after": "Họ tôn sùng và học tập tất cả các nghề nghiệp thủ công, không an tịnh nội tâm;",
+    "find": "tất cả cảc nghề nghiệp",
+    "replace": "tất cả các nghề nghiệp",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 220,
+     "text": "sabbakārukasippāni cittīkatvāna sikkhare"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Pārāsariya.",
+ "group_no": 16,
+ "group_title_vi": "16. NHÓM HAI MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "257.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "920. “Ở Mahāvana (Đại Lâm) được nở rộ hoa, vị Sa-môn đã ngồi xuống, (có tâm) được tập trung, được tách ly, chứng thiền, đã khởi ý nghĩ rằng:[4]",
+   "verse_no": 920,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "921. ‘Khi đấng Bảo Hộ Thế Gian, bậc Tối Thượng Nhân, đang còn hiện tiền, uy nghi của các vị tỳ khưu đã là cách khác, giờ đây được thấy cách khác.",
+   "verse_no": 921,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "922. Việc bảo vệ khỏi gió lạnh, việc che đậy chỗ kín, các vị đã thọ dụng theo nhu cầu vừa đủ, tự hoan hỷ (tri túc) về bất cứ vật nào (đã thọ nhận).",
+   "verse_no": 922,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "923. Dầu là hảo hạng hay thô xấu, dầu là ít hoặc nhiều, các vị đã thọ dụng vì mục đích duy trì mạng sống, không bị tham đắm, không bị say đắm.",
+   "verse_no": 923,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "924. Các vị đã không năng nổ thái quá về các vật dụng cho đời sống, về thuốc men khi có bệnh, giống như các vị ấy (đã năng nổ) cho việc cạn kiệt các lậu hoặc.",
+   "verse_no": 924,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "925. Trong khi đeo đuổi việc ẩn cư, với sự chuyên chú về việc ấy, các vị đã sống ở khu rừng, ở các gốc cây, ở những khe núi, và ở các hang động.",
+   "verse_no": 925,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "926. (Các vị) khiêm tốn, tín tâm, dễ nuôi, mềm mỏng, tâm ý không cương ngạnh, không lú lẫn, không lắm lời, thiên về sự suy nghĩ đến điều lợi ích (cho mình và cho người).",
+   "verse_no": 926,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "927. Do đó, cách đi, cách ăn, cách xử sự đã tạo ra niềm tin. Uy nghi cử chỉ đã là tương tự như luồng nước dầu trơn tru.",
+   "verse_no": 927,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "928. Giờ đây, các vị trưởng lão có tất cả các lậu hoặc đã được cạn kiệt, có thiền chứng vĩ đại, có lợi ích lớn lao ấy đã tịch diệt, giờ đây các vị như thế ấy là ít ỏi.",
+   "verse_no": 928,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "929. Do sự cạn kiệt hoàn toàn của các thiện pháp và trí tuệ, Giáo Pháp của đấng Chiến Thắng, được hội đủ mọi biểu hiện cao quý, bị hủy hoại.",
+   "verse_no": 929,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "930. Đây là giai đoạn của các pháp ác và các ô nhiễm, nhưng các vị nào được tự tại trong việc ẩn cư vẫn thành tựu phần còn lại của Chánh Pháp.",
+   "verse_no": 930,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "931. Các ô nhiễm ấy, được tăng trưởng, xâm nhập ở nhiều người; tôi nghĩ rằng chúng đùa giỡn với những kẻ ngu si, tựa như các quỷ sứ đùa giỡn với những kẻ bị điên cuồng.",
+   "verse_no": 931,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "932. Bị chế ngự bởi các ô nhiễm, những kẻ ấy chạy theo đối tượng này đối tượng nọ ở các nền tảng tạo ra sự ô nhiễm, tựa như trong cuộc chiến đấu của bản thân (với Ma Vương) đã được công bố.",
+   "verse_no": 932,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "933. Sau khi hoàn toàn từ bỏ Chánh Pháp, bọn họ xung đột lẫn nhau. Trong khi theo đuổi các tà kiến, bọn họ nghĩ rằng: ‘Điều này là tốt hơn.’",
+   "verse_no": 933,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "934. Sau khi lìa bỏ tài sản, con trai, và vợ, bọn họ đã ra đi. Vì nguyên nhân một muỗng đồ ăn, bọn họ thực hành các việc không đáng làm.",
+   "verse_no": 934,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "935. Sau khi thọ thực đầy bụng, họ ngủ với tư thế nằm ngửa. Lúc thức dậy, họ khơi lên các cuộc nói chuyện, là các cuộc nói chuyện đã bị bậc Đạo Sư chê trách.",
+   "verse_no": 935,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "936. Họ tôn sùng và học tập tất cả các nghề nghiệp thủ công, không an tịnh nội tâm; ‘mục đích của đời sống Sa-môn’ là không có liên quan.",
+   "verse_no": 936,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "937. Họ cho các cư sĩ đất sét, dầu ăn, bột phấn, nước uống, chỗ ngồi, và thức ăn, trong khi mong mỏi (được cho lại) nhiều hơn.",
+   "verse_no": 937,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "938. (Họ cho) tăm xỉa răng, trái cây kapittha, bông hoa, các loại vật thực cứng, các đồ ăn khất thực đặc biệt, các trái xoài, và các trái cây āmalaka.",
+   "italic": [
+    "kapittha",
+    "āmalaka"
+   ],
+   "verse_no": 938,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "939. Về các loại thuốc men thì họ giống như những thầy thuốc, về các việc lớn nhỏ thì giống như các cư sĩ, về những đồ trang sức thì tựa như các cô gái điếm, về quyền uy thì giống như các vị Sát-đế-lỵ.",
+   "verse_no": 939,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "940. Lường gạt, lừa dối, làm chứng sai trái, buông lung, họ thọ hưởng vật chất bằng nhiều cách thức sắp đặt.",
+   "verse_no": 940,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "941. Chạy theo sau các viện cớ, các phương tiện, các cách thức sắp đặt, với mục đích nuôi mạng, bằng mánh lới họ thâu tóm nhiều tài sản.",
+   "verse_no": 941,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "942. Họ thiết lập đồ chúng vì nghề nghiệp không vì Giáo Pháp; họ thuyết giảng Giáo Pháp cho những người khác vì lợi lộc không vì mục đích.",
+   "verse_no": 942,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "943. Những kẻ bên ngoài hội chúng cãi cọ về lợi lộc của hội chúng; họ là những kẻ vô liêm sỉ, trong khi đang sống nhờ vào lợi lộc của người khác, lại không biết hổ thẹn.",
+   "verse_no": 943,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "944. Không được gắn bó (với các pháp Sa-môn) như thế ấy, một số cạo đầu, trùm y hai lớp; bị say đắm bởi lợi lộc và sự tôn vinh, họ mong muốn chỉ mỗi sự cung kính.",
+   "verse_no": 944,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "945. Khi đã phát khởi các sự việc đa dạng như vậy, giờ đây không phải là việc dễ dàng như trước để chứng đắc pháp chưa được chứng đắc, hoặc để duy trì pháp đã được chứng đắc.",
+   "verse_no": 945,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "946. Giống như người không mang giày bước đi ở khu vực có gai nhọn, tương tự như vậy, bậc hiền trí nên thiết lập niệm rồi mới nên đi lại ở trong làng.",
+   "verse_no": 946,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "947. Người nhớ đến các hành giả ở thời quá khứ, trong khi tưởng nhớ đến phận sự của các vị ấy, mặc dầu là thời điểm sau cùng, cũng vẫn có thể chạm đến vị thế Bất Tử.",
+   "verse_no": 947,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "948. Sau khi nói điều này ở khu rừng cây sālā, vị Sa-môn có giác quan đã được tu tập, vị Bà-la-môn, bậc ẩn sĩ, với việc tái sanh lần nữa đã được cạn kiệt, đã viên tịch Niết Bàn.”",
+   "italic": [
+    "sālā"
+   ],
+   "verse_no": 948,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Pārāsariya đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Pārāsariya.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC NHÓM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "“Vị Adhimutta, vị Pārāsariya, vị Telakāni, vị Raṭṭhapāla, vị Māluṅkya, vị Sela, vị Bhaddiya, vị Aṅgulimāla, vị có Thiên nhãn (Anuruddha), vị Pārāsariya, mười vị này đã thuật lại ở nhóm hai mươi. Có hai trăm và thêm vào bốn mươi lăm câu kệ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "center",
+   "vi": "Nhóm Hai Mươi được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Theo Chú Giải, vị Pārāsariya cũng là vị Pārāsariya trước đây (726-746). Các câu kệ ở phần trước đã được nói lên lúc đức Phật còn tại tiền, còn các câu kệ này đã được thốt lên sau khi đức Phật viên tịch Niết Bàn, câu kệ 920 là của các vị tham gia cuộc Kết Tập (ThagA. iii, 74).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

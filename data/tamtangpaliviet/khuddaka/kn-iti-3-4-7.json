@@ -1,0 +1,124 @@
+{
+ "schema": 2,
+ "id": "kn-iti-3-4-7",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 4. 7. KINH THỰC HÀNH PHÁP THUẬN THEO PHÁP",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_07.htm",
+  "source_anchor": "3.4",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "51f863a97a74fd00fe42aff2a42c64d641f7fcac1c4a1e7b33fd49cbdf0cb7f4",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "text_no": 86,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 4. 7. KINH THỰC HÀNH PHÁP THUẬN THEO PHÁP",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[86]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. “Đối với vị tỳ khưu thực hành pháp thuận theo pháp, việc này là thuận theo pháp nhằm giải thích việc ‘vị này thực hành pháp thuận theo pháp’: Trong khi nói, thì nói thuần về Giáo Pháp, không nói phi Pháp, hoặc trong khi suy tư thì suy tư thuần về Giáo Pháp, không suy tư phi Pháp, sau khi lìa khỏi cả hai việc này là người hành xả, sống, có niệm, có sự nhận biết rõ.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "2. “Có sự ưa thích Giáo Pháp, thích thú Giáo Pháp, trong lúc suy nghiệm về Giáo Pháp, trong lúc niệm tưởng về Giáo Pháp, vị tỳ khưu không buông lơi Diệu Pháp.",
+   "italic": [
+    "Có sự ưa thích Giáo Pháp, thích thú Giáo Pháp, trong lúc suy nghiệm về Giáo Pháp, trong lúc niệm tưởng về Giáo Pháp, vị tỳ khưu không buông lơi Diệu Pháp"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "3. Trong lúc đi, hoặc trong lúc đứng, trong lúc ngồi hoặc trong lúc nằm, trong lúc làm cho tâm được yên lặng ở nội phần, (vị ấy) đạt đến sự an tịnh tuyệt đối.”",
+   "italic": [
+    "Trong lúc đi, hoặc trong lúc đứng, trong lúc ngồi hoặc trong lúc nằm, trong lúc làm cho tâm được yên lặng ở nội phần, (vị ấy) đạt đến sự an tịnh tuyệt đối"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

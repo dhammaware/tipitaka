@@ -1,0 +1,29 @@
+# Tệp mã, kiểu và cây thư mục: trình duyệt hỏi lại máy chủ mỗi lần mở (so ETag; tệp không đổi thì nhận 304, không tải lại).
+# Nhờ vậy trang gọi tệp không cần số bản ?v=, và máy mở đúng lúc đang phát bản mới không giữ bản cũ tới 4 giờ.
+# Chỉ có tác dụng khi Cloudflare để Browser Cache TTL của dhammaware.org là "Respect Existing Headers".
+/assets/tk.css
+  Cache-Control: no-cache
+/assets/fonts.css
+  Cache-Control: no-cache
+/assets/tk.js
+  Cache-Control: no-cache
+/assets/info-tip.css
+  Cache-Control: no-cache
+/assets/info-tip.js
+  Cache-Control: no-cache
+/assets/pali-script.js
+  Cache-Control: no-cache
+/assets/pali.js
+  Cache-Control: no-cache
+/assets/pali.css
+  Cache-Control: no-cache
+/assets/reader.js
+  Cache-Control: no-cache
+/assets/search-index.json
+  Cache-Control: no-cache
+/assets/search.js
+  Cache-Control: no-cache
+/assets/tree.js
+  Cache-Control: no-cache
+/assets/tree.json
+  Cache-Control: no-cache

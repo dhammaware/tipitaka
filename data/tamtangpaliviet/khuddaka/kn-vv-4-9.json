@@ -1,0 +1,227 @@
+{
+ "schema": 2,
+ "id": "kn-vv-4-9",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 9",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Màu Vàng.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 9",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "796. “Hỡi cô nàng có y phục màu vàng, có cờ hiệu màu vàng, được điểm trang với các vật trang sức màu vàng, có cơ thể được bôi trầm hương màu vàng, có tràng hoa sen màu vàng.",
+   "verse_no": 796,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "797. Hỡi cô nàng có tòa lâu đài và giường nằm màu vàng, có ghế ngồi màu vàng, có chén bát màu vàng, có lọng che màu vàng, có cỗ xe kéo màu vàng, có ngựa màu vàng, có quạt màu vàng.",
+   "verse_no": 797,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "798. Này cô nàng hiền thục, nàng đã tạo nghiệp gì trong thời quá khứ ở cảnh giới loài người? Này nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 798,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "799. “Thưa ngài, có loại dây leo tên là kosātakī, không được ca tụng, không được khao khát. Tôi đã mang bốn bông hoa của nó đến ngôi bảo tháp.",
+   "italic": [
+    "kosātakī"
+   ],
+   "verse_no": 799,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "800. Với tâm ý thanh tịnh hướng đến di thể xá-lợi của bậc Đạo Sư, trong khi có tâm ý đặt ở vật cao quý ấy, tôi đã không xem xét lối đi của con bò cái.",
+   "verse_no": 800,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "801. Do đó, con bò cái đã húc chết tôi, lúc tâm ý còn chưa đạt đến ngôi bảo tháp. Nếu tôi có thể chu toàn việc ấy, chắc hẳn còn được nhiều hơn thế này nữa.",
+   "verse_no": 801,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "802. Thưa vị chúa của chư Thiên, đấng Maghavā, bậc long tượng của chư Thiên, do nghiệp ấy, sau khi từ bỏ thân xác nhân loại, tôi đã đi đến trạng thái cộng trú với ngài.”",
+   "verse_no": 802,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "803. Sau khi nghe được điều này, vị chúa tể của cõi Ba Mươi (Ba), đấng Maghavā, bậc long tượng của chư Thiên, trong khi tạo niềm tịnh tín cho (chư Thiên) cõi Ba Mươi (Ba), đã nói với Mātali điều này:",
+   "verse_no": 803,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "804. “Này Mātali, ngươi hãy nhìn xem nghiệp quả (quả báo của nghiệp) này là kỳ diệu, đa dạng; vật dâng cúng đã được thực hiện mặc dầu ít ỏi nhưng phước báu có kết quả lớn lao.",
+   "verse_no": 804,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "805. Khi tâm được tịnh tín, sự cúng dường ở đức Như Lai Chánh Đẳng Giác, hay là ở vị Thinh Văn của Ngài, không thể gọi là nhỏ nhoi.",
+   "verse_no": 805,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "806. Này Mātali, hãy đến. Ngay cả chúng ta cũng nên tôn vinh các xá-lợi của đức Như Lai nhiều hơn nhiều hơn nữa; sự tích lũy các việc phước thiện là hạnh phúc.",
+   "verse_no": 806,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "807. Khi Ngài đang còn tại tiền, và luôn cả khi Ngài đã tịch diệt, khi tâm bằng nhau thì quả báo bằng nhau. Các chúng sanh đi đến cảnh giới an vui do các yếu tố ở sự quyết định của tâm.",
+   "verse_no": 807,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "808. Thật vậy, các đức Như Lai hiện khởi vì lợi ích của số đông; sau khi thực hiện sự phục vụ đến quý Ngài, các thí chủ đi đến cõi Trời.”",
+   "verse_no": 808,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "Thiên Cung Màu Vàng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

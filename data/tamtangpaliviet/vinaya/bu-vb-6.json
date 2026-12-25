@@ -1,0 +1,59 @@
+{
+ "schema": 2,
+ "id": "bu-vb-6",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "6. CHƯƠNG PĀCITTIYA",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập II",
+  "volume": 2,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/02/02_01.html",
+  "source_anchor": null,
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "4cc26a3126bcdd566ccfc12a0c7f05a4cfce6f9e9de23fe501c8a12cfe77c68a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "6. CHƯƠNG PĀCITTIYA",
+   "italic": [
+    "PĀCITTIYA"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "Bạch chư đại đức, chín mươi hai điều pācittiya này được đưa ra đọc tụng.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

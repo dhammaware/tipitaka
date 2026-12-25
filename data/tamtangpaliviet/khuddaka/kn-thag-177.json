@@ -1,0 +1,108 @@
+{
+ "schema": 2,
+ "id": "kn-thag-177",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "177.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_01.htm",
+  "source_anchor": "2.5",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "58b8c24031a98eaccbf191273918a3a89937c323970bf3aa85e7497aabf60744",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Passika.",
+ "group_no": 3,
+ "group_title_vi": "3. NHÓM BA",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "177.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "240. “Mặc dầu chỉ một mình giữa những người bà con không có đức tin ở thế gian này, tôi có đức tin, thông minh, vững vàng trong Giáo Pháp, được đầy đủ về giới; (việc ấy) là vì sự lợi ích cho các thân quyến.",
+   "verse_no": 240,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "241. Vì lòng thương tưởng, sau khi phê bình, tôi đã quở trách những người bà con vì lòng yêu mến đối với bà con thân quyến. Sau khi làm công việc (hộ độ) các vị tỳ khưu, ...",
+   "verse_no": 241,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "242. ... họ đã trải qua, đã từ trần, đã đạt được hạnh phúc cõi trời. Mẹ và các anh em trai của tôi hoan hỷ, có được các dục theo như ước muốn.”",
+   "verse_no": 242,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Passika đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Passika.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

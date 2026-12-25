@@ -1,0 +1,690 @@
+{
+ "schema": 2,
+ "id": "bu-vb-3-4",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "3. 4. ĐIỀU HỌC VỀ SỰ HẦU HẠ TÌNH DỤC CHO BẢN THÂN",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_05.htm",
+  "source_anchor": "03.4.1",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "4e4557c1c4ec6bfaf5476d2b394b3ea9dca2ad9910e42fe276851af3fb85da16",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 2,
+    "kind": "extra_space",
+    "before": "Vào lúc bấy giờ, đại đức Udāyi ở thành Sāvatthī là vị thường tới lui với các gia đình và đi đến nhiều gia đình . Vào lúc bấy giờ, có người đàn bà nọ là góa chồng, đẹp dáng, đáng nhìn, khả ái.",
+    "after": "Vào lúc bấy giờ, đại đức Udāyi ở thành Sāvatthī là vị thường tới lui với các gia đình và đi đến nhiều gia đình. Vào lúc bấy giờ, có người đàn bà nọ là góa chồng, đẹp dáng, đáng nhìn, khả ái.",
+    "find": "gia đình .",
+    "replace": "gia đình.",
+    "note": "Dấu cách thừa trước dấu câu; bỏ dấu cách, không đổi chữ nào.",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 4. ĐIỀU HỌC VỀ SỰ HẦU HẠ TÌNH DỤC CHO BẢN THÂN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Udāyi ở thành Sāvatthī là vị thường tới lui với các gia đình và đi đến nhiều gia đình. Vào lúc bấy giờ, có người đàn bà nọ là góa chồng, đẹp dáng, đáng nhìn, khả ái. Khi ấy vào buổi sáng, đại đức Udāyi đã mặc y, cầm y bát, rồi đi đến tư gia của người đàn bà ấy, sau khi đến đã ngồi xuống trên chỗ ngồi được sắp đặt sẵn.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Khi ấy, người đàn bà ấy đã đi đến gặp đại đức Udāyi, sau khi đến đã đảnh lễ đại đức Udāyi rồi ngồi xuống ở một bên. Đại đức Udāyi đã chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi cho người đàn bà ấy đang ngồi ở một bên bằng bài Pháp thoại.",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Sau đó, khi đã được đại đức Udāyi chỉ dạy, thức tỉnh, khuyến khích, và tạo niềm phấn khởi bằng bài Pháp thoại, người đàn bà ấy đã nói với đại đức Udāyi điều này: - “Thưa ngài, xin ngài cứ nói ra nhu cầu. Chúng tôi có khả năng để dâng đến ngài vật dụng tức là y phục, vật thực, chỗ trú ngụ, và thuốc men chữa bệnh.” - “Này em gái, đối với chúng tôi những thứ ấy tức là y phục, vật thực, chỗ trú ngụ, và thuốc men chữa bệnh thì đạt được không khó. Vậy hãy dâng cho chúng tôi điều mà chúng tôi khó đạt được.” - “Thưa ngài, điều gì vậy?” - “Việc đôi lứa.” - “Thưa ngài, là điều cần thiết?” - “Này em gái, là điều cần thiết.” - “Thưa ngài, hãy đi đến” rồi đã đi vào phòng trong, cởi bỏ y phục, và nằm ngửa ra trên chiếc giường nhỏ. Sau đó, đại đức Udāyi đã đi đến gặp người đàn bà ấy, sau khi đến (đã nói rằng): “Ai mà sờ vào vật hạ tiện hôi thối này?” rồi đã nhổ bãi nước miếng và bỏ đi.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Khi ấy, người đàn bà ấy phàn nàn, phê phán, chê bai rằng: - “Các Sa-môn Thích tử này không biết hổ thẹn, giới hạnh xấu xa, nói láo. Chính các vị này làm ra vẻ là có sự thực hành Pháp, có thực hành sự an tịnh, có Phạm hạnh, nói lời chân thật, có giới hạnh, có thiện pháp! Các vị này không có Sa-môn hạnh, các vị này không có Phạm hạnh! Sa-môn hạnh của các vị này đã bị hư hỏng, Phạm hạnh của các vị này đã bị hư hỏng! Sa-môn hạnh của các vị này đâu rồi? Phạm hạnh của các vị này đâu rồi? Sa-môn hạnh của các vị này đã không còn! Phạm hạnh của các vị này đã không còn! Vì sao Sa-môn Udāyi sau khi đích thân cầu xin tôi việc đôi lứa (lại nói rằng): ‘Ai mà sờ vào vật hạ tiện hôi thối này?’ rồi nhổ bãi nước miếng và bỏ đi? Tôi có điều gì xấu? Tôi có mùi hôi gì? Tôi thua kém với ai, vì điều gì?”",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "5. Các người đàn bà khác cũng phàn nàn, phê phán, chê bai rằng: - “Các Sa-môn Thích tử này không biết hổ thẹn, ―(như trên)― Vì sao Sa-môn Udāyi sau khi đích thân cầu xin cô ấy việc đôi lứa (lại nói rằng): ‘Ai mà sờ vào vật hạ tiện hôi thối này?’ rồi nhổ bãi nước miếng và bỏ đi? Cô ấy có điều gì xấu? Cô ấy có mùi hôi gì? Cô ấy thua kém với ai, vì điều gì?”",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "6. Các tỳ khưu đã nghe được những người đàn bà ấy phàn nàn, phê phán, chê bai. Các tỳ khưu nào ít ham muốn, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao đại đức Udāyi lại ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ?”",
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "7. Sau đó, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi đại đức Udāyi rằng: - “Này Udāyi, nghe nói ngươi ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng: - “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, vì sao ngươi lại ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ vậy? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, ―(như trên)― đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "“Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ rằng: ‘Này em gái, đây là việc đứng đầu trong các sự hầu hạ là việc người nữ nên hầu hạ đến người có giới, có thiện pháp, có Phạm hạnh như là ta bằng việc ấy’ là việc có tính chất đôi lứa, thì tội saṅghādisesa.”",
+   "italic": [
+    "Vị tỳ khưu nào bị khởi dục, do tâm bị thay đổi, rồi ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ rằng:",
+    "Này em gái, đây là việc đứng đầu trong các sự hầu hạ là việc người nữ nên hầu hạ đến người có giới, có thiện pháp, có Phạm hạnh như là ta bằng việc ấy",
+    "là việc có tính chất đôi lứa, thì tội saṅghādisesa."
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "8. Vị nào: là bất cứ vị nào ―(như trên)―",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Tỳ khưu ―(như trên)― Vị này là ‘vị tỳ khưu’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Bị khởi dục nghĩa là có bị nhiễm dục vọng, có sự khao khát, có tâm say đắm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Bị thay đổi: Tâm bị nhiễm dục vọng là (tâm) bị thay đổi, tâm giận hờn là (tâm) bị thay đổi, tâm mê muội là (tâm) bị thay đổi. Tâm bị nhiễm dục vọng là (tâm) ‘bị thay đổi’ được đề cập trong ý nghĩa này.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Người nữ nghĩa là nữ nhân loại, không phải nữ Dạ-xoa, không phải ma nữ, không phải loài thú cái, có trí suy xét, có khả năng nhận biết lời nói tốt và lời nói xấu, là (lời nói) thô tục và không thô tục.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Trong sự hiện diện của người nữ: xung quanh người nữ, không xa người nữ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Tình dục cho bản thân: là tình dục của chính bản thân, có nguyên nhân của bản thân, có ý định cho bản thân, là sự phục vụ cho bản thân.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Đây là việc đứng đầu: điều này là tột đỉnh, điều này là hạng nhất, điều này là dẫn đầu, điều này là tối thượng, điều này là quý báu nhất.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Người nữ: là người nữ dòng vua chúa, hoặc là người nữ Bà-la-môn, hoặc là người nữ thương buôn, hoặc là người nữ nô lệ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Như là ta: là người dòng vua chúa, hoặc là Bà-la-môn, hoặc là thương buôn, hoặc là nô lệ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Người có giới: người có sự tránh xa việc sát sanh, có sự tránh xa việc trộm cắp, có sự tránh xa việc nói dối.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Có Phạm hạnh: có sự tránh xa việc đôi lứa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Có thiện pháp nghĩa là với giới ấy và với Phạm hạnh ấy là (người) có thiện pháp.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Bằng việc ấy: bằng việc đôi lứa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Nên hầu hạ: nên làm cho thích thú.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Có tính chất đôi lứa: là có liên quan đến việc hành dâm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Tội saṅghādisesa: ―(như trên)― cũng vì thế được gọi là ‘tội saṅghādisesa.’",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "1. Là người nữ, nhận biết là người nữ và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ ấy thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "2. [Là người nữ, có sự hoài nghi ―(như trên)― (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ ấy thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "3. Là người vô căn, nhận biết là người vô căn và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người vô căn ấy thì phạm tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "4. Là người vô căn, có sự hoài nghi ―(như trên)― (lầm) tưởng là người nam ―(như trên)― (lầm) tưởng là loài thú ―(như trên)― (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người vô căn ấy thì phạm tội dukkaṭa.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "5. Là người nam ―(như trên)― Là loài thú, nhận biết là loài thú ―(như trên)― có sự hoài nghi ―(như trên)― (lầm) tưởng là người nữ ―(như trên)― (lầm) tưởng là người vô căn ―(như trên)― (lầm) tưởng là người nam và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của loài thú ấy thì phạm tội dukkaṭa].",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "6. Hai người nữ, đối với hai người nữ nhận biết là người nữ và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của hai người nữ ấy thì phạm hai tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "7. Người nữ và người vô căn, đối với cả hai (lầm) tưởng là người nữ và bị khởi dục, vị tỳ khưu ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của hai người ấy thì phạm tội dukkaṭa với tội saṅghādisesa. ―(như trên)―",
+   "italic": [
+    "dukkaṭa",
+    "saṅghādisesa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "8. Vị nói rằng: “Hãy hộ độ với vật dụng là y phục, vật thực, chỗ trú ngụ, và thuốc men chữa bệnh,” vị bị điên, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "heading",
+   "vi": "CHUYỆN DẪN GIẢI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "heading",
+   "vi": "KỆ NGÔN TÓM LƯỢC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Làm sao bà hiếm muộn (sanh con)? (Làm sao) tôi đạt được đứa con trai? Được yêu quý? Và có thể may mắn? Tôi nên dâng vật gì? Tôi có thể hộ độ bằng thứ gì? Làm sao tôi có thể đi đến cõi trời?",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có người đàn bà không sanh sản nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, làm sao tôi có thể sanh con?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (1)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, có người đàn bà còn sanh sản nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, làm sao tôi có thể đạt được con trai?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (2)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "3. Vào lúc bấy giờ, có người đàn bà nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, làm sao tôi có thể được chồng yêu quý?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (3)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, có người đàn bà nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, làm sao tôi có thể được may mắn?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (4)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "5. Vào lúc bấy giờ, có người đàn bà nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, tôi nên dâng ngài vật gì?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (5)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "6. Vào lúc bấy giờ, có người đàn bà nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, tôi hộ độ ngài bằng vật gì?” - “Này em gái, bằng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (6)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, có người đàn bà nọ đã nói với vị tỳ khưu thường tới lui với gia đình điều này: - “Thưa ngài, làm sao tôi có thể đi đến cõi trời?” - “Này em gái, hãy dâng vật thí hạng nhất.” - “Thưa ngài, cái gì là vật thí hạng nhất?” - “Là việc đôi lứa.” Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (7)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "center",
+   "vi": "Dứt điều học về sự hầu hạ tình dục cho bản thân.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,3080 @@
+{
+ "schema": 2,
+ "id": "bu-vb-3-1",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "3. 1. ĐIỀU SAṄGHĀDISESA THỨ NHẤT",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_04.htm",
+  "source_anchor": "03.1.1",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "e508945bfd032c50c0446d637584cfe0df515bd0ecc02675f30b19a07450663a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": [
+   {
+    "unit": 144,
+    "kind": "joined_words",
+    "before": "Vị suy nghĩ đến, gắng sức,không bị xuất ra thì phạm tội thullaccaya.",
+    "after": "Vị suy nghĩ đến, gắng sức, không bị xuất ra thì phạm tội thullaccaya.",
+    "find": "gắng sức,không",
+    "replace": "gắng sức, không",
+    "note": "Dính chữ sau dấu phẩy; thêm một dấu cách, không đổi chữ nào (PDF tr. 283 cũng vậy), theo thư cho phép của ngài Indacanda 21/12/2026. Sư dặn 24/12/2026.",
+    "date": "2026-12-24"
+   }
+  ],
+  "pdf_text": [
+   {
+    "row": "A8",
+    "unit": 3,
+    "page": 257,
+    "before": "quấy rối tâm, khi ấy ngươi hãy dùng bàn tay gắng sức làm xuất ra tinh dịch.” - “Này đại đức, có được phép để làm như thế không?” - “Này đại đức, được chớ. Ta cũng làm như thế.”",
+    "after": "quấy rối tâm, khi ấy ngươi hãy dùng bàn tay gắng sức làm xuất ra tinh dịch.” - “Này đại đức, có được phép làm như thế không?” - “Này đại đức, được chớ. Ta cũng làm như thế.”",
+    "find": "có được phép để làm như thế không",
+    "replace": "có được phép làm như thế không"
+   },
+   {
+    "row": "A10",
+    "unit": 157,
+    "page": 283,
+    "before": "Ở dòng nước chảy, đầm nước, đang chạy, đống bông hoa, (rừng) cây hương lạc, cát, bùn, rưới nước, ở chỗ nằm, và dùng ngón tay cái.",
+    "after": "Ở giòng nước chảy, đầm nước, đang chạy, đống bông hoa, (rừng) cây hương lạc, cát, bùn, rưới nước, ở chỗ nằm, và dùng ngón tay cái.",
+    "find": "dòng nước chảy",
+    "replace": "giòng nước chảy"
+   },
+   {
+    "row": "A11",
+    "unit": 190,
+    "page": 289,
+    "before": "Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc tắm ở dòng nước chảy ngược tinh dịch đã bị xuất ra.",
+    "after": "Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc tắm ở giòng nước chảy ngược tinh dịch đã bị xuất ra.",
+    "find": "dòng nước chảy ngược",
+    "replace": "giòng nước chảy ngược"
+   },
+   {
+    "row": "A11",
+    "unit": 191,
+    "page": 289,
+    "before": "Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc tắm ở dòng nước chảy ngược và tinh dịch đã bị xuất ra.",
+    "after": "Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc tắm ở giòng nước chảy ngược và tinh dịch đã bị xuất ra.",
+    "find": "dòng nước chảy ngược",
+    "replace": "giòng nước chảy ngược"
+   }
+  ]
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 1. ĐIỀU SAṄGHĀDISESA THỨ NHẤT",
+   "italic": [
+    "SAṄGHĀDISESA"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Lúc bấy giờ, đức Phật Thế Tôn ngự tại thành Sāvatthī, Jetavana, tu viện của ông Anāthapiṇḍika. Vào lúc bấy giờ, đại đức Seyyasaka không được thỏa thích[1] thực hành Phạm hạnh. Vì thế, vị ấy trở nên ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân.",
+   "para_no": 1,
+   "footnotes": [
+    1
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Đại đức Udāyi[2] đã nhìn thấy đại đức Seyyasaka ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân; sau khi nhìn thấy đã nói với đại đức Seyyasaka điều này: - “Này đại đức Seyyasaka, tại sao ngươi lại ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân? Này đại đức Seyyasaka, chẳng lẽ ngươi không được thỏa thích thực hành Phạm hạnh hay sao?” - “Này đại đức, đúng vậy.” - “Này đại đức Seyyasaka, như thế thì ngươi hãy ăn theo như ý thích, hãy ngủ theo như ý thích, hãy tắm theo như ý thích. Sau khi đã ăn theo như ý thích, đã ngủ theo như ý thích, đã tắm theo như ý thích, khi nào sự không thỏa thích sanh khởi ở ngươi, tham ái quấy rối tâm, khi ấy ngươi hãy dùng bàn tay gắng sức làm xuất ra tinh dịch.” - “Này đại đức, có được phép làm như thế không?” - “Này đại đức, được chớ. Ta cũng làm như thế.”",
+   "para_no": 2,
+   "footnotes": [
+    2
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Sau đó, đại đức Seyyasaka đã ăn theo như ý thích, đã ngủ theo như ý thích, đã tắm theo như ý thích. Sau khi đã ăn theo như ý thích, đã ngủ theo như ý thích, đã tắm theo như ý thích, khi nào sự không thỏa thích sanh khởi, tham ái quấy rối tâm, khi ấy vị ấy đã dùng bàn tay gắng sức làm xuất ra tinh dịch. Rồi một thời gian sau, đại đức Seyyasaka đã trở nên có tướng mạo, căn quyền sung mãn, sắc mặt rạng rỡ, sắc thân an tịnh.",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Khi ấy, các tỳ khưu thân hữu của đại đức Seyyasaka đã nói với đại đức Seyyasaka điều này: - “Này đại đức Seyyasaka, trước đây đại đức thì ốm o, cằn cỗi, xuống sắc, có vẻ xanh xao, thân hình nổi đầy gân. Giờ đây, trong lúc này, đại đức đây có tướng mạo, căn quyền sung mãn, sắc mặt rạng rỡ, sắc thân an tịnh. Này đại đức Seyyasaka, đại đức có sử dụng thuốc men gì không?” - “Này các đại đức, tôi không có sử dụng thuốc men. Tuy nhiên, tôi ăn theo như ý thích, ngủ theo như ý thích, tắm theo như ý thích. Sau khi đã ăn theo như ý thích, đã ngủ theo như ý thích, đã tắm theo như ý thích, khi nào sự không thỏa thích sanh khởi ở tôi, tham ái quấy rối tâm, khi ấy tôi dùng bàn tay gắng sức làm xuất ra tinh dịch.”",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "- “Này đại đức Seyyasaka, có phải đại đức gắng sức làm xuất ra tinh dịch bằng chính bàn tay thọ dụng vật tín thí?” - “Này các đại đức, đúng vậy.” Các tỳ khưu nào ít ham muốn, các vị ấy phàn nàn, phê phán, chê bai rằng: - “Vì sao đại đức Seyyasaka lại dùng bàn tay gắng sức làm xuất ra tinh dịch vậy?” Sau đó, khi đã khiển trách đại đức Seyyasaka bằng nhiều phương thức, các vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "5. Khi ấy, đức Thế Tôn nhân lý do ấy nhân sự kiện ấy đã triệu tập hội chúng tỳ khưu lại và đã hỏi đại đức Seyyasaka rằng: - “Này Seyyasaka, nghe nói ngươi dùng bàn tay gắng sức làm xuất ra tinh dịch, có đúng không vậy?” - “Bạch Thế Tôn, đúng vậy.” Đức Phật Thế Tôn đã khiển trách rằng: - “Này kẻ rồ dại, thật không đúng đắn, không hợp lẽ, không tốt đẹp, không xứng pháp Sa-môn, không được phép, không nên làm! Này kẻ rồ dại, tại sao ngươi đã xuất gia trong Pháp và Luật được khéo thuyết giảng như vầy lại không thể thực hành Phạm hạnh thanh tịnh một cách trọn vẹn đến cuối cuộc đời? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái chứ không phải để đưa đến tham ái, đã thuyết giảng Pháp để đưa đến sự không còn ràng buộc chứ không phải để đưa đến sự ràng buộc, đã thuyết giảng Pháp để đưa đến sự không còn chấp thủ chứ không phải để đưa đến sự chấp thủ hay sao? Này kẻ rồ dại, thế mà ở đây trong khi Ta thuyết giảng Pháp để đưa đến sự không còn tham ái thì ngươi lại nghĩ đến tham ái, thuyết giảng Pháp để đưa đến sự không còn ràng buộc thì ngươi lại nghĩ đến sự ràng buộc, thuyết giảng Pháp để đưa đến sự không còn chấp thủ thì ngươi lại nghĩ đến sự chấp thủ. Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã thuyết giảng Pháp để đưa đến sự không còn tham ái trong các ái, để đưa đến sự không còn đam mê trong các nỗi đam mê, để kềm chế sự khao khát, để trừ diệt sự vướng mắc, để cắt đứt vòng tái sanh, để diệt tận ái, để ly tham, để đưa đến sự tịch diệt, để đưa đến Niết Bàn hay sao? Này kẻ rồ dại, không phải Ta bằng nhiều phương thức đã đề cập đến sự từ bỏ các dục, đã đề cập đến sự hiểu rõ về các dục tưởng, đã đề cập đến sự kềm chế các nỗi khao khát về dục, đã đề cập đến sự trừ diệt các dục tầm, đã đề cập đến sự lắng dịu của các nỗi thôi thúc do dục vọng hay sao? Này kẻ rồ dại, sự việc này không đem lại niềm tin cho những kẻ chưa có đức tin, hay làm tăng thêm niềm tin của những người đã có đức tin. Này kẻ rồ dại, hơn nữa chính sự việc này đem lại sự không có niềm tin ở những kẻ chưa có đức tin và làm thay đổi (niềm tin) của một số người đã có đức tin.”",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "6. Khi ấy, đức Thế Tôn đã khiển trách đại đức Seyyasaka bằng nhiều phương thức về sự khó khăn trong việc cấp dưỡng, ―(như trên)― Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "“Việc xuất ra tinh do sự cố ý thì tội saṅghādisesa.”[3]",
+   "italic": [
+    "Việc xuất ra tinh do sự cố ý thì tội saṅghādisesa."
+   ],
+   "footnotes": [
+    3
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Và điều học này đã được đức Thế Tôn quy định cho các tỳ khưu như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "[Sự quy định lần đầu]",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, các vị tỳ khưu sau khi thọ thực các loại vật thực hảo hạng có niệm bị xao lãng, không tỉnh giác, rồi rơi vào giấc ngủ. Trong khi các vị ấy có niệm bị xao lãng, không tỉnh giác, rồi rơi vào giấc ngủ, tinh dịch bị xuất ra do chiêm bao. Các vị ấy đã có nỗi nghi hoặc: “Điều học đã được đức Thế Tôn quy định rằng: ‘Việc xuất ra tinh do sự cố ý thì tội saṅghādisesa.’ Và tinh dịch của chúng ta đã bị xuất ra do chiêm bao. Và trong trường hợp này có sự cố ý dự phần vào; phải chăng chúng ta đã phạm tội saṅghādisesa?” Rồi đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, sự cố ý ấy là có nhưng nó không đáng kể. Và này các tỳ khưu, các ngươi nên phổ biến điều học này như vầy:",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "“Việc xuất ra tinh dịch có sự cố ý thì tội saṅghādisesa, ngoại trừ chiêm bao.”",
+   "italic": [
+    "Việc xuất ra tinh dịch có sự cố ý thì tội saṅghādisesa, ngoại trừ chiêm bao."
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "[Sự quy định lần hai]",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "8. Sự cố ý: là sự vi phạm trong khi biết, trong khi tự mình nhận biết, sau khi đã suy nghĩ, sau khi đã khẳng định.",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Tinh: có mười loại tinh: màu xanh, màu vàng, màu đỏ, màu trắng, màu sữa loãng, màu nước, màu dầu ăn, màu sữa tươi, màu sữa đông, màu bơ lỏng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Sự xuất ra: sự làm di chuyển khỏi vị trí được gọi là ‘sự xuất ra.’",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Ngoại trừ chiêm bao: trừ ra trường hợp đang nằm mơ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Tội saṅghādisesa: Chỉ có hội chúng–không phải một số vị không phải cá nhân–ban cho hình phạt parivāsa của tội ấy, cho thực hành lại từ đầu, ban cho hình phạt mānatta, cho giải tội; vì thế được gọi là ‘tội saṅghādisesa.’ Là việc định danh, tức là việc đặt tên cho cả nhóm tội giống như tội ấy; vì thế được gọi là ‘tội saṅghādisesa.’",
+   "italic": [
+    "parivāsa",
+    "mānatta",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "9. Làm xuất ra ở sắc pháp thuộc nội phần, làm xuất ra ở sắc pháp thuộc ngoại phần, làm xuất ra ở sắc pháp thuộc nội phần và ngoại phần, làm xuất ra trong khi lắc hông ở khoảng không, làm xuất ra khi có sự tác động của tham ái, làm xuất ra khi có sự tác động của phân, làm xuất ra khi có sự tác động của nước tiểu, làm xuất ra khi có sự tác động của gió, làm xuất ra khi có sự tác động của sâu bọ, làm xuất ra vì mục đích sức khoẻ, làm xuất ra vì mục đích khoái lạc, làm xuất ra vì mục đích dược phẩm, làm xuất ra vì mục đích bố thí, làm xuất ra vì mục đích phước thiện, làm xuất ra vì mục đích tế lễ, làm xuất ra vì mục đích cõi trời, làm xuất ra vì mục đích nòi giống, làm xuất ra vì mục đích nghiên cứu, làm xuất ra vì mục đích đùa giỡn, làm xuất ra tinh màu xanh, làm xuất ra tinh màu vàng, làm xuất ra tinh màu đỏ, làm xuất ra tinh màu trắng, làm xuất ra tinh màu sữa loãng, làm xuất ra tinh màu nước, làm xuất ra tinh màu dầu ăn, làm xuất ra tinh màu sữa tươi, làm xuất ra tinh màu sữa đông, làm xuất ra tinh màu bơ lỏng.",
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "10. Ở sắc pháp thuộc nội phần: là ở sắc pháp có liên quan đến phần ở bên trong.",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Ở sắc pháp thuộc ngoại phần: là ở sắc pháp có liên quan hoặc không có liên quan đến phần ở bên ngoài.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Ở sắc pháp thuộc nội phần và ngoại phần: là ở cả hai nơi.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Trong khi lắc hông ở khoảng không: là dương vật của vị đang ra sức ở khoảng không trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Khi có sự tác động của tham ái: là dương vật của vị bị tham ái quấy rối trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Khi có sự tác động của phân: là dương vật của vị bị phân quấy rối trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "Khi có sự tác động của nước tiểu: là dương vật của vị bị nước tiểu quấy rối trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Khi có sự tác động của gió: là dương vật của vị bị gió quấy rối trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Khi có sự tác động của sâu bọ: là dương vật của vị bị sâu bọ cắn trở nên thích ứng.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Vì mục đích sức khoẻ: là (nghĩ rằng): “Ta sẽ không có bệnh.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Vì mục đích khoái lạc: là (nghĩ rằng): “Ta sẽ tạo ra cảm giác khoái lạc.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "Vì mục đích dược phẩm: là (nghĩ rằng): “Sẽ có được thuốc men.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Vì mục đích bố thí: là (nghĩ rằng): “Ta sẽ cho vật thí.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Vì mục đích phước thiện: là (nghĩ rằng): “Sẽ có được phước báu.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "Vì mục đích tế lễ: là (nghĩ rằng): “Ta sẽ cúng hiến vật tế lễ.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "Vì mục đích cõi trời: là (nghĩ rằng): “Ta sẽ đi đến cõi trời.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "Vì mục đích nòi giống: là (nghĩ rằng): “Sẽ có được nòi giống.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Vì mục đích nghiên cứu: là (nghĩ rằng): “Sẽ có được tinh màu xanh, ―(như trên)― sẽ có được tinh màu bơ lỏng.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Vì mục đích đùa giỡn: có ý định chơi giỡn.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "11. Ở sắc pháp thuộc nội phần, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "Ở sắc pháp thuộc ngoại phần, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "Ở sắc pháp thuộc nội phần và ngoại phần, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Trong khi lắc hông ở khoảng không, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "Khi có sự tác động của tham ái, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "Khi có sự tác động của phân, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "Khi có sự tác động của nước tiểu, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "Khi có sự tác động của gió, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "Khi có sự tác động do đã bị sâu bọ cắn, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "12. Vì mục đích sức khoẻ, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "Vì mục đích khoái lạc, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "Vì mục đích dược phẩm, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "Vì mục đích bố thí, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "Vì mục đích phước thiện, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "Vì mục đích tế lễ, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "Vì mục đích cõi trời, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "Vì mục đích nòi giống, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "Vì mục đích nghiên cứu, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "Vì mục đích đùa giỡn, vị suy nghĩ đến rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "13. Vị suy nghĩ đến tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "center",
+   "vi": "Dứt phần đơn giản.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "14. Vị suy nghĩ đến mục đích sức khoẻ và mục đích khoái lạc rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích sức khoẻ và mục đích dược phẩm ... mục đích sức khoẻ và mục đích bố thí ... mục đích sức khoẻ và mục đích phước thiện ... mục đích sức khoẻ và mục đích tế lễ ... mục đích sức khoẻ và mục đích cõi trời ... mục đích sức khoẻ và mục đích nòi giống ... mục đích sức khoẻ và mục đích nghiên cứu ... mục đích sức khoẻ và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên từng phần của một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "15. Vị suy nghĩ đến mục đích khoái lạc và mục đích dược phẩm rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích khoái lạc và mục đích bố thí ... mục đích khoái lạc và mục đích phước thiện ... mục đích khoái lạc và mục đích tế lễ ... mục đích khoái lạc và mục đích cõi trời ... mục đích khoái lạc và mục đích nòi giống ... mục đích khoái lạc và mục đích nghiên cứu ... Vị suy nghĩ đến mục đích khoái lạc và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích khoái lạc và mục đích sức khoẻ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "16. Vị suy nghĩ đến mục đích dược phẩm và mục đích bố thí ... mục đích dược phẩm và mục đích phước thiện ... mục đích dược phẩm và mục đích tế lễ ... mục đích dược phẩm và mục đích cõi trời ... mục đích dược phẩm và mục đích nòi giống ... mục đích dược phẩm và mục đích nghiên cứu ... mục đích dược phẩm và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích dược phẩm và mục đích sức khoẻ ... mục đích dược phẩm và mục đích khoái lạc rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "17. Vị suy nghĩ đến mục đích bố thí và mục đích phước thiện ... mục đích bố thí và mục đích tế lễ ... mục đích bố thí và mục đích cõi trời ... mục đích bố thí và mục đích nòi giống ... mục đích bố thí và mục đích nghiên cứu ... mục đích bố thí và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích bố thí và mục đích sức khoẻ ... mục đích bố thí và mục đích khoái lạc ... mục đích bố thí và mục đích dược phẩm rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "18. Vị suy nghĩ đến mục đích phước thiện và mục đích tế lễ ... mục đích phước thiện và mục đích cõi trời ... mục đích phước thiện và mục đích nòi giống ... mục đích phước thiện và mục đích nghiên cứu ... mục đích phước thiện và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích phước thiện và mục đích sức khoẻ ... mục đích phước thiện và mục đích khoái lạc ... mục đích phước thiện và mục đích dược phẩm ... mục đích phước thiện và mục đích bố thí rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "19. Vị suy nghĩ đến mục đích tế lễ và mục đích cõi trời ... mục đích tế lễ và mục đích nòi giống ... mục đích tế lễ và mục đích nghiên cứu ... mục đích tế lễ và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích tế lễ và mục đích sức khoẻ ... mục đích tế lễ và mục đích khoái lạc ... mục đích tế lễ và mục đích dược phẩm ... mục đích tế lễ và mục đích bố thí ... mục đích tế lễ và mục đích phước thiện rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "20. Vị suy nghĩ đến mục đích cõi trời và mục đích nòi giống ... mục đích cõi trời và mục đích nghiên cứu ... mục đích cõi trời và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích cõi trời và mục đích sức khoẻ ... mục đích cõi trời và mục đích khoái lạc ... mục đích cõi trời và mục đích dược phẩm ... mục đích cõi trời và mục đích bố thí ... mục đích cõi trời và mục đích phước thiện ... mục đích cõi trời và mục đích tế lễ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "21. Vị suy nghĩ đến mục đích nòi giống và mục đích nghiên cứu ... mục đích nòi giống và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích nòi giống và mục đích sức khoẻ ... mục đích nòi giống và mục đích khoái lạc ... mục đích nòi giống và mục đích dược phẩm ... mục đích nòi giống và mục đích bố thí ... mục đích nòi giống và mục đích phước thiện ... mục đích nòi giống và mục đích tế lễ ... mục đích nòi giống và mục đích cõi trời rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "22. Vị suy nghĩ đến mục đích nghiên cứu và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích nghiên cứu và mục đích sức khoẻ ... mục đích nghiên cứu và mục đích khoái lạc ... mục đích nghiên cứu và mục đích dược phẩm ... mục đích nghiên cứu và mục đích bố thí ... mục đích nghiên cứu và mục đích phước thiện ... mục đích nghiên cứu và mục đích tế lễ ... mục đích nghiên cứu và mục đích cõi trời ... mục đích nghiên cứu và mục đích nòi giống rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "23. Vị suy nghĩ đến mục đích đùa giỡn và mục đích sức khoẻ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích đùa giỡn và mục đích khoái lạc ... mục đích đùa giỡn và mục đích dược phẩm ... mục đích đùa giỡn và mục đích bố thí ... mục đích đùa giỡn và mục đích phước thiện ... mục đích đùa giỡn và mục đích tế lễ ... mục đích đùa giỡn và mục đích cõi trời ... mục đích đùa giỡn và mục đích nòi giống ... mục đích đùa giỡn và mục đích nghiên cứu rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "center",
+   "vi": "Sự luân phiên kết hợp",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "center",
+   "vi": "của một nhân tố đã được tóm lược.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "center",
+   "vi": "Dứt phần giản lược",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "center",
+   "vi": "về sự luân phiên của một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "24. Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, và mục đích dược phẩm rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên từng phần của hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "25. Vị suy nghĩ đến mục đích khoái lạc, mục đích dược phẩm, và mục đích bố thí rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― Vị suy nghĩ đến mục đích khoái lạc, mục đích dược phẩm, và mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích khoái lạc, mục đích dược phẩm, và mục đích sức khoẻ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "center",
+   "vi": "Sự luân phiên kết hợp của hai nhân tố đã được tóm lược.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "26. Vị suy nghĩ đến mục đích nghiên cứu, mục đích đùa giỡn, và mục đích sức khoẻ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― Vị suy nghĩ đến mục đích nghiên cứu, mục đích đùa giỡn, và mục đích khoái lạc ―(như trên)― mục đích nghiên cứu, mục đích đùa giỡn, và mục đích nòi giống rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "center",
+   "vi": "Dứt phần hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "27. Phần liên quan đến ba nhân tố, phần liên quan đến bốn nhân tố, phần liên quan đến năm nhân tố, phần liên quan đến sáu nhân tố, phần liên quan đến bảy nhân tố, phần liên quan đến tám nhân tố, phần liên quan đến chín nhân tố nên được giải chi tiết y như thế.",
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "center",
+   "vi": "ĐÂY LÀ PHẦN TẤT CẢ CÁC NHÂN TỐ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "28. Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, mục đích dược phẩm, mục đích bố thí, mục đích phước thiện, mục đích tế lễ, mục đích cõi trời, mục đích nòi giống, mục đích nghiên cứu, mục đích đùa giỡn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "center",
+   "vi": "Dứt phần tất cả các nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "center",
+   "vi": "Dứt phần giản lược về sự luân phiên.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "29. Vị suy nghĩ đến tinh màu xanh và tinh màu vàng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu xanh và tinh màu đỏ ... tinh màu xanh và tinh màu trắng ... tinh màu xanh và tinh màu sữa loãng ... tinh màu xanh và tinh màu nước ... tinh màu xanh và tinh màu dầu ăn ... tinh màu xanh và tinh màu sữa tươi ... tinh màu xanh và tinh màu sữa đông ... tinh màu xanh và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "center",
+   "vi": "Sự luân phiên từng phần của một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "30. Vị suy nghĩ đến tinh màu vàng và tinh màu đỏ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu vàng và tinh màu trắng ... tinh màu vàng và tinh màu sữa loãng ... tinh màu vàng và tinh màu nước ... tinh màu vàng và tinh màu dầu ăn ... tinh màu vàng và tinh màu sữa tươi ... tinh màu vàng và tinh màu sữa đông ... tinh màu vàng và tinh màu bơ lỏng ... tinh màu vàng và tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "center",
+   "vi": "Sự luân phiên kết hợp của một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "31. Vị suy nghĩ đến tinh màu đỏ và tinh màu trắng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu đỏ và tinh màu sữa loãng ... tinh màu đỏ và tinh màu nước ... tinh màu đỏ và tinh màu dầu ăn ... tinh màu đỏ và tinh màu sữa tươi ... tinh màu đỏ và tinh màu sữa đông ... tinh màu đỏ và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu đỏ và tinh màu xanh ... tinh màu đỏ và tinh màu vàng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "32. Vị suy nghĩ đến tinh màu trắng và tinh màu sữa loãng ... tinh màu trắng và tinh màu nước ... tinh màu trắng và tinh màu dầu ăn ... tinh màu trắng và tinh màu sữa tươi ... tinh màu trắng và tinh màu sữa đông ... tinh màu trắng và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu trắng và tinh màu xanh ... tinh màu trắng và tinh màu vàng ... tinh màu trắng và tinh màu đỏ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 32,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "33. Vị suy nghĩ đến tinh màu sữa loãng và tinh màu nước ... tinh màu sữa loãng và tinh màu dầu ăn ... tinh màu sữa loãng và tinh màu sữa tươi ... tinh màu sữa loãng và tinh màu sữa đông ... tinh màu sữa loãng và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu sữa loãng và tinh màu xanh ... tinh màu sữa loãng và tinh màu vàng ... tinh màu sữa loãng và tinh màu đỏ ... tinh màu sữa loãng và tinh màu trắng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "34. Vị suy nghĩ đến tinh màu nước và tinh màu dầu ăn ... tinh màu nước và tinh màu sữa tươi ... tinh màu nước và tinh màu sữa đông ... tinh màu nước và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu nước và tinh màu xanh ... tinh màu nước và tinh màu vàng ... tinh màu nước và tinh màu đỏ ... tinh màu nước và tinh màu trắng ... tinh màu nước và tinh màu sữa loãng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "35. Vị suy nghĩ đến tinh màu dầu ăn và tinh màu sữa tươi ... tinh màu dầu ăn và tinh màu sữa đông ... tinh màu dầu ăn và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu dầu ăn và tinh màu xanh ... tinh màu dầu ăn và tinh màu vàng ... tinh màu dầu ăn và tinh màu đỏ ... tinh màu dầu ăn và tinh màu trắng ... tinh màu dầu ăn và tinh màu sữa loãng ... tinh màu dầu ăn và tinh màu nước rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "36. Vị suy nghĩ đến tinh màu sữa tươi và tinh màu sữa đông ... tinh màu sữa tươi và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu sữa tươi và tinh màu xanh ... tinh màu sữa tươi và tinh màu vàng ... tinh màu sữa tươi và tinh màu đỏ ... tinh màu sữa tươi và tinh màu trắng ... tinh màu sữa tươi và tinh màu sữa loãng ... tinh màu sữa tươi và tinh màu nước ... tinh màu sữa tươi và tinh màu dầu ăn rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "37. Vị suy nghĩ đến tinh màu sữa đông và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu sữa đông và tinh màu xanh ... tinh màu sữa đông và tinh màu vàng ... tinh màu sữa đông và tinh màu đỏ ... tinh màu sữa đông và tinh màu trắng ... tinh màu sữa đông và tinh màu sữa loãng ... tinh màu sữa đông và tinh màu nước ... tinh màu sữa đông và tinh màu dầu ăn ... tinh màu sữa đông và tinh màu sữa tươi rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "38. Vị suy nghĩ đến tinh màu bơ lỏng và tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu bơ lỏng và tinh màu vàng ... tinh màu bơ lỏng và tinh màu đỏ ... tinh màu bơ lỏng và tinh màu trắng ... tinh màu bơ lỏng và tinh màu sữa loãng ... tinh màu bơ lỏng và tinh màu nước ... tinh màu bơ lỏng và tinh màu dầu ăn ... tinh màu bơ lỏng và tinh màu sữa tươi ... tinh màu bơ lỏng và tinh màu sữa đông rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên kết hợp của một nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "39. Vị suy nghĩ đến tinh màu xanh, tinh màu vàng, và tinh màu đỏ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến tinh màu xanh, tinh màu vàng, và tinh màu trắng ―(như trên)― tinh màu xanh, tinh màu vàng, và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "center",
+   "vi": "Sự luân phiên từng phần của hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "40. Vị suy nghĩ đến tinh màu vàng, tinh màu đỏ, và tinh màu trắng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― Vị suy nghĩ đến tinh màu vàng, tinh màu đỏ, và tinh màu bơ lỏng ―(như trên)― tinh màu vàng, tinh màu đỏ, và tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên kết hợp của hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "41. Vị suy nghĩ đến tinh màu sữa đông, tinh màu bơ lỏng, và tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― Vị suy nghĩ đến tinh màu sữa đông, tinh màu bơ lỏng, và tinh màu sữa tươi rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "center",
+   "vi": "Dứt phần hai nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "42. Phần liên quan đến ba nhân tố, phần liên quan đến bốn nhân tố, phần liên quan đến năm nhân tố, phần liên quan đến sáu nhân tố, phần liên quan đến bảy nhân tố, phần liên quan đến tám nhân tố, phần liên quan đến chín nhân tố nên được giải chi tiết y như thế.",
+   "para_no": 42,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "center",
+   "vi": "ĐÂY LÀ PHẦN TẤT CẢ CÁC NHÂN TỐ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "43. Vị suy nghĩ đến tinh màu xanh, tinh màu vàng, tinh màu đỏ, tinh màu trắng, tinh màu sữa loãng, tinh màu nước, tinh màu dầu ăn, tinh màu sữa tươi, tinh màu sữa đông, và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 43,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "center",
+   "vi": "Dứt phần tất cả các nhân tố.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "44. Vị suy nghĩ đến mục đích sức khoẻ và tinh màu xanh rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, tinh màu xanh, và tinh màu vàng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, mục đích dược phẩm, tinh màu xanh, tinh màu vàng, và tinh màu đỏ rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa. ―(như trên)― và tinh màu sữa đông rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 44,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "center",
+   "vi": "Sự khai triển cả hai nên được tiến hành y như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "45. Vị suy nghĩ đến mục đích sức khoẻ, mục đích khoái lạc, mục đích dược phẩm, mục đích bố thí, mục đích phước thiện, mục đích tế lễ, mục đích cõi trời, mục đích nòi giống, mục đích nghiên cứu, mục đích đùa giỡn, tinh màu xanh, tinh màu vàng, tinh màu đỏ, tinh màu trắng, tinh màu sữa loãng, tinh màu nước, tinh màu dầu ăn, tinh màu sữa tươi, tinh màu sữa đông, và tinh màu bơ lỏng rồi gắng sức và làm xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên xen kẽ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "46. Vị suy tưởng rằng: “Ta sẽ làm xuất ra tinh màu xanh” rồi gắng sức và làm xuất ra tinh màu vàng thì phạm tội saṅghādisesa. Vị suy tưởng rằng: “Ta sẽ làm xuất ra tinh màu xanh” rồi gắng sức và làm xuất ra tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên từng phần.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "47. Vị suy tưởng rằng: “Ta sẽ làm xuất ra tinh màu vàng” rồi gắng sức và làm xuất ra tinh màu đỏ thì phạm tội saṅghādisesa. Vị suy tưởng rằng: “Ta sẽ làm xuất ra tinh màu vàng” rồi gắng sức và làm xuất ra tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "center",
+   "vi": "Sự luân phiên kết hợp.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "center",
+   "vi": "Phần nhân tố đã được tóm lược.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "body",
+   "vi": "48. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu bơ lỏng” rồi gắng sức và làm xuất ra tinh màu xanh thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu bơ lỏng” rồi gắng sức và làm xuất ra tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 48,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên từ phần giữa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "49. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu vàng” rồi gắng sức và làm xuất ra tinh màu xanh thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng” rồi gắng sức và làm xuất ra tinh màu xanh thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 49,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "center",
+   "vi": "Dứt bước thứ nhất của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "50. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu đỏ” rồi gắng sức và làm xuất ra tinh màu vàng thì phạm tội saṅghādisesa. ... Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh” rồi gắng sức và làm xuất ra tinh màu vàng thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 50,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "center",
+   "vi": "Dứt bước thứ nhì của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "51. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu trắng” rồi gắng sức và làm xuất ra tinh màu đỏ thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng” rồi gắng sức và làm xuất ra tinh màu đỏ thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 51,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "center",
+   "vi": "Dứt bước thứ ba của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "52. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa loãng” rồi gắng sức và làm xuất ra tinh màu trắng thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng ... tinh màu đỏ” rồi gắng sức và làm xuất ra tinh màu trắng thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 52,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "center",
+   "vi": "Dứt bước thứ tư của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "53. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu nước” rồi gắng sức và làm xuất ra tinh màu sữa loãng thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng” rồi gắng sức và làm xuất ra tinh màu sữa loãng thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 53,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "center",
+   "vi": "Dứt bước thứ năm của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "54. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu dầu ăn” rồi gắng sức và làm xuất ra tinh màu nước thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa tươi ... tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng” rồi gắng sức và làm xuất ra tinh màu nước thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 54,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "center",
+   "vi": "Dứt bước thứ sáu của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "55. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa tươi” rồi gắng sức và làm xuất ra tinh màu dầu ăn thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa đông ... tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước” rồi gắng sức và làm xuất ra tinh màu dầu ăn thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 55,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "center",
+   "vi": "Dứt bước thứ bảy của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "56. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu sữa đông” rồi gắng sức và làm xuất ra tinh màu sữa tươi thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu bơ lỏng ... tinh màu xanh ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn” rồi gắng sức và làm xuất ra tinh màu sữa tươi thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 56,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "center",
+   "vi": "Dứt bước thứ tám của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "57. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu bơ lỏng” rồi gắng sức và làm xuất ra tinh màu sữa đông thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu xanh ... tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi” rồi gắng sức và làm xuất ra tinh màu sữa đông thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 57,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "center",
+   "vi": "Dứt bước thứ chín của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "58. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu xanh” rồi gắng sức và làm xuất ra tinh màu bơ lỏng thì phạm tội saṅghādisesa. Vị suy nghĩ rằng: “Ta sẽ làm xuất ra tinh màu vàng ... tinh màu đỏ ... tinh màu trắng ... tinh màu sữa loãng ... tinh màu nước ... tinh màu dầu ăn ... tinh màu sữa tươi ... tinh màu sữa đông” rồi gắng sức và làm xuất ra tinh màu bơ lỏng thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 58,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "center",
+   "vi": "Dứt bước thứ mười của sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "center",
+   "vi": "Dứt sự luân phiên nghịch chiều.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "59. Vị suy nghĩ đến, gắng sức, bị xuất ra thì phạm tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 59,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "Vị suy nghĩ đến, gắng sức, không bị xuất ra thì phạm tội thullaccaya.",
+   "italic": [
+    "thullaccaya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "Vị suy nghĩ đến, không gắng sức, bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "Vị suy nghĩ đến, không gắng sức, không bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "Vị không suy nghĩ đến, gắng sức, bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "body",
+   "vi": "Vị không suy nghĩ đến, gắng sức, không bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "Vị không suy nghĩ đến, không gắng sức, bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "Vị không suy nghĩ đến, không gắng sức, không bị xuất ra thì vô tội.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "60. Do chiêm bao, vị không có ý định làm cho xuất ra, vị bị điên, vị có tâm bị rối loạn, vị bị thọ khổ hành hạ, vị vi phạm đầu tiên thì vô tội.”",
+   "para_no": 60,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "heading",
+   "vi": "CHUYỆN DẪN GIẢI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "heading",
+   "vi": "KỆ NGÔN TÓM LƯỢC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "Vị ngủ mơ, vị đại tiện, và tiểu tiện, vị suy tư (về dục), và (tắm) bằng nước nóng, thuốc thoa, bị cơn ngứa, đường đi, bao tinh hoàn, nhà tắm hơi, bắp vế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "Vị sa di, và vị đã ngủ, bắp vế, vị dùng nắm tay bóp chặt, ở khoảng trống, gồng cứng cơ thể, vị suy tưởng, lỗ khoá, vị cọ xát bằng thanh gỗ.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "Ở giòng nước chảy, đầm nước, đang chạy, đống bông hoa, (rừng) cây hương lạc, cát, bùn, rưới nước, ở chỗ nằm, và dùng ngón tay cái.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có vị tỳ khưu nọ do trong lúc đang ngủ mơ tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: “Phải chăng ta đã phạm tội saṅghādisesa?” Sau đó, vị tỳ khưu ấy đã trình sự việc ấy lên đức Thế Tôn. ―(như trên)― “Này tỳ khưu, do trong lúc đang ngủ mơ thì vô tội.” (1)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "2. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc đại tiện tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― Rồi đã trình sự việc ấy lên đức Thế Tôn. - “Này tỳ khưu, (khi ấy) ngươi có tâm gì?” - “Bạch Thế Tôn, con không có ý định làm xuất ra.” - “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (2)",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "body",
+   "vi": "3. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc tiểu tiện tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (3)",
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "4. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc suy tư tầm cầu về dục tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, trong lúc suy tư tầm cầu về dục thì vô tội.” (4)",
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "5. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc tắm bằng nước nóng tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, (khi ấy) ngươi có tâm gì?” - “Bạch Thế Tôn, con không có ý định làm xuất ra.” - “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (5)",
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "6. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc tắm bằng nước nóng tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (6)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "7. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc tắm bằng nước nóng tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (7)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "8. Vào lúc bấy giờ, có vị tỳ khưu nọ bị vết thương ở dương vật, trong lúc vị ấy thoa thuốc tinh dịch đã bị xuất ra. ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (8)",
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "9. Vào lúc bấy giờ, có vị tỳ khưu nọ bị vết thương ở dương vật. Vị ấy có ý định làm xuất ra, trong lúc thoa thuốc tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (9-10)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "10. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc (gãi) ngứa ở tinh hoàn tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (11)",
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "11. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc (gãi) ngứa ở tinh hoàn tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (12-13)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "12. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc đi đường tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (14)",
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "13. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đi đường tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (15-16)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "14. Vào lúc bấy giờ, có vị tỳ khưu nọ đã nắm lấy bao tinh hoàn trong lúc tiểu tiện và tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (17)",
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "body",
+   "vi": "15. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra đã nắm lấy bao tinh hoàn trong lúc tiểu tiện và tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (18-19)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "body",
+   "vi": "16. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc hơ nóng vùng bụng ở trong nhà tắm hơi tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (20)",
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "body",
+   "vi": "17. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc hơ nóng vùng bụng ở trong nhà tắm hơi tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (21-22)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "body",
+   "vi": "18. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc kỳ cọ phần lưng của thầy tế độ ở trong nhà tắm hơi tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (23)",
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "body",
+   "vi": "19. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc kỳ cọ phần lưng của thầy tế độ ở trong nhà tắm hơi tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (24-25)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "20. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc cho người xoa bóp bắp vế tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (26)",
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "body",
+   "vi": "21. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc cho người xoa bóp bắp vế tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (27-28)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "22. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra đã nói với vị sa di nọ điều này: - “Này sa di, hãy đến. Ngươi hãy nắm lấy dương vật của ta.” Vị sa di đã nắm lấy dương vật của vị ấy, tinh dịch của vị ấy đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, ngươi đã phạm tội saṅghādisesa.” (29)",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "23. Vào lúc bấy giờ, có vị tỳ khưu nọ đã nắm lấy dương vật của vị sa di đang ngủ, tinh dịch của vị ấy đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội dukkaṭa.” (30)",
+   "italic": [
+    "saṅghādisesa",
+    "dukkaṭa"
+   ],
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "24. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc dùng hai bắp vế ép chặt lấy dương vật tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (31-32)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 24,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "25. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc dùng nắm tay bóp chặt lấy dương vật tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (33-34)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 25,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "26. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong khi lắc hông ở khoảng trống tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (35-36)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 26,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "27. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc gồng cứng cơ thể tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (37)",
+   "para_no": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "28. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc gồng cứng cơ thể tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (38-39)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "29. Vào lúc bấy giờ, có vị tỳ khưu nọ bị dục khởi đã suy tưởng về âm vật của người nữ, tinh dịch của vị ấy đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa. Và này các tỳ khưu, vị bị dục khởi không nên suy tưởng về âm vật của người nữ; vị nào suy tưởng thì phạm tội dukkaṭa.” (40)",
+   "italic": [
+    "saṅghādisesa",
+    "Và này các tỳ khưu, vị bị dục khởi không nên suy tưởng về âm vật của người nữ; vị nào suy tưởng thì phạm tội dukkaṭa"
+   ],
+   "para_no": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "body",
+   "vi": "30. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đưa dương vật vào lỗ khoá tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (41-42)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "body",
+   "vi": "31. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc dùng thanh gỗ cọ xát vào dương vật tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (43-44)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "32. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc tắm ở giòng nước chảy ngược tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (45)",
+   "para_no": 32,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "33. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc tắm ở giòng nước chảy ngược và tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (46-47)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 33,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "34. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc đùa nghịch ở đầm nước tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (48)",
+   "para_no": 34,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "body",
+   "vi": "35. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đùa nghịch ở đầm nước tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (49-50)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "body",
+   "vi": "36. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc chạy ở trong nước tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (51)",
+   "para_no": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "body",
+   "vi": "37. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc chạy ở trong nước tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (52-53)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "38. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc đùa nghịch trò chơi trượt bùn tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (54)",
+   "para_no": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "39. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đùa nghịch trò chơi trượt bùn tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (55-56)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "40. Vào lúc bấy giờ, có vị tỳ khưu nọ trong lúc chạy trong rừng sen tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (57)",
+   "para_no": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "41. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc chạy ở trong rừng sen tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (58-59)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "42. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đưa dương vật vào trong cát tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (60-61)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 42,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "43. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc đưa dương vật vào trong bùn tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (62-63)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 43,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "body",
+   "vi": "44. Vào lúc bấy giờ, có vị tỳ khưu nọ không có ý định làm xuất ra, trong lúc dùng nước rưới lên dương vật tinh dịch đã bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, vị không có ý định làm xuất ra thì vô tội.” (64)",
+   "para_no": 44,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "45. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc dùng nước rưới lên dương vật tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (65-66)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "46. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc cọ xát dương vật ở chỗ nằm tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (67-68)",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 46,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "47. Vào lúc bấy giờ, có vị tỳ khưu nọ có ý định làm xuất ra, trong lúc dùng ngón tay cái cọ xát vào dương vật tinh dịch đã bị xuất ra. ―(như trên)― tinh dịch đã không bị xuất ra. Vị ấy đã có nỗi nghi hoặc: “Phải chăng ta đã phạm tội saṅghādisesa?” Vị ấy đã trình lên đức Thế Tôn. ―(như trên)― “Này tỳ khưu, không phạm tội saṅghādisesa mà phạm tội thullaccaya.” (69-70)",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "thullaccaya"
+   ],
+   "para_no": 47,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "center",
+   "vi": "Dứt điều học về việc xuất ra tinh dịch.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Ngài Buddhaghosa giải thích rằng tâm vị ấy bị loạn động và đang bị thiêu đốt bởi ngọn lửa ái dục nhưng lại không muốn quay trở về làm người tại gia (VinA. iii, 517).",
+   "italic": []
+  },
+  {
+   "n": 2,
+   "vi": "Đại đức Udāyi là thầy tế độ của đại đức Seyyasaka (VinA. iii, 517).",
+   "italic": []
+  },
+  {
+   "n": 3,
+   "vi": "Ngài Buddhaghosa giải thích về ý nghĩa của từ saṅghādisesa (saṅgha-ādi-sesa) như sau: Hội chúng (saṅgha) là cần thiết từ lúc khởi đầu (ādi) và các phần còn lại (sesa). Khởi đầu là sự ban cho hành phạt parivāsa, các phần kế tiếp là sự ban cho hành phạt mānatta hoặc sự ban cho việc thực hành trở lại từ đầu (mūlāya paṭikassanaṃ), cuối cùng là hành sự giải tội (abbhānakamma), tất cả các việc này đều do hội chúng (saṅgha) thực hiện, cá nhân hoặc nhóm tỳ khưu đều không được (VinA. iii, 522). Xin xem thêm chi tiết ở Cullavagga - Tiểu Phẩm, TTPV 06, chương II.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅgha-ādi-sesa",
+    "saṅgha",
+    "ādi",
+    "sesa",
+    "parivāsa",
+    "mānatta",
+    "mūlāya paṭikassanaṃ",
+    "abbhānakamma",
+    "saṅgha",
+    "Cullavagga - Tiểu Phẩm"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

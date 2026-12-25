@@ -1,0 +1,256 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-17",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "17. PHẨM GIẬN DỮ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "17",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "17. PHẨM GIẬN DỮ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "verse",
+   "vi": "[221] 1. Nên từ bỏ sự giận dữ, nên dứt bỏ hẳn sự ngã mạn, nên vượt qua tất cả ràng buộc. Trong khi vị ấy không bám víu vào danh và sắc, các khổ đau không xảy đến cho vị không có vật gì.",
+   "lines": [
+    "[221] 1. Nên từ bỏ sự giận dữ, nên dứt bỏ hẳn sự ngã mạn,",
+    "nên vượt qua tất cả ràng buộc.",
+    "Trong khi vị ấy không bám víu vào danh và sắc,",
+    "các khổ đau không xảy đến cho vị không có vật gì."
+   ],
+   "verse_no": 221,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[222] 2. Quả vậy, người nào có thể kiềm chế sự giận dữ đã sanh lên, ví như cỗ xe bị chao đảo, Ta gọi người ấy là ‘xa phu,’ người khác là kẻ vịn dây cương.",
+   "verse_no": 222,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[223] 3. Nên chinh phục người giận dữ bằng sự không giận dữ, nên chinh phục người xấu bằng điều tốt, nên chinh phục người bỏn xẻn bằng sự bố thí, (nên chinh phục) người có lời nói sai trái bằng sự chân thật.",
+   "verse_no": 223,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[224] 4. Nên nói sự thật, không nên giận dữ. Khi được yêu cầu, nên bố thí dầu chỉ có chút ít. Với ba yếu tố này, có thể đi đến nơi hiện diện của chư Thiên.",
+   "verse_no": 224,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[225] 5. Các bậc hiền trí nào là những người không hãm hại, thường xuyên thu thúc về thân, các vị ấy đi đến vị thế Bất Tử, là nơi không sầu muộn sau khi đi đến.",
+   "verse_no": 225,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[226] 6. Đối với những người luôn luôn tỉnh giác, có sự tu tập ngày đêm, đã hướng tâm đến Niết Bàn, các lậu hoặc (của các vị ấy) đi đến tiêu diệt.",
+   "verse_no": 226,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[227] 7. Này A-tu-la, chuyện này là cổ xưa, chuyện này không chỉ là ngày nay, họ chê trách người ngồi im lặng, họ chê trách người nói nhiều, và họ cũng chê trách người nói vừa phải; ở trên đời không có người không bị chê trách.",
+   "verse_no": 227,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[228] 8. Đã không có (ở quá khứ), sẽ không có (ở vị lai), và không tìm thấy ở hiện tại người chỉ thuần bị chê trách hoặc chỉ thuần được ngợi khen.",
+   "verse_no": 228,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[229] 9. Sau khi xem xét ngày ngày, các bậc tri thức ngợi khen người có hành vi không lỗi lầm, thông minh, được thành tựu trí tuệ và giới hạnh.",
+   "verse_no": 229,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[230] 10. Tựa như đồng tiền bằng vàng ròng, ai xứng đáng để chê trách vị ấy? Chư Thiên cũng khen ngợi vị ấy. Vị ấy còn được khen ngợi bởi đấng Phạm Thiên.",
+   "verse_no": 230,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[231] 11. Nên canh phòng sự giận dữ (bột phát) ở thân, nên là người đã được thu thúc về thân. Sau khi từ bỏ uế hạnh do thân, nên thực hành thiện hạnh do thân.",
+   "verse_no": 231,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[232] 12. Nên canh phòng sự giận dữ của khẩu, nên là người đã được thu thúc về khẩu. Sau khi từ bỏ uế hạnh do khẩu, nên thực hành thiện hạnh do khẩu.",
+   "verse_no": 232,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[233] 13. Nên canh phòng sự giận dữ của ý, nên là người đã được thu thúc về ý. Sau khi từ bỏ uế hạnh do ý, nên thực hành thiện hạnh do ý.",
+   "verse_no": 233,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[234] 14. Các bậc sáng trí đã được thu thúc về thân, rồi đã được thu thúc về khẩu. Các bậc sáng trí đã được thu thúc về ý. Đúng vậy, các vị ấy đã khéo thu thúc toàn diện.",
+   "verse_no": 234,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "Phẩm Giận Dữ là thứ mười bảy.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

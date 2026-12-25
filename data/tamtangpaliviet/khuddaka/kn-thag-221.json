@@ -1,0 +1,147 @@
+{
+ "schema": 2,
+ "id": "kn-thag-221",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "221.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Brahmadatta.",
+ "group_no": 6,
+ "group_title_vi": "6. NHÓM SÁU",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "221.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "441. “Đối với vị không còn sự tức giận, đã được thuần phục, có cuộc sống bình lặng, đã được giải thoát nhờ vào trí tuệ chân chánh, an tịnh như thế ấy, do đâu có sự tức giận?",
+   "verse_no": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "442. Đối với chính vị ấy, nếu nổi giận lại với kẻ đã bị nổi giận thì còn tồi tệ hơn kẻ ấy; trong khi không nổi giận lại với kẻ đã bị nổi giận, là người chiến thắng cuộc chiến khó thể chiến thắng.",
+   "verse_no": 442,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "443. Sau khi biết được người khác đã bị nổi giận, người thực hành lợi ích cho cả hai, cho bản thân và cho người khác, là người có niệm, được an tịnh.",
+   "verse_no": 443,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "444. Vị ấy, trong khi điều trị cho cả hai, cho bản thân và cho người khác, đám đông không hiểu biết lý lẽ nghĩ về vị ấy rằng: ‘Là kẻ ngu.’",
+   "verse_no": 444,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "445. Nếu sự tức giận khởi lên ở ngươi, ngươi hãy nghĩ đến ví dụ về cái cưa. Nếu tham ái về vị giác khởi lên, ngươi hãy nhớ đến ví dụ về thịt của con trai.",
+   "verse_no": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "446. Nếu tâm của ngươi chạy theo các dục và các hữu, ngươi hãy tức thời khống chế bằng niệm, tựa như khống chế con thú hư ăn phá cây trồng.”",
+   "verse_no": 446,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Brahmadatta đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Brahmadatta.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

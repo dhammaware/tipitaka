@@ -1,0 +1,142 @@
+{
+ "schema": 2,
+ "id": "kn-vv-5-12",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 12",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "720f31dd51993dbb280b5b22cef1216d80adfe1abea8dfdb7108e042d44b27e9",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Long Tượng thứ ba.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. 12",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "977. “Vị nào, với phương tiện di chuyển của cõi Trời, với con voi toàn thân màu trắng, có âm thanh vang vang đã được vỗ lên từ các loại nhạc cụ, được tôn vinh ở trên không trung?",
+   "verse_no": 977,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "978. Phải chăng ngài là Thiên nhân, là nhạc sĩ Thiên đình, hay là (Chúa Trời) Sakka, người đã bố thí trước đây? Trong khi không biết, chúng tôi xin hỏi ngài, làm thế nào chúng tôi có thể nhận biết ngài?”",
+   "verse_no": 978,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "979. “Ta không là Thiên nhân, không là nhạc sĩ Thiên đình, cũng không là (Chúa Trời) Sakka, người đã bố thí trước đây; những Thiên nhân nào có tên là Sudhammā,[7] ta là một trong số các vị ấy.”",
+   "italic": [
+    "Sudhammā"
+   ],
+   "verse_no": 979,
+   "footnotes": [
+    7
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "980. “Chúng tôi nghiêm trang chắp tay hỏi vị Thiên nhân Sudhammā, sau khi thực hiện nghiệp gì ở cõi người thì được sanh lên (Thiên cung) Sudhammā?”",
+   "italic": [
+    "Sudhammā",
+    "Sudhammā"
+   ],
+   "verse_no": 980,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "981. “Người nào bố thí ngôi nhà mía, ngôi nhà cỏ, và ngôi nhà vải, sau khi bố thí một trong ba việc này thì được sanh lên (Thiên cung) Sudhammā.”",
+   "italic": [
+    "Sudhammā"
+   ],
+   "verse_no": 981,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "Thiên Cung Long Tượng thứ ba.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 7,
+   "vi": "Sudhammā: Thiên cung của Chúa Trời Sakka thuộc cõi Đạo Lợi. Sở dĩ vị ấy trả lời “namhi devo = ta không là Thiên nhân” để phù hợp với hình thức của câu hỏi (Sđd. 258).",
+   "italic": [
+    "Sudhammā",
+    "namhi devo"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

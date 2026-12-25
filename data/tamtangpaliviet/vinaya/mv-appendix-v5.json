@@ -1,0 +1,529 @@
+{
+ "schema": 2,
+ "id": "mv-appendix-v5",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "Phần phụ chú",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Đại Phẩm, tập II (Mahāvaggapāḷi)",
+  "volume": 5,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_05_Mv_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   419,
+   420
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "fd3f1d99a0a7cdb0da9f9ea0f5cce6b4a67baab0b47220e91dc76c1aab1fe6e1",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "MAHĀVAGGAPĀḶI - ĐẠI PHẨM",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "DUTIYO BHĀGO - TẬP HAI",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "vi": "PHẦN PHỤ CHÚ:",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "CÁC TỪ CHUYÊN MÔN:",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Một số từ chuyên môn cùng với các từ dịch nghĩa hoặc dịch âm bởi các dịch giả khác đã được trích lục và ghi lại dưới đây:",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "- Pātimokkha: giới bổn Ba-la-đề-mộc-xoa, biệt biệt giải thoát giới.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "- Pārājika: tội bất cộng trụ, ba-la-di, triệt khai, ba-la-thị-ca, giới khí.",
+   "italic": [
+    "Pārājika"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "- Saṅghādisesa: tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "- Aniyata: tội bất định.",
+   "italic": [
+    "Aniyata"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "- Nissaggiya pācittiya: tội ưng xả đối trị, ni-tát-kỳ-ba-dật-đề, ni-tát-kỳ-ba-dật-để-ca, giới xả đọa.",
+   "italic": [
+    "Nissaggiya pācittiya"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "- Pācittiya: tội ưng đối trị, ba-dật-đề, ba-dật-để-ca, giới đọa.",
+   "italic": [
+    "Pācittiya"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "- Pāṭidesanīya: tội ưng phát lộ, ba-la-đề đề-xá-ni, ba-dạ-đề, ba-la-để-đề-xá-ni, giới hối quá.",
+   "italic": [
+    "Pāṭidesanīya"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "- Sekhiya dhamma: ưng học pháp, chúng-học-pháp, pháp chúng học, giới học.",
+   "italic": [
+    "Sekhiya dhamma"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "- Adhikaraṇa dhamma: pháp diệt tranh, pháp diệt-tránh, pháp điều giải.",
+   "italic": [
+    "Adhikaraṇa dhamma"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "- Thullaccaya: trọng tội, tội thâu lan giá.",
+   "italic": [
+    "Thullaccaya"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "- Dukkaṭa: tội tác ác, đột cát la.",
+   "italic": [
+    "Dukkaṭa"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "- Dubbhāsita: tội ác khẩu.",
+   "italic": [
+    "Dubbhāsita"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "- Parivāsa: phạt biệt trú, phép sống riêng.",
+   "italic": [
+    "Parivāsa"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "- Mānatta: phép hoan hỷ, hành tự hối.",
+   "italic": [
+    "Mānatta"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "- Abbhāna: phục vị.",
+   "italic": [
+    "Abbhāna"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "- Uposatha: lễ Bố Tát.",
+   "italic": [
+    "Uposatha"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "- Pavāraṇā: lễ Tự Tứ.",
+   "italic": [
+    "Pavāraṇā"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "heading",
+   "vi": "TRANG 25:",
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "- Kaṅkhārevata: Kaṅkhā có nghĩa là sự hoài nghi, sự nghi ngờ, sự không chắc chắn. Dựa vào nội dụng, có thể suy luận rằng đây là biệt hiệu của vị tỳ khưu tên Revata; như thế tên vị ấy có thể dịch là ‘Revata đa nghi’ (ND).",
+   "italic": [
+    "Kaṅkhā"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "- Đậu mugga: Không rõ loại đậu này là loại đậu gì? Ngài Buddhaghosa giải thích: “Chính vì đã được nấu chín nên chúng vẫn được phép” (VinA. v, 1092). Chúng tôi không nghĩ ra được loại hạt gì đã được nấu chín, đã được ăn vào, và trải qua quá trình tiêu hóa rồi được thải ra theo đường phân mà vẫn có thể nẩy mầm và mọc thành cây.",
+   "italic": [
+    "mugga"
+   ],
+   "pdf_page": 419,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "heading",
+   "vi": "TRANG 79:",
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "- Y của gia chủ (gahapaticīvaraṃ) được ngài Buddhaghosa giải thích là: “Y được dâng bởi các gia chủ” (VinA. v, 1119).",
+   "italic": [
+    "gahapaticīvaraṃ"
+   ],
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "heading",
+   "vi": "TRANG 217:",
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "- yo bhikkhave maṃ upaṭṭhaheyya, so gilānaṃ upaṭṭhaheyyā ’ti: Câu này được dịch sát theo từ sẽ là: “Này các tỳ khưu, vị nào có thể phục vụ ta vị ấy có thể phục vụ người bệnh.” Tuy nhiên Ngài Buddhaghosa giải thích ý nghĩa của câu trên như sau: “yo bhikkhave maṃ upaṭṭhaheyya, so gilānaṃ upaṭṭhaheyyā ’ti yo maṃ ovādānusāsanīkaraṇena upaṭṭhaheyya, so gilānaṃ upaṭṭhaheyya. mama ovādakārakena gilāno upaṭṭhātabbo ti ayam ettha attho. bhagavato ca gilānassa ca upaṭṭhānaṃ ekasadisan ti evaṃ pan’ ettha attho na gahetabbo” (VinA. v, 1132) = “Vị nào có thể phục vụ ta bằng sự thực hành theo lời giáo huấn và giảng dạy, vị ấy có thể phục vụ người bệnh. Ở đây điều này có ý nghĩa là: ‘Người bệnh nên được phục vụ bởi người thực hành theo lời giáo huấn của ta.’ Hơn nữa, không nên hiểu ý nghĩa của trường hợp này như vầy: ‘Sự phục vụ đến đức Thế Tôn và đến người bệnh là tương tợ như nhau.’",
+   "italic": [
+    "yo bhikkhave maṃ upaṭṭhaheyya, so gilānaṃ upaṭṭhaheyyā",
+    "yo bhikkhave maṃ upaṭṭhaheyya, so gilānaṃ upaṭṭhaheyyā"
+   ],
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "heading",
+   "vi": "TRANG 265:",
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "- Sự nhận vào (osāraṇaṃ): đề cập đến việc nhận vào trong trường hợp cho tu lên bậc trên (VinA. v, 1147).",
+   "italic": [
+    "osāraṇaṃ"
+   ],
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 420,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

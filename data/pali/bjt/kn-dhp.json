@@ -1,0 +1,893 @@
+{
+ "file": "kn-dhp",
+ "book_id": 28,
+ "pages": [
+  {"pageNum": 26,
+   "entries": [
+    {"type": "centered", "text": "suttantapiṭake", "level": 3},
+    {"type": "centered", "text": "khuddakanikāyo", "level": 5},
+    {"type": "centered", "text": "(dutiyo gantho)", "level": 3, "noAudio": true},
+    {"type": "heading", "text": "dhammapadapāḷi", "level": 4},
+    {"type": "centered", "text": "namo tassa bhagavato arahato sammāsambuddhassa", "level": 1},
+    {"type": "heading", "text": "1. yamakavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(1) manopubbaṅgamā dhammā manoseṭṭhā manomayā\nmanasā ce paduṭṭhena bhāsati vā karoti vā\ntato naṃ dukkhamanveti, cakkaṃ’va vahato padaṃ.", "level": 1},
+    {"type": "gatha", "text": "2.(2) manopubbaṅgamā dhammā manoseṭṭhā manomayā\nmanasā ce pasannena bhāsati vā karoti vā\ntato naṃ sukhamanveti chāyā’va anapāyinī.", "level": 1},
+    {"type": "gatha", "text": "3.(3) akkocchi maṃ avadhi maṃ ajini maṃ ahāsi me\nye taṃ upanayhanti veraṃ tesaṃ na sammati. {1}", "level": 1},
+    {"type": "gatha", "text": "4.(4) akkocchi maṃ avadhi maṃ ajini maṃ ahāsi me\nye taṃ na upanayhanti veraṃ tesūpasammati. {2}", "level": 1},
+    {"type": "gatha", "text": "5.(5) na hi verena verāni sammantīdha kudācanaṃ\naverena ca sammanti esa dhammo sanantano. {3}", "level": 1},
+    {"type": "gatha", "text": "6.(6) pare ca na vijānanti mayamettha yamāmase\nye ca tattha vijānanti tato sammanti medhagā. {4}", "level": 1},
+    {"type": "gatha", "text": "7.(7) subhānupassiṃ viharantaṃ indriyesu asaṃvutaṃ\nbhojanamhi amattaññuṃ kusītaṃ hīnavīriyaṃ\ntaṃ ve pasahati māro vāto rukkhaṃ’va dubbalaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ākrośanamāmavocatamāma jayanmāmahāpayat atra ye upanahyante vairaṃ teṣāṃ na śāmyati", "native": "1. ආක්රොශනමාමවොචතමාම ජයන්මාමහාපයත් අත්ර යෙ උපනහ්යන්තෙ වෛරං තෙෂාං න ශාම්යති"},
+    {"type": "footnote", "text": "2. ākrośanamāmavocatamāmajayatamāmahāpayat atra ye nopanahyante vairaṃ teṣāṃ na praśāmyati. – mūlasarvāstivādivinaya kośāmbakavastu", "native": "2. ආක්රොශනමාමවොචතමාමජයතමාමහාපයත් අත්ර යෙ නොපනහ්යන්තෙ වෛරං තෙෂාං න ප්රශාම්යති. – මූලසර්වාස්තිවාදිවිනය කොශාම්බකවස්තු"},
+    {"type": "footnote", "text": "3. na hi vaireṇa vairāṇi śāmyantīha kadācana kṣāntyā vairāṇi śāmyanti eṣa dharmaḥ sanātanaḥ", "native": "3. න හි වෛරෙණ වෛරාණි ශාම්යන්තීහ කදාචන ක්ෂාන්ත්යා වෛරාණි ශාම්යන්ති එෂ ධර්මඃ සනාතනඃ"},
+    {"type": "footnote", "text": "4. pare’tra na vijānanti vayamatrodyamāmahe atra ye tu vijātanti teṣāṃ śāmyanti medhakāḥ (mūlasarvāstivādivinaya. kośāmbakavastu)", "native": "4. පරෙ’ත්ර න විජානන්ති වයමත්රොද්යමාමහෙ අත්ර යෙ තු විජාතන්ති තෙෂාං ශාම්යන්ති මෙධකාඃ (මූලසර්වාස්තිවාදිවිනය. කොශාම්බකවස්තු)"}
+   ]},
+  {"pageNum": 28,
+   "entries": [
+    {"type": "gatha", "text": "8.(8) asubhānupassiṃ viharantaṃ indriyesu susaṃvutaṃ\nbhojanamhi ca mattaññuṃ saddhaṃ āraddhavīriyaṃ\ntaṃ ve nappasahati māro vāto selaṃ’va pabbataṃ.", "level": 1},
+    {"type": "gatha", "text": "9.(9) anikkasāvo kāsāvaṃ yo vatthaṃ paridahessati\napeto damasaccena na so kāsāvamarahati.", "level": 1},
+    {"type": "gatha", "text": "10.(10) yo ca vantakasāvassa sīlesu susamāhito\nupeto damasaccena sa ve kāsāvamarahati.", "level": 1},
+    {"type": "gatha", "text": "11.(11) asāre sāramatino sāre cāsāradassino\nte sāraṃ nādhigacchanti micchāsaṃkappagocarā.", "level": 1},
+    {"type": "gatha", "text": "12.(12) sārañca sārato ñatvā asārañca asārato\nte sāraṃ adhigacchanti sammāsaṅkappagocarā.", "level": 1},
+    {"type": "gatha", "text": "13.(13) yathāgāraṃ ducchannaṃ vuṭṭhī samativijjhati\nevaṃ abhāvitaṃ cittaṃ rāgo samativijjhati.", "level": 1},
+    {"type": "gatha", "text": "14.(14) yathāgāraṃ succhannaṃ vuṭṭhī na samativijjhati\nevaṃ subhāvitaṃ cittaṃ rāgo na samativijjhati.", "level": 1},
+    {"type": "gatha", "text": "15.(15) idha socati pecca socati pāpakārī ubhayattha socati\nso socati so vihaññati disvā kamma kiliṭṭhamattano.", "level": 1},
+    {"type": "gatha", "text": "16.(16) idha modati pecca modati katapuñño ubhayattha modati\nso modati so pamodati disvā kamma visuddhamattano.", "level": 1},
+    {"type": "gatha", "text": "17.(17) idha tappati pecca tappati pāpakārī ubhayattha tappati\npāpaṃ me katanti tappati bhiyyo tappati duggatiṃ gato.", "level": 1},
+    {"type": "gatha", "text": "18.(18) idha nandati pecca nandati katapuñño ubhayattha nandati\npuññaṃ me katanti nandati bhiyyo nandati suggatiṃ gato.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 30,
+   "entries": [
+    {"type": "gatha", "text": "19.(19) bahumpi ce sahitaṃ bhāsamāno\nna takkaro hoti naro pamatto\ngopo’va gāvo gaṇayaṃ paresaṃ\nna bhāgavā sāmaññassa hoti.", "level": 1},
+    {"type": "gatha", "text": "20.(20) appampi ce sahitaṃ bhāsamāno\ndhammassa hoti anudhammacārī\nrāgañca dosañca pahāya mohaṃ\nsammappajāno suvimuttacitto\nanupādiyāno idha vā huraṃ vā\nsa bhāgavā sāmaññassa hoti.", "level": 1},
+    {"type": "centered", "text": "yamakavaggo paṭhamo.", "level": 1},
+    {"type": "heading", "text": "2. appamādavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(21) appamādo amatapadaṃ pamādo maccuno padaṃ\nappamattā na mīyanti ye pamattā yathā matā. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(22) etaṃ visesato ñatvā appamādamhi paṇḍitā\nappamāde pamodanti ariyānaṃ gocare ratā. {2}", "level": 1},
+    {"type": "gatha", "text": "3.(23) te jhāyino sātatikā niccaṃ daḷhaparakkamā\nphusanti dhīrā nibbānaṃ yogakkhemaṃ anuttaraṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(24) uṭṭhānavato satimato sucikammassa nisammakārino\nsaññatassa ca dhammajīvino appamattassa yaso’bhivaḍḍhati. {3}", "level": 1},
+    {"type": "gatha", "text": "5.(25) uṭṭhānenappamādena saññamena damena ca\ndīpaṃ kayirātha medhāvī yaṃ ogho nābhikīrati. {4}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. apramādo hyamṛtapadaṃ pramādo mṛtyunaḥ padam. \napramattā na mrīyante ye pramattāḥ sadā mṛtāḥ (udānavarga-apramādavarga v 6) \napramadu amatapadaṃ pramadu macuno pada \napramata na mīyati ye pramata yadha mutu. (prākṛtadharmapada)", "native": "1. අප්රමාදො හ්යමෘතපදං ප්රමාදො මෘත්යුනඃ පදම්. \nඅප්රමත්තා න ම්රීයන්තෙ යෙ ප්රමත්තාඃ සදා මෘතාඃ (උදානවර්ග-අප්රමාදවර්ග v 6) \nඅප්රමදු අමතපදං ප්රමදු මචුනො පද \nඅප්රමත න මීයති යෙ ප්රමත යධ මුතු. (ප්රාකෘතධර්මපද)"},
+    {"type": "footnote", "text": "2. etad viśeṣato jñatvā hyapramādasya paṇḍitaḥ \napramāde pramodata nityamāryaḥ svagocaram. (udānavarga-apramādavarga v 10) \neta viśeṣadha ñatva apramadasa patito \napramadi pramodia ariana goyari rato. (prā. dha.)", "native": "2. එතද් විශෙෂතො ඥත්වා හ්යප්රමාදස්ය පණ්ඩිතඃ \nඅප්රමාදෙ ප්රමොදත නිත්යමාර්යඃ ස්වගොචරම්. (උදානවර්ග-අප්රමාදවර්ග v 10) \nඑත විශෙෂධ ඤත්ව අප්රමදස පතිතො \nඅප්රමදි ප්රමොදිඅ අරිඅන ගොයරි රතො. (ප්රා. ධ.)"},
+    {"type": "footnote", "text": "3. utthānavataḥ smṛtātmataḥ śucicittasya niśamyacāriṇaḥ \nsaṃyatasya hi dharmajīvino hyapramattasya yaśo’bhivaṭhiti (udānavarga-apramādavarga v.6)\nuṭhanamato smatimato suyikamasa niśamacarino \nsañata hi dhamajīvino apramatasa yaśidhavaḍhati (prā. dha. A.. 8 8)", "native": "3. උත්ථානවතඃ ස්මෘතාත්මතඃ ශුචිචිත්තස්ය නිශම්යචාරිණඃ \nසංයතස්ය හි ධර්මජීවිනො හ්යප්රමත්තස්ය යශො’භිවඨිති (උදානවර්ග-අප්රමාදවර්ග v.6)\nඋඨනමතො ස්මතිමතො සුයිකමස නිශමචරිනො \nසඤත හි ධමජීවිනො අප්රමතස යශිධවඪති (ප්රා. ධ. A.. 8 8)"},
+    {"type": "footnote", "text": "4. utthānenāpramādena saṃyamena damena ca \ndvīpaṃ karoti medhāvi tamoghonābhimardatī. (udāna-apramāda. v.5) \nuṭhanena apramādena sañamena damena ca \ndivu karoti medhavi ya jara nābhimardati. (prā. dha. A 8 7)", "native": "4. උත්ථානෙනාප්රමාදෙන සංයමෙන දමෙන ච \nද්වීපං කරොති මෙධාවි තමොඝොනාභිමර්දතී. (උදාන-අප්රමාද. v.5) \nඋඨනෙන අප්රමාදෙන සඤමෙන දමෙන ච \nදිවු කරොති මෙධවි ය ජර නාභිමර්දති. (ප්රා. ධ. A 8 7)"}
+   ]},
+  {"pageNum": 32,
+   "entries": [
+    {"type": "gatha", "text": "6.(26) pamādamanuyuñjanti bālā dummedhino janā\nappamādañca medhāvī dhanaṃ seṭṭhaṃ’va rakkhati. {1}", "level": 1},
+    {"type": "gatha", "text": "7.(27) mā pamādamanuyuñjetha mā kāmaratisanthavaṃ\nappamatto hi jhāyanto pappoti vipulaṃ sukhaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "8.(28) pamādaṃ appamādena yadā nudati paṇḍito\npaññāpāsādamāruyha asoko sokiniṃ pajaṃ\npabbataṭṭho’va bhummaṭṭhe dhīro bāle avekkhati. {3}", "level": 1},
+    {"type": "gatha", "text": "9.(29) appamatto pamattesu suttesu bahujāgaro\nabalassaṃ’va sīghasso hitvā yāti sumedhaso. {4}", "level": 1},
+    {"type": "gatha", "text": "10.(30) appamādena maghavā devānaṃ seṭṭhataṃ gato\nappamādaṃ pasaṃsanti pamādo garahito sadā. {5}", "level": 1},
+    {"type": "gatha", "text": "11.(31) appamādarato bhikkhu pamāde bhaya dassi vā\nsaṃyojanaṃ aṇuṃ thūlaṃ ḍahaṃ aggīva gacchati. {6}", "level": 1},
+    {"type": "gatha", "text": "12.(32) appamādarato bhikkhu pamāde bhayadassi vā\nabhabbo parihānāya nibbāṇasseva santike. {7}", "level": 1},
+    {"type": "centered", "text": "appamādavaggo dutiyo.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. pramada anuyujati bala dræmedhino jana \napramada tu medhavī dhana śeyī va rajati (prā. dha. A 4 14) \npramādamanuvartante bālādumēdhaso janāḥ \napramādaṃ tu medhāvī dhanaṃ śreṣṭha va rakṣate. (udānavarga-apramādavarga v. 10)", "native": "1. ප්රමද අනුයුජති බල ද්රැමෙධිනො ජන \nඅප්රමද තු මෙධවී ධන ශෙයී ව රජති (ප්රා. ධ. A 4 14) \nප්රමාදමනුවර්තන්තෙ බාලාදුමේධසො ජනාඃ \nඅප්රමාදං තු මෙධාවී ධනං ශ්රෙෂ්ඨ ව රක්ෂතෙ. (උදානවර්ග-අප්රමාදවර්ග v. 10)"},
+    {"type": "footnote", "text": "2. pramādaṃ nānuyujyeta na kāmaratisaṃsatavam \napramattaḥ sadādhyāyī prāpanute paramaṃ sukhaṃ (udānavarga-(iv v. 11) \nna i pramada samayu aprati asava chayi. \napramato hi jhayatu pranoti paramu sukhu (prā.dha.) \napramadi pramodiya ma gāmarati samhamu \napramato hi jhayatu viśeṣa adhigachati (prā. dha.)", "native": "2. ප්රමාදං නානුයුජ්යෙත න කාමරතිසංසතවම් \nඅප්රමත්තඃ සදාධ්යායී ප්රාපනුතෙ පරමං සුඛං (උදානවර්ග-(iv v. 11) \nන ඉ ප්රමද සමයු අප්රති අසව ඡයි. \nඅප්රමතො හි ඣයතු ප්රනොති පරමු සුඛු (ප්රා.ධ.) \nඅප්රමදි ප්රමොදිය ම ගාමරති සම්හමු \nඅප්රමතො හි ඣයතු විශෙෂ අධිගඡති (ප්රා. ධ.)"},
+    {"type": "footnote", "text": "3. pramādamapramādena yadā nudati paṇḍitaḥ \nprajñāprasādamāruhya tvaśokaḥ śokinīṃ prajām \nparvatastha iva bhūmiṣṭhān dhīro bālānavekṣate (udāna-apramāda. v.4) \nprajñāprasādamāruyyāśovyaḥ śocato janān \nbhūmiṣṭhāniva śailasthaḥ sarvān prājñe’nupaśyati (yogabhāṣya 1 40) \npramada apramadena yada nudatī panītu. \npraña prasada aruyu aśoka śoino jana \npravataṭhova bhumaṭha dhīru bala avechati. (prā. dha. A 9. 15)", "native": "3. ප්රමාදමප්රමාදෙන යදා නුදති පණ්ඩිතඃ \nප්රඥාප්රසාදමාරුහ්ය ත්වශොකඃ ශොකිනීං ප්රජාම් \nපර්වතස්ථ ඉව භූමිෂ්ඨාන් ධීරො බාලානවෙක්ෂතෙ (උදාන-අප්රමාද. v.4) \nප්රඥාප්රසාදමාරුය්යාශොව්යඃ ශොචතො ජනාන් \nභූමිෂ්ඨානිව ශෛලස්ථඃ සර්වාන් ප්රාඥෙ’නුපශ්යති (යොගභාෂ්ය 1 40) \nප්රමද අප්රමදෙන යද නුදතී පනීතු. \nප්රඤ ප්රසද අරුයු අශොක ශොඉනො ජන \nප්රවතඨොව භුමඨ ධීරු බල අවෙඡති. (ප්රා. ධ. A 9. 15)"},
+    {"type": "footnote", "text": "4. apramatu pramateṣu suteṣu baho jagaru. \nabalaśa va bhadraśu hitva yatī sumedhasu.", "native": "4. අප්රමතු ප්රමතෙෂු සුතෙෂු බහො ජගරු. \nඅබලශ ව භද්රශු හිත්ව යතී සුමෙධසු."},
+    {"type": "footnote", "text": "5. apramādaṃ praśaṃsanti pramādo garhitaḥ sadā. \napramādena maghavān devānaṃ śreṣṭhatāṃ gataḥ (udānavarga iv v. 24) \napramadena makaha devana samidhi gatu. \napramada praśajhati pramadu garahitu sada (prā. dha. A 3.17.)", "native": "5. අප්රමාදං ප්රශංසන්ති ප්රමාදො ගර්හිතඃ සදා. \nඅප්රමාදෙන මඝවාන් දෙවානං ශ්රෙෂ්ඨතාං ගතඃ (උදානවර්ග iv v. 24) \nඅප්රමදෙන මකහ දෙවන සමිධි ගතු. \nඅප්රමද ප්රශඣති ප්රමදු ගරහිතු සද (ප්රා. ධ. A 3.17.)"},
+    {"type": "footnote", "text": "6. apramādarato bhikṣuḥ pramāde bhayadarśakaḥ \ndurgādudadharata ātamānaṃ paṅkasatta iva kuñjaraḥ (udānavarga apramāda-12)", "native": "6. අප්රමාදරතො භික්ෂුඃ ප්රමාදෙ භයදර්ශකඃ \nදුර්ගාදුදධරත ආතමානං පඞ්කසත්ත ඉව කුඤ්ජරඃ (උදානවර්ග අප්රමාද-12)"},
+    {"type": "footnote", "text": "7. apramada ratu yo hikhu pramadi bhayadarśi vā \nabhavu parihatapha nivanaseva satii. (prā. dha. B. 32)", "native": "7. අප්රමද රතු යො හිඛු ප්රමදි භයදර්ශි වා \nඅභවු පරිහතඵ නිවනසෙව සතිඉ. (ප්රා. ධ. B. 32)"}
+   ]},
+  {"pageNum": 34,
+   "entries": [
+    {"type": "heading", "text": "3. cittavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(33) phandanaṃ capalaṃ cittaṃ durakkhaṃ dunnivārayaṃ\nujuṃ karoti medhāvī usukāro’va tejanaṃ.  {1}", "level": 1},
+    {"type": "gatha", "text": "2.(34) vārijo’va thale khitto okamokata ubbhato\npariphandatidaṃ cittaṃ māradheyyaṃ pahātave. {2}", "level": 1},
+    {"type": "gatha", "text": "3.(35) dunniggahassa lahuno yatthakāmanipātino\ncittassa damatho sādhu cittaṃ dantaṃ sukhāvahaṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(36) sududdasaṃ sunipunaṃ yatthakāmanipātinaṃ\ncittaṃ rakkhetha medhāvī cittaṃ guttaṃ sukhāvahaṃ.", "level": 1},
+    {"type": "gatha", "text": "5.(37) dūraṅgamaṃ ekacaraṃ asarīraṃ guhāsayaṃ\nye cittaṃ saññamessanti mokkhanti mārabandhanā. {3}", "level": 1},
+    {"type": "gatha", "text": "6.(38) anavaṭṭhitacittassa saddhammaṃ avijānato\npariplavapasādassa paññā na paripūrati. {4}", "level": 1},
+    {"type": "gatha", "text": "7.(39) anavassutacittassa ananvāhatacetaso\npuññapāpapahīṇassa natthi jāgarato bhayaṃ. {5}", "level": 1},
+    {"type": "gatha", "text": "8.(40) kumbhūpamaṃ kāyamimaṃ viditvā nagarūpamaṃ cittamidaṃ ṭhapetvā.\nyodhetha māraṃ paññāyudhena jitañca rakkhe anivesano siyā.", "level": 1},
+    {"type": "gatha", "text": "9.(41) aciraṃ vatayaṃ kāyo paṭhaviṃ adhisessati\nchuddho apetaviññāṇo niratthaṃ’va kaliṅgaraṃ. {6}", "level": 1},
+    {"type": "gatha", "text": "10.(42) diso disaṃ yantaṃ kayirā verī vā pana verinaṃ\nmicchāpaṇihitaṃ cittaṃ pāpiyo naṃ tato kare.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. spandanaṃ capalaṃ cittaṃ durakṣaṃ durnivāraṇam \nsṛjuṃ karoti medhāvī iṣukāra iva tejanam (udānavarga-citta.8) \ndræraja drænivaraṇa. (prā.dha. A. 8)", "native": "1. ස්පන්දනං චපලං චිත්තං දුරක්ෂං දුර්නිවාරණම් \nසෘජුං කරොති මෙධාවී ඉෂුකාර ඉව තෙජනම් (උදානවර්ග-චිත්ත.8) \nද්රැරජ ද්රැනිවරණ. (ප්රා.ධ. A. 8)"},
+    {"type": "footnote", "text": "2. vārija iva sathale kṣīpatamokādoṣāt samuddhṛtaḥ \npariṣpandati teva cittaṃ māradheyaṃ prahātaveva (udānavarga V 2)", "native": "2. වාරිජ ඉව සථලෙ ක්ෂීපතමොකාදොෂාත් සමුද්ධෘතඃ \nපරිෂ්පන්දති තෙව චිත්තං මාරධෙයං ප්රහාතවෙව (උදානවර්ග V 2)"},
+    {"type": "footnote", "text": "3. dūragama ekacara aśarīra guhaśaya \nye cita sañameśati mocati marabhatana (prā.dha)", "native": "3. දූරගම එකචර අශරීර ගුහශය \nයෙ චිත සඤමෙශති මොචති මරභතන (ප්රා.ධ)"},
+    {"type": "footnote", "text": "4. anavasthita cittassa saddhammavijānataḥ \npariplavaprasādasya prajñā na paripūryate (udānavarga 31. V. 28) \nanavaṭhita vitasa (prā. dha. A. 1)", "native": "4. අනවස්ථිත චිත්තස්ස සද්ධම්මවිජානතඃ \nපරිප්ලවප්රසාදස්ය ප්රඥා න පරිපූර්යතෙ (උදානවර්ග 31. V. 28) \nඅනවඨිත විතස (ප්රා. ධ. A. 1)"},
+    {"type": "footnote", "text": "5. anavaśuta vitasa (prā. dha. A. 4)", "native": "5. අනවශුත විතස (ප්රා. ධ. A. 4)"},
+    {"type": "footnote", "text": "6. ayirena vata i kayu padhavi. siti \nruchu....... ciñāna niratha ba kaḍigaru (prā. dha. C VO 14) \n\naciraṃ vata kāyo’yaṃ pṛthivīmadhiśeṣyati \nśūnyavyapetavijñāno nirasataṃ vā kaḍaṃgaram (udāna varga. V. 35)", "native": "6. අයිරෙන වත ඉ කයු පධවි. සිති \nරුඡු....... චිඤාන නිරථ බ කඩිගරු (ප්රා. ධ. C VO 14) \n\nඅචිරං වත කායො’යං පෘථිවීමධිශෙෂ්යති \nශූන්යව්යපෙතවිඥානො නිරසතං වා කඩංගරම් (උදාන වර්ග. V. 35)"}
+   ]},
+  {"pageNum": 36,
+   "entries": [
+    {"type": "gatha", "text": "11.(43) na taṃ mātā pitā kayirā aññe vāpi ca ñātakā\nsammāpaṇihitaṃ cittaṃ seyyaso naṃ tato kare.", "level": 1},
+    {"type": "centered", "text": "cittavaggo tatiyo.", "level": 1},
+    {"type": "heading", "text": "4. pupphavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(44) ko imaṃ paṭhaviṃ vicessati{a}\n{*}yamalokañca imaṃ sadevakaṃ.\nko dhammapadaṃ sudesitaṃ\nkusalo pupphamiva pacessati", "level": 1, "native": "1.(44) කො ඉමං පඨවිං විචෙස්සති{a}\n{*}යමලොකඤ්ච ඉමං සදෙවකං.\nකො ධම්මපදං සුදෙසිතං\nකුසලො පුප්ඵමිව පචෙස්සති"},
+    {"type": "gatha", "text": "2.(45) sekho paṭhaviṃ vicessati\nyamalokañca imaṃ sadevakaṃ\nsekho dhammapadaṃ sudesitaṃ\nkusalo pupphamiva pacessati. {1}", "level": 1},
+    {"type": "gatha", "text": "3.(46) pheṇūpamaṃ kāyamimaṃ viditvā\nmarīcidhammaṃ abhisambudhāno.\nchetvāna mārassa papupphakāni{b}\nadassanaṃ maccurājassa gacche.", "level": 1, "native": "3.(46) ඵෙණූපමං කායමිමං විදිත්වා\nමරීචිධම්මං අභිසම්බුධානො.\nඡෙත්වාන මාරස්ස පපුප්ඵකානි{b}\nඅදස්සනං මච්චුරාජස්ස ගච්ඡෙ."},
+    {"type": "gatha", "text": "4.(47) pupphāni heva pacinantaṃ byāsattamanasaṃ naraṃ\nsuttaṃ gāmaṃ mahogho’va maccu ādāya gacchati. {2}", "level": 1},
+    {"type": "gatha", "text": "5.(48) pupphāni heva pacinantaṃ byāsattamanasaṃ naraṃ\natittaṃ yeva kāmesu antako kurute vasaṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "6.(49) yathāpi bhamaro pupphaṃ vaṇṇagandhaṃ aheṭhayaṃ\npaḷeti rasamādāya evaṃ gāme munī care.", "level": 1},
+    {"type": "gatha", "text": "7.(50) na paresaṃ vilomāni na paresaṃ katākataṃ\nattano’va avekkheyya katāni akatāni ca.", "level": 1},
+    {"type": "gatha", "text": "8.(51) yathāpi ruciraṃ pupphaṃ vaṇṇavantaṃ agandhakaṃ\nevaṃ subhāsitā vācā aphalā hoti akubbato.", "level": 1},
+    {"type": "gatha", "text": "9.(52) yathāpi ruciraṃ pupphaṃ vaṇṇavantaṃ sagandhakaṃ\nevaṃ subhāsitā vācā saphalā hoti pakubbato.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "*. (yamaloka ji) ita sadevaka \nko dhamapada sudeśita kuśala puṣaviva payeṣitī (prā. dha. C. 1.)", "native": "*. (යමලොක ජි) ඉත සදෙවක \nකො ධමපද සුදෙශිත කුශල පුෂවිව පයෙෂිතී (ප්රා. ධ. C. 1.)"},
+    {"type": "footnote", "text": "1. budhu pra dha..... ṣiti yamaloka ji eta sadevaka. \nbudhu dhamapada sudesita kuśala puṣaciva payeṣiti (prā. dha. C. 2.)", "native": "1. බුධු ප්ර ධ..... ෂිති යමලොක ජි එත සදෙවක. \nබුධු ධමපද සුදෙසිත කුශල පුෂචිව පයෙෂිති (ප්රා. ධ. C. 2.)"},
+    {"type": "footnote", "text": "a. vijessati iti – bahūsu", "native": "a. විජෙස්සති ඉති – බහූසු"},
+    {"type": "footnote", "text": "b. sapupphakākānīti – kesuci", "native": "b. සපුප්ඵකාකානීති – කෙසුචි"},
+    {"type": "footnote", "text": "2. supataṃ vyāghraṃ mahogho vā mṛtyurādāya gacchati. saṃvinvānakamevainaṃ kāmānamavitṛtakam. (śāntiparva.9939. mahābhārata.)", "native": "2. සුපතං ව්යාඝ්රං මහොඝො වා මෘත්යුරාදාය ගච්ඡති. සංවින්වානකමෙවෛනං කාමානමවිතෘතකම්. (ශාන්තිපර්ව.9939. මහාභාරත.)"},
+    {"type": "footnote", "text": "3. puṣpāṇiva vicinavantamanyatragatamānasam. navāpteṣu kāmeṣu mṛtyurabhyeti mānavam. (śāntiparva. 6540.mahābhārata)", "native": "3. පුෂ්පාණිව විචිනවන්තමන්යත්රගතමානසම්. නවාප්තෙෂු කාමෙෂු මෘත්යුරභ්යෙති මානවම්. (ශාන්තිපර්ව. 6540.මහාභාරත)"}
+   ]},
+  {"pageNum": 38,
+   "entries": [
+    {"type": "gatha", "text": "10.(53) yathāpi puppharāsimhā kayirā mālāguṇe bahū\nevaṃ jātena maccena kattabbaṃ kusalaṃ bahuṃ.", "level": 1},
+    {"type": "gatha", "text": "11.(54) na pupphagandho paṭivātameti na candanaṃ tagaramallikā vā\nsatañca gandho paṭivātameti sabbā disā sappuriso pavāti.", "level": 1},
+    {"type": "gatha", "text": "12.(55) candanaṃ tagaraṃ vāpi uppalaṃ atha vassikī\netesaṃ gandhajātānaṃ sīlagandho anuttaro.", "level": 1},
+    {"type": "gatha", "text": "13.(56) appamatto ayaṃ gandho yāyaṃ tagaracandanī\nyo ca sīlavataṃ gandho vāti devesu uttamo.", "level": 1},
+    {"type": "gatha", "text": "14.(57) tesaṃ sampannasīlānaṃ appamādavihārinaṃ\nsammadaññā vimuttānaṃ māro maggaṃ na vindati.", "level": 1},
+    {"type": "gatha", "text": "15.(58) yathā saṅkāradhānasmiṃ ujjhitasmiṃ mahāpathe\npadumaṃ tattha jāyetha sucigandhaṃ manoramaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "16.(59) evaṃ saṅkārabhūtesu andhabhūte puthujjane\natirocati paññāya sammāsambuddhasāvako. {2}", "level": 1},
+    {"type": "centered", "text": "pupphavaggo catuttho.", "level": 1},
+    {"type": "heading", "text": "5. bālavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(60) dīghā jāgarato ratti dīghaṃ santassa yojanaṃ\ndīgho bālānaṃ saṃsāro saddhammaṃ avijānataṃ.", "level": 1},
+    {"type": "gatha", "text": "2.(61) carañce nādhigaccheyya seyyaṃ sadisamattano\nekacariyaṃ daḷhaṃ kayirā natthi bāle sahāyatā.", "level": 1},
+    {"type": "gatha", "text": "3.(62) puttā matthi dhanammatthi iti bālo vihaññati\nattā hi attano natthi kuto puttā kuto dhanaṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(63) yo bālo maññati bālyaṃ paṇḍito vā’pi tena so\nbālo ca paṇḍitamānī sa ve bālo’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "5.(64) yāvajīvampi ce bālo paṇḍitaṃ payirupāsati.\nna so dhammaṃ vijānāti dabbī sūparasaṃ yathā.", "level": 1},
+    {"type": "gatha", "text": "6.(65) muhuttamapi ce viññū paṇḍitaṃ payirupāsati\nkhippaṃ dhammaṃ vijānāti jivhā sūparasaṃ yathā.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yadha sagara uḍasa ukdhitasa vaha partha \npadumu tatra jaea suyi gandha manoramu. (prā. dha. C 3)"},
+    {"type": "footnote", "text": "2. yadha sagha dhamā ā andhabhūte prædhijane. \nabhiotī prañai sammasabudha śavaka (prā. dha. C 4)", "native": "2. යධ සඝ ධමා ආ අන්ධභූතෙ ප්රැධිජනෙ. \nඅභිඔතී ප්රඤඉ සම්මසබුධ ශවක (ප්රා. ධ. C 4)"}
+   ]},
+  {"pageNum": 40,
+   "entries": [
+    {"type": "gatha", "text": "7.(66) caranti bālā dummedhā amitteneva attanā\nkarontā pāpakaṃ kammaṃ yaṃ hoti kaṭukapphalaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(67) na taṃ kammaṃ kataṃ sādhu yaṃ katvā anutappati\nyassa assumukho rodaṃ vipākaṃ paṭisevati.", "level": 1},
+    {"type": "gatha", "text": "9.(68) tañca kammaṃ kataṃ sādhu yaṃ katvā nānutappati\nyassa patīto sumano vipākaṃ paṭisevati.", "level": 1},
+    {"type": "gatha", "text": "10.(69) madhuvā maññati bālo yāva pāpaṃ na paccati\nyadā ca paccati pāpaṃ atha bālo dukkhaṃ nigacchati.", "level": 1},
+    {"type": "gatha", "text": "11.(70) māse māse kusaggena bālo bhuñjetha bhojanaṃ\nna so saṅkhatadhammānaṃ kalaṃ agghati soḷasiṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "12.(71) na hi pāpaṃ kataṃ kammaṃ sajju khīraṃ’va muccati\nḍahantaṃ bālamanveti bhasmacchanno’va pāvako.", "level": 1},
+    {"type": "gatha", "text": "13.(72) yāvadeva anatthāya ñattaṃ bālassa jāyati\nhanti bālassa sukkaṃsaṃ muddhamassa vipātayaṃ", "level": 1},
+    {"type": "gatha", "text": "14.(73) asataṃ bhāvanamiccheyya purekkhārañca bhikkhusu\nāvāsesu ca issariyaṃ pūjā parakulesu ca.", "level": 1},
+    {"type": "gatha", "text": "15.(74) mameva kataṃ maññantu gihī pabbajitā ubho\nmameva ativasā assu kiccākiccesu kismici\niti bālassa saṃkappo icchā māno ca vaḍḍhati.", "level": 1},
+    {"type": "gatha", "text": "16.(75) aññā hi lābhūpanisā aññā nibbānagāminī\nevametaṃ abhiññāya bhikkhu buddhassa sāvako\nsakkāraṃ nābhinandeyya vivekamanubrūhaye.", "level": 1},
+    {"type": "centered", "text": "bālavaggo pañcamo.", "level": 1},
+    {"type": "heading", "text": "6. paṇḍitavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(76) nidhīnaṃ’va pavattāraṃ yaṃ passe vajjadassinaṃ\nniggayhavādiṃ medhāviṃ tādisaṃ paṇḍitaṃ bhaje\ntādisaṃ bhajamānassa seyyo hoti na pāpiyo.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. māse māse kuśāgreṇa bāle bhuṃjeta bhojanam \nna so buddhe prasādasya kalāmarghati ṣoḍaśim. (mahāvastu iii 436 piṭa) \nmasi masi sahasena yaea śatena ca \nneva sahasa dhamesu kala amaviti ṣoḍaśi. (prā. ba. c. 14)", "native": "1. මාසෙ මාසෙ කුශාග්රෙණ බාලෙ භුංජෙත භොජනම් \nන සො බුද්ධෙ ප්රසාදස්ය කලාමර්ඝති ෂොඩශිම්. (මහාවස්තු iii 436 පිට) \nමසි මසි සහසෙන යඑඅ ශතෙන ච \nනෙව සහස ධමෙසු කල අමවිති ෂොඩශි. (ප්රා. බ. c. 14)"}
+   ]},
+  {"pageNum": 42,
+   "entries": [
+    {"type": "gatha", "text": "2.(77) ovadeyyānusāseyya asabbhā ca nivāraye\nsataṃ hi so piyo hoti asataṃ hoti appiyo.", "level": 1},
+    {"type": "gatha", "text": "3.(78) na bhaje pāpake mitte na bhaje purisādhame.\nbhajetha mitte kalyāṇe bhajetha purisuttame.", "level": 1},
+    {"type": "gatha", "text": "4.(79) dhammapīti sukhaṃ seti vippasannena cetasā\nariyappavedite dhamme sadā ramati paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "5.(80) udakaṃ hi nayanti nettikā usukārā namayanti tejanaṃ\ndāruṃ namayanti tacchakā attānaṃ damayanti paṇḍitā.", "level": 1},
+    {"type": "gatha", "text": "6.(81) selo yathā ekaghano vātena na samīrati\nevaṃ nindāpasaṃsāsu na samiñjanti paṇḍitā.", "level": 1},
+    {"type": "gatha", "text": "7.(82) yathāpi rahado gambhīro vippasanno anāvilo\nevaṃ dhammāni sutvāna vippasīdanti paṇḍitā.", "level": 1},
+    {"type": "gatha", "text": "8.(83) sabbattha ve sappurisā cajanti na kāmakāmā lapayanti santo\nsukhena phuṭṭhā atha vā dukhena noccāvacaṃ paṇḍitā dassayanti.", "level": 1},
+    {"type": "gatha", "text": "9.(84) na attahetu na parassa hetu\nna puttamicche na dhanaṃ na raṭṭhaṃ\nna iccheyya adhammena samiddhimattano\nsa sīlavā paññavā dhammiko siyā. {1}", "level": 1},
+    {"type": "gatha", "text": "10.(85) appakā te manussesu ye janā pāragāmino\nathāyaṃ itarā pajā tīramevānudhāvati.", "level": 1},
+    {"type": "gatha", "text": "11.(86) ye ca kho sammadakkhāte dhamme dhammānuvattino\nte janā pāramessanti maccudheyyaṃ suduttaraṃ.", "level": 1},
+    {"type": "gatha", "text": "12.(87) kaṇhaṃ dhammaṃ vippahāya sukkaṃ bhāvetha paṇḍito\nokā anokaṃ āgamma viveke yattha dūramaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yo at ma hetu na parasa hetu. \npavani kamani samayare a. \nna ijia adhamena samidhi atmano. \nsa śīlava panitu dhammiho sia. (prā. dha. c. 26)", "native": "1. යො අත් ම හෙතු න පරස හෙතු. \nපවනි කමනි සමයරෙ අ. \nන ඉජිඅ අධමෙන සමිධි අත්මනො. \nස ශීලව පනිතු ධම්මිහො සිඅ. (ප්රා. ධ. c. 26)"}
+   ]},
+  {"pageNum": 44,
+   "entries": [
+    {"type": "gatha", "text": "13.(88) tatrābhiratimiccheyya hitvā kāme akiñcano\npariyodapeyya attānaṃ cittaklesehi paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "14.(89) yesaṃ sambodhiaṅgesu sammā cittaṃ subhāvitaṃ\nādānapaṭinissagge anupādāya ye ratā\nkhīṇāsavā jutimanto te loke parinibbutā.", "level": 1},
+    {"type": "centered", "text": "paṇḍitavaggo chaṭṭho.", "level": 1},
+    {"type": "heading", "text": "7. arahantavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(90) gataddhino visokassa vippamuttassa sabbadhi\nsabbaganthappahīṇassa pariḷāho na vijjati.", "level": 1},
+    {"type": "gatha", "text": "2.(91) uyyuñjanti satimanto na nikete ramanti te\nhaṃsā’va pallalaṃ hitvā okamokaṃ jahanti te.", "level": 1},
+    {"type": "gatha", "text": "3.(92) yesaṃ sannicayo natthi ye pariññātabhojanā\nsuññato animitto ca vimokkho yesa gocaro\nākāse’va sakuntānaṃ gati tesaṃ durannayā.", "level": 1},
+    {"type": "gatha", "text": "4.(93) yassāsavā parikkhīṇā āhāre ca anissito\nsuññato animitto ca vimokkho yassa gocaro\nākāse’va sakuntānaṃ padaṃ tassa durannayaṃ.", "level": 1},
+    {"type": "gatha", "text": "5.(94) yassindriyāni samathaṃ gatāni\nassā yathā sārathinā sudantā\npahīṇamānassa anāsavassa\ndevā’pi tassa pihayanti tādino.", "level": 1},
+    {"type": "gatha", "text": "6.(95) paṭhavisamo no virujjhati indakhīlūpamo tādi subbato\nrahado’va apetakaddamo saṃsārā na bhavanti tādino.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 46,
+   "entries": [
+    {"type": "gatha", "text": "7.(96) santaṃ tassa manaṃ hoti santā vācā ca kamma ca\nsammadaññā vimuttassa upasantassa tādino.", "level": 1},
+    {"type": "gatha", "text": "8.(97) assaddho akataññū ca sandhicchedo ca yo naro\nhatāvakāso vantāso sa ve uttamaporiso.", "level": 1},
+    {"type": "gatha", "text": "9.(98) gāme vā yadi vā raññe ninne vā yadi vā thale\nyatthārahanto viharanti taṃ bhūmiṃ rāmaṇeyyakaṃ.", "level": 1},
+    {"type": "gatha", "text": "10.(99) ramaṇīyāni araññāni yattha na ramatī jano\nvītarāgā ramissanti na te kāmagavesino.", "level": 1},
+    {"type": "centered", "text": "arahantavaggo sattamo.", "level": 1},
+    {"type": "heading", "text": "8. sahassavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(100) sahassamapi ce vācā anatthapadasaṃhitā\nekaṃ atthapadaṃ seyyo yaṃ sutvā upasammati. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(101) sahassamapi ce gāthā anatthapadasaṃhitā\nekaṃ gāthāpadaṃ seyyo yaṃ sutvā upasammati. {2}", "level": 1},
+    {"type": "gatha", "text": "3.(102) yo ce gāthāsataṃ bhāse anatthapadasaṃhitaṃ\nekaṃ dhammapadaṃ seyyo yaṃ sutvā upasammati. {3}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sahasumapi vācānāmanaphapadasaṃhitā \nekā aphavatī śreyā yaṃ śrætvā upaśāmyatī (mahāvastu 3. 436 piṭa) \nsahasa bi ya vaśana anatha pada sahita \neka gadha pada ṣebha ya ṣutva uvaśamati (prā. dhā. c. 72)", "native": "1. සහසුමපි වාචානාමනඵපදසංහිතා \nඑකා අඵවතී ශ්රෙයා යං ශ්රැත්වා උපශාම්යතී (මහාවස්තු 3. 436 පිට) \nසහස බි ය වශන අනථ පද සහිත \nඑක ගධ පද ෂෙභ ය ෂුත්ව උවශමති (ප්රා. ධා. c. 72)"},
+    {"type": "footnote", "text": "2. sahasramapi gāthānāmanaphapadasaṃhitā \nekā aphavatī śreyā yaṃ śrætvā upaśāmyati. (mahāvastu 3. 436 piṭa)", "native": "2. සහස්රමපි ගාථානාමනඵපදසංහිතා \nඑකා අඵවතී ශ්රෙයා යං ශ්රැත්වා උපශාම්යති. (මහාවස්තු 3. 436 පිට)"},
+    {"type": "footnote", "text": "3. ja gadha śata bhaṣe anata pada sahita. \neka gadha pada ṣebho ya ṣūtva uvaśamati. (prā. dha. c. 10)", "native": "3. ජ ගධ ශත භෂෙ අනත පද සහිත. \nඑක ගධ පද ෂෙභො ය ෂූත්ව උවශමති. (ප්රා. ධ. c. 10)"}
+   ]},
+  {"pageNum": 48,
+   "entries": [
+    {"type": "gatha", "text": "4.(103) yo sahassaṃ sahassena saṅgāme mānuse jine\nekañca jeyya attānaṃ sa ve saṅgāmajuttamo. {1}", "level": 1},
+    {"type": "gatha", "text": "5.(104) attā have jitaṃ seyyo yā cāyaṃ itarā pajā\nattadantassa posassa niccaṃ saññatacārino.", "level": 1},
+    {"type": "gatha", "text": "6.(105) neva devo na gandhabbo na māro saha brahmunā\njitaṃ apajitaṃ kayirā tathārūpassa jantuno.", "level": 1},
+    {"type": "gatha", "text": "7.(106) māse māse sahassena yo yajetha sataṃ samaṃ\nekañca bhāvitattānaṃ muhuttamapi pūjaye\nsā yeva pūjanā seyyā, yañce vassasataṃ hutaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "8.(107) yo ca vassasataṃ jantu aggiṃ paricare vane\nekañca bhāvitattānaṃ muhuttamapi pūjaye\nsā yeva pūjanā seyyā yañce vassasataṃ hutaṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "9.(108) yaṃ kiñci yiṭṭhaṃ va hutaṃ va loke\nsaṃvaccharaṃ yajetha puññapekkho\nsabbampi taṃ na catubhāgameti\nabhivādanā ujjugatesu seyyā. {4}", "level": 1},
+    {"type": "gatha", "text": "10.(109) abhivādanasīlissa niccaṃ vaddhāpacāyino\ncattāro dhammā vaḍḍhanti āyu vaṇṇo sukhaṃ balaṃ. {5}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yo śatāni sahasrāṇāṃ saṃgrāme manujān jayet. \nyo caikaṃ jayedātamānaṃ sa vai saṃgrāmajīdavaraḥ (mahāvastu 3, 436 piṭa) \nyo sahasa sahasanī sagamī manuṣa jīni. \neka ji...... atamana so ho sagamu utamu (prā. dha. c. 6)", "native": "1. යො ශතානි සහස්රාණාං සංග්රාමෙ මනුජාන් ජයෙත්. \nයො චෛකං ජයෙදාතමානං ස වෛ සංග්රාමජීදවරඃ (මහාවස්තු 3, 436 පිට) \nයො සහස සහසනී සගමී මනුෂ ජීනි. \nඑක ජි...... අතමන සො හො සගමු උතමු (ප්රා. ධ. c. 6)"},
+    {"type": "footnote", "text": "2. varṣe varṣeśvamedhena yo yajate śataṃ samāḥ \nmāṃsāni ca na bādedyasatayoḥ puṇyaphalaṃ samam. (manu. v. 53) \nyo yajena sahasrāṇāṃ māse māse śatāśatam \nna so buddhe prasādasya kalāmarghati ṣoḍaśim. (mahāvastu 3. 436 piṭa) \nmasi masi sahasina yo yaeva śatena ca \nnevi budhi prasadasa kala aveti ṣoḍaśa. (prā. dha.)", "native": "2. වර්ෂෙ වර්ෂෙශ්වමෙධෙන යො යජතෙ ශතං සමාඃ \nමාංසානි ච න බාදෙද්යසතයොඃ පුණ්යඵලං සමම්. (මනු. v. 53) \nයො යජෙන සහස්රාණාං මාසෙ මාසෙ ශතාශතම් \nන සො බුද්ධෙ ප්රසාදස්ය කලාමර්ඝති ෂොඩශිම්. (මහාවස්තු 3. 436 පිට) \nමසි මසි සහසින යො යඑව ශතෙන ච \nනෙවි බුධි ප්රසදස කල අවෙති ෂොඩශ. (ප්රා. ධ.)"},
+    {"type": "footnote", "text": "3. yo ca varṣaśataṃ jivedaganiṃ paricaranśacaret \npatrāhāro chamāvāsī karonto vividhaṃ tapam. \nyaśvaikaṃ bhāvitātmānaṃ muhūrtamapi pūjayet \nsa ekā pūjanā śreyo na ca varṣaśataṃ hutam (mahāvastu 3. 436 piṭa) \nya ja vaṣa śata jatu agi pariyara vane \n........ sa pi telena diva ratra atadrita \neka ji bhavitatmana muhūtaviva puae \nsayeva puyana ṣebha yajī vaṣa śata hotu. (prā. dha. C. 20, 21)", "native": "3. යො ච වර්ෂශතං ජිවෙදගනිං පරිචරන්ශචරෙත් \nපත්රාහාරො ඡමාවාසී කරොන්තො විවිධං තපම්. \nයශ්වෛකං භාවිතාත්මානං මුහූර්තමපි පූජයෙත් \nස එකා පූජනා ශ්රෙයො න ච වර්ෂශතං හුතම් (මහාවස්තු 3. 436 පිට) \nය ජ වෂ ශත ජතු අගි පරියර වනෙ \n........ ස පි තෙලෙන දිව රත්ර අතද්රිත \nඑක ජි භවිතත්මන මුහූතවිව පුඅඑ \nසයෙව පුයන ෂෙභ යජී වෂ ශත හොතු. (ප්රා. ධ. C. 20, 21)"},
+    {"type": "footnote", "text": "4. yat kiṃvidiṣṭaṃ ca hutaṃ ca loke \nsaṃvattaraṃ yajati puṇyaprekṣo \nsarvaṃ hi taṃ na caturbhāgameti \nabhivādanaṃ ujjugateṣu śreyami. (mahāvastu 3. 436 piṭa) \nya kiji yiṭha va hota va loke. \n........................................................... \n........................................................... \nabhivadana ujukateṣu ṣiho (prā. dha. C. 22)", "native": "4. යත් කිංවිදිෂ්ටං ච හුතං ච ලොකෙ \nසංවත්තරං යජති පුණ්යප්රෙක්ෂො \nසර්වං හි තං න චතුර්භාගමෙති \nඅභිවාදනං උජ්ජුගතෙෂු ශ්රෙයමි. (මහාවස්තු 3. 436 පිට) \nය කිජි යිඨ ව හොත ව ලොකෙ. \n........................................................... \n........................................................... \nඅභිවදන උජුකතෙෂු ෂිහො (ප්රා. ධ. C. 22)"},
+    {"type": "footnote", "text": "5. abhivādanaśīlasya nityaṃ vṛdedhāpasevinaḥ \ncatvāri sampravarṭhante āyurvidyā yaśo balam. (manusmṛti 2.121) \nadhivadanaśilisa nica vṛḍhavasayino \ncatvari tasa vardhati ayo kīrti subha bala. (prā. dha. C. 34.)", "native": "5. අභිවාදනශීලස්ය නිත්යං වෘදෙධාපසෙවිනඃ \nචත්වාරි සම්ප්රවර්ඨන්තෙ ආයුර්විද්යා යශො බලම්. (මනුස්මෘති 2.121) \nඅධිවදනශිලිස නිච වෘඪවසයිනො \nචත්වරි තස වර්ධති අයො කීර්ති සුභ බල. (ප්රා. ධ. C. 34.)"}
+   ]},
+  {"pageNum": 50,
+   "entries": [
+    {"type": "gatha", "text": "11.(110) yo ca vassasataṃ jīve dussīlo asamāhito\nekāhaṃ jīvitaṃ seyyo sīlavantassa jhāyino. {1}", "level": 1},
+    {"type": "gatha", "text": "12.(111) yo ca vassasataṃ jīve duppañño asamāhito\nekāhaṃ jīvitaṃ seyyo paññavantassa jhāyino.", "level": 1},
+    {"type": "gatha", "text": "13.(112) yo ce vassasataṃ jīve kusīto hīnavīriyo\nekāhaṃ jīvitaṃ seyyo viriyamārabhato daḷhaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "14.(113) yo ce vassasataṃ jīve apassaṃ udayavyayaṃ\nekāhaṃ jīvitaṃ seyyo passato udayavyayaṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "15.(114) yo ce vassasataṃ jīve apassaṃ amataṃ padaṃ\nekāhaṃ jīvitaṃ seyyo passato amataṃ padaṃ. {4}", "level": 1},
+    {"type": "gatha", "text": "16.(115) yo ce vassasataṃ jīve, apassaṃ dhammamuttamaṃ\nekāhaṃ jīvitaṃ seyyo passato dhammamuttamaṃ. {5}", "level": 1},
+    {"type": "centered", "text": "sahassavaggo aṭṭhamo.", "level": 1},
+    {"type": "heading", "text": "9. pāpavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(116) abhittharetha{*} kalyāṇe pāpā cittaṃ nivāraye\ndandhaṃ hi karoto puññaṃ pāpasmiṃ ramatī mano.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yo ca varṣaśataṃ jivedaduḥśīlo asamāhitaḥ \nekāhaṃ jīvitaṃ śreyaḥ śīlavantasya dhyāyato. (mahāvastu 3. 436 piṭa)", "native": "1. යො ච වර්ෂශතං ජිවෙදදුඃශීලො අසමාහිතඃ \nඑකාහං ජීවිතං ශ්රෙයඃ ශීලවන්තස්ය ධ්යායතො. (මහාවස්තු 3. 436 පිට)"},
+    {"type": "footnote", "text": "2. yo ca varṣaśataṃ jivet kuśido hīnavīryyavān \nekāhaṃ jīvitaṃ śreyaḥ śīlavantasya dhyāyato. (mahāvastu 3. 436 piṭa) \nya ji vaṣa śata jivi kusidhu hinaviriyava \nmuhutu jīvita ṣeha viriya arahato dāḍha. (prā. dha. C 17)", "native": "2. යො ච වර්ෂශතං ජිවෙත් කුශිදො හීනවීර්ය්යවාන් \nඑකාහං ජීවිතං ශ්රෙයඃ ශීලවන්තස්ය ධ්යායතො. (මහාවස්තු 3. 436 පිට) \nය ජි වෂ ශත ජිවි කුසිධු හිනවිරියව \nමුහුතු ජීවිත ෂෙහ විරිය අරහතො දාඪ. (ප්රා. ධ. C 17)"},
+    {"type": "footnote", "text": "3. yo ca....... apaśyaṃ udayavyayam \n....... paśyato udayavyayam. (mahāvastu 3. 436 piṭa) \nya ji vaṣa śata jivi apaśu udakavaya \nmuhuta jivita ṣehu paśato udakavaya. (prā. dha C 18)", "native": "3. යො ච....... අපශ්යං උදයව්යයම් \n....... පශ්යතො උදයව්යයම්. (මහාවස්තු 3. 436 පිට) \nය ජි වෂ ශත ජිවි අපශු උදකවය \nමුහුත ජිවිත ෂෙහු පශතො උදකවය. (ප්රා. ධ C 18)"},
+    {"type": "footnote", "text": "4. yo ca....... apaśyaṃ amātaṃ padam \n......... paśyato amātaṃ padam. (mahāvastu. 3. 436 piṭa)", "native": "4. යො ච....... අපශ්යං අමාතං පදම් \n......... පශ්යතො අමාතං පදම්. (මහාවස්තු. 3. 436 පිට)"},
+    {"type": "footnote", "text": "5. yo ca ......... apaśyaṃ dhammuttamam \n...... paśyato dhammamuttamam. (mahāvastu 3. 436 piṭa) \nya ja vaṣa śata jīvi apaśu dhamu utamu \nmuhuta jīvita sehu paśatu dhamu utamu. (prā. dha. G. 19)", "native": "5. යො ච ......... අපශ්යං ධම්මුත්තමම් \n...... පශ්යතො ධම්මමුත්තමම්. (මහාවස්තු 3. 436 පිට) \nය ජ වෂ ශත ජීවි අපශු ධමු උතමු \nමුහුත ජීවිත සෙහු පශතු ධමු උතමු. (ප්රා. ධ. G. 19)"},
+    {"type": "footnote", "text": "*. abhittharetha – bahūsu"}
+   ]},
+  {"pageNum": 52,
+   "entries": [
+    {"type": "gatha", "text": "2.(117) pāpaṃ ce puriso kayirā na taṃ kayirā punappunaṃ\nna tamhi chandaṃ kayirātha dukkho pāpassa uccayo.", "level": 1},
+    {"type": "gatha", "text": "3.(118) puññaṃ ce puriso kayirā kayirāthetaṃ punappunaṃ\ntamhi chandaṃ kayirātha sukho puññassa uccayo.", "level": 1},
+    {"type": "gatha", "text": "4.(119) pāpo’pi passati bhadraṃ yāva pāpaṃ na paccati\nyadā ca paccati pāpaṃ atha pāpo pāpāni passati.", "level": 1},
+    {"type": "gatha", "text": "5.(120) bhadro’pi passati pāpaṃ yāva bhadraṃ na paccati\nyadā ca paccati bhadraṃ atha bhadro bhadrāni passati.", "level": 1},
+    {"type": "gatha", "text": "6.(121) mā’pamaññetha pāpassa na mantaṃ āgamissati\nudabindunipātena udakumbho’pi pūrati\npūrati bālo pāpassa thokathokampi ācinaṃ.", "level": 1},
+    {"type": "gatha", "text": "7.(122) mā’pamaññetha puññassa na maṃ taṃ āgamissati\nudabindunipātena udakumbho’pi pūrati.\npūrati dhīro puññassa thokathokampi ācinaṃ.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 54,
+   "entries": [
+    {"type": "gatha", "text": "8.(123) vāṇijo’va bhayaṃ maggaṃ appasattho mahaddhano\nvisaṃ jīvitukāmo’va pāpāni parivajjaye.", "level": 1},
+    {"type": "gatha", "text": "9.(124) pāṇimhi ce vaṇo nāssa hareyya pāṇinā visaṃ\nnābbaṇaṃ visamanveti natthi pāpaṃ akubbato.", "level": 1},
+    {"type": "gatha", "text": "10.(125) yo appaduṭṭhassa narassa dussati\nsuddhassa posassa anaṅgaṇassa\ntameva bālaṃ pacceti pāpaṃ\nsukhumo rajo paṭivātaṃ’va khitto.", "level": 1},
+    {"type": "gatha", "text": "11.(126) gabbhameke’papajjanti nirayaṃ pāpakammino\nsaggaṃ sugatino yanti parinibbanti anāsavā. {1}", "level": 1},
+    {"type": "gatha", "text": "12.(127) na antalikkhe na samuddamajjhe\nna pabbatānaṃ vivaraṃ pavissa\nna vijjatī so jagatippadeso\nyatthaṭṭhito mucceyya pāpakammā. {2}", "level": 1},
+    {"type": "gatha", "text": "13.(128) na antalikkhe na samuddamajjhe\nna pabbatānaṃ vivaraṃ pavissa\nna vijjati so jagatippadeso\nyatthaṭṭhitaṃ nappasahetha maccu.", "level": 1},
+    {"type": "centered", "text": "pāpavaggo navamo.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. narakaṃ pāpakarmāṇaḥ kṛtapuṇyasatu svargatim (udānavarga v. 24)", "native": "1. නරකං පාපකර්මාණඃ කෘතපුණ්යසතු ස්වර්ගතිම් (උදානවර්ග v. 24)"},
+    {"type": "footnote", "text": "2. na cāntarīkṣe na samudāmadhye \nna parvatānāṃ vividhapradeśe \nna mātṛmūrdhani pradhṛtasatthāṅke \ntyakatuṃ kṣamaḥ karma kṛtaṃ naro hi. (garuḍapurāṇa adhyaya. 113-20)", "native": "2. න චාන්තරීක්ෂෙ න සමුදාමධ්යෙ \nන පර්වතානාං විවිධප්රදෙශෙ \nන මාතෘමූර්ධනි ප්රධෘතසත්ථාඞ්කෙ \nත්යකතුං ක්ෂමඃ කර්ම කෘතං නරො හි. (ගරුඩපුරාණ අධ්යය. 113-20)"}
+   ]},
+  {"pageNum": 56,
+   "entries": [
+    {"type": "heading", "text": "10. daṇḍavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(129) sabbe tasanti daṇḍassa sabbe bhāyanti maccuno\nattānaṃ upamaṃ katvā na haneyya na ghātaye. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(130) sabbe tasanti daṇḍassa sabbesaṃ jīvitaṃ piyaṃ.\nattānaṃ upamaṃ katvā na haneyya na ghātaye.", "level": 1},
+    {"type": "gatha", "text": "3.(131) sukhakāmāni bhūtāni yo daṇḍena vihiṃsati\nattano sukhamesāno pecca so na labhate sukhaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "4.(132) sukhakāmāni bhūtāni yo daṇḍena na hiṃsati\nattano sukhamesāno pecca so labhate sukhaṃ.", "level": 1},
+    {"type": "gatha", "text": "5.(133) mā’voca pharusaṃ kañci vuttā paṭivadeyyu taṃ\ndukkhā hi sārambhakathā paṭidaṇḍā phuseyyu taṃ.", "level": 1},
+    {"type": "gatha", "text": "6.(134) sa ce neresi attānaṃ kaṃso upahato yathā\nesa patto’si nibbānaṃ sārambho te na vijjati.", "level": 1},
+    {"type": "gatha", "text": "7.(135) yathā daṇḍena gopālo gāvo pāceti gocaraṃ\nevaṃ jarā ca maccu ca āyuṃ pācenti pāṇinaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(136) atha pāpāni kammāni karaṃ bālo na bujjhati\nsehi kammehi dummedho aggidaḍḍho’va tappati.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. prāṇā yathātamano’bhīṣṭā bhūtānāmpi te tathā \nāteml̥pamyena bhūteṣū dayāṃ kurvanti sādhavaḥ (hitopadeśa. 1. 2)", "native": "1. ප්රාණා යථාතමනො’භීෂ්ටා භූතානාම්පි තෙ තථා \nආතෙමෟපම්යෙන භූතෙෂූ දයාං කුර්වන්ති සාධවඃ (හිතොපදෙශ. 1. 2)"},
+    {"type": "footnote", "text": "2. ahiṃsakāni bhūtāni daṇḍena vitihanti yaḥ \nātmanaḥ sukhamicchan sa pretya naiva sukhī bhavet. (mahābhārata 13.5565)\nyo’hiṃsakāni bhūtāni hinasatyātmasukhecchayā \nsa jīvaṃśava mṛtaśaicva na kvavit sukhamedhate. (manusmṛti. 5. 45)", "native": "2. අහිංසකානි භූතානි දණ්ඩෙන විතිහන්ති යඃ \nආත්මනඃ සුඛමිච්ඡන් ස ප්රෙත්ය නෛව සුඛී භවෙත්. (මහාභාරත 13.5565)\nයො’හිංසකානි භූතානි හිනසත්යාත්මසුඛෙච්ඡයා \nස ජීවංශව මෘතශෛච්ව න ක්වවිත් සුඛමෙධතෙ. (මනුස්මෘති. 5. 45)"}
+   ]},
+  {"pageNum": 58,
+   "entries": [
+    {"type": "gatha", "text": "9.(137) yo daṇḍena adaṇḍesu appaduṭṭhesu dussati\ndasannamaññataraṃ ṭhānaṃ khippameva nigacchati.", "level": 1},
+    {"type": "gatha", "text": "10.(138) vedanaṃ pharusaṃ jāniṃ sarīrassa ca bhedanaṃ\ngarukaṃ vāpi ābādhaṃ cittakkhepaṃ va pāpuṇe.", "level": 1},
+    {"type": "gatha", "text": "11.(139) rājato vā upassaggaṃ abbhakkhānaṃ va dāruṇaṃ\nparikkhayaṃ va ñātīnaṃ bhogānaṃ va pabhaṅguraṃ.", "level": 1},
+    {"type": "gatha", "text": "12.(140) atha vāssa agārāni aggi ḍahati pāvako\nkāyassa bhedā duppañño nirayaṃ so upapajjati.", "level": 1},
+    {"type": "gatha", "text": "13.(141) na naggacariyā na jaṭā na paṅkā\nnānāsakā thaṇḍilasāyikā vā\nrājo ca jallaṃ ukkuṭikappadhānaṃ\nsodhenti maccaṃ avitiṇṇakaṅkhaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "14.(142) alaṅkato ce’pi samaṃ careyya\nsanto danto niyato brahmacārī\nsabbesu bhūtesu nidhāya daṇḍaṃ\nso brāhmaṇo so samaṇo sa bhikkhu. {2}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. na naganacaryyā na jaṭā na paṅko \nnānāśanaṃ sathaṇḍilaśāyikā vā \nna rajomalaṃ notkuṭukapradhānaṃ \nviśodhayenemāhaviśīrṇakāṃkṣam. (divyāvadāna)", "native": "1. න නගනචර්ය්යා න ජටා න පඞ්කො \nනානාශනං සථණ්ඩිලශායිකා වා \nන රජොමලං නොත්කුටුකප්රධානං \nවිශොධයෙනෙමාහවිශීර්ණකාංක්ෂම්. (දිව්යාවදාන)"},
+    {"type": "footnote", "text": "2. alagito ya vi care a dhamu \ndatu śatu sañatu brammayari \nsavisu bhutesu nihai dana \nso bramaṇo so samaṇo so bhikhu. (prā, dha. B. 39) \n\nalaṃkṛtaśvāpi carena dharmaṃ \ndāntendriyaḥ śāntaḥ saṃyato brahmacārī \nsavēṣū bhūteṣu nidhāya daṇḍaṃ \nsa brāhmaṇaḥ sa śramaṇaḥ sa bhikṣuḥ. (divyāvadāna)", "native": "2. අලගිතො ය වි චරෙ අ ධමු \nදතු ශතු සඤතු බ්රම්මයරි \nසවිසු භුතෙසු නිහඉ දන \nසො බ්රමණො සො සමණො සො භිඛු. (ප්රා, ධ. B. 39) \n\nඅලංකෘතශ්වාපි චරෙන ධර්මං \nදාන්තෙන්ද්රියඃ ශාන්තඃ සංයතො බ්රහ්මචාරී \nසවේෂූ භූතෙෂු නිධාය දණ්ඩං \nස බ්රාහ්මණඃ ස ශ්රමණඃ ස භික්ෂුඃ. (දිව්යාවදාන)"}
+   ]},
+  {"pageNum": 60,
+   "entries": [
+    {"type": "gatha", "text": "15.(143) hirīnisedho puriso koci lokasmiṃ vijjati\nyo nindaṃ apabodhati asso bhadro kasāmiva.", "level": 1},
+    {"type": "gatha", "text": "16.(144) asso yathā bhadro kasāniviṭṭho\nātāpino saṃvegino bhavātha\nsaddhāya sīlena ca vīriyena ca\nsamādhinā dhammavinicchayena ca\nsampannavijjācaraṇā patissatā\npahassatha dukkhamidaṃ anappakaṃ.", "level": 1},
+    {"type": "gatha", "text": "17.(145) udakaṃ hi nayanti nettikā usukārā namayanti tejanaṃ\ndāruṃ namayanti tacchakā attānaṃ damayanti subbatā.", "level": 1},
+    {"type": "centered", "text": "daṇḍavaggo dasamo.", "level": 1},
+    {"type": "heading", "text": "11. jarāvaggo", "level": 1},
+    {"type": "gatha", "text": "1.(146) ko nu hāso kimānando niccaṃ pajjalite sati\nandhakārena onaddhā padīpaṃ na gavessatha. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(147) passa cittakataṃ bimbaṃ arukāyaṃ samussitaṃ\nāturaṃ bahusaṅkappaṃ yassa natthi dhuvaṃ ṭhiti.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. kā nu krīḍā kā nu rati evaṃ prajvalite sadā \nandhakāre ‘samin prakṣiptā pradīpaṃ na gaveṣata. \nko nu harṣo konu ānando evaṃ prajvalite sadā \nandhakāre, samin prakṣiptā ālokaṃ na prakāśaye. (mahāvastu. 3. 376 piṭa)", "native": "1. කා නු ක්රීඩා කා නු රති එවං ප්රජ්වලිතෙ සදා \nඅන්ධකාරෙ ‘සමින් ප්රක්ෂිප්තා ප්රදීපං න ගවෙෂත. \nකො නු හර්ෂො කොනු ආනන්දො එවං ප්රජ්වලිතෙ සදා \nඅන්ධකාරෙ, සමින් ප්රක්ෂිප්තා ආලොකං න ප්රකාශයෙ. (මහාවස්තු. 3. 376 පිට)"}
+   ]},
+  {"pageNum": 62,
+   "entries": [
+    {"type": "gatha", "text": "3.(148) parijiṇṇamidaṃ rūpaṃ roganiḍḍhaṃ pabhaṅguraṃ\nbhijjati pūtisandeho maraṇantaṃ hi jīvitaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "4.(149) yānimāni apatthāni alāpūneva sārade\nkāpotakāni aṭṭhīni tāni disvāna kā rati. {2}", "level": 1},
+    {"type": "gatha", "text": "5.(150) aṭṭhīnaṃ nagaraṃ kataṃ maṃsalohitalepanaṃ\nyattha jarā ca maccu ca māno makkho ca ohito. {3}", "level": 1},
+    {"type": "gatha", "text": "6.(151) jīranti ve rājarathā sucittā\natho sarīrampi jaraṃ upeti\nsatañca dhammo na jaraṃ upeti\nsanto have sabbhi pavedayanti. {4}", "level": 1},
+    {"type": "gatha", "text": "7.(152) appassutāyaṃ puriso balivaddo’va jīrati.\nmaṃsāni tassa vaḍḍhanti paññā tassa na vaḍḍhati.", "level": 1},
+    {"type": "gatha", "text": "8.(153) anekajāti saṃsāraṃ sandhāvissaṃ anibbisaṃ\ngahakārakaṃ gavesanto dukkhā jāti punappunaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. parijīṇimidaṃ rūpaṃ roganiddhaṃ prabhaḍbhuram \nbhidyāte pūti sandehaṃ maraṇāntaṃ hi jīvitam. (udānavarga V 34) \nparijinamida ru rovu a niḍa prabhaguno \nbheṃsiti............ (prā. dha. C VO 3)"},
+    {"type": "footnote", "text": "2. yānimānyapaviddhāni vikṣiptāni diśo daśa. \nkapotavarṇānyasthini tāni dṛṣṭevha kā ratiṃ. (divyāvadāna - 561 piṭa) \nimāniyānyupasthāni alākhuriva sārade \nśaṃkhavarṇāni śīrṣāṇi tāni dṛṣṭevaha kā rati. (divyāvadāna 561 piṭa) \nyani mani prabhaguni vicitani diśo diśa \nkavotaka aṭhini tani diṣṭaha ka rati. (prā. dha. C VO 16)", "native": "2. යානිමාන්යපවිද්ධානි වික්ෂිප්තානි දිශො දශ. \nකපොතවර්ණාන්යස්ථිනි තානි දෘෂ්ටෙව්හ කා රතිං. (දිව්යාවදාන - 561 පිට) \nඉමානියාන්යුපස්ථානි අලාඛුරිව සාරදෙ \nශංඛවර්ණානි ශීර්ෂාණි තානි දෘෂ්ටෙවහ කා රති. (දිව්යාවදාන 561 පිට) \nයනි මනි ප්රභගුනි විචිතනි දිශො දිශ \nකවොතක අඨිනි තනි දිෂ්ටහ ක රති. (ප්රා. ධ. C VO 16)"},
+    {"type": "footnote", "text": "3. asthisthū naṃ syāyuyutaṃ māṃsaśoṇitalepanam \ncarmācanaddhaṃ durganḍi pūrṇaṃ mūtra puriṣayoḥ \njarāśokasamāviṣṭaṃ rogāyatanamāturam \nrajasvalamatityaṃ va bhūtāvāsmidaṃ tyajet. (manusmṛti. VI. 77)", "native": "3. අස්ථිස්ථූ නං ස්යායුයුතං මාංසශොණිතලෙපනම් \nචර්මාචනද්ධං දුර්ගන්ඩි පූර්ණං මූත්ර පුරිෂයොඃ \nජරාශොකසමාවිෂ්ටං රොගායතනමාතුරම් \nරජස්වලමතිත්යං ව භූතාවාස්මිදං ත්යජෙත්. (මනුස්මෘති. VI. 77)"},
+    {"type": "footnote", "text": "4. cīryanti vai rājarathāḥ sucitrā \nhyato śarīrampi jarāmupeti \nsatāntu dharmo na jarāmupeti \nsatto hi taṃ satsu nivedayanti. (udānavarga V. 28) \n\njīyariti hi rayaradha sucitra \nadha śarīra bi jara uveti. \nsata tu dharma na jara uveti. \nsato hiva sahi pravedayiti (prā. dha. C O V 21)", "native": "4. චීර්යන්ති වෛ රාජරථාඃ සුචිත්රා \nහ්යතො ශරීරම්පි ජරාමුපෙති \nසතාන්තු ධර්මො න ජරාමුපෙති \nසත්තො හි තං සත්සු නිවෙදයන්ති. (උදානවර්ග V. 28) \n\nජීයරිති හි රයරධ සුචිත්ර \nඅධ ශරීර බි ජර උවෙති. \nසත තු ධර්ම න ජර උවෙති. \nසතො හිව සහි ප්රවෙදයිති (ප්රා. ධ. C O V 21)"}
+   ]},
+  {"pageNum": 64,
+   "entries": [
+    {"type": "gatha", "text": "9.(154) gahakāraka diṭṭho’si puna gehaṃ na kāhasi\nsabbā te phāsukā bhaggā gahakūṭaṃ visaṅkhitaṃ\nvisaṅkhāragataṃ cittaṃ taṇhānaṃ khayamajjhagā.", "level": 1},
+    {"type": "gatha", "text": "10.(155) acaritvā brahmacariyaṃ aladdhā yobbane dhanaṃ\njiṇṇakoñcā’va jhāyanti khīṇamaccheva pallale.", "level": 1},
+    {"type": "gatha", "text": "11.(156) acaritvā brahmacariyaṃ aladdhā yobbane dhanaṃ\nsenti cāpā’tikhittā’va purāṇāni anutthunaṃ.", "level": 1},
+    {"type": "centered", "text": "jarāvaggo ekādasamo.", "level": 1},
+    {"type": "heading", "text": "12. attavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(157) attānaṃ ce piyaṃ jaññā rakkheyya naṃ surakkhitaṃ\ntiṇṇamaññataraṃ yāmaṃ paṭijaggeyya paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "2.(158) attānameva paṭhamaṃ patirūpe nivesaye\nathaññamanusāseyya na kilisseyya paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "3.(159) attānañce tathā kayirā yathaññamanusāsati\nsudanto vata dammetha attā hi kira duddamo.", "level": 1},
+    {"type": "gatha", "text": "4.(160) attā hi attano nātho ko hi nātho paro siyā\nattanā’va sudantena nāthaṃ labhati dullabhaṃ. {1}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ātamāhi ātmano nāthaḥ ko nu nāthaḥ paro bhavet \nātmatā ti sudāntena svargaṃ prāpnoti paṇḍitaḥ (bodhicaryāvatāra 480)", "native": "1. ආතමාහි ආත්මනො නාථඃ කො නු නාථඃ පරො භවෙත් \nආත්මතා ති සුදාන්තෙන ස්වර්ගං ප්රාප්නොති පණ්ඩිතඃ (බොධිචර්යාවතාර 480)"}
+   ]},
+  {"pageNum": 66,
+   "entries": [
+    {"type": "gatha", "text": "5.(161) attanā’va kataṃ pāpaṃ attajaṃ attasambhavaṃ\nabhimanthati dummedhaṃ vajiraṃ’vasmamayaṃ maṇiṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "6.(162) yassa accantadussīlyaṃ māluvā sālamivotataṃ\nkaroti so tathattānaṃ yathā naṃ icchatī diso. {2}", "level": 1},
+    {"type": "gatha", "text": "7.(163) sukarāni asādhūni attano ahitāni ca\nyaṃ ve hitañca sādhuṃ ca taṃ ve paramadukkaraṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(164) yo sāsanaṃ arahataṃ ariyānaṃ dhammajīvinaṃ\npaṭikkosati dummedho diṭṭhiṃ nissāya pāpikaṃ\nphalāni kaṭṭhakasseva attaghaññāya phallati.", "level": 1},
+    {"type": "gatha", "text": "9.(165) attanā’va kataṃ pāpaṃ attanā saṃkilissati\nattanā akataṃ pāpaṃ attanāva visujjhati\nsuddhi asuddhi paccattaṃ nāññamañño visodhaye.", "level": 1},
+    {"type": "gatha", "text": "10.(166) attadatthaṃ paratthena bahunāpi na hāpaye\nattadatthamabhiññāya sadatthapasuto siyā.", "level": 1},
+    {"type": "centered", "text": "attavaggo dvādasamo.", "level": 1},
+    {"type": "heading", "text": "13. lokavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(167) hīnaṃ dhammaṃ na seveyya pamādena na saṃvase\nmicchādiṭṭhiṃ na seveyya na siyā lokavaddhano. {3}", "level": 1},
+    {"type": "gatha", "text": "2.(168) uttiṭṭhe nappamajjeyya dhammaṃ sucaritaṃ care\ndhammacārī sukhaṃ seti asmiṃ loke paramhi ca. {4}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ātamanā vihitaṃ duḥkhamātamtā vihitaṃ sukham. \ngarbhaśayyāmupādāya bhuṃkeṅta vai paurvadehikam. (garuḍa purāṇa. 119 adhyāya. 19.)", "native": "1. ආතමනා විහිතං දුඃඛමාතම්තා විහිතං සුඛම්. \nගර්භශය්යාමුපාදාය භුංකෙඞ්ත වෛ පෞර්වදෙහිකම්. (ගරුඩ පුරාණ. 119 අධ්යාය. 19.)"},
+    {"type": "footnote", "text": "2. yasa acata dræśilia malua vaci lata vani. \nkuya su tadhatmana yadha na viṣamu ijati. (prā. dha. C 32)", "native": "2. යස අචත ද්රැශිලිඅ මලුඅ වචි ලත වනි. \nකුය සු තධත්මන යධ න විෂමු ඉජති. (ප්රා. ධ. C 32)"},
+    {"type": "footnote", "text": "3. hīnaṃ dharmaṃ na seveta pramādena na saṃvaset \nmithyādṛṣṭiṃ na seveta na bhavellākavaṭhinaḥ (udānavarga 4. 5. 8.) \nhina dhama na sevea pramadena na savasi \nmichā diṭhi na royea na sia lokavaḍhano. (prā. dha. A. 8 6)", "native": "3. හීනං ධර්මං න සෙවෙත ප්රමාදෙන න සංවසෙත් \nමිථ්යාදෘෂ්ටිං න සෙවෙත න භවෙල්ලාකවඨිනඃ (උදානවර්ග 4. 5. 8.) \nහින ධම න සෙවෙඅ ප්රමදෙන න සවසි \nමිඡා දිඨි න රොයෙඅ න සිඅ ලොකවඪනො. (ප්රා. ධ. A. 8 6)"},
+    {"type": "footnote", "text": "4. uttiṣṭhenana pramadyona dharmaṃ sucaritaṃ caret. \ndharmacārī sukhaṃ śete hyasmin loke paratra ca. (udānavarga 4. 5. 35) \nutiṭhena na pramajea dhamu sucarita cari. \ndhamavari suhu śeti asam loki parasa yi. (prā. dha. A 8 6)", "native": "4. උත්තිෂ්ඨෙනන ප්රමද්යොන ධර්මං සුචරිතං චරෙත්. \nධර්මචාරී සුඛං ශෙතෙ හ්යස්මින් ලොකෙ පරත්ර ච. (උදානවර්ග 4. 5. 35) \nඋතිඨෙන න ප්රමජෙඅ ධමු සුචරිත චරි. \nධමවරි සුහු ශෙති අසම් ලොකි පරස යි. (ප්රා. ධ. A 8 6)"}
+   ]},
+  {"pageNum": 68,
+   "entries": [
+    {"type": "gatha", "text": "3.(169) dhammaṃ care sucaritaṃ na naṃ duccaritaṃ care\ndhammacārī sukhaṃ seti asmiṃ loke paramhi ca. {1}", "level": 1},
+    {"type": "gatha", "text": "4.(170) yathā bubbulakaṃ passe yathā passe marīcikaṃ\nevaṃ lokaṃ avekkhantaṃ maccurājā na passati.", "level": 1},
+    {"type": "gatha", "text": "5.(171) etha passathimaṃ lokaṃ cittaṃ rājarathūpamaṃ\nyattha bālā visīdanti natthi saṅgo vijānataṃ.", "level": 1},
+    {"type": "gatha", "text": "6.(172) yo ca pubbe pamajjitvā pacchā so nappamajjati.\nso imaṃ lokaṃ pabhāseti abbhā mutto’va candimā. {2}", "level": 1},
+    {"type": "gatha", "text": "7.(173) yassa pāpaṃ kataṃ kammaṃ kusalena pithīyati\nso imaṃ lokaṃ pabhāseti abbhā mutto’va candimā.", "level": 1},
+    {"type": "gatha", "text": "8.(174) andhabhūto ayaṃ loko tanukettha vipassati.\nsakunto jālamutto’va appo saggāya gacchati.", "level": 1},
+    {"type": "gatha", "text": "9.(175) haṃsādiccapathe yanti ākāse yanti iddhiyā\nniyyanti dhīrā lokamhā jitvā māraṃ savāhiniṃ.", "level": 1},
+    {"type": "gatha", "text": "10.(176) ekaṃ dhammaṃ atītassa musāvādissa jantuno\nvitiṇṇaparalokassa natthi pāpaṃ akāriyaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. dharma caret sucaritaṃ nainaṃ duścaritaṃ caret \ndharmacārī sukhaṃ śete asmiṃlelāke paratra ca (mahāvastu 1 220 piṭa) \ndhamu cari sucarita............ carita cari. \ndhamayari subha śeti asmi loki parasa yi. (prā. dha. C. 30)", "native": "1. ධර්ම චරෙත් සුචරිතං නෛනං දුශ්චරිතං චරෙත් \nධර්මචාරී සුඛං ශෙතෙ අස්මිංලෙලාකෙ පරත්ර ච (මහාවස්තු 1 220 පිට) \nධමු චරි සුචරිත............ චරිත චරි. \nධමයරි සුභ ශෙති අස්මි ලොකි පරස යි. (ප්රා. ධ. C. 30)"},
+    {"type": "footnote", "text": "2. yo tu puci pramajati paja su na pramajati. \nso ina lokū obhāsetī abhamuto va suriu (prā, dha. A 2 3)"}
+   ]},
+  {"pageNum": 70,
+   "entries": [
+    {"type": "gatha", "text": "11.(177) na ve kadariyā devalokaṃ vajanti\nbālā have nappasaṃsanti dānaṃ\ndhīro ca dānaṃ anumodamāno\nteneva so hoti sukhī parattha.", "level": 1},
+    {"type": "gatha", "text": "12.(178) pathavyā ekarajjena saggassa gamanena vā\nsabbalokādhipaccena sotāpattiphalaṃ varaṃ.", "level": 1},
+    {"type": "centered", "text": "lokavaggo terasamo.", "level": 1},
+    {"type": "heading", "text": "14. buddhavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(179) yassa jitaṃ nāvajīyati jitamassa no yāti koci loke\ntambuddhamanantagocaraṃ apadaṃ kena padena nessatha. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(180) yassa jālinī visattikā taṇhā natthi kuhiñci netave\ntambuddhamanantagocaraṃ apadaṃ kena padena nessatha. {2}", "level": 1},
+    {"type": "gatha", "text": "3.(181) ye jhānapasutā dhīrā nekkhammūpasame ratā\ndevā’pi tesaṃ pihayanti sambuddhānaṃ satīmataṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(182) kiccho manussapaṭilābho kicchaṃ maccāna jīvitaṃ\nkicchaṃ saddhammasavanaṃ kiccho buddhānaṃ uppādo.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yasya jitaṃ nātha jīyati jitamasya na jināti anhakaḥ \ntambuddhamanantagocaraṃ apadaṃ kena padena neṣyatha. (mahavastu 3. 92 piṭa)", "native": "1. යස්ය ජිතං නාථ ජීයති ජිතමස්ය න ජිනාති අන්හකඃ \nතම්බුද්ධමනන්තගොචරං අපදං කෙන පදෙන නෙෂ්යථ. (මහවස්තු 3. 92 පිට)"},
+    {"type": "footnote", "text": "2. yasya jālinī visattikā. tṛṣṇā nāsya kahimpi netrikā. \ntambuddhamanantavikramaṃ apadaṃ kena padena neṣyatha. (mahāvastu 3. 92 piṭa)", "native": "2. යස්ය ජාලිනී විසත්තිකා. තෘෂ්ණා නාස්ය කහිම්පි නෙත්රිකා. \nතම්බුද්ධමනන්තවික්රමං අපදං කෙන පදෙන නෙෂ්යථ. (මහාවස්තු 3. 92 පිට)"}
+   ]},
+  {"pageNum": 72,
+   "entries": [
+    {"type": "gatha", "text": "5.(183) sabbapāpassa akaraṇaṃ kusalassa upasampadā\nsacittapariyodapanaṃ etaṃ buddhāna sāsanaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "6.(184) khantī paramaṃ tapo titikkhā\nnibbānaṃ paramaṃ vadanti buddhā\nna hi pabbajito parūpaghātī\nsamaṇo hoti paraṃ viheṭhayanto.", "level": 1},
+    {"type": "gatha", "text": "7.(185) anūpavādo anūpaghāto pātimokkhe ca saṃvaro\nmattaññutā ca bhattasmiṃ pantañca sayanāsanaṃ\nadhicitte ca āyogo etaṃ buddhāna sāsanaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(186) na kahāpaṇavassena titti kāmesu vijjati\nappassādā dukhā kāmā iti viññāya paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "9.(187) api dibbesu kāmesu ratiṃ so nādhigacchati\ntaṇhakkhayarato hoti sammāsambuddhasāvako.", "level": 1},
+    {"type": "gatha", "text": "10.(188) bahū ve saraṇaṃ yanti pabbatāni vanāni ca\nārāmarukkhacetyāni manussā bhayatajjitā. {2}", "level": 1},
+    {"type": "gatha", "text": "11.(189) netaṃ kho saraṇaṃ khemaṃ netaṃ saraṇamuttamaṃ\nnetaṃ saraṇamāgamma sabbadukkhā pamuccati. {3}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sarvapāpasyākaraṇaṃ kuśalaseyyāpasampadā \nsvacittaparyādāpaṇametadbuddhānuśāsanam (mahāvastu 3. 420 piṭa)", "native": "1. සර්වපාපස්යාකරණං කුශලසෙය්යාපසම්පදා \nස්වචිත්තපර්යාදාපණමෙතද්බුද්ධානුශාසනම් (මහාවස්තු 3. 420 පිට)"},
+    {"type": "footnote", "text": "2. bahavaḥ śaraṇaṃ yānti parvatāṃśava vanāni ca \nārāmacaitya vākṣāṃśva manuṣyā bhayatarjitāḥ", "native": "2. බහවඃ ශරණං යාන්ති පර්වතාංශව වනානි ච \nආරාමචෛත්ය වාක්ෂාංශ්ව මනුෂ්යා භයතර්ජිතාඃ"},
+    {"type": "footnote", "text": "3. na pabhyataccharaṇaṃ śreṣṭhaṃ naitaccharaṇamuttamam \nnaitaccharaṇamāgamya sarvaduḥkhāt pramuvyate", "native": "3. න පභ්යතච්ඡරණං ශ්රෙෂ්ඨං නෛතච්ඡරණමුත්තමම් \nනෛතච්ඡරණමාගම්ය සර්වදුඃඛාත් ප්රමුව්යතෙ"}
+   ]},
+  {"pageNum": 74,
+   "entries": [
+    {"type": "gatha", "text": "12.(190) yo ca buddhañca dhammañca saṅghañca saraṇaṃ gato\ncattāri ariyasaccāni sammappaññāya passati. {1}", "level": 1},
+    {"type": "gatha", "text": "13.(191) dukkhaṃ dukkhasamuppādaṃ dukkhassa ca atikkamaṃ\nariyañcaṭṭhaṅgikaṃ maggaṃ dukkhūpasamagāminaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "14.(192) etaṃ kho saraṇaṃ khemaṃ etaṃ saraṇamuttamaṃ\netaṃ saraṇamāgamma sabbadukkhā pamuccati. {3}", "level": 1},
+    {"type": "gatha", "text": "15.(193) dullabho purisājañño na so sabbattha jāyati\nyattha so jāyati dhīro taṃ kulaṃ sukhamedhati. {4}", "level": 1},
+    {"type": "gatha", "text": "16.(194) sukho buddhānaṃ uppādo sukhā saddhammadesanā\nsukhā saṅghassa sāmaggī samaggānaṃ tapo sukho. {5}", "level": 1},
+    {"type": "gatha", "text": "17.(195) pūjārahe pūjayato buddhe yadi va sāvake\npapañcasamatikkante tiṇṇasokapariddave.", "level": 1},
+    {"type": "gatha", "text": "18.(196) te tādise pūjayato nibbute akutobhaye\nna sakkā puññaṃ saṅkhātuṃ imettamapi kenaci.", "level": 1},
+    {"type": "centered", "text": "cuddasamo buddhavaggo.", "level": 1},
+    {"type": "centered", "text": "paṭhamakabhāṇavāraṃ", "level": 1},
+    {"type": "heading", "text": "15. sukhavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(197) susukhaṃ vata jīvāma verinesu averino\nverinesu manussesu viharāma averino. {6}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yasatu buddhaṃ ca dharma ca saṅghaṃ ca śaraṇaṃ gataḥ \nāryyasatyāni catvāri paśyati prajñayā sadā", "native": "1. යසතු බුද්ධං ච ධර්ම ච සඞ්ඝං ච ශරණං ගතඃ \nආර්ය්යසත්යානි චත්වාරි පශ්යති ප්රඥයා සදා"},
+    {"type": "footnote", "text": "2. duḥkhaṃ duḥkhasamutpādaṃ duḥkhasya samatikram \nāryyaṃ cāṣṭāṃgikaṃ mārgaṃ kṣemaṃ nirvāṇagāminam (udānavarga 17 28-31)", "native": "2. දුඃඛං දුඃඛසමුත්පාදං දුඃඛස්ය සමතික්රම් \nආර්ය්යං චාෂ්ටාංගිකං මාර්ගං ක්ෂෙමං නිර්වාණගාමිනම් (උදානවර්ග 17 28-31)"},
+    {"type": "footnote", "text": "3. etaddhiśaraṇaṃ śreṣṭhaṃ etaccharaṇamuttamam \netaccharaṇamāgamya sarvaduḥkhrān pramucyate (udānavarga 27-31)", "native": "3. එතද්ධිශරණං ශ්රෙෂ්ඨං එතච්ඡරණමුත්තමම් \nඑතච්ඡරණමාගම්ය සර්වදුඃඛ්රාන් ප්රමුච්යතෙ (උදානවර්ග 27-31)"},
+    {"type": "footnote", "text": "4. dulībhaḥ puruṣājanyo nāsau sarvatra jāyate. \nyatrāsau jāyate vīraḥ tat kulaṃ sukhamedhate. (mahāvastu 3 109 piṭa) \ndulabho pauruṣa jaño na so sarvatra jayati. \nyatra so jayati viru ta kulu suhumedhati. (prā. dha. C VD 35)", "native": "4. දුලීභඃ පුරුෂාජන්යො නාසෞ සර්වත්ර ජායතෙ. \nයත්රාසෞ ජායතෙ වීරඃ තත් කුලං සුඛමෙධතෙ. (මහාවස්තු 3 109 පිට) \nදුලභො පෞරුෂ ජඤො න සො සර්වත්ර ජයති. \nයත්ර සො ජයති විරු ත කුලු සුහුමෙධති. (ප්රා. ධ. C VD 35)"},
+    {"type": "footnote", "text": "5. buddhānāṃ sukhamutapādaḥ sukhā dharmasya deśanā \nsukhā saṅghasya sāmagri śramaṇānāṃ tapassukham. (prātimokṣa sūtra 9)", "native": "5. බුද්ධානාං සුඛමුතපාදඃ සුඛා ධර්මස්ය දෙශනා \nසුඛා සඞ්ඝස්ය සාමග්රි ශ්රමණානාං තපස්සුඛම්. (ප්රාතිමොක්ෂ සූත්ර 9)"},
+    {"type": "footnote", "text": "6. susukhaṃ vata jīvāmo vairikeṣu tvavairikāḥ \nvairikeṣu manuṣyeṣu viharāmo hyavairikāḥ (udānavarga 5 41) \nsuhai vata jivamu veraneṣu averana \nveraneṣu manuśeṣu viharamu averana prā. dha. C VO 28)", "native": "6. සුසුඛං වත ජීවාමො වෛරිකෙෂු ත්වවෛරිකාඃ \nවෛරිකෙෂු මනුෂ්යෙෂු විහරාමො හ්යවෛරිකාඃ (උදානවර්ග 5 41) \nසුහඉ වත ජිවමු වෙරනෙෂු අවෙරන \nවෙරනෙෂු මනුශෙෂු විහරමු අවෙරන ප්රා. ධ. C VO 28)"}
+   ]},
+  {"pageNum": 76,
+   "entries": [
+    {"type": "gatha", "text": "2.(198) susukhaṃ vata jīvāma āturesu anāturā\nāturesu manussesu, viharāma anāturā.", "level": 1},
+    {"type": "gatha", "text": "3.(199) susukhaṃ vata jīvāma ussukesu anussukā\nussukesu manussesu viharāma anussukā. {1}", "level": 1},
+    {"type": "gatha", "text": "4.(200) susukhaṃ vata jīvāma yesaṃ no natthi kiñcanaṃ\npītibhakkhā bhavissāma devā ābhassarā yathā. {2}", "level": 1},
+    {"type": "gatha", "text": "5.(201) jayaṃ veraṃ pasavati dukkhaṃ seti parājito\nupasanto sukhaṃ seti hitvā jayaparājayaṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "6.(202) natthi rāgasamo aggi natthi dosasamo kali\nnatthi khandhasamā dukkhā natthi santiparaṃ sukhaṃ.", "level": 1},
+    {"type": "gatha", "text": "7.(203) jighacchāparamā rogā saṅkhāraparamā dukhā\netaṃ ñatvā yathābhūtaṃ nibbāṇaparamaṃ sukhaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(204) ārogyaparamā lābhā santuṭṭhiparamaṃ dhanaṃ\nvissāsaparamā ñātī nibbāṇaparamaṃ sukhaṃ. {4}", "level": 1},
+    {"type": "gatha", "text": "9.(205) pavivekarasaṃ pītvā rasaṃ upasamassa ca\nniddaro hoti nippāpo dhammapītirasaṃ pibaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. susukhaṃ vata jīvāmo hyutsukeṣu tvanutsukāḥ \nutsukeṣū manuṣyeṣu viharāmo bhyanutasukāḥ (udānavarga. 5. 47)", "native": "1. සුසුඛං වත ජීවාමො හ්යුත්සුකෙෂු ත්වනුත්සුකාඃ \nඋත්සුකෙෂූ මනුෂ්යෙෂු විහරාමො භ්යනුතසුකාඃ (උදානවර්ග. 5. 47)"},
+    {"type": "footnote", "text": "2. susukhaṃ vata jīvāmo yeṣāṃ no nāsati kiṃvanam \nprītibhakṣā bhaviṣyāmo devā bhyābhāsvarā yathā. (udānavarga 30. 49) \nsusukhaṃ vata jīvāmi yasya me nāsti kiṃcana \nmithilāyaṃ pradīpatāyāṃ na me dahyati kiṃcana (mahābhārata 12. 9917) \nsubhai vata jīvamu yesa mu nathi kijati \nkijaneṣu manuśeṣu viharamu akijana (prā. dha. C VO 30)", "native": "2. සුසුඛං වත ජීවාමො යෙෂාං නො නාසති කිංවනම් \nප්රීතිභක්ෂා භවිෂ්යාමො දෙවා භ්යාභාස්වරා යථා. (උදානවර්ග 30. 49) \nසුසුඛං වත ජීවාමි යස්ය මෙ නාස්ති කිංචන \nමිථිලායං ප්රදීපතායාං න මෙ දහ්යති කිංචන (මහාභාරත 12. 9917) \nසුභඉ වත ජීවමු යෙස මු නථි කිජති \nකිජනෙෂු මනුශෙෂු විහරමු අකිජන (ප්රා. ධ. C VO 30)"},
+    {"type": "footnote", "text": "3. jayo vairaṃ prasavati duḥkhaṃ śete parājitaḥ \nupaśāntaḥ sukhaṃ śete hitvā jayaparājayam. (avadānaśataka) \njaya vera prasahati dukhu śayati parayitu \nucaśatu sohu śayati hitva jaya parajaya a (prā. dha. C VO 43.)", "native": "3. ජයො වෛරං ප්රසවති දුඃඛං ශෙතෙ පරාජිතඃ \nඋපශාන්තඃ සුඛං ශෙතෙ හිත්වා ජයපරාජයම්. (අවදානශතක) \nජය වෙර ප්රසහති දුඛු ශයති පරයිතු \nඋචශතු සොහු ශයති හිත්ව ජය පරජය අ (ප්රා. ධ. C VO 43.)"},
+    {"type": "footnote", "text": "4. aroga parama labha satuṭhi parama dhana \nviśpaśa parama mitra nivana paramo subha. (prā. dha. C ___ 24)", "native": "4. අරොග පරම ලභ සතුඨි පරම ධන \nවිශ්පශ පරම මිත්ර නිවන පරමො සුභ. (ප්රා. ධ. C ___ 24)"}
+   ]},
+  {"pageNum": 78,
+   "entries": [
+    {"type": "gatha", "text": "10.(206) sāhu dassanamariyānaṃ sannivāso sadā sukho\nadassanena bālānaṃ niccameva sukhī siyā. {1}", "level": 1},
+    {"type": "gatha", "text": "11.(207) bālasaṅgatacārīhi dīghamaddhāna socati\ndukkho bālehi saṃvāso amitteneva sabbadā\ndhīro ca sukhasaṃvāso ñātīnaṃ’va samāgamo. {2}", "level": 1},
+    {"type": "gatha", "text": "12.(208) tasmāhi,\ndhīrañca paññañca bahussutañca\ndhorayhasīlaṃ vatavantamāriyaṃ\ntaṃ tādisaṃ sappurisaṃ sumedhaṃ\nbhajetha nakkhattapathaṃ’va candimā. {3}", "level": 1},
+    {"type": "centered", "text": "paṇṇarasamo sukhavaggo.", "level": 1},
+    {"type": "heading", "text": "16. piyavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(209) ayoge yuñjamattānaṃ yogasmiñca ayojayaṃ\natthaṃ hitvā piyaggāhī pihetattānuyoginaṃ.", "level": 1},
+    {"type": "gatha", "text": "2.(210) mā piyehi samāgañchi appiyehi kudācanaṃ\npiyānaṃ adassanaṃ dukkhaṃ appiyānañca dassanaṃ.", "level": 1},
+    {"type": "gatha", "text": "3.(211) tasmā piyaṃ na kayirātha piyāpāyo hi pāpako\nganthā tesaṃ na vijjanti yesaṃ natthi piyāppiyaṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(212) piyato jāyatī soko piyato jāyatī bhayaṃ\npiyato vippamuttassa natthi soko kuto bhayaṃ. {4}", "level": 1},
+    {"type": "gatha", "text": "5.(213) pemato jāyatī soko pemato jāyatī bhayaṃ\npemato vippamuttassa natthi soko kuto bhayaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sukhaṃ darśanamāryāṇaṃ saṃvāso’pi satāṃ suhaḥ \nadarśanena bālānaṃ nityameva sukhaṃ bhavet (prātimokṣasūtra. 10) \nsuha darśata ariana savaso cī sada suho \nadasanena balana nicameva suhi sia (prā. dha. C VO 37)", "native": "1. සුඛං දර්ශනමාර්යාණං සංවාසො’පි සතාං සුහඃ \nඅදර්ශනෙන බාලානං නිත්යමෙව සුඛං භවෙත් (ප්රාතිමොක්ෂසූත්ර. 10) \nසුහ දර්ශත අරිඅන සවසො චී සද සුහො \nඅදසනෙන බලන නිචමෙව සුහි සිඅ (ප්රා. ධ. C VO 37)"},
+    {"type": "footnote", "text": "2. bala sagatacariu drīghamadhivana śoyiṣu \ndukha belehi savasu amitrehi ca savusi (prā. dha. C VO 38) \ndhīro ca sukha savasa ñātihi ca savusi (prā. dha. C VO 38)", "native": "2. බල සගතචරිඋ ද්රීඝමධිවන ශොයිෂු \nදුඛ බෙලෙහි සවසු අමිත්රෙහි ච සවුසි (ප්රා. ධ. C VO 38) \nධීරො ච සුඛ සවස ඤාතිහි ච සවුසි (ප්රා. ධ. C VO 38)"},
+    {"type": "footnote", "text": "3. dhīra hi prañamu hayeya patito \nkhoreka śīla vatamata ariya \nta tadiśa sapuruṣa sumedha \nbhaya ... na chatrapatha ṭa candrimu. \nradhe aroccamasa parikica uvahana (prā. dha. C VO 39.40)", "native": "3. ධීර හි ප්රඤමු හයෙය පතිතො \nඛොරෙක ශීල වතමත අරිය \nත තදිශ සපුරුෂ සුමෙධ \nභය ... න ඡත්රපථ ට චන්ද්රිමු. \nරධෙ අරොච්චමස පරිකිච උවහන (ප්රා. ධ. C VO 39.40)"},
+    {"type": "footnote", "text": "4. priyebhyo jāyate śokaḥ priyebhyo jāyate bhayam \npriyebhyo vipramuktānaṃ nāsti śokaḥ kuto bhayam (avadānaśataka. 8)", "native": "4. ප්රියෙභ්යො ජායතෙ ශොකඃ ප්රියෙභ්යො ජායතෙ භයම් \nප්රියෙභ්යො විප්රමුක්තානං නාස්ති ශොකඃ කුතො භයම් (අවදානශතක. 8)"}
+   ]},
+  {"pageNum": 80,
+   "entries": [
+    {"type": "gatha", "text": "6.(214) ratiyā jāyatī soko ratiyā jāyatī bhayaṃ\nratiyā vippamuttassa natthi soko kuto bhayaṃ.", "level": 1},
+    {"type": "gatha", "text": "7.(215) kāmato jāyatī soko kāmato jāyatī bhayaṃ\nkāmato vippamuttassa natthi soko kuto bhayaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(216) taṇhāya jāyatī soko taṇhāya jāyatī bhayaṃ\ntaṇhāya vippamuttassa natthi soko kuto bhayaṃ.", "level": 1},
+    {"type": "gatha", "text": "9.(217) sīladassanasampannaṃ dhammaṭṭhaṃ saccavedinaṃ\nattano kamma kubbānaṃ taṃ jano kurute piyaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "10.(218) chandajāto anakkhāte manasā ca phuṭo siyā.\nkāmesu ca appaṭibaddhacitto uddhaṃsoto’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "11.(219) cirappavāsiṃ purisaṃ dūrato sotthimāgataṃ\nñātimittā suhajjā ca abhinandanti āgataṃ.", "level": 1},
+    {"type": "gatha", "text": "12.(220) tatheva katapuññampi asmā lokā paraṃ gataṃ\npuññāni patigaṇhanti piyaṃ ñātīva āgataṃ.", "level": 1},
+    {"type": "centered", "text": "soḷasamo piyavaggo.", "level": 1},
+    {"type": "heading", "text": "17. kodhavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(221) kodhaṃ jahe vippajaheyya mānaṃ\nsaññojanaṃ sabbamatikkameyya\ntaṃ nāmarūpasmiṃ asajjamānaṃ\nakiñcanaṃ nānupatanti dukkhā.", "level": 1},
+    {"type": "gatha", "text": "2.(222) yo ve uppatitaṃ kodhaṃ rathaṃ bhantaṃ’va dhāraye\ntamahaṃ sārathiṃ brūmi rasmiggāho itaro jano.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. śīlamatu suyi sajo dhamaṭho sadhujīvano \natmano karako sadhu ta jano kurati priu. (prā. dha. C. 24) \ndharmasthaṃ śīlasampannaṃ \nhīmantaṃ satyavādinam \nātamanaḥ kārakaṃ śāntaṃ \ntaṃ janaḥ kurute priyam (saṃskṛtadharmapada 5.24)", "native": "1. ශීලමතු සුයි සජො ධමඨො සධුජීවනො \nඅත්මනො කරකො සධු ත ජනො කුරති ප්රිඋ. (ප්රා. ධ. C. 24) \nධර්මස්ථං ශීලසම්පන්නං \nහීමන්තං සත්යවාදිනම් \nආතමනඃ කාරකං ශාන්තං \nතං ජනඃ කුරුතෙ ප්රියම් (සංස්කෘතධර්මපද 5.24)"}
+   ]},
+  {"pageNum": 82,
+   "entries": [
+    {"type": "gatha", "text": "3.(223) akkodhena jine kodhaṃ asādhuṃ sādhunā jine\njine kadariyaṃ dānena saccena alikavādinaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "4.(224) saccaṃ bhaṇe na kujjheyya dajjāppasmimpi yācito\netehi tīhi ṭhānehi gacche devāna santike.", "level": 1},
+    {"type": "gatha", "text": "5.(225) ahiṃsakā ye munayo niccaṃ kāyenasaṃvutā\nte yanti accutaṃ ṭhānaṃ yattha gantvā na socare.", "level": 1},
+    {"type": "gatha", "text": "6.(226) sadā jāgaramānānaṃ ahorattānusikkhinaṃ\nnibbānaṃ adhimuttānaṃ atthaṃ gacchanti āsavā.", "level": 1},
+    {"type": "gatha", "text": "7.(227) porāṇametaṃ atula netaṃ ajjatanāmiva\nnindanti tuṇhimāsīnaṃ nindanti bahubhāṇinaṃ\nmitabhāṇimpi nindanti natthi loke anindito.", "level": 1},
+    {"type": "gatha", "text": "8.(228) na cāhu na ca bhavissati na cetarahi vijjati\nekantaṃ nindito poso ekantaṃ vā pasaṃsito.", "level": 1},
+    {"type": "gatha", "text": "9.(229) yañce viññū pasaṃsanti anuvicca suve suve\nacchiddavuttiṃ medhāviṃ paññāsīlasamāhitaṃ.", "level": 1},
+    {"type": "gatha", "text": "10.(230) nekkhaṃ jambonadasseva ko taṃ ninditumarahati\ndevā’pi naṃ pasaṃsanti brahmunā’pi pasaṃsito.", "level": 1},
+    {"type": "gatha", "text": "11.(231) kāyappakopaṃ rakkheyya kāyena saṃvuto siyā\nkāyaduccaritaṃ hitvā kāyena sucaritaṃ care.", "level": 1},
+    {"type": "gatha", "text": "12.(232) vacīpakopaṃ rakkheyya vācāya saṃvuto siyā\nvacīduccaritaṃ hitvā vācāya sucaritaṃ care.", "level": 1},
+    {"type": "gatha", "text": "13.(233) manopakopaṃ rakkheyya manasā saṃvuto siyā\nmanoduccaritaṃ hitvā manasā sucaritaṃ care.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. akrodhena jayet krodhaṃ \nasādhuṃ sādhunā jayet. \njayet kadaryaṃ dānena \nsatyenā nṛta vādinam (mahābhārata)", "native": "1. අක්රොධෙන ජයෙත් ක්රොධං \nඅසාධුං සාධුනා ජයෙත්. \nජයෙත් කදර්යං දානෙන \nසත්යෙනා නෘත වාදිනම් (මහාභාරත)"}
+   ]},
+  {"pageNum": 84,
+   "entries": [
+    {"type": "gatha", "text": "14.(234) kāyena saṃvutā dhīrā atho vācāya saṃvutā\nmanasā saṃvutā dhīrā te ve suparisaṃvutā.", "level": 1},
+    {"type": "centered", "text": "sattarasamo kodhavaggo.", "level": 1},
+    {"type": "heading", "text": "18. malavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(235) paṇḍupalāso’va dāni’si yamapurisā’pi ca taṃ upaṭṭhitā.\nuyyogamukhe ca tiṭṭhasi pātheyyampi ca te na vijjati.", "level": 1},
+    {"type": "gatha", "text": "2.(236) so karohi dīpamattano khippaṃ vāyama paṇḍito bhava\nniddhantamalo anaṅgaṇo dibbaṃ ariyabhūmimehisi.", "level": 1},
+    {"type": "gatha", "text": "3.(237) upanītavayo ca dāni’si sampayāto’si yamassa santike\nvāso’pi ca te natthi antarā pātheyyampi ca te na vijjati.", "level": 1},
+    {"type": "gatha", "text": "4.(238) so karohi dīpamattano khippaṃ vāyama paṇḍito bhava\nniddhantamalo anaṅgaṇo na puna jātijaraṃ upehisi.", "level": 1},
+    {"type": "gatha", "text": "5.(239) anupubbena medhāvī thokathokaṃ khaṇe khaṇe\nkammāro rajatasseva niddhame malamattano.", "level": 1},
+    {"type": "gatha", "text": "6.(240) ayasā’va malaṃ samuṭṭhitaṃ taduṭṭhāya tameva khādati\nevaṃ atidhonacārinaṃ sakakammāni nayanti duggatiṃ.", "level": 1},
+    {"type": "gatha", "text": "7.(241) asajjhāyamalā mantā anuṭṭhānamalā gharā\nmalaṃ vaṇṇassa kosajjaṃ pamādo rakkhato malaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(242) malitthiyā duccaritaṃ maccheraṃ dadato malaṃ\nmalā ve pāpakā dhammā asmiṃ loke paramhi ca.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 86,
+   "entries": [
+    {"type": "gatha", "text": "9.(243) tato malā malataraṃ avijjā paramaṃ malaṃ\netaṃ malaṃ pahatvāna nimmalā hotha bhikkhavo.", "level": 1},
+    {"type": "gatha", "text": "10.(244) sujīvaṃ ahirikena kākasūrena dhaṃsinā\npakkhandinā pagabbhena saṃkiliṭṭhena jīvitaṃ.", "level": 1},
+    {"type": "gatha", "text": "11.(245) hirīmatā ca dujjīvaṃ niccaṃ sucigavesinā\nalīnenāpagabbhena suddhājīvena passatā.", "level": 1},
+    {"type": "gatha", "text": "12.(246) yo pāṇamatipāteti musāvādaṃ ca bhāsati\nloke adinnaṃ ādiyati paradāraṃ ca gacchati.", "level": 1},
+    {"type": "gatha", "text": "13.(247) surāmerayapānaṃ ca yo naro anuyuñjati\nidheva poso lokasmiṃ mūlaṃ khaṇati attano.", "level": 1},
+    {"type": "gatha", "text": "14.(248) evambho purisa jānāhi pāpadhammā asaññatā\nmā taṃ lobho adhammo ca ciraṃ dukkhāya randhayuṃ.", "level": 1},
+    {"type": "gatha", "text": "15.(249) dadāti ve yathā saddhaṃ yathā pasādanaṃ jano\ntattha ve maṅku yo hoti paresaṃ pānabhojane\nna so divā vā rattiṃ vā samādhiṃ adhigacchati.", "level": 1},
+    {"type": "gatha", "text": "16.(250) yassa cetaṃ samucchinnaṃ mūlaghaccaṃ samūhataṃ.\nsa ve divā vā rattiṃ vā samādhiṃ adhigacchati.", "level": 1},
+    {"type": "gatha", "text": "17.(251) natthi rāgasamo aggi natthi dosasamo gaho\nnatthi mohasamaṃ jālaṃ natthi taṇhāsamā nadī.", "level": 1},
+    {"type": "gatha", "text": "18.(252) sudassaṃ vajjamaññesaṃ attano pana duddasaṃ\nparesaṃ hi so vajjāni opuṇāti yathā bhusaṃ\nattano pana chādeti kaliṃ’va kitavā saṭho.", "level": 1},
+    {"type": "gatha", "text": "19.(253) paravajjānupassissa niccaṃ ujjhānasaññino\nāsavā tassa vaḍḍhanti ārā so āsavakkhayā.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 88,
+   "entries": [
+    {"type": "gatha", "text": "20.(254) ākāse padaṃ natthi samaṇo natthi bāhire\npapañcābhiratā pajā nippapañcā tathāgatā.", "level": 1},
+    {"type": "gatha", "text": "21.(255) ākāse padaṃ natthi samaṇo natthi bāhire\nsaṅkhārā sassatā natthi natthi buddhānaṃ iñjitaṃ.", "level": 1},
+    {"type": "centered", "text": "malavaggo aṭṭhārasamo.", "level": 1},
+    {"type": "heading", "text": "19. dhammaṭṭhavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(256) na tena hoti dhammaṭṭho yenatthaṃ sahasā naye\nyo ca atthaṃ anatthañca ubho niccheyya paṇḍito.", "level": 1},
+    {"type": "gatha", "text": "2.(257) asāhasena dhammena samena nayatī pare\ndhammassa gutto medhāvī dhammaṭṭho’ti pavuccati.", "level": 1},
+    {"type": "gatha", "text": "3.(258) na tena paṇḍito hoti yāvatā bahu bhāsati\nkhemī averī abhayo paṇḍito’ti pavuccati.", "level": 1},
+    {"type": "gatha", "text": "4.(259) na tāvatā dhammadharo yāvatā bahu bhāsati\nyo ca appampi sutvāna dhammaṃ kāyena passati\nsa ve dhammadharo hoti yo dhammaṃ nappamajjati. {1}", "level": 1},
+    {"type": "gatha", "text": "5.(260) na tena thero so hoti yenassa palitaṃ siro\nparipakko vayo tassa moghajiṇṇo’ti vuccati. {2}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. na tāvatā dharmadharo yāvatā bahu bhāṣate \nyastavīhālapampi śrætvā dharmakāyena vai yathāśen \nsa vai dharmadharo bhavatī yo dharme na pramadyāte. (udānavarga 4. 5. 21) \nna tavata dhamadharo yavata baho bhaṣati \nyo tu apa bi śutvāna dhamu kaphala phasati \nsa ho dhamadharo bhoti yo dhamu na pramajati (pra. dha. A 3 10)", "native": "1. න තාවතා ධර්මධරො යාවතා බහු භාෂතෙ \nයස්තවීහාලපම්පි ශ්රැත්වා ධර්මකායෙන වෛ යථාශෙන් \nස වෛ ධර්මධරො භවතී යො ධර්මෙ න ප්රමද්යාතෙ. (උදානවර්ග 4. 5. 21) \nන තවත ධමධරො යවත බහො භෂති \nයො තු අප බි ශුත්වාන ධමු කඵල ඵසති \nස හො ධමධරො භොති යො ධමු න ප්රමජති (ප්ර. ධ. A 3 10)"},
+    {"type": "footnote", "text": "2. na tena vṛḍo bhavatī yekāsya palitaṃ śiraḥ \nyo vai yuvā’pyadhīyānasataṃdevāḥ sthaviraṃ viduḥ (manusmṛti. 2. 153)", "native": "2. න තෙන වෘඩො භවතී යෙකාස්ය පලිතං ශිරඃ \nයො වෛ යුවා’ප්යධීයානසතංදෙවාඃ ස්ථවිරං විදුඃ (මනුස්මෘති. 2. 153)"}
+   ]},
+  {"pageNum": 90,
+   "entries": [
+    {"type": "gatha", "text": "6.(261) yamhi saccaṃ ca dhammo ca ahiṃsā saṃyamo damo\nsa ve vantamalo dhīro thero iti pavuccati.", "level": 1},
+    {"type": "gatha", "text": "7.(262) na vākkaraṇamattena vaṇṇapokkharatāya vā.\nsādhurūpo naro hoti issukī maccharī saṭho.", "level": 1},
+    {"type": "gatha", "text": "8.(263) yassa ce taṃ samucchinnaṃ mūlaghaccaṃ samūhataṃ\nsa vantadoso medhāvī sādhurūpo’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "9.(264) na muṇḍakena samaṇo abbato alikaṃ bhaṇaṃ\nicchālobhasamāpanno samaṇo kiṃ bhavissati.", "level": 1},
+    {"type": "gatha", "text": "10.(265) yo ca sameti pāpāni aṇuṃthūlāni sabbaso\nsamitattā hi pāpānaṃ samaṇo’ti pavuccati.", "level": 1},
+    {"type": "gatha", "text": "11.(266) na tena bhikkhu hoti yāvatā bhikkhate pare\nvissaṃ dhammaṃ samādāya, bhikkhu hoti na tāvatā. {1}", "level": 1},
+    {"type": "gatha", "text": "12.(267) yo’dha puññañca pāpañca bāhetvā brahmacariyavā\nsaṅkhāya loke carati sa ve bhikkhū’ti vuccati. {2}", "level": 1},
+    {"type": "gatha", "text": "13.(268) na monena munī hoti mūḷharūpo aviddasu\nyo ca tulaṃ’va paggayha varamādāya paṇḍito.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. bhikṣurna tāvatā bhavati yācatā bhikṣate parān \nviṣamān dharmān samādāya bhikṣurbhoti na tāvatā. (mahāvastu. 3 piṭa 423) \nna bhikhu tavata hoti yavata bhijati para \nviśapadharma samadai hikhu hoti na tavata. (prā. dha. B. 26)", "native": "1. භික්ෂුර්න තාවතා භවති යාචතා භික්ෂතෙ පරාන් \nවිෂමාන් ධර්මාන් සමාදාය භික්ෂුර්භොති න තාවතා. (මහාවස්තු. 3 පිට 423) \nන භිඛු තවත හොති යවත භිජති පර \nවිශපධර්ම සමදඉ හිඛු හොති න තවත. (ප්රා. ධ. B. 26)"},
+    {"type": "footnote", "text": "2. yastukāmāṃśva pāpaṃ ca dhikkṛtvā brahmacaryavān \nniḥśreṇibhūto saprajño savai bhikṣurti ucyate (mahāvastu 3. piṭa 423) \nyā tu baheti pavana vata va bramacayiyaca. \nsaghai carati loku so tu hikhu tu vucati. (prā. dha. B. 27)", "native": "2. යස්තුකාමාංශ්ව පාපං ච ධික්කෘත්වා බ්රහ්මචර්යවාන් \nනිඃශ්රෙණිභූතො සප්රඥො සවෛ භික්ෂුර්ති උච්යතෙ (මහාවස්තු 3. පිට 423) \nයා තු බහෙති පවන වත ව බ්රමචයියච. \nසඝඉ චරති ලොකු සො තු හිඛු තු වුචති. (ප්රා. ධ. B. 27)"}
+   ]},
+  {"pageNum": 92,
+   "entries": [
+    {"type": "gatha", "text": "14.(269) pāpāni parivajjeti sa munī tena so muni\nyo munāti ubho loke muni tena pavuccati.", "level": 1},
+    {"type": "gatha", "text": "15.(270) na tena ariyo hoti yena pāṇāni hiṃsati\nahiṃsā sabbapāṇānaṃ ariyo’ti pavuccati.", "level": 1},
+    {"type": "gatha", "text": "16.(271) na sīlabbatamattena bāhusaccena vā pana\natha vā samādhilābhena vivicca sayanena vā. {1}", "level": 1},
+    {"type": "gatha", "text": "17.(272) phusāmi nekkhammasukhaṃ aputhujjanasevitaṃ\nbhikkhu vissāsamāpādi appatto āsavakkhayaṃ. {2}", "level": 1},
+    {"type": "centered", "text": "dhammaṭṭhavaggo ekūnavīsatimo.", "level": 1},
+    {"type": "heading", "text": "20. maggavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(273) maggānaṭṭhaṅgiko seṭṭho saccānaṃ caturo padā\nvirāgo seṭṭho dhammānaṃ dvipadānaṃ ca cakkhumā. {3}", "level": 1},
+    {"type": "gatha", "text": "2.(274) eso’va maggo natthañño dassanassa visuddhiyā\netaṃ hi tumhe paṭipajjatha mārassetaṃ pamohanaṃ.", "level": 1},
+    {"type": "gatha", "text": "3.(275) etaṃ hi tumhe paṭipannā dukkhassantaṃ karissatha\nakkhāto ve mayā maggo aññāya sallasatthanaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. na śīlavratamātreṇa bāhuśrætyena vā punaḥ \natha vā samādhilābhena prāntaśayyāsanena ca \nna śīlavatamatrena bahosutena va pano \nadha samadhilabhena vivitaśayanena va (prā, dha. B 22)", "native": "1. න ශීලව්රතමාත්රෙණ බාහුශ්රැත්යෙන වා පුනඃ \nඅථ වා සමාධිලාභෙන ප්රාන්තශය්යාසනෙන ච \nන ශීලවතමත්රෙන බහොසුතෙන ව පනො \nඅධ සමධිලභෙන විවිතශයනෙන ව (ප්රා, ධ. B 22)"},
+    {"type": "footnote", "text": "2. sapṛhayaṃ naiṣakāmyasukhaṃ apṛthagjanasevitam \nbhikṣu viśvāsammāpado aprāpeta āśravakṣaye. (udānavarga) \nphuṣamu nekhamasukhu aprædhajanasevi \nhikhu viśpaśama ........... apate aśava chaye (prā. dha. B. 25)", "native": "2. සපෘහයං නෛෂකාම්යසුඛං අපෘථග්ජනසෙවිතම් \nභික්ෂු විශ්වාසම්මාපදො අප්රාපෙත ආශ්රවක්ෂයෙ. (උදානවර්ග) \nඵුෂමු නෙඛමසුඛු අප්රැධජනසෙවි \nහිඛු විශ්පශම ........... අපතෙ අශව ඡයෙ (ප්රා. ධ. B. 25)"},
+    {"type": "footnote", "text": "3. mahana aṭhagio śeṭho savana cauri pada \nviraku śeṭho dhamana praṇābhutana cakhuma (prā.dha. A 3 4)", "native": "3. මහන අඨගිඔ ශෙඨො සවන චඋරි පද \nවිරකු ශෙඨො ධමන ප්රණාභුතන චඛුම (ප්රා.ධ. A 3 4)"}
+   ]},
+  {"pageNum": 94,
+   "entries": [
+    {"type": "gatha", "text": "4.(276) tumhehi kiccaṃ ātappaṃ akkhātāro tathāgatā\npaṭipannā pamokkhanti jhāyino mārabandhanā.", "level": 1},
+    {"type": "gatha", "text": "5.(277) sabbe saṅkhārā aniccā’ti yadā paññāya passati\natha nibbindati dukkhe esa maggo visuddhiyā. {1}", "level": 1},
+    {"type": "gatha", "text": "6.(278) sabbe saṅkhārā dukkhā’ti yadā paññāya passati\natha nibbindati dukkhe esa maggo visuddhiyā. {2}", "level": 1},
+    {"type": "gatha", "text": "7.(279) sabbe dhammā anattā’ti yadā paññāya passati\natha nibbindati dukkhe esa maggo visuddhiyā. {3}", "level": 1},
+    {"type": "gatha", "text": "8.(280) uṭṭhānakālamhi anuṭṭhahāno\nyuvā balī ālasiyaṃ upeto\nsaṃsannasaṅkappamano kusīto\npaññāya maggaṃ alaso na vindati. {4}", "level": 1},
+    {"type": "gatha", "text": "9.(281) vācānurakkhī manasā susaṃvuto\nkāyena ca akusalaṃ na kayirā\nete tayo kammapathe visodhaye\nārādhaye maggaṃ isippaveditaṃ.", "level": 1},
+    {"type": "gatha", "text": "10.(282) yogā ve jāyatī bhūri ayogā bhūrisaṅkhayo\netaṃ dvedhā pathaṃ ñatvā bhavāya vibhavāya ca\ntathattānaṃ niveseyya yathā bhūri pavaḍḍhati.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. savi sasara anica ti yada prañaya paśati \ntada nivitti dukha eso magu visodhi a.", "native": "1. සවි සසර අනිච ති යද ප්රඤය පශති \nතද නිවිත්ති දුඛ එසො මගු විසොධි අ."},
+    {"type": "footnote", "text": "2. savi sasara dukha ti yada prañapha śradhati \ntada nivinati dukha eṣo mago visodhia. (prā. dha. A 3 1. 2.)", "native": "2. සවි සසර දුඛ ති යද ප්රඤඵ ශ්රධති \nතද නිවිනති දුඛ එෂො මගො විසොධිඅ. (ප්රා. ධ. A 3 1. 2.)"},
+    {"type": "footnote", "text": "3. sarva dhama anatma ti yada paśati vachuma \ntada tivinati dukha eṣo mago visodhi a. (prā. dha. A 3. 3)", "native": "3. සර්ව ධම අනත්ම ති යද පශති වඡුම \nතද තිවිනති දුඛ එෂො මගො විසොධි අ. (ප්රා. ධ. A 3. 3)"},
+    {"type": "footnote", "text": "4. utthāna kāleṣū nibhitavīryyāyuvā balī....... ko nirāśaḥ \nsadeva saṃkalpahataḥ kusīdo jñānasya mārgaṃ sattaṃ na vetati. (udānavarga apramāda 5 21.) \nuṭhate alasa anuṭhahatu yoi bali alasae ucito \nsaṃsana sagapa mano samatima prañai maga alasu na vinati. (prā. dha. A 3 9)", "native": "4. උත්ථාන කාලෙෂූ නිභිතවීර්ය්යායුවා බලී....... කො නිරාශඃ \nසදෙව සංකල්පහතඃ කුසීදො ඥානස්ය මාර්ගං සත්තං න වෙතති. (උදානවර්ග අප්රමාද 5 21.) \nඋඨතෙ අලස අනුඨහතු යොඉ බලි අලසඑ උචිතො \nසංසන සගප මනො සමතිම ප්රඤඉ මග අලසු න විනති. (ප්රා. ධ. A 3 9)"}
+   ]},
+  {"pageNum": 96,
+   "entries": [
+    {"type": "gatha", "text": "11.(283) vanaṃ chindatha mā rukkhaṃ vanato jāyatī bhayaṃ\nchetvā vanañca vanathañca nibbanā hotha bhikkhavo.", "level": 1},
+    {"type": "gatha", "text": "12.(284) yāvaṃ vanatho na chijjati, aṇumatto’pi narassa nārisu\npaṭibaddhamano’va tāva so vaccho khīrapako’va mātari.", "level": 1},
+    {"type": "gatha", "text": "13.(285) ucchinda sinehamattano kumudaṃ sāradikaṃ’va pāṇinā\nsantimaggameva brūhaya nibbānaṃ sugatena desitaṃ.", "level": 1},
+    {"type": "gatha", "text": "14.(286) idha vassaṃ vasissāmi idha hemanta gimhisu\niti bālo vicinteti antarāyaṃ na bujjhati. {1}", "level": 1},
+    {"type": "gatha", "text": "15.(287) taṃ puttapasusammattaṃ, byāsattamanasaṃ naraṃ\nsuttaṃ gāmaṃ mahogho’va maccu ādāya gacchati. {2}", "level": 1},
+    {"type": "gatha", "text": "16.(288) na santi puttā tāṇāya na pitā napi bandhavā\nantakenādhipannassa natthi ñātisu tāṇatā.", "level": 1},
+    {"type": "gatha", "text": "17.(289) etamatthavasaṃ ñatvā paṇḍito sīlasaṃvuto\nnibbāṇagamanaṃ maggaṃ khippameva visodhaye.", "level": 1},
+    {"type": "centered", "text": "maggavaggo vīsatimo.", "level": 1},
+    {"type": "heading", "text": "21. pakiṇṇakavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(290) mattāsukhapariccāgā passe ce vipulaṃ sukhaṃ\ncaje mattāsukhaṃ dhīro sampassaṃ vipulaṃ sukhaṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "2.(291) paradukkhūpadānena attano sukhamicchati\nverasaṃsaggasaṃsaṭṭho verā so na parimuccati. {4}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. iha varṣaṃ kariṣyāmi hemanghaṃ grīṣmameva ca \nbālo vicintayatīti hyantarāyaṃ na paśyāti (anityavagi 5. 38)", "native": "1. ඉහ වර්ෂං කරිෂ්යාමි හෙමන්ඝං ග්රීෂ්මමෙව ච \nබාලො විචින්තයතීති හ්යන්තරායං න පශ්යාති (අනිත්යවගි 5. 38)"},
+    {"type": "footnote", "text": "2. taṃ putrapaśusampannaṃ vyāsakamanasaṃ naram \nsupataṃ vyāghro māgamiva mṛtyurādāya gacchati (mahābhārata. 12. 175) \ntaṃ putrapaśūsammattaṃ vyāsaktamānasaṃ taram \nsupataṃgrāmaṃ mahogha iva mṛtyurādāya gacchati (udānavarga 1. 5. 39)", "native": "2. තං පුත්රපශුසම්පන්නං ව්යාසකමනසං නරම් \nසුපතං ව්යාඝ්රො මාගමිව මෘත්යුරාදාය ගච්ඡති (මහාභාරත. 12. 175) \nතං පුත්රපශූසම්මත්තං ව්යාසක්තමානසං තරම් \nසුපතංග්රාමං මහොඝ ඉව මෘත්යුරාදාය ගච්ඡති (උදානවර්ග 1. 5. 39)"},
+    {"type": "footnote", "text": "3. mātrāsukha parityāgādyaḥ paśyecipulaṃ sukham \ntyajenmātrāsukhaṃ dhīraḥ saṃpaśyan cipulaṃ sukham. (udānavarga-sukhavarga 5-30)", "native": "3. මාත්රාසුඛ පරිත්යාගාද්යඃ පශ්යෙචිපුලං සුඛම් \nත්යජෙන්මාත්රාසුඛං ධීරඃ සංපශ්යන් චිපුලං සුඛම්. (උදානවර්ග-සුඛවර්ග 5-30)"},
+    {"type": "footnote", "text": "4. para duhuvadanena yo atmano suhamichati \nvera saśaga sasaṭho so duha na parimucatī (prā. dha. C vo . 42)", "native": "4. පර දුහුවදනෙන යො අත්මනො සුහමිඡති \nවෙර සශග සසඨො සො දුහ න පරිමුචතී (ප්රා. ධ. C vo . 42)"}
+   ]},
+  {"pageNum": 98,
+   "entries": [
+    {"type": "gatha", "text": "3.(292) yaṃ hi kiccaṃ tadapaviddhaṃ akiccaṃ pana kayirati\nunnalānaṃ pamattānaṃ tesaṃ vaḍḍhanti āsavā.", "level": 1},
+    {"type": "gatha", "text": "4.(293) yesañca susamāraddhā niccaṃ kāyagatā sati.\nakiccaṃ te na sevanti kicce sātaccakārino\nsatānaṃ sampajānānaṃ atthaṃ gacchanti āsavā. {1}", "level": 1},
+    {"type": "gatha", "text": "5.(294) mātaraṃ pitaraṃ hantvā rājāno dve ca khattiye\nraṭṭhaṃ sānucaraṃ hantvā anīgho yāti brāhmaṇo. {2}", "level": 1},
+    {"type": "gatha", "text": "6.(295) mātaraṃ pitaraṃ hantvā rājāno dve ca sotthiye\nveyyagghapañcamaṃ hantvā anīgho yāti brāhmaṇo.", "level": 1},
+    {"type": "gatha", "text": "7.(296) suppabuddhaṃ pabujjhanti sadā gotamasāvakā\nyesaṃ divā ca ratto ca niccaṃ buddhagatā sati.", "level": 1},
+    {"type": "gatha", "text": "8.(297) suppabuddhaṃ pabujjhanti sadā gotamasāvakā\nyesaṃ divā ca ratto ca niccaṃ dhammagatā sati. {3}", "level": 1},
+    {"type": "gatha", "text": "9.(298) suppabuddhaṃ pabujjhanti sadā gotamasāvakā\nyesaṃ divā ca ratto ca niccaṃ saṅghagatā sati. {4}", "level": 1},
+    {"type": "gatha", "text": "10.(299) suppabuddhaṃ pabujjhanti sadā gotamasāvakā\nyesaṃ divā ca ratto ca niccaṃ kāyagatā sati. {5}", "level": 1},
+    {"type": "gatha", "text": "11.(300) suppabuddhaṃ pabujjhanti sadā gotamasāvakā.\nyesaṃ divā ca ratto ca ahiṃsāya rato mano. {6}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. yeṣāntu susamārabdhā nityaṃ kāyagatā smṛtiḥ \nakṛtyaṃ te na kurvanti kṛtye sātatyakāriṇaḥ \nsmṛtānāṃ samprajānānāmasataṃ gacchanti āśravāḥ (udānavarga 4. 19. 20)", "native": "1. යෙෂාන්තු සුසමාරබ්ධා නිත්යං කායගතා ස්මෘතිඃ \nඅකෘත්යං තෙ න කුර්වන්ති කෘත්යෙ සාතත්යකාරිණඃ \nස්මෘතානාං සම්ප්රජානානාමසතං ගච්ඡන්ති ආශ්රවාඃ (උදානවර්ග 4. 19. 20)"},
+    {"type": "footnote", "text": "2. supraudhu praujati im gotamaśavaka \nyeṣa divaya rati ca nica budhakata smati (prā. dha. A 4 5)", "native": "2. සුප්රඋධු ප්රඋජති ඉම් ගොතමශවක \nයෙෂ දිවය රති ච නිච බුධකත ස්මති (ප්රා. ධ. A 4 5)"},
+    {"type": "footnote", "text": "3. supraudhu....... nica dhamakata smati (prā. dha. A 4 5)"},
+    {"type": "footnote", "text": "4. supraudhū praujhati sada gotamaśavaka \nyeṣa diva ya rati ca nica saghakata smati (prā. dha. A 4 6)", "native": "4. සුප්රඋධූ ප්රඋඣති සද ගොතමශවක \nයෙෂ දිව ය රති ච නිච සඝකත ස්මති (ප්රා. ධ. A 4 6)"},
+    {"type": "footnote", "text": "5. supradhū...... nica kayakata smati (prā. dha. A 4 7)"},
+    {"type": "footnote", "text": "6. supraudhū........ ahiṃsai rato mano (prā. dha. A 4 8)"}
+   ]},
+  {"pageNum": 100,
+   "entries": [
+    {"type": "gatha", "text": "12.(301) suppabuddhaṃ pabujjhanti sadā gotamasāvakā\nyesaṃ divā ca ratto ca bhāvanāya rato mano. {1}", "level": 1},
+    {"type": "gatha", "text": "13.(302) duppabbajjaṃ durabhiramaṃ durāvāsā gharā dukhā\ndukkho’samānasaṃvāso dukkhānupatitaddhagū\ntasmā na caddhagu siyā dukkhānupatito siyā.", "level": 1},
+    {"type": "gatha", "text": "14.(303) saddho sīlena sampanno yasobhogasamappito\nyaṃ yaṃ padesaṃ bhajati tattha tattheva pūjito. {2}", "level": 1},
+    {"type": "gatha", "text": "15.(304) dūre santo pakāsanti himavanto’va pabbato\nasantettha na dissanti rattiṃ khittā yathā sarā.", "level": 1},
+    {"type": "gatha", "text": "16.(305) ekāsanaṃ ekaseyyaṃ eko caramatandito\neko damayamattānaṃ vanante ramito siyā.", "level": 1},
+    {"type": "centered", "text": "ekavīsatimo pakiṇṇakavaggo.", "level": 1},
+    {"type": "heading", "text": "22. nirayavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(306) abhūtavādī nirayaṃ upeti yo vāpi katvā na karomīti cāha\nubho’pi te pecca samā bhavanti nihīnakammā manujā parattha.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. supraudhū..... bhavanai rato mano (prā. dha. A 4 8)"},
+    {"type": "footnote", "text": "2. sadhū śīlena sabano yaśa bhoga samapitū \nyena yeneva cayati tena teneva puyita. (prā. dha. C. 25)", "native": "2. සධූ ශීලෙන සබනො යශ භොග සමපිතූ \nයෙන යෙනෙව චයති තෙන තෙනෙව පුයිත. (ප්රා. ධ. C. 25)"}
+   ]},
+  {"pageNum": 102,
+   "entries": [
+    {"type": "gatha", "text": "2.(307) kāsāvakaṇṭhā bahavo pāpadhammā asaññatā\npāpā pāpehi kammehi nirayaṃ te upapajjare.", "level": 1},
+    {"type": "gatha", "text": "3.(308) seyyo ayoguḷo bhutto tatto aggisikhūpamo\nyañce bhuñjeyya dussīlo raṭṭhapiṇḍaṃ asaññato.", "level": 1},
+    {"type": "gatha", "text": "4.(309) cattāri ṭhānāni naro pamatto\nāpajjati paradārūpasevī.\napuññalābhaṃ na nikāmaseyyaṃ\nnindaṃ tatiyaṃ nirayaṃ catutthaṃ.", "level": 1},
+    {"type": "gatha", "text": "5.(310) apuññalābho ca gatī ca pāpikā\nbhītassa bhītāya ratī ca thokikā\nrājā ca daṇḍaṃ garukaṃ paṇeti\ntasmā naro paradāraṃ na seve.", "level": 1},
+    {"type": "gatha", "text": "6.(311) kuso yathā duggahito hatthamevānukantati\nsāmaññaṃ dupparāmaṭṭhaṃ nirayāyupakaḍḍhati.", "level": 1},
+    {"type": "gatha", "text": "7.(312) yaṃ kiñci sithilaṃ kammaṃ saṃkiliṭṭhaṃ ca yaṃ vataṃ\nsaṅkassaraṃ brahmacariyaṃ na taṃ hoti mahapphalaṃ.", "level": 1},
+    {"type": "gatha", "text": "8.(313) kayirā ce kayirāthenaṃ daḷhamenaṃ parakkame\nsaṭhilo hi paribbājo bhiyyo ākirate rajaṃ.", "level": 1},
+    {"type": "gatha", "text": "9.(314) akataṃ dukkataṃ seyyo pacchā tapati dukkataṃ\nkataṃ ca sukataṃ seyyo yaṃ katvā nānutappati. {1}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. akīta kukita ṣehu - pacha tavatī drækita. \nkīta nu sukita ṣehu - yakitva nanutapatī. (prā. dha. C. 40) \nakṛtaṃ kukṛtācejuyaḥ - paśvāttapati duṣkatṛm \nśocate duṣkṛtaṃ kṛtvā - śocate dugītiṃ gataḥ \nkṛtaṃ tu sukṛtaṃ śreyo - yatakṛtvā nānutapyathata. \nnandate sukṛtaṃ kṛtvā - nandate sugatiṃ gataḥ (udānavarga. 29 vv. 44)", "native": "1. අකීත කුකිත ෂෙහු - පඡ තවතී ද්රැකිත. \nකීත නු සුකිත ෂෙහු - යකිත්ව නනුතපතී. (ප්රා. ධ. C. 40) \nඅකෘතං කුකෘතාචෙජුයඃ - පශ්වාත්තපති දුෂ්කතෘම් \nශොචතෙ දුෂ්කෘතං කෘත්වා - ශොචතෙ දුගීතිං ගතඃ \nකෘතං තු සුකෘතං ශ්රෙයො - යතකෘත්වා නානුතප්යථත. \nනන්දතෙ සුකෘතං කෘත්වා - නන්දතෙ සුගතිං ගතඃ (උදානවර්ග. 29 vv. 44)"}
+   ]},
+  {"pageNum": 104,
+   "entries": [
+    {"type": "gatha", "text": "10.(315) nagaraṃ yathā paccantaṃ guttaṃ santarabāhiraṃ\nevaṃ gopetha attānaṃ khaṇo vo mā upaccagā\nkhaṇātītā hi socanti nirayamhi samappitā.", "level": 1},
+    {"type": "gatha", "text": "11.(316) alajjitāye lajjanti lajjitāye na lajjare\nmicchādiṭṭhisamādānā sattā gacchanti duggatiṃ.", "level": 1},
+    {"type": "gatha", "text": "12.(317) abhaye bhayadassino bhaye cābhayadassino\nmicchādiṭṭhisamādānā sattā gacchanti duggatiṃ.", "level": 1},
+    {"type": "gatha", "text": "13.(318) avajje vajjamatino vajje cāvajjadassino\nmicchādiṭṭhisamādānā sattā gacchanti duggatiṃ.", "level": 1},
+    {"type": "gatha", "text": "14.(319) vajjaṃ ca vajjato ñatvā avajjaṃ ca avajjato\nsammādiṭṭhisamādānā sattā gacchanti suggatiṃ.", "level": 1},
+    {"type": "centered", "text": "nirayavaggo dvāvīsatimo.", "level": 1},
+    {"type": "heading", "text": "23. nāgavaggo", "level": 1},
+    {"type": "gatha", "text": "1.(320) ahaṃ nāgo’va saṅgāme cāpāto patitaṃ saraṃ.\nativākyaṃ titikkhissaṃ dussīlo hi bahujjano. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(321) dantaṃ nayanti samitiṃ dantaṃ rājā’bhirūhati\ndanto seṭṭho manussesu yo’tivākyaṃ titikkhati.", "level": 1},
+    {"type": "gatha", "text": "3.(322) varamassatarā dantā ājānīyā ca sindhavā\nkuñjarā ca mahānāgā attadanto tato varaṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(323) na hi etehi yānehi gaccheyya agataṃ disaṃ\nyathāttanā sudantena danto dantena gacchati.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ahaṃ nāga iva saṃgrāme cāpataḥ patitaṃ śaram \nativākyaṃ titikṣāmi duḥśīlo hi mahājanaḥ (udānavarga.) \naho nako va sagam cavadhī vatita śara \nativaka ti............ dræśīlo hi baho jano (prā. dha. C. 31)", "native": "1. අහං නාග ඉව සංග්රාමෙ චාපතඃ පතිතං ශරම් \nඅතිවාක්යං තිතික්ෂාමි දුඃශීලො හි මහාජනඃ (උදානවර්ග.) \nඅහො නකො ව සගම් චවධී වතිත ශර \nඅතිවක ති............ ද්රැශීලො හි බහො ජනො (ප්රා. ධ. C. 31)"}
+   ]},
+  {"pageNum": 106,
+   "entries": [
+    {"type": "gatha", "text": "5.(324) dhanapālako nāma kuñjaro kaṭukappabhedano dunnivārayo.\nbaddho kabaḷaṃ na bhuñjati sumarati nāgavanassa kuñjaro.", "level": 1},
+    {"type": "gatha", "text": "6.(325) middhī yadā hoti mahagghaso ca niddāyitā samparivattasāyī.\nmahāvarāho’va nivāpapuṭṭho punappunaṃ gabbhamupeti mando.", "level": 1},
+    {"type": "gatha", "text": "7.(326) idaṃ pure cittamacāri cārikaṃ\nyenicchakaṃ yatthakāmaṃ yathāsukhaṃ\ntadajjahaṃ niggahessāmi yoniso\nhatthippabhinnaṃ viya aṅkusaggaho.", "level": 1},
+    {"type": "gatha", "text": "8.(327) appamādaratā hotha sacittamanurakkhatha\nduggā uddharathattānaṃ paṅke sanno’va kuñjaro. {1}", "level": 1},
+    {"type": "gatha", "text": "9.(328) sace labhetha nipakaṃ sahāyaṃ\nsaddhiṃ caraṃ sādhu vihāri dhīraṃ\nabhibhuyya sabbāni parissayāni\ncareyya tenattamano satīmā. {2}", "level": 1},
+    {"type": "gatha", "text": "10.(329) no ce labhetha nipakaṃ sahāyaṃ\nsaddhiṃ caraṃ sādhu vihāri dhīraṃ\nrājā’va raṭṭhaṃ vijitaṃ pahāya\neko care mātaṅgaraññe’va nāgo. {3}", "level": 1},
+    {"type": "gatha", "text": "11.(330) ekassa caritaṃ seyyo\nnatthi bāle sahāyatā\neko care na ca pāpāni kayirā\nappossukko mātaṅgaraññeva nāgo. {4}", "level": 1},
+    {"type": "gatha", "text": "12.(331) atthamhi jātamhi sukhā sahāyā\ntuṭṭhi sukhā yā itarītarena\npuññaṃ sukhaṃ jīvitasaṅkhayamhi\nsabbassa dukkhassa sukhaṃ pahāṇaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. apramādaratā bhavata suśilā bhavata bhikṣavaḥ \nsusamāhitasaṃkalapāḥ svacittamanurakṣata. (udānavarga. apramāda 5 36) \napramadarata bhodha sadhami supravedite \ndrægha udhavaradha atmana paga sana va kuñru. (prā. dha.)", "native": "1. අප්රමාදරතා භවත සුශිලා භවත භික්ෂවඃ \nසුසමාහිතසංකලපාඃ ස්වචිත්තමනුරක්ෂත. (උදානවර්ග. අප්රමාද 5 36) \nඅප්රමදරත භොධ සධමි සුප්රවෙදිතෙ \nද්රැඝ උධවරධ අත්මන පග සන ව කුඤ්රු. (ප්රා. ධ.)"},
+    {"type": "footnote", "text": "2. sa cellabheta nipakaṃ sahāyakaṃ \nsāṃṭhi caraṃ sādhūvihāridhīram \nabhibhūya sarvāṇi parisravāṇī \ncareta tenāttamanāḥ pratisamṛtaḥ (mūlasarvāstivāda vinaya. ko. va.)", "native": "2. ස චෙල්ලභෙත නිපකං සහායකං \nසාංඨි චරං සාධූවිහාරිධීරම් \nඅභිභූය සර්වාණි පරිස්රවාණී \nචරෙත තෙනාත්තමනාඃ ප්රතිසමෘතඃ (මූලසර්වාස්තිවාද විනය. කො. ව.)"},
+    {"type": "footnote", "text": "3. no cellabheta nipakaṃ sahāyakaṃ \nsārṭhaṃcaraṃ sādhūvihāridhīram \nrājeva rāṣṭraṃ vipulaṃ prahāya \nekaścarenna ca pāpāni kuryyāt. (mūlasarvastivāda vinaya ko. va.)", "native": "3. නො චෙල්ලභෙත නිපකං සහායකං \nසාර්ඨංචරං සාධූවිහාරිධීරම් \nරාජෙව රාෂ්ට්රං විපුලං ප්රහාය \nඑකශ්චරෙන්න ච පාපානි කුර්ය්යාත්. (මූලසර්වස්තිවාද විනය කො. ව.)"},
+    {"type": "footnote", "text": "4. ekasya caritaṃ śroyo na tu bāle sahāyatā. \nalepātasukaścaredeko mātaṃgaraṇyanāgavat (mūlarvāstivāda vinaya. ko va.)", "native": "4. එකස්ය චරිතං ශ්රොයො න තු බාලෙ සහායතා. \nඅලෙපාතසුකශ්චරෙදෙකො මාතංගරණ්යනාගවත් (මූලර්වාස්තිවාද විනය. කො ව.)"}
+   ]},
+  {"pageNum": 108,
+   "entries": [
+    {"type": "gatha", "text": "13.(332) sukhā matteyyatā loke atho petteyyatā sukhā\nsukhā sāmaññatā loke atho brahmaññatā sukhā.", "level": 1},
+    {"type": "gatha", "text": "14.(333) sukhaṃ yāva jarā sīlaṃ sukhā saddhā patiṭṭhitā\nsukho paññāya paṭilābho pāpānaṃ akaraṇaṃ sukhaṃ.", "level": 1},
+    {"type": "centered", "text": "nāgavaggo tevīsatimo.", "level": 1},
+    {"type": "heading", "text": "24. taṇhāvaggo", "level": 1},
+    {"type": "gatha", "text": "1.(334) manujassa pamattacārino taṇhā vaḍḍhati māluvā viya\nso plavati hurāhuraṃ phalamicchaṃ’va vanasmiṃ vānaro.", "level": 1},
+    {"type": "gatha", "text": "2.(335) yaṃ esā sahatī jammī taṇhā loke visattikā\nsokā tassa pavaḍḍhanti abhivaṭṭhaṃ’va bīraṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "3.(336) yo ce taṃ sahatī jammiṃ taṇhaṃ loke duraccayaṃ\nsokā tamhā papatanti udabindū’va pokkharā.", "level": 1},
+    {"type": "gatha", "text": "4.(337) taṃ vo vadāmi bhaddaṃ vo yāvantettha samāgatā\ntaṇhāya mūlaṃ khaṇatha usīrattho’va bīraṇaṃ\nmā vo nalaṃ’va soto’va māro bhañji punappunaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "5.(338) yathāpi mūle anupaddave daḷhe\nchinno’pi rukkho punareva rūhati\nevampi taṇhānusaye anūhate\nnibbattati dukkhamidaṃ punappunaṃ.", "level": 1},
+    {"type": "gatha", "text": "6.(339) yassa chattiṃsati sotā manāpassavanā bhusā\nvāhā vahanti duddiṭṭhiṃ saṅkappā rāganissitā.", "level": 1},
+    {"type": "gatha", "text": "7.(340) savanti sabbadhi sotā latā ubbhijja tiṭṭhati\ntañca disvā lataṃ jātaṃ mūlaṃ paññāya chindatha.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. ta yu vadami bhadrakdu yavatetha samakata \napramada rata bhodha sadham supravediti. (prā. dha. A. 2 7)"}
+   ]},
+  {"pageNum": 110,
+   "entries": [
+    {"type": "gatha", "text": "8.(341) saritāni sinehitāni ca somanassāni bhavanti jantuno\nte sātasitā sukhesino te ve jātijarūpagā narā.", "level": 1},
+    {"type": "gatha", "text": "9.(342) tasiṇāya purakkhatā pajā parisappanti saso’va bādhito\nsaṃyojanasaṅgasattā dukkhamupenti punappunaṃ cirāya.", "level": 1},
+    {"type": "gatha", "text": "10.(343) tasiṇāya purakkhatā pajā parisappanti saso’va bādhito\ntasmā tasiṇaṃ vinodaye bhikkhu ākaṅkhī virāgamattano.", "level": 1},
+    {"type": "gatha", "text": "11.(344) yo nibbanatho{*} vanādhimutto vanamutto vanameva dhāvati\ntaṃ puggalametha passatha mutto bandhanameva dhāvati.", "level": 1},
+    {"type": "gatha", "text": "12.(345) na taṃ daḷhaṃ bandhanamāhu dhīrā\nyadāyasaṃ dārujaṃ babbajañca.\nsārattarattā maṇikuṇḍalesu\nputtesu dāresu ca yā apekhā. {1} , {2}", "level": 1},
+    {"type": "gatha", "text": "13.(346) etaṃ daḷhaṃ bandhanamāhu dhīrā\nohārinaṃ sithilaṃ duppamuñcaṃ\netampi chetvāna paribbajanti\nanapekkhino kāmasukhaṃ pahāya. {3} , {4}", "level": 1},
+    {"type": "gatha", "text": "14.(347) ye rāgarattānupatanti sotaṃ\nsayaṃ kataṃ makkaṭako’va jālaṃ\netampi chetvāna vajanti dhīrā\nanapekkhino sabbadukkhaṃ pahāya. {5}", "level": 1},
+    {"type": "gatha", "text": "15.(348) muñca pure muñca pacchato majjhe muñca bhavassa pāragū\nsabbattha vimuttamānaso na puna jātijaraṃ upehisi. {6}", "level": 1},
+    {"type": "gatha", "text": "16.(349) vitakkapamathitassa jantuno tibbarāgassa subhānupassino\nbhiyyo taṇhā pavaḍḍhati esa kho daḷhaṃ karoti bandhanaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. na taddāḍhaṃ bandhanamāhurāryā yadāyasaṃ dāravaṃ balabjaṃ ca. \nsaṃraktacittā maṇikuṇḍaleṣu putreṣu dāreṣu ca yā avekṣāḥ", "native": "1. න තද්දාඪං බන්ධනමාහුරාර්යා යදායසං දාරවං බලබ්ජං ච. \nසංරක්තචිත්තා මණිකුණ්ඩලෙෂු පුත්රෙෂු දාරෙෂු ච යා අවෙක්ෂාඃ"},
+    {"type": "footnote", "text": "2. na ta driḍha bandhana dhira ya asa daruva babaka va \nsarata cita mani kunalesū putreṣu dareṣū ya ya aveha.\n", "native": "2. න ත ද්රිඪ බන්ධන ධිර ය අස දරුව බබක ව \nසරත චිත මනි කුනලෙසූ පුත්රෙෂු දරෙෂූ ය ය අවෙහ.\n"},
+    {"type": "footnote", "text": "3. etaddāḍhaṃ bandhanamāhurāryāḥ samaṃ tataḥ susthiraṃ duṣpramuṃcama \netadapi chitvā parivjanti anapekṣiṇaḥ kāmasukhaṃ prahāya (udānavarga kāma v v 5, 6)", "native": "3. එතද්දාඪං බන්ධනමාහුරාර්යාඃ සමං තතඃ සුස්ථිරං දුෂ්ප්රමුංචම \nඑතදපි ඡිත්වා පරිව්ජන්ති අනපෙක්ෂිණඃ කාමසුඛං ප්රහාය (උදානවර්ග කාම v v 5, 6)"},
+    {"type": "footnote", "text": "4. eta driḍha bandhana maha dhira oharina śiśila dræpamujū \neta bi chitvana parivuyati anavebhino kama suhu prahai. (prā. dha. G VO 31, 32)", "native": "4. එත ද්රිඪ බන්ධන මහ ධිර ඔහරින ශිශිල ද්රැපමුජූ \nඑත බි ඡිත්වන පරිවුයති අනවෙභිනො කම සුහු ප්රහඉ. (ප්රා. ධ. G VO 31, 32)"},
+    {"type": "footnote", "text": "5. ye rakarata anuvatati sotu \nsaigata................................. \neta bi chetvāna parivrayati \nanavehino kama suha prahai (prā. dha. C VO 33)"},
+    {"type": "footnote", "text": "6. muṃca purato muṃca paścato madhye muṃca bhavasya pāragaḥ \nsarvatra vimuktamānaso na punarjātijarāmupeṣyasi. (udānavarga 29. 66) \nmuju puratu muju pajatu makdhatu muju bhavasa parako \nsarvatra vimutamanaso na puna jatijara vuvehisi (prā. dha. C VO 22)", "native": "6. මුංච පුරතො මුංච පශ්චතො මධ්යෙ මුංච භවස්ය පාරගඃ \nසර්වත්ර විමුක්තමානසො න පුනර්ජාතිජරාමුපෙෂ්යසි. (උදානවර්ග 29. 66) \nමුජු පුරතු මුජු පජතු මක්ධතු මුජු භවස පරකො \nසර්වත්ර විමුතමනසො න පුන ජතිජර වුවෙහිසි (ප්රා. ධ. C VO 22)"},
+    {"type": "footnote", "text": "*. puggalameva – sīmu"}
+   ]},
+  {"pageNum": 112,
+   "entries": [
+    {"type": "gatha", "text": "17.(350) vitakkūpasame ca yo rato asubhaṃ bhāvayati sadā sato\nesa kho vyantikāhiti esa checchati mārabandhanaṃ.", "level": 1},
+    {"type": "gatha", "text": "18.(351) niṭṭhaṃ gato asantāsī vītataṇho anaṅgaṇo\nacchindi bhavasallāni antimo’yaṃ samussayo.", "level": 1},
+    {"type": "gatha", "text": "19.(352) vītataṇho anādāno niruttipadakovido\nakkharānaṃ sannipātaṃ jaññā pubbaparāni ca\nsa ve antimasārīro mahāpañño mahāpuriso’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "20.(353) sabbābhibhū sabbavidū’hamasmi\nsabbesu dhammesu anūpalitto\nsabbañjaho taṇhakkhaye vimutto\nsayaṃ abhiññāya kamuddiseyyaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "21.(354) sabbadānaṃ dhammadānaṃ jināti\nsabbaṃ rasaṃ dhammaraso jināti\nsabbaṃ ratiṃ dhammaratī jināti\ntaṇhakkhayo sabbadukkhaṃ jināti.", "level": 1},
+    {"type": "gatha", "text": "22.(355) hananti bhogā dummedhaṃ no ve pāragavesino\nbhogataṇhāya dummedho hanti aññe’va attanā.", "level": 1},
+    {"type": "gatha", "text": "23.(356) tiṇadosāni khettāni rāgadosā ayaṃ pajā\ntasmā hi vītarāgesu dinnaṃ hoti mahapphalaṃ.", "level": 1},
+    {"type": "gatha", "text": "24.(357) tiṇadosāni khettāni dosadosā ayaṃ pajā\ntasmā hi vītadosesu dinnaṃ hoti mahapphalaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. sarvāhibhū sarvavido’ hamasmi sarvehi dharmehi anopalipataḥ \nsarvajño ‘haṃ tṛṣṇākṣaye vimukto svayaṃ abhijñāya kamuddiśeyam. (mahāvastu. 325)", "native": "1. සර්වාහිභූ සර්වවිදො’ හමස්මි සර්වෙහි ධර්මෙහි අනොපලිපතඃ \nසර්වඥො ‘හං තෘෂ්ණාක්ෂයෙ විමුක්තො ස්වයං අභිඥාය කමුද්දිශෙයම්. (මහාවස්තු. 325)"}
+   ]},
+  {"pageNum": 114,
+   "entries": [
+    {"type": "gatha", "text": "25.(358) tiṇadosāni khettāni mohadosā ayaṃ pajā\ntasmā hi vītamohesu dinnaṃ hoti mahapphalaṃ.", "level": 1},
+    {"type": "gatha", "text": "26.(359) tiṇadosāni khettāni icchādosā ayaṃ pajā.\ntasmā hi vigaticchesu dinnaṃ hoti mahapphalaṃ.", "level": 1},
+    {"type": "centered", "text": "taṇhāvaggo catuvīsatimo.", "level": 1},
+    {"type": "heading", "text": "25. bhikkhuvaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(360) cakkhunā saṃvaro sādhu sādhu sotena saṃvaro\nghānena saṃvaro sādhu sādhu jivhāya saṃvaro. {1}", "level": 1},
+    {"type": "gatha", "text": "2.(361) kāyena saṃvaro sādhu sādhu vācāya saṃvaro\nmanasā saṃvaro sādhu sādhu sabbattha saṃvaro.\nsabbattha saṃvuto bhikkhu sabbadukkhā pamuccati. {2}", "level": 1},
+    {"type": "gatha", "text": "3.(362) hatthasaññato pādasaññato\nvācāya saññato saññatuttamo\najjhattarato samāhito\neko santusito tamāhu bhikkhuṃ. {3}", "level": 1},
+    {"type": "gatha", "text": "4.(363) yo mukhasaññato bhikkhu mantabhāṇī anuddhato\natthaṃ dhammaṃ ca dīpeti madhuraṃ tassa bhāsitaṃ. {4}", "level": 1},
+    {"type": "gatha", "text": "5.(364) dhammārāmo dhammarato dhammaṃ anuvicintayaṃ\ndhammaṃ anussaraṃ bhikkhu saddhammā na parihāyati. {5}", "level": 1},
+    {"type": "gatha", "text": "6.(365) salābhaṃ nātimaññeyya nāññesaṃ pihayaṃ care\naññesaṃ pihayaṃ bhikkhu samādhiṃ nādhigacchati. {6}", "level": 1},
+    {"type": "gatha", "text": "7.(366) appalābho’pi ce bhikkhu salābhaṃ nātimaññati.\ntaṃ ve devā pasaṃsanti suddhājīviṃ atanditaṃ.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. cakṣuṣā saṃvaro sādhu sādhu śrotreṇa saṃvaraḥ \nkāyena saṃvaro sādhu manasā sādhu saṃvaraḥ \nsarvatra saṃvṛto bhikṣuḥ sarvaduḥkhāt pramucyate. (mahāvastu 3. piṭa. 423)", "native": "1. චක්ෂුෂා සංවරො සාධු සාධු ශ්රොත්රෙණ සංවරඃ \nකායෙන සංවරො සාධු මනසා සාධු සංවරඃ \nසර්වත්ර සංවෘතො භික්ෂුඃ සර්වදුඃඛාත් ප්රමුච්යතෙ. (මහාවස්තු 3. පිට. 423)"},
+    {"type": "footnote", "text": "2. kaena sañamu sadhu sadhu vayai sañamu. \nmanena sañamu sadhu sadhu savatra sañamu. \nsavatra sañato bhikhu sava dugatio jahi. (prā. dha. B . 9)"},
+    {"type": "footnote", "text": "3. hatasañatu padasañatu vayasañatu savutidrīo \najhatmarato samahito eko satusito tamahu bhikhu (prā. dha. B. 10)"},
+    {"type": "footnote", "text": "4. yo muhena sañato bhikhu matabhati anudhato \narthadharmu ji deseti mayuru tasa hasita. (prā. dha B. 11)"},
+    {"type": "footnote", "text": "5. dharmārāmo dharmarato dharmamanuvicittayan \ndharmaṃ samanusamaran bhikṣuḥ saddharmānna parihāyati. (mahāvastu. 3. pi. 421)", "native": "5. ධර්මාරාමො ධර්මරතො ධර්මමනුවිචිත්තයන් \nධර්මං සමනුසමරන් භික්ෂුඃ සද්ධර්මාන්න පරිහායති. (මහාවස්තු. 3. පි. 421)"},
+    {"type": "footnote", "text": "6. salabhu tatimañe a nañeṣa savihao sia. \nañeṣa saddhamiha bhikhu samadhi nādhikajatī. (prā. dha. B . 20)", "native": "6. සලභු තතිමඤෙ අ නඤෙෂ සවිහඔ සිඅ. \nඅඤෙෂ සද්ධමිහ භිඛු සමධි නාධිකජතී. (ප්රා. ධ. B . 20)"}
+   ]},
+  {"pageNum": 116,
+   "entries": [
+    {"type": "gatha", "text": "8.(367) sabbaso nāmarūpasmiṃ yassa natthi mamāyitaṃ\nasatā ca na socati sa ve bhikkhū’ti vuccati. {1}", "level": 1},
+    {"type": "gatha", "text": "9.(368) mettāvihārī yo bhikkhu pasanno buddhasāsane.\nadhigacche padaṃ santaṃ saṅkhārūpasamaṃ sukhaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "10.(369) siñca bhikkhu imaṃ nāvaṃ sittā te lahumessati\nchetvā rāgaṃ ca dosaṃ ca tato nibbāṇamehisi. {3}", "level": 1},
+    {"type": "gatha", "text": "11.(370) pañca chinde pañca jahe pañca cuttari bhāvaye\npañcasaṅgātigo bhikkhu oghatiṇṇo’ti vuccati. {4}", "level": 1},
+    {"type": "gatha", "text": "12.(371) jhāya bhikkhu mā ca pāmado\nmā te kāmaguṇe bhamassu cittaṃ\nmā lohaguḷaṃ gilī pamatto\nmā kandi dukkhamidanti ḍayhamāno. {5}", "level": 1},
+    {"type": "gatha", "text": "13.(372) natthi jhānaṃ apaññassa paññā natthi ajhāyato\nyamhi jhānaṃ ca paññā ca sa ve nibbāṇasantike. {6}", "level": 1},
+    {"type": "gatha", "text": "14.(373) suññāgāraṃ paviṭṭhassa santacittassa bhikkhuno\namānusī rati hoti sammā dhammaṃ vipassato. {7}", "level": 1},
+    {"type": "gatha", "text": "15.(374) yato yato sammasati khandhānaṃ udayabbayaṃ\nlabhatī pītipāmojjaṃ amataṃ taṃ vijānataṃ. {8}", "level": 1},
+    {"type": "gatha", "text": "16.(375) tatrāyamādi bhavati idha paññassa bhikkhuno.\nindriyagutti santuṭṭhi pātimokkhe ca saṃvaro. {9}", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. savasu namaruvasa yasa nathi mamaita\nasata i na śoyati so hu hikhu tu vucati (prā. dha. B . 38)", "native": "1. සවසු නමරුවස යස නථි මමඉත\nඅසත ඉ න ශොයති සො හු හිඛු තු වුචති (ප්රා. ධ. B . 38)"},
+    {"type": "footnote", "text": "2. maitrīvihāri yo bhikṣuḥ prasanno buddhaśāsane \nadhigacchati padaṃ śāntaṃ aśecanaṃ ca mocanam. (mahāvastu 3. 421) \nmetra vihāra ye bhikkhu prasanu budha śasa......... \npaḍivindhu pada śata sagharavośamu subha. (prā. dha. B . 29)", "native": "2. මෛත්රීවිහාරි යො භික්ෂුඃ ප්රසන්නො බුද්ධශාසනෙ \nඅධිගච්ඡති පදං ශාන්තං අශෙචනං ච මොචනම්. (මහාවස්තු 3. 421) \nමෙත්ර විහාර යෙ භික්ඛු ප්රසනු බුධ ශස......... \nපඩිවින්ධු පද ශත සඝරවොශමු සුභ. (ප්රා. ධ. B . 29)"},
+    {"type": "footnote", "text": "3. siṃca bhikṣo imāṃ nāvaṃ siktā te lahumeṣyati. \njitvā rāgaṃ ca dveṣaṃ ca tato nirvāṇameṣyasi (mahāvastu 3. 421) \nsija bhikhu ima nama sita tī lahu mesitī \nchetva raka ji dośa tato nivana eśiti. (prā. dha. B . 35)", "native": "3. සිංච භික්ෂො ඉමාං නාවං සික්තා තෙ ලහුමෙෂ්යති. \nජිත්වා රාගං ච ද්වෙෂං ච තතො නිර්වාණමෙෂ්යසි (මහාවස්තු 3. 421) \nසිජ භිඛු ඉම නම සිත තී ලහු මෙසිතී \nඡෙත්ව රක ජි දොශ තතො නිවන එශිති. (ප්රා. ධ. B . 35)"},
+    {"type": "footnote", "text": "4. paja jina paja jahi paja utvari bhavai \npaja sagadhio bhikhu ohatino’ti vacati. (prā. dha. B . 37)"},
+    {"type": "footnote", "text": "5. jai bhikhu ma yi pramadi ma te kamaguṇa bhameṃsu cittaṃ \nma lohaguḍa gili pramata kana dukhamidati dajhamano (prā. dha. B . 34)"},
+    {"type": "footnote", "text": "6. nathi jhana aprañasa praña nathi ajhayato \nyasa jhana ca praña ya so ho nirvanasa sati a. (prā. dha. B . 16)"},
+    {"type": "footnote", "text": "7. suñakare praviṭhasa śatavitasa bhikhuno \namanuṣa rati hoti sajama dharma vivaśatu (prā. dha. B . 12)", "native": "7. සුඤකරෙ ප්රවිඨස ශතවිතස භිඛුනො \nඅමනුෂ රති හොති සජම ධර්ම විවශතු (ප්රා. ධ. B . 12)"},
+    {"type": "footnote", "text": "8. yato yato samaṣati bandhana udayavaya. \nlabhati priti pramoju amutū ta vijanatu (prā. dha. B . 17)", "native": "8. යතො යතො සමෂති බන්ධන උදයවය. \nලභති ප්රිති ප්රමොජු අමුතූ ත විජනතු (ප්රා. ධ. B . 17)"},
+    {"type": "footnote", "text": "9. tatrai adi bhavati tadha prañasa bhikhuno \nidriyagoti satuṭhi pratimukhei........ (prā. dha. B . 17)"}
+   ]},
+  {"pageNum": 118,
+   "entries": [
+    {"type": "gatha", "text": "17.(376) mitte bhajassu kalyāṇe suddhājīve atandite\npaṭisanthāravuttyassa ācārakusalo siyā\ntato pāmojjabahulo dukkhassantaṃ karissasi. {1}", "level": 1},
+    {"type": "gatha", "text": "18.(377) vassikā viya pupphāni maddavāni pamuñcati.\nevaṃ rāgaṃ ca dosaṃ ca vippamuñcetha bhikkhavo.", "level": 1},
+    {"type": "gatha", "text": "19.(378) santakāyo santavāco santavā susamāhito\nvantalokāmiso bhikkhu upasanto’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "20.(379) attanā codayattānaṃ paṭimāse’ttamattanā\nso attagutto satimā sukhaṃ bhikkhu vihāhisi.", "level": 1},
+    {"type": "gatha", "text": "21.(380) attā hi attano nātho attā hi attano gati\ntasmā saññamayattānaṃ assaṃ bhadraṃ’va vāṇijo.", "level": 1},
+    {"type": "gatha", "text": "22.(381) pāmojjabahulo bhikkhu pasanno buddhasāsane\nadhigacche padaṃ santaṃ, saṅkhārūpasamaṃ sukhaṃ. {2}", "level": 1},
+    {"type": "gatha", "text": "23.(382) yo have daharo bhikkhu yuñjati buddhasāsane\nso imaṃ lokaṃ pabhāseti abbhā mutto’va candimā.", "level": 1},
+    {"type": "centered", "text": "bhikkhuvaggo pañcavīsatimo.", "level": 1},
+    {"type": "heading", "text": "26. brāhmaṇavaggo.", "level": 1},
+    {"type": "gatha", "text": "1.(383) chinda sotaṃ parakkamma kāme panuda brāhmaṇa\nsaṅkhārānaṃ khayaṃ ñatvā akataññū’si brāhmaṇa. {3}", "level": 1},
+    {"type": "gatha", "text": "2.(384) yadā dvayesu dhammesu pāragū hoti brāhmaṇo\nathassa sabbe saṃyogā atthaṃ gacchanti jānato.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. mitra bhayea paḍiruva sudhasīva a.... \npaḍisaravuti asa aprak...... \ndatu ayarakuśalo suhu bhikhu vihaṣisi. (prā. dha. B . 18)", "native": "1. මිත්ර භයෙඅ පඩිරුව සුධසීව අ.... \nපඩිසරවුති අස අප්රක්...... \nදතු අයරකුශලො සුහු භිඛු විහෂිසි. (ප්රා. ධ. B . 18)"},
+    {"type": "footnote", "text": "2. pramojabahulu yo bhikhu abhivuyu paripriya \nadhikachi pada śata aseyana moyaka. (prā. dha. B . 31) \n(aseyana = asecanakaṃ) \n(moyaka = mocakaṃ)", "native": "2. ප්රමොජබහුලු යො භිඛු අභිවුයු පරිප්රිය \nඅධිකඡි පද ශත අසෙයන මොයක. (ප්රා. ධ. B . 31) \n(අසෙයන = අසෙචනකං) \n(මොයක = මොචකං)"},
+    {"type": "footnote", "text": "3. jinḍi srotaḥ parākrāmya kāmān praṇuda \nbrāhmaṇa nāprahāya muniḥ kāmān ekatvamadhigacchati. (udānavarga 10.1)", "native": "3. ජින්ඩි ස්රොතඃ පරාක්රාම්ය කාමාන් ප්රණුද \nබ්රාහ්මණ නාප්රහාය මුනිඃ කාමාන් එකත්වමධිගච්ඡති. (උදානවර්ග 10.1)"}
+   ]},
+  {"pageNum": 120,
+   "entries": [
+    {"type": "gatha", "text": "3.(385) yassa pāraṃ apāraṃ vā pārāpāraṃ na vijjati\nvītaddaraṃ visaṃyuttaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "4.(386) jhāyiṃ virajamāsīnaṃ katakiccaṃ anāsavaṃ\nuttamatthaṃ anuppattaṃ tamahaṃ brūmi brāhmaṇaṃ. {1}", "level": 1},
+    {"type": "gatha", "text": "5.(387) divā tapati ādicco rattiṃ ābhāti candimā\nsannaddho khattiyo tapati jhāyī tapati brāhmaṇo\natha sabbamahorattiṃ buddho tapati tejasā. {2}", "level": 1},
+    {"type": "gatha", "text": "6.(388) bāhitapāpo’ti brāhmaṇo samacariyā samaṇo’ti vuccati.\npabbājayattano malaṃ tasmā pabbajito’ti vuccati.", "level": 1},
+    {"type": "gatha", "text": "7.(389) na brāhmaṇassa pahareyya nāssa muñcetha brāhmaṇo\ndhī brāhmaṇassa hantāraṃ tato dhī yassa muñcati.", "level": 1},
+    {"type": "gatha", "text": "8.(390) na brāhmaṇassetadakiñci seyyo\nyadā nisedho manaso piyehi\nyato yato hiṃsamano nivattati\ntato tato sammati meva dukkhaṃ.", "level": 1},
+    {"type": "gatha", "text": "9.(391) yassa kāyena vācāya manasā natthi dukkataṃ\nsaṃvutaṃ tīhi ṭhānehi tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "10.(392) yamhā dhammaṃ vijāneyya sammāsambuddhadesitaṃ\nsakkaccaṃ taṃ namasseyya aggihuttaṃ’va brāhmaṇo.", "level": 1}
+   ],
+   "footnotes": [
+    {"type": "footnote", "text": "1. jhayi parakata budhu kitakica anasavu \nbudhu daśabaluvetu tamahu bromī bramana. (prā. dha. B . 5)", "native": "1. ඣයි පරකත බුධු කිතකිච අනසවු \nබුධු දශබලුවෙතු තමහු බ්රොමී බ්රමන. (ප්රා. ධ. B . 5)"},
+    {"type": "footnote", "text": "2. diva tavatī adivu rati ahai cadrimu \nsanadhu chatrio tavatī jhai tavati bramano \nadha sarva abhoratra budu tavati teyasa. (prā. dha.)"}
+   ]},
+  {"pageNum": 122,
+   "entries": [
+    {"type": "gatha", "text": "11.(393) na jaṭāhi na gottena na jaccā hoti brāhmaṇo\nyamhi saccañca dhammo ca so sucī so’va brāhmaṇo.", "level": 1},
+    {"type": "gatha", "text": "12.(394) kiṃ te jaṭāhi dummedha kiṃ te ajinasāṭiyā\nabbhantaraṃ te gahaṇaṃ bāhiraṃ parimajjasi.", "level": 1},
+    {"type": "gatha", "text": "13.(395) paṃsukūladharaṃ jantuṃ kisaṃ dhamanisanthataṃ\nekaṃ vanasmiṃ jhāyantaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "14.(396) na cāhaṃ brāhmaṇaṃ brūmi yonijaṃ mattisambhavaṃ\nbhovādī nāma so hoti sace hoti sakiñcano\nakiñcanaṃ anādānaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "15.(397) sabbasaṃyojanaṃ chetvā yo ve na paritassati\nsaṅgātigaṃ visaññuttaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "16.(398) chetvā naddhiṃ varattañca sandāmaṃ sahanukkamaṃ\nukkhittapalighaṃ buddhaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "17.(399) akkosaṃ vadhabandhaṃ ca aduṭṭho yo titikkhati\nkhantibalaṃ balānīkaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "18.(400) akkodhanaṃ vatavantaṃ sīlavantaṃ anussutaṃ\ndantaṃ antimasārīraṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "19.(401) vāri pokkharapatte’va āraggeriva sāsapo\nyo na lippati kāmesu tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "20.(402) yo dukkhassa pajānāti idheva khayamattano\npannabhāraṃ visaṃyuttaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 124,
+   "entries": [
+    {"type": "gatha", "text": "21.(403) gambhīrapaññaṃ medhāviṃ maggāmaggassa kovidaṃ\nuttamatthaṃ anuppattaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "22.(404) asaṃsaṭṭhaṃ gahaṭṭhehi anāgārehi cūbhayaṃ\nanokasāriṃ appicchaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "23.(405) nidhāya daṇḍaṃ bhūtesu tasesu thāvaresu ca\nyo na hanti na ghāteti tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "24.(406) aviruddhaṃ viruddhesu attadaṇḍesu nibbutaṃ\nsādānesu anādānaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "25.(407) yassa rāgo ca doso ca māno makkho ca pātito\nsāsapo riva āraggā tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "26.(408) akakkasaṃ viññāpaniṃ giraṃ saccaṃ udīraye\nyāya nābhisaje kañci tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "27.(409) yo’dha dīghaṃ va rassaṃ vā aṇuṃ thūlaṃ subhāsubhaṃ\nloke adinnaṃ nādiyati tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "28.(410) āsā yassa na vijjanti asmiṃ loke paramhi ca\nnirāsayaṃ visaṃyuttaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "29.(411) yassālayā na vijjanti aññāya akathaṃkathī\namatogadhaṃ anuppattaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "30.(412) yo’dha puññañca pāpañca ubho saṅgaṃ upaccagā\nasokaṃ virajaṃ suddhaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "31.(413) candaṃ’va vimalaṃ suddhaṃ vippasannamanāvilaṃ.\nnandībhavaparikkhīṇaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 126,
+   "entries": [
+    {"type": "gatha", "text": "32.(414) yo imaṃ paḷipathaṃ duggaṃ saṃsāraṃ mohamaccagā\ntiṇṇo pāragato jhāyī anejo akathaṃkathī\nanupādāya nibbuto tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "33.(415) yodha kāme pahātvāna anāgāro paribbaje\nkāmabhavaparikkhīṇaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "34.(416) yo’dha taṇhaṃ pahātvāna anāgāro paribbaje\ntaṇhābhavaparikkhīṇaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "35.(417) hitvā mānusakaṃ yogaṃ dibbaṃ yogaṃ upaccagā\nsabbayogavisaṃyuttaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "36.(418) hitvā ratiṃ ca aratiṃ ca sītibhūtaṃ nirūpadhiṃ\nsabbalokābhibhuṃ vīraṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "37.(419) cutiṃ yo’vedi sattānaṃ upapattiṃ ca sabbaso\nasattaṃ sugataṃ buddhaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "38.(420) yassa gatiṃ na jānanti devā gandhabbamānusā\nkhīṇāsavaṃ arahantaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "39.(421) yassa pure ca pacchā ca majjhe ca natthi kiñcanaṃ\nakiñcanaṃ anādānaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "gatha", "text": "40.(422) usabhaṃ pavaraṃ vīraṃ mahesiṃ vijitāvinaṃ\nanejaṃ nhātakaṃ buddhaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1}
+   ],
+   "footnotes": []},
+  {"pageNum": 128,
+   "entries": [
+    {"type": "gatha", "text": "41.(423) pubbenivāsaṃ yo’vedī saggāpāyaṃ ca passati\natho jātikkhayaṃ patto abhiññāvosito muni\nsabbavositavosānaṃ tamahaṃ brūmi brāhmaṇaṃ.", "level": 1},
+    {"type": "centered", "text": "brāhmaṇavaggo chabbīsatimo.", "level": 1},
+    {"type": "centered", "text": "vagguddānaṃ", "level": 2},
+    {"type": "gatha", "text": "1. yamakappamādo cittaṃ pupphaṃ bālena paṇḍito\narahanto sahassena pāpadaṇḍena te dasa.", "level": 1},
+    {"type": "gatha", "text": "2. jarā attā ca loko ca buddho sukhapiyena ca\nkodho malaṃ ca dhammaṭṭho maggavaggena vīsati.", "level": 1},
+    {"type": "gatha", "text": "3. pakiṇṇaṃ nirayo nāgo taṇhā bhikkhu ca brāhmaṇo\nete chabbīsati vaggā desitādiccabandhunā.", "level": 1},
+    {"type": "centered", "text": "gāthuddānaṃ", "level": 2},
+    {"type": "gatha", "text": "1. yamake vīsati gāthā appamādamhi dvādasa\nekādasa cittavagge pupphavaggamhi soḷasa", "level": 1},
+    {"type": "gatha", "text": "2. bāle ca soḷasa gāthā paṇḍitamhi catuddasa\narahante dasa gāthā sahasse honti soḷasa.", "level": 1},
+    {"type": "gatha", "text": "3. terasa pāpavaggamhi daṇḍamhi dasa satta ca\nekādasa jarāvagge attavagge bhave dasa.", "level": 1},
+    {"type": "gatha", "text": "4. dvādasa lokavaggamhi buddhe caṭṭhārasa bhave\nsukhe ca piyavagge ca gāthāyo honti dvādasa.", "level": 1},
+    {"type": "gatha", "text": "5. cuddasa kodhavaggamhi malavaggekavīsati\nsattarasa ca dhammaṭṭhe maggavagge tatheva ca.", "level": 1},
+    {"type": "gatha", "text": "6. pakiṇṇe soḷasa gāthā niraye nāge catuddasa\nchabbīsati taṇhāvaggamhi tevīsa bhikkhuvaggikā.", "level": 1},
+    {"type": "gatha", "text": "7. cattāḷīsekagāthāyo brāhmaṇe vaggamuttame\ngāthā satāni cattāri tevīsa ca punāpare\ndhammapade nipātamhi desitādiccabandhunā’ti.", "level": 1},
+    {"type": "centered", "text": "dhammapadapāḷi niṭṭhitā.", "level": 1}
+   ],
+   "footnotes": []}
+ ]
+}

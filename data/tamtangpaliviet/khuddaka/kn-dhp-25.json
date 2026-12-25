@@ -1,0 +1,400 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-25",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "25. PHẨM TỲ KHƯU",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "25",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "25. PHẨM TỲ KHƯU",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[360] 1. Tốt đẹp thay sự thu thúc ở mắt! Tốt đẹp thay sự thu thúc ở tai! Tốt đẹp thay sự thu thúc ở mũi! Tốt đẹp thay sự thu thúc ở lưỡi!",
+   "verse_no": 360,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[361] 2. Tốt đẹp thay sự thu thúc ở thân! Tốt đẹp thay sự thu thúc ở khẩu! Tốt đẹp thay sự thu thúc ở ý! Tốt đẹp thay sự thu thúc ở tất cả các nơi (mắt, tai, mũi, lưỡi, thân, khẩu, ý)! Vị tỳ khưu thu thúc ở tất cả các nơi được thoát khỏi mọi khổ đau.",
+   "verse_no": 361,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "verse",
+   "vi": "[362] 3. Vị đã chế ngự bàn tay, đã chế ngự bàn chân, đã chế ngự lời nói, đã chế ngự bản thân, được thích thú ở nội tâm, định tĩnh, đơn độc, hài lòng, (người ta) đã gọi vị ấy là tỳ khưu.",
+   "lines": [
+    "[362] 3. Vị đã chế ngự bàn tay, đã chế ngự bàn chân,",
+    "đã chế ngự lời nói, đã chế ngự bản thân,",
+    "được thích thú ở nội tâm, định tĩnh,",
+    "đơn độc, hài lòng, (người ta) đã gọi vị ấy là tỳ khưu."
+   ],
+   "verse_no": 362,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[363] 4. Vị tỳ khưu nào đã chế ngự miệng, có lời nói khôn khéo, không cao ngạo, làm sáng tỏ ý nghĩa và Giáo Pháp; lời nói của vị ấy là ngọt ngào.",
+   "verse_no": 363,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[364] 5. Có chỗ trú là Giáo Pháp, được vui thích với Giáo Pháp, suy nghĩ về Giáo Pháp, tùy niệm về Giáo Pháp, vị tỳ khưu không rời bỏ Chánh Pháp.",
+   "verse_no": 364,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[365] 6. Không nên khinh chê phần thọ lãnh của mình, không nên thể hiện sự thèm muốn (phần) của những người khác, trong khi thèm muốn (phần) của những người khác, vị tỳ khưu không đạt được định.",
+   "verse_no": 365,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[366] 7. Thậm chí nếu phần thọ lãnh là ít ỏi, vị tỳ khưu không nên khinh chê phần thọ lãnh của mình. Chư Thiên quả thật ca ngợi vị có sự nuôi mạng trong sạch, không lười biếng ấy.",
+   "verse_no": 366,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[367] 8. Vị nào không có việc chấp là ‘của ta’ ở danh và sắc về mọi mặt, và không sầu muộn về những gì không có; thật vậy vị ấy được gọi là ‘tỳ khưu.’",
+   "verse_no": 367,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[368] 9. Vị tỳ khưu trú tâm từ, tịnh tín lời dạy của đức Phật, có thể đạt đến vị thế an tịnh, sự vắng lặng của các hành, an lạc.",
+   "verse_no": 368,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[369] 10. Này tỳ khưu, hãy tát cạn chiếc thuyền này. Được tát cạn, nó sẽ đi nhanh cho ngươi. Hãy chặt đứt luyến ái và sân hận, nhờ đó ngươi sẽ đi đến Niết Bàn.",
+   "verse_no": 369,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[370] 11. Nên chặt đứt năm (năm sự ràng buộc ở phần dưới), nên từ bỏ năm (năm sự ràng buộc ở phần trên), nên tu tập hơn nữa về năm (quyền). Là người đã vượt qua năm sự dính líu (tham, sân, si, ngã mạn, tà kiến), vị tỳ khưu được gọi là ‘đã vượt qua (bốn) dòng nước lũ.’[6]",
+   "verse_no": 370,
+   "para_no": 11,
+   "footnotes": [
+    6
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "verse",
+   "vi": "[371] 12. Này tỳ khưu, hãy tham thiền, và chớ có xao lãng. Chớ để tâm của ngươi quanh quẩn ở các loại dục. Chớ bị xao lãng, có việc nuốt hòn sắt (ở địa ngục). Trong khi bị đốt nóng, chớ khóc than rằng: ‘Đây là khổ.’",
+   "lines": [
+    "[371] 12. Này tỳ khưu, hãy tham thiền, và chớ có xao lãng.",
+    "Chớ để tâm của ngươi quanh quẩn ở các loại dục.",
+    "Chớ bị xao lãng, có việc nuốt hòn sắt (ở địa ngục).",
+    "Trong khi bị đốt nóng, chớ khóc than rằng: ‘Đây là khổ.’"
+   ],
+   "verse_no": 371,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[372] 13. Không có thiền đối với kẻ không có trí tuệ, không có trí tuệ đối với kẻ không thiền. Ở vị nào có thiền và trí tuệ, vị ấy quả nhiên ở gần Niết Bàn.",
+   "verse_no": 372,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[373] 14. Có sự thỏa thích không thuộc loài người cho vị tỳ khưu đã đi vào ngôi nhà trống vắng, có tâm an tịnh, đang minh sát pháp một cách đúng đắn.",
+   "verse_no": 373,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "[374] 15. Mỗi một khi nắm bắt được sự sanh diệt của các uẩn, (vị ấy) đạt được hỷ và hân hoan; điều ấy, đối với các vị đang nhận thức, là Bất Tử.",
+   "verse_no": 374,
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "[375] 16. Tại nơi ấy, điều này là sự khởi đầu của vị tỳ khưu có trí tuệ trong Giáo Pháp này: sự phòng hộ các giác quan, sự tự biết đủ, và sự thu thúc trong giới bổn Pātimokkha.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "verse_no": 375,
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "[376] 17. Hãy thân cận các bạn hữu tốt lành có sự nuôi mạng trong sạch, không lười biếng. Nên có thói quen tiếp rước hậu hỹ, nên khéo léo trong lối cư xử. Từ đó, có nhiều hân hoan, (vị ấy) sẽ làm chấm dứt khổ đau.",
+   "verse_no": 376,
+   "para_no": 17,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "[377] 18. Này các tỳ khưu, giống như cây hoa nhài rũ bỏ những bông hoa úa tàn, tương tự như thế các ngươi hãy buông bỏ luyến ái và sân hận.",
+   "verse_no": 377,
+   "para_no": 18,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "[378] 19. Vị tỳ khưu có thân an tịnh, có khẩu an tịnh, có sự an tịnh ở tâm, khéo được định tĩnh, có vật chất thế gian đã được tẩy trừ, được gọi là ‘bậc an tịnh.’",
+   "verse_no": 378,
+   "para_no": 19,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "[379] 20. Hãy tự mình quở trách bản thân, hãy tự mình dò xét bản thân. Này tỳ khưu, ngươi đây được hộ trì bởi bản thân, có niệm, sẽ sống an lạc.",
+   "verse_no": 379,
+   "para_no": 20,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "[380] 21. Chính ta là người chủ của ta, chính ta là nơi nương tựa của ta. Vì thế, hãy tự chế ngự bản thân, ví như người thương buôn chế ngự con ngựa hiền.",
+   "verse_no": 380,
+   "para_no": 21,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "[381] 22. Vị tỳ khưu có nhiều sự hân hoan, tịnh tín lời dạy của đức Phật, có thể đạt đến vị thế an tịnh, sự vắng lặng của các hành, an lạc.",
+   "verse_no": 381,
+   "para_no": 22,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "[382] 23. Thật vậy, vị tỳ khưu trẻ tuổi, gắn bó vào lời dạy của đức Phật, vị ấy chiếu sáng thế gian này, ví như mặt trăng ra khỏi đám mây.",
+   "verse_no": 382,
+   "para_no": 23,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "center",
+   "vi": "Phẩm Tỳ Khưu là thứ hai mươi lăm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 6,
+   "vi": "Các chú thích ở trong ngoặc đơn được thêm vào căn cứ theo Chú Giải (DhA. iv, 108).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,83 @@
+{
+ "schema": 2,
+ "id": "kn-ud-1-7",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "1. 7. KINH PĀVĀ",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Tự Thuyết (Udānapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_03.htm",
+  "source_anchor": "01",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "273bd6ec649d665eb974db84628b9afa9872e3f1ec0dba9384c0f6f829a130c5",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "1. 7. KINH PĀVĀ",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Pāvā, ở bảo tháp Ajakalāpaka, nơi cung điện của Dạ-xoa Ajakalāpaka. Vào lúc bấy giờ, đức Thế Tôn ngồi ở ngoài trời, trong đêm tối đen mù mịt. Và trời đổ mưa từng hạt. Khi ấy, với ý định làm sanh khởi sự sợ hãi, tê cứng, lông dựng đứng đến đức Thế Tôn, Dạ-xoa Ajakalāpaka đã đi đến gần đức Thế Tôn, sau khi đến đã gây nên tiếng gào thét hỗn loạn “á-kú-lô pá-kú-lô” ba lần ở nơi không xa đức Thế Tôn (nói rằng): “Này Sa-môn, con yêu tinh này là dành cho ông.”",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Sau đó, khi hiểu ra sự việc này, đức Thế Tôn vào thời điểm ấy đã thốt lên lời cảm hứng này:",
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "“Khi đã đi đến bờ kia đối với các pháp của chính mình, trở thành vị Bà-la-môn, thì vượt qua con yêu tinh ấy và tiếng gào thét (của nó).”",
+   "italic": [
+    "Khi đã đi đến bờ kia đối với các pháp của chính mình, trở thành vị Bà-la-môn, thì vượt qua con yêu tinh ấy và tiếng gào thét (của nó)"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,39 @@
+{
+ "text_id": "bu-vb-8-6-9",
+ "bjt": "data/bjt/batch/bu-vb-8-6-9.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Sekhiya phẩm 6: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 82 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k6": [
+    "số đoạn: Việt 3, BJT không"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "205fd6afb265480c"]
+  ],
+  "k2": [
+   [1, 13, "870a51b0b5ea6532"]
+  ],
+  "k3": [
+   [2, 7, "380796c705f93994"]
+  ],
+  "k4": [
+   [3, 6, "9f49b52f8a6949a1"]
+  ],
+  "k5": [
+   [4, 14, "50aa1d5203cfedd6"]
+  ],
+  "k6": [
+   [5, 4, "cc579d59b739fe20"]
+  ],
+  "k7": [
+   [6, 1, "62736512b3b41356"]
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "schema": 2,
+ "id": "kn-iti-3-5-10",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "3. 5. 10. KINH BA MINH",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phật Thuyết Như Vậy (Itivuttakapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_07.htm",
+  "source_anchor": "3.5",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "51f863a97a74fd00fe42aff2a42c64d641f7fcac1c4a1e7b33fd49cbdf0cb7f4",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 11,
+    "kind": "space_after_hyphen",
+    "before": "Với ba Minh này, trở thành vị Bà-la- môn có ba Minh, Ta nói vị ấy là vị Tam Minh, chứ không phải kẻ khác với lời nói lảm nhảm được thốt lên.”",
+    "after": "Với ba Minh này, trở thành vị Bà-la-môn có ba Minh, Ta nói vị ấy là vị Tam Minh, chứ không phải kẻ khác với lời nói lảm nhảm được thốt lên.”",
+    "find": "Bà-la- môn",
+    "replace": "Bà-la-môn",
+    "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ "text_no": 99,
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. 5. 10. KINH BA MINH",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[99]. Điều này đã được đức Thế Tôn nói đến, đã được bậc A-la-hán nói đến, tôi đã nghe như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. “Này các tỳ khưu, Ta tuyên bố (một người là) Bà-la-môn có ba Minh được căn cứ vào pháp, không phải chỉ vì lời nói lảm nhảm được thốt lên.",
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, Ta tuyên bố (một người là) Bà-la-môn có ba Minh được căn cứ vào pháp, không phải chỉ vì lời nói lảm nhảm được thốt lên nghĩa là thế nào?",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, ở đây vị tỳ khưu nhớ lại nhiều kiếp sống trước như là một lần sanh, hai lần sanh, ba lần sanh, bốn lần sanh, năm lần sanh, mười lần sanh, hai mươi lần sanh, ba mươi lần sanh, bốn mươi lần sanh, năm mươi lần sanh, một trăm lần sanh, một ngàn lần sanh, một trăm ngàn lần sanh, nhiều hoại kiếp, nhiều thành kiếp, nhiều hoại và thành kiếp: ‘Ở nơi ấy, ta đã có tên như vầy, dòng họ như vầy, giai cấp như vầy, thức ăn như vầy, kinh nghiệm lạc và khổ như vầy, có giới hạn tuổi thọ như vầy. Từ chỗ ấy, ta đây đã chết đi rồi đã sanh lên tại chỗ kia. Ở nơi kia, ta đã có tên như vầy, dòng họ như vầy, giai cấp như vầy, thức ăn như vầy, kinh nghiệm lạc và khổ như vầy, có giới hạn tuổi thọ như vầy. Từ nơi kia, ta đây đã chết đi rồi đã sanh lên tại nơi này.’ Như thế, vị ấy nhớ lại nhiều kiếp sống trước với các nét đại cương và cá biệt. Đối với vị này, đây là Minh thứ nhất được chứng đạt, vô minh được diệt tận, minh được sanh khởi, bóng tối được diệt tận, ánh sáng được sanh khởi như thế trong khi vị này sống không xao lãng, nhiệt tâm, quyết tâm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, còn có điều khác nữa, vị tỳ khưu với Thiên nhãn thanh tịnh vượt trội loài người nhìn thấy các chúng sanh trong khi chết đi rồi sanh lại (trở thành) hạ tiện, cao quý, đẹp đẽ, xấu xí, sung sướng, (hay) đau khổ, vị ấy biết được rằng các chúng sanh đều đi theo nghiệp tương ứng (như vầy): ‘Quả đúng như vậy, những chúng sanh đang hiện hữu này có hành động xấu xa bằng thân, có hành động xấu xa bằng lời nói, có suy nghĩ xấu xa bằng ý, vu khống các bậc Thánh, theo tà kiến, tán thành các hành động do tà kiến. Những kẻ ấy, khi tan rã thân xác và chết đi, bị sanh vào đọa xứ, cõi khổ, nơi trừng phạt, địa ngục. Trái lại, những chúng sanh đang hiện hữu này có hành động tốt đẹp bằng thân, có hành động tốt đẹp bằng lời nói, có suy nghĩ tốt đẹp bằng ý, không vu khống các bậc Thánh, theo chánh kiến, tán thành các hành động do chánh kiến. Những người ấy, khi tan rã thân xác và chết đi, được sanh vào chốn an vui, cõi Trời.’ Như thế, bằng Thiên nhãn thanh tịnh vượt trội loài người, vị ấy nhìn thấy các chúng sanh trong khi chết đi rồi sanh lại (trở thành) hạ tiện, cao quý, đẹp đẽ, xấu xí, sung sướng, (hay) đau khổ, vị ấy biết được rằng các chúng sanh đều đi theo nghiệp tương ứng. Đối với vị này, đây là Minh thứ nhì được chứng đạt, vô minh được diệt tận, minh được sanh khởi, bóng tối được diệt tận, ánh sáng được sanh khởi như thế trong khi vị này sống không xao lãng, nhiệt tâm, quyết tâm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, còn có điều khác nữa, vị tỳ khưu do sự diệt tận các lậu hoặc, nhờ vào thắng trí của bản thân, ngay trong thời hiện tại chứng ngộ sự giải thoát của tâm, sự giải thoát của tuệ, sự không còn lậu hoặc, rồi thể nhập và an trú. Đối với vị này, đây là Minh thứ ba được chứng đạt, vô minh được diệt tận, minh được sanh khởi, bóng tối được diệt tận, ánh sáng được sanh khởi như thế trong khi vị này sống không xao lãng, nhiệt tâm, quyết tâm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, Ta tuyên bố (một người là) Bà-la-môn có ba Minh được căn cứ vào pháp, không phải chỉ vì lời nói lảm nhảm được thốt lên nghĩa là như thế.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Đức Thế Tôn đã nói ý nghĩa này. Ở đây, điều này đã được nói như vầy:",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "2. “Vị nào biết về kiếp sống trước, nhìn thấy cõi Trời và đọa xứ, rồi đạt đến sự diệt trừ tái sanh, là bậc hiền trí, đã được hoàn hảo về thắng trí.",
+   "italic": [
+    "Vị nào biết về kiếp sống trước, nhìn thấy cõi Trời và đọa xứ, rồi đạt đến sự diệt trừ tái sanh, là bậc hiền trí, đã được hoàn hảo về thắng trí"
+   ],
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "3. Với ba Minh này, trở thành vị Bà-la-môn có ba Minh, Ta nói vị ấy là vị Tam Minh, chứ không phải kẻ khác với lời nói lảm nhảm được thốt lên.”",
+   "italic": [
+    "ba Minh này, trở thành vị Bà-la-môn có ba Minh, Ta nói vị ấy là vị Tam Minh, chứ không phải kẻ khác với lời nói lảm nhảm được thốt lên"
+   ],
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Ý nghĩa này cũng đã được đức Thế Tôn nói đến. Tôi đã nghe như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Phẩm thứ năm.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Sự tịnh tín, nuôi mạng, (chéo) y hai lớp, lửa, sự khảo sát, sự sanh khởi, (gắn bó) các dục, giới tốt đẹp, bố thí, căn cứ vào pháp; chúng là mười.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "NHÓM BA PHÁP ĐƯỢC CHẤM DỨT.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

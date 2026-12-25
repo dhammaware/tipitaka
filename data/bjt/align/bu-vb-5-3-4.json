@@ -1,0 +1,55 @@
+{
+ "text_id": "bu-vb-5-3-4",
+ "bjt": "data/bjt/batch/bu-vb-5-3-4.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Nissaggiya phẩm 3: máy xếp, TK1 đọc từng hàng, Sư và Gemini rà ba chỗ nghi lỗi nguồn (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "scope": "ba chỗ nghi lỗi nguồn BJT",
+  "flags": {}
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "ade4cb42377aa977"],
+   [1, 2, "3048d85ffd4cf69a"]
+  ],
+  "k2": [
+   [2, 113, "96d2dd45c39246b1"]
+  ],
+  "k3": [
+   [3, 25, "83ef412060d83d8b"]
+  ],
+  "k4": [
+   [4, 38, "b0f1d5aa26f15db0"]
+  ],
+  "k5": [
+   [5, 10, "52409208d4d34da9"]
+  ],
+  "k6": [
+   [6, 12, "bbd378ee3523dffb"]
+  ],
+  "k7": [
+   [7, 39, "fded110ca6a9f977"]
+  ],
+  "k8": [
+   [8, 25, "7f3663b959e9b3c8"]
+  ],
+  "k9": [
+   [9, 25, "f15483d0f2feb8bc"]
+  ],
+  "k10": [
+   [10, 25, "ae5553669761542d"]
+  ],
+  "k11": [
+   [11, 18, "27fa0b2e5064563a"]
+  ],
+  "k12": [
+   [12, 40, "c564947d4e626288"]
+  ],
+  "k13": [
+   [13, 2, "67bb0cf0285497cc"]
+  ]
+ }
+}

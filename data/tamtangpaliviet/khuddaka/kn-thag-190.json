@@ -1,0 +1,136 @@
+{
+ "schema": 2,
+ "id": "kn-thag-190",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "190.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 2,
+    "kind": "typo",
+    "before": "Trong khi thọ dụng bữa ăn mỗi tháng một lần, tôi đã nhỏ bỏ râu và tóc.",
+    "after": "Trong khi thọ dụng bữa ăn mỗi tháng một lần, tôi đã nhổ bỏ râu và tóc.",
+    "find": "nhỏ bỏ râu",
+    "replace": "nhổ bỏ râu",
+    "note": "Lỗi gõ sai dấu; Pāli \"alocayiṃ\" là nhổ (râu, tóc).",
+    "date": "2026-12-24",
+    "pali": {
+     "page": 96,
+     "text": "kesamassuṃ alocayiṃ"
+    }
+   }
+  ]
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Jambuka.",
+ "group_no": 4,
+ "group_title_vi": "4. NHÓM BỐN",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "190.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "283. “Trong năm mươi lăm năm, tôi đã mang bụi bặm cáu ghét. Trong khi thọ dụng bữa ăn mỗi tháng một lần, tôi đã nhổ bỏ râu và tóc.",
+   "verse_no": 283,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "284. Tôi đã đứng một chân, tôi đã xa lánh việc ngồi, và tôi đã nhai các cục phân bò khô, và tôi đã không chấp nhận lời mời thỉnh.",
+   "verse_no": 284,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "285. Sau khi thực hành nhiều nghiệp có khả năng dẫn đến khổ cảnh tương tự như thế ấy, trong khi đang bị cuốn trôi bởi dòng nước lũ, tôi đã đi đến nương nhờ đức Phật.",
+   "verse_no": 285,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "286. Hãy nhìn xem sự đi đến nương nhờ, hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”",
+   "verse_no": 286,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Jambuka đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Jambuka.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

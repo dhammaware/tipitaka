@@ -1,0 +1,278 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-21",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "21. PHẨM LINH TINH",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "21",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "21. PHẨM LINH TINH",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[290] 1. Nếu do việc dứt bỏ hạnh phúc nhỏ nhoi có thể nhìn thấy hạnh phúc lớn lao, người sáng trí nên từ bỏ hạnh phúc nhỏ nhoi trong khi nhận thức được hạnh phúc lớn lao.",
+   "verse_no": 290,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[291] 2. Kẻ mong muốn hạnh phúc cho bản thân bằng việc gây ra khổ đau cho người khác, kẻ ấy, bị vướng mắc trong sự ràng buộc của hận thù, không thoát ra khỏi hận thù.",
+   "verse_no": 291,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[292] 3. Bởi vì việc cần làm thì bị bỏ qua, trái lại việc không cần làm lại được làm, các lậu hoặc của những kẻ cao ngạo, bị xao lãng ấy tăng trưởng.",
+   "verse_no": 292,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[293] 4. Còn đối với những vị nào khéo nỗ lực, thường xuyên có niệm hướng đến thân, các vị ấy không phụng sự việc không cần làm, có sự thực hiện đều đặn các việc cần làm. Đối với những vị có niệm, có sự nhận biết rõ, các lậu hoặc đi đến tiêu diệt.",
+   "verse_no": 293,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[294] 5. Sau khi giết mẹ và cha, và hai vị vua dòng Sát-đế-lỵ, sau khi tiêu diệt vương quốc cùng quan lại tùy tùng, vị Bà-la-môn ra đi không phiền muộn.",
+   "verse_no": 294,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[295] 6. Sau khi giết mẹ và cha, và hai vị vua dòng Bà-la-môn, sau khi tiêu diệt con cọp là thứ năm, vị Bà-la-môn ra đi không phiền muộn.",
+   "verse_no": 295,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[296] 7. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, niệm của các vị này ngày và đêm thường xuyên hướng đến đức Phật.",
+   "verse_no": 296,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[297] 8. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, niệm của các vị này ngày và đêm thường xuyên hướng đến Giáo Pháp.",
+   "verse_no": 297,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[298] 9. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, niệm của các vị này ngày và đêm thường xuyên hướng đến Tăng Chúng.",
+   "verse_no": 298,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[299] 10. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, niệm của các vị này ngày và đêm thường xuyên hướng đến thân.",
+   "verse_no": 299,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[300] 11. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, tâm của các vị này ngày và đêm thường xuyên vui thích về việc không hãm hại.",
+   "verse_no": 300,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[301] 12. Các đệ tử của đức Gotama luôn luôn tỉnh thức một cách tỉnh thức tốt đẹp, tâm của các vị này ngày và đêm thường xuyên vui thích về việc tu tập (tham thiền).",
+   "verse_no": 301,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[302] 13. Việc xuất gia là khó, sự thích thú là khó, cuộc đời tại gia có việc cư ngụ khó khăn là khổ, sống chung với kẻ không tương đồng là khổ, kẻ lữ hành (ở luân hồi) bị rơi vào khổ đau; do đó không nên là kẻ lữ hành (ở luân hồi), không nên bị rơi vào khổ đau.",
+   "verse_no": 302,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[303] 14. Người có đức tin, đầy đủ về giới, đạt được danh vọng và của cải, giao thiệp bất cứ địa phương nào đều được tôn vinh tại chính mỗi một nơi ấy.",
+   "verse_no": 303,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "[304] 15. Những người tốt tỏa sáng ở nơi xa, ví như núi Hi-mã-lạp. Những kẻ xấu ở đây (vẫn) không được nhìn thấy, giống như những mũi tên được bắn ra vào ban đêm.",
+   "verse_no": 304,
+   "para_no": 15,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "[305] 16. Ngồi một mình, nằm một mình, đi một mình, không lười biếng, một mình, trong khi thuần hóa bản thân, nên thích thú ở cuối khu rừng.",
+   "verse_no": 305,
+   "para_no": 16,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "center",
+   "vi": "Phẩm Linh Tinh là thứ hai mươi mốt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

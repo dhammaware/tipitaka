@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-7-3",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   542
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 13
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 7. 3.",
+   "latin": "8. 7. 3.",
+   "content_hash": "798e4152b87a37677f8468baeb5815b12aee7556e358792c9fd09a740c337b6b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ යානගතස්ස ධම්මං දෙසෙන්ති. -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū yānagatassa dhammaṃ desenti. -pe-",
+   "content_hash": "4afcd1cd3b703e9dae0f54c9b1457f10188f9677a1b1bb5144f9cd40eccc64a9",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න යානගතස්ස අගිලානස්ස ධම්මං දෙසිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na yānagatassa agilānassa dhammaṃ desissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "6aa34badb99558fa994920be31aef64015391105a55e46ea9b32b85a76760b2e",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      54
+     ],
+     "latin": [
+      0,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. යානං නාම: වය්හං රථො සකටං සන්දමානිකා සිවිකා පාටඞ්කී.",
+   "latin": "2. yānaṃ nāma: vayhaṃ ratho sakaṭaṃ sandamānikā sivikā pāṭaṅkī.",
+   "content_hash": "9d62fb635ab696831d8511db45b76696816bc85a2f6b7bfc2cf90e00924a52f8",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      2,
+      7
+     ],
+     "latin": [
+      2,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 17
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න යානගතස්ස අගිලානස්ස ධම්මො දෙසෙතබ්බො. යො අනාදරියං පටිච්ච යානගතස්ස අගිලානස්ස ධම්මං දෙසෙති ආපත්ති දුක්කටස්ස.",
+   "latin": "na yānagatassa agilānassa dhammo desetabbo. yo anādariyaṃ paṭicca yānagatassa agilānassa dhammaṃ deseti āpatti dukkaṭassa.",
+   "content_hash": "e9e32febf8cc8f1475fec05133a0665841289e714ac8102b9e17a898d361e49c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 18
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 542,
+    "entry": 19
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "තතියසික්ඛාපදං.",
+   "latin": "tatiyasikkhāpadaṃ.",
+   "content_hash": "c28e29da2293eb5944809d529db4da1d5e0c0726b50f12f58947d84f1f4d03f0",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

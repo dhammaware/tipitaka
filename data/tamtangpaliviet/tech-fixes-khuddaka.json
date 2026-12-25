@@ -1,0 +1,2459 @@
+{
+ "note": "Sửa lỗi kỹ thuật ở Tiểu Bộ, theo thư cho phép của Tỳ khưu Indacanda 21/12/2026 và lời Sư dặn 23/12/2026, 19:45 (LICENSE-NOTE.md điều 7). Áp ở lớp nạp (tamtang_ingest_khuddaka.py); tệp HTML gốc giữ nguyên. unit là số hàng, \"ctN\" là chú thích N. find phải xuất hiện đúng một lần. pali là đoạn tương ứng ở bản BJT (tipitaka.lk, commit 0e53332d, trang theo bản ấy), chuyển tự máy móc, để đối chiếu. late: true là chỗ tìm ra sau khi danh sách của sách ấy đã được đọc; xếp cuối sách để không đổi số các dòng trước. round: 2 là chỗ tìm ra khi quét lại cả tám sách ngày 24/12/2026; xếp cuối danh sách để không đổi số các dòng trước.",
+ "fixes": [
+  {
+   "id": "kn-khp-1",
+   "unit": "ct1",
+   "kind": "space_after_bracket",
+   "find": "( Quy y",
+   "replace": "(Quy y",
+   "note": "Dấu cách thừa; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-dhp-1",
+   "unit": 15,
+   "kind": "typo",
+   "find": "tư tuy",
+   "replace": "tư duy",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 28,
+    "text": "te sāraṃ nādhigacchanti micchāsaṃkappagocarā"
+   }
+  },
+  {
+   "id": "kn-dhp-1",
+   "unit": 16,
+   "kind": "typo",
+   "find": "tư tuy",
+   "replace": "tư duy",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 28,
+    "text": "te sāraṃ adhigacchanti sammāsaṅkappagocarā"
+   }
+  },
+  {
+   "id": "kn-dhp-24",
+   "unit": 6,
+   "kind": "repeated_word",
+   "find": "này này",
+   "replace": "này",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 108,
+    "text": "nibbattati dukkhamidaṃ punappunaṃ"
+   }
+  },
+  {
+   "id": "kn-dhp-26",
+   "unit": 9,
+   "kind": "extra_space",
+   "find": "yên lặng .",
+   "replace": "yên lặng.",
+   "note": "Dấu cách thừa; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-ud-1-6",
+   "unit": 3,
+   "kind": "typo",
+   "find": "khỉ đã thoát",
+   "replace": "khi đã thoát",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 136,
+    "text": "atha kho āyasmato mahākassapassa tamhā ābādhā vuṭṭhitassa etadahosi"
+   }
+  },
+  {
+   "id": "kn-ud-1-10",
+   "unit": 19,
+   "kind": "typo",
+   "find": "đốī",
+   "replace": "đối",
+   "note": "Nguồn dùng chữ ī của Pāli thay cho í; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 146,
+    "text": "paccapādi dhammassānudhammaṃ"
+   }
+  },
+  {
+   "id": "kn-ud-2-9",
+   "unit": "ct5",
+   "kind": "typo",
+   "find": "5oo",
+   "replace": "500",
+   "note": "Nguồn gõ hai chữ o thay cho số 0.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-ud-4-1",
+   "unit": 19,
+   "kind": "typo",
+   "find": "tưởng vô thưởng",
+   "replace": "tưởng vô thường",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 200,
+    "text": "aniccasaññino meghiya, anattasaññā saṇṭhāti"
+   }
+  },
+  {
+   "id": "kn-ud-4-3",
+   "unit": 7,
+   "kind": "typo",
+   "find": "tráī",
+   "replace": "trái",
+   "note": "Nguồn dùng chữ ī của Pāli thay cho i; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 204,
+    "text": "micchāpaṇihitaṃ cittaṃ pāpiyo naṃ tato kare"
+   }
+  },
+  {
+   "id": "kn-ud-4-5",
+   "unit": 5,
+   "kind": "repeated_word",
+   "find": "phải phải",
+   "replace": "phải",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 208,
+    "text": "chinnaggāni ceva tiṇāni khādati"
+   }
+  },
+  {
+   "id": "kn-ud-5-2",
+   "unit": 3,
+   "kind": "typo",
+   "find": "tập thế",
+   "replace": "tập thể",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn (đoạn sau ghi \"tập thể cõi Đẩu Suất\"); sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 222,
+    "text": "tusitaṃ kāyaṃ upapajjī"
+   }
+  },
+  {
+   "id": "kn-ud-5-3",
+   "unit": 10,
+   "kind": "typo",
+   "find": "đốī",
+   "replace": "đối",
+   "note": "Nguồn dùng chữ ī của Pāli thay cho í; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 226,
+    "text": "paccapādi dhammassānudhammaṃ"
+   }
+  },
+  {
+   "id": "kn-ud-6-1",
+   "unit": 3,
+   "kind": "typo",
+   "find": "đức Thê Tôn",
+   "replace": "đức Thế Tôn",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 250,
+    "text": "‘evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā nisīdanamādāya"
+   }
+  },
+  {
+   "id": "kn-ud-8-4",
+   "unit": 4,
+   "kind": "typo",
+   "find": "dao dộng",
+   "replace": "dao động",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 294,
+    "text": "anissitassa calitaṃ natthi. calite asati passaddhi"
+   }
+  },
+  {
+   "id": "kn-iti-1-3-1",
+   "unit": 8,
+   "kind": "typo",
+   "find": "d0 nhân",
+   "replace": "do nhân",
+   "note": "Nguồn gõ số 0 thay cho chữ o.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 338,
+    "text": "cetopasādahetū hi sattā gacchanti suggati"
+   }
+  },
+  {
+   "id": "kn-iti-3-2-4",
+   "unit": 6,
+   "kind": "typo",
+   "find": "chạm dến",
+   "replace": "chạm đến",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 390,
+    "text": "phuṭṭho vimokkho manasā santipadamanuttaraṃ"
+   }
+  },
+  {
+   "id": "kn-iti-3-3-1",
+   "unit": 5,
+   "kind": "space_after_hyphen",
+   "find": "Sa- môn hoặc Bà-la- môn",
+   "replace": "Sa-môn hoặc Bà-la-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-3-3-2",
+   "unit": 4,
+   "kind": "space_after_hyphen",
+   "find": "Sa- môn hoặc Bà-la- môn",
+   "replace": "Sa-môn hoặc Bà-la-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-3-3-6",
+   "unit": 4,
+   "kind": "extra_space",
+   "find": "đèn đuốc .",
+   "replace": "đèn đuốc.",
+   "note": "Dấu cách thừa; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-3-4-2",
+   "unit": 4,
+   "kind": "space_after_hyphen",
+   "find": "Sa- môn hoặc Bà-la- môn",
+   "replace": "Sa-môn hoặc Bà-la-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-3-4-4",
+   "unit": 6,
+   "kind": "space_after_hyphen",
+   "find": "Sa- môn, bởi vị Bà-la- môn",
+   "replace": "Sa-môn, bởi vị Bà-la-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-3-5-10",
+   "unit": 11,
+   "kind": "space_after_hyphen",
+   "find": "Bà-la- môn",
+   "replace": "Bà-la-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-iti-4-1-2",
+   "unit": 6,
+   "kind": "space_after_hyphen",
+   "find": "Sa- môn",
+   "replace": "Sa-môn",
+   "note": "Dấu cách thừa sau dấu nối; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-vv-3-7",
+   "unit": 6,
+   "kind": "repeated_word",
+   "find": "với với",
+   "replace": "với",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ, theo thư cho phép của ngài Indacanda 21/12/2026.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 82,
+    "text": "saḷala labuja bhujaka saññatā"
+   }
+  },
+  {
+   "id": "kn-pv-2-11",
+   "unit": "ct24",
+   "kind": "typo",
+   "find": "10000.000",
+   "replace": "10.000.000",
+   "note": "Dấu chấm ngăn hàng nghìn đặt lệch; con số không đổi.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-pv-2-13",
+   "unit": 18,
+   "kind": "repeated_word",
+   "find": "của của",
+   "replace": "của",
+   "note": "Chữ lặp liền nhau do gõ thừa; bỏ một chữ.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 74,
+    "text": "tassa taṃ vacanaṃ sutvā samaṇassa subhāsitaṃ"
+   }
+  },
+  {
+   "id": "kn-pv-3-5",
+   "unit": 2,
+   "kind": "typo",
+   "find": "nhiều ngưởi",
+   "replace": "nhiều người",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 88,
+    "text": "ussannapuññāpi bhavanti heke parittapuññāpi bhavanti heke"
+   }
+  },
+  {
+   "id": "kn-pv-3-7",
+   "unit": 2,
+   "kind": "typo",
+   "find": "kiếp sống trước dây",
+   "replace": "kiếp sống trước đây",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 92,
+    "text": "kimakāsi purimāya jātiyā"
+   }
+  },
+  {
+   "id": "kn-pv-4-1",
+   "unit": 35,
+   "kind": "typo",
+   "find": "khôn khẻo",
+   "replace": "khôn khéo",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 106,
+    "text": "sakhilo vadaññū suvaco sumukho"
+   }
+  },
+  {
+   "id": "kn-pv-4-1",
+   "unit": 67,
+   "kind": "typo",
+   "find": "các vi Licchavi",
+   "replace": "các vị Licchavi",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 114,
+    "text": "pakkāmi so licchavīnaṃ sakāsaṃ"
+   }
+  },
+  {
+   "id": "kn-pv-4-3",
+   "unit": "ct16",
+   "kind": "typo",
+   "find": "10000.000",
+   "replace": "10.000.000",
+   "note": "Dấu chấm ngăn hàng nghìn đặt lệch; con số không đổi.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "kn-thag-45",
+   "unit": "ct4",
+   "kind": "space_before_quote",
+   "find": "orasan ”ti",
+   "replace": "orasan”ti",
+   "note": "Dấu cách thừa trước dấu ngoặc đóng; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 66,
+    "text": "puttaṃ buddhassa orasanti"
+   }
+  },
+  {
+   "id": "kn-thag-172",
+   "unit": 4,
+   "kind": "typo",
+   "find": "Chánh Đẵng Giác",
+   "replace": "Chánh Đẳng Giác",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 82,
+    "text": "susukhaṃ vata nibbānaṃ sammāsambuddhadesitaṃ"
+   }
+  },
+  {
+   "id": "kn-thag-219",
+   "unit": 6,
+   "kind": "typo",
+   "find": "nhở vào vị thuần chủng",
+   "replace": "nhờ vào vị thuần chủng",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 128,
+    "text": "ājānīyena ājañño sādhunā sādhukārito"
+   }
+  },
+  {
+   "id": "kn-thag-239",
+   "unit": 11,
+   "kind": "typo",
+   "find": "Vỉ hiền trí",
+   "replace": "Vị hiền trí",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 162,
+    "text": "taṇhaṃ pajaheyya muni"
+   }
+  },
+  {
+   "id": "kn-thag-257",
+   "unit": 18,
+   "kind": "typo",
+   "find": "tất cả cảc nghề nghiệp",
+   "replace": "tất cả các nghề nghiệp",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 220,
+    "text": "sabbakārukasippāni cittīkatvāna sikkhare"
+   }
+  },
+  {
+   "id": "kn-thag-260",
+   "unit": 15,
+   "kind": "typo",
+   "find": "không tăng trường",
+   "replace": "không tăng trưởng",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 236,
+    "text": "maṃsāni tassa vaḍḍhanti paññā tassa na vaḍḍhati"
+   }
+  },
+  {
+   "id": "kn-thag-264",
+   "unit": 42,
+   "kind": "typo",
+   "find": "tất cả cảc vị",
+   "replace": "tất cả các vị",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 280,
+    "text": "sabbassa taṃ anuppattaṃ appamattassa sikkhato"
+   }
+  },
+  {
+   "id": "kn-thig-68",
+   "unit": 15,
+   "kind": "extra_space",
+   "find": "thị trấn , thành phố , các",
+   "replace": "thị trấn, thành phố, các",
+   "note": "Hai dấu cách thừa trước dấu phẩy; bỏ dấu cách, không đổi chữ nào.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 68,
+    "text": "katamaṃ gāmaṃ nigamaṃ nagaraṃ rājadhāniyo"
+   }
+  },
+  {
+   "id": "kn-thig-71",
+   "unit": 34,
+   "kind": "typo",
+   "find": "Thưa vi ni",
+   "replace": "Thưa vị ni",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-23",
+   "pali": {
+    "page": 84,
+    "text": "sotthi siyā brahmacārinī"
+   }
+  },
+  {
+   "id": "kn-thig-39",
+   "unit": 3,
+   "kind": "joined_words",
+   "find": "hươngbán phấn",
+   "replace": "hương bán phấn",
+   "note": "Hai chữ dính liền; thêm dấu cách, không đổi chữ nào.",
+   "date": "2026-12-24",
+   "late": true,
+   "pali": {
+    "page": 24,
+    "text": "aṭṭhāsiṃ vesidvāramhi luddo pāsamivoḍḍiya"
+   }
+  },
+  {
+   "id": "kn-thig-41",
+   "unit": 4,
+   "kind": "typo",
+   "find": "phân thích thấu đáo",
+   "replace": "phân tích thấu đáo",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-24",
+   "late": true,
+   "pali": {
+    "page": 26,
+    "text": "sakāya paññāya abhinibbhijja dakkhisaṃ"
+   }
+  },
+  {
+   "id": "kn-thig-46",
+   "unit": "ct6",
+   "kind": "repeated_word",
+   "find": "tu lên bậc trên bậc trên",
+   "replace": "tu lên bậc trên",
+   "note": "Cụm \"bậc trên\" gõ lặp liền nhau; bỏ một cụm.",
+   "date": "2026-12-24",
+   "late": true
+  },
+  {
+   "id": "kn-thig-46",
+   "unit": "ct6",
+   "kind": "typo",
+   "find": "trưởng hợp được trở thành",
+   "replace": "trường hợp được trở thành",
+   "note": "Lỗi gõ chữ rõ ràng ở nguồn.",
+   "date": "2026-12-24",
+   "late": true
+  },
+  {
+   "id": "kn-thig-65",
+   "unit": 13,
+   "kind": "typo",
+   "find": "tấm vải choảng",
+   "replace": "tấm vải choàng",
+   "note": "Lỗi gõ sai dấu; vế sau của chính kệ này viết \"tấm vải choàng\".",
+   "date": "2026-12-24",
+   "late": true,
+   "pali": {
+    "page": 58,
+    "text": "246. tuyheva sāṭako hotu nāhaṃ icchāmi sāṭakaṃ"
+   }
+  },
+  {
+   "id": "kn-thag-190",
+   "unit": 2,
+   "kind": "typo",
+   "find": "nhỏ bỏ râu",
+   "replace": "nhổ bỏ râu",
+   "note": "Lỗi gõ sai dấu; Pāli \"alocayiṃ\" là nhổ (râu, tóc).",
+   "date": "2026-12-24",
+   "round": 2,
+   "pali": {
+    "page": 96,
+    "text": "kesamassuṃ alocayiṃ"
+   }
+  }
+ ],
+ "returned": {
+  "date": "2026-12-24",
+  "note": "49 chỗ dấu ngoặc đã trả về nguyên văn PDF (Sư quyết 24/12/2026, 18:22). Không áp vào dữ liệu; giữ lại để tra. PDF là bản cuối của ngài Indacanda (LICENSE-NOTE.md điều 8); chỉ sửa chỗ nào ngài xác nhận. find là chữ của PDF, replace là chữ máy từng sửa.",
+  "items": [
+   {
+    "id": "kn-khp-7",
+    "unit": 13,
+    "kind": "quotation_mark",
+    "find": "không phải là ít.",
+    "replace": "không phải là ít.”",
+    "note": "Thiếu dấu ngoặc đóng ở cuối bài kệ (mở ở kệ 1); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-khp-8",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "lợi ích cho ta.",
+    "replace": "lợi ích cho ta.’",
+    "note": "Thiếu dấu ngoặc đóng ở cuối ý nghĩ của người chôn của; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-ud-2-8",
+    "unit": 13,
+    "kind": "quotation_mark",
+    "find": "rằng: Này Moggallāna",
+    "replace": "rằng: “Này Moggallāna",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời đức Thế Tôn; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 162,
+     "text": "āmantesi: “ehi tvaṃ moggallāna"
+    }
+   },
+   {
+    "id": "kn-ud-4-4",
+    "unit": 5,
+    "kind": "quotation_mark",
+    "find": "“Này đại đức Mahāmoggallāna, sức khoẻ",
+    "replace": "‘Này đại đức Mahāmoggallāna, sức khoẻ",
+    "note": "Lời dẫn bên trong lời nói: dùng ngoặc đơn, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 206,
+     "text": "atha ca panāyasmā sāriputto evamāha: “khamanīyaṃ me āvuso moggallāna"
+    }
+   },
+   {
+    "id": "kn-ud-4-4",
+    "unit": 5,
+    "kind": "quotation_mark",
+    "find": "ở đầu của tôi.” “Này",
+    "replace": "ở đầu của tôi.’” “Này",
+    "note": "Đóng cả lời dẫn bên trong và lời nói bên ngoài; không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 206,
+     "text": "atha ca panāyasmā sāriputto evamāha: “khamanīyaṃ me āvuso moggallāna"
+    }
+   },
+   {
+    "id": "kn-ud-6-5",
+    "unit": 6,
+    "kind": "quotation_mark",
+    "find": "trường tồn;’ chỉ",
+    "replace": "trường tồn; chỉ",
+    "note": "Dấu ngoặc đóng thừa (các đoạn cùng dạng không có); bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 268,
+     "text": "‘neva sassato nāsassato attā ca loko ca idameva saccaṃ moghamañña’nti"
+    }
+   },
+   {
+    "id": "kn-ud-8-5",
+    "unit": 18,
+    "kind": "quotation_mark",
+    "find": "chỗ nằm cho Ta,",
+    "replace": "chỗ nằm cho Ta,’",
+    "note": "Thiếu dấu ngoặc đóng ở cuối lời đức Thế Tôn bảo vị Cundaka; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 300,
+     "text": "catugguṇaṃ patthara me nipajjaṃ, so codito bhāvitattena cundo"
+    }
+   },
+   {
+    "id": "kn-ud-8-5",
+    "unit": 20,
+    "kind": "quotation_mark",
+    "find": "‘‘Này",
+    "replace": "‘Này",
+    "note": "Dấu ngoặc mở gõ hai lần; bỏ một dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-ud-8-6",
+    "unit": 21,
+    "kind": "quotation_mark",
+    "find": "có oai lực kém ở nơi đó cho xây các dinh thự.”",
+    "replace": "có oai lực kém ở nơi đó cho xây các dinh thự.",
+    "note": "Dấu ngoặc đóng thừa ở cuối đoạn kể; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-iti-3-3-6",
+    "unit": 10,
+    "kind": "quotation_mark",
+    "find": "“Các người",
+    "replace": "‘Các người",
+    "note": "Lời dẫn mở bằng “ mà đóng bằng ’; đổi dấu mở cho cùng cặp, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 408,
+     "text": "āmodamāno pakireti detha dethāti bhāsati"
+    }
+   },
+   {
+    "id": "kn-iti-4-1-6",
+    "unit": 5,
+    "kind": "quotation_mark",
+    "find": "được sanh khởi đến vị tỳ khưu.",
+    "replace": "được sanh khởi đến vị tỳ khưu.”",
+    "note": "Thiếu dấu ngoặc đóng ở cuối lời nói; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 468,
+     "text": "taṇhā uppajjamānā uppajjatīti"
+    }
+   },
+   {
+    "id": "kn-iti-4-1-11",
+    "unit": 10,
+    "kind": "quotation_mark",
+    "find": "có bản tánh cương quyết.’",
+    "replace": "có bản tánh cương quyết.’”",
+    "note": "Thiếu dấu ngoặc đóng ở cuối lời nói; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 480,
+     "text": "āraddhaviriyo pahitatto’ti vuccatī’ti"
+    }
+   },
+   {
+    "id": "kn-vv-3-5",
+    "unit": 54,
+    "kind": "quotation_mark",
+    "find": "614. Tôi",
+    "replace": "614. “Tôi",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nàng tiên; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 74,
+     "text": "614. sakkhaliṃ ahamadāsiṃ bhikkhuno piṇḍāya carantassa"
+    }
+   },
+   {
+    "id": "kn-vv-3-5",
+    "unit": 57,
+    "kind": "quotation_mark",
+    "find": "chiếu sáng khắp các phương.",
+    "replace": "chiếu sáng khắp các phương.”",
+    "note": "Thiếu dấu ngoặc đóng ở cuối lời nàng tiên (Pāli kết bằng \"ti\"); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 76,
+     "text": "vaṇṇo ca me sabbadisā pabhāsatīti"
+    }
+   },
+   {
+    "id": "kn-vv-3-5",
+    "unit": 58,
+    "kind": "quotation_mark",
+    "find": "618. Quả thật",
+    "replace": "618. “Quả thật",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời người nói kế tiếp; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 76,
+     "text": "618. svāgataṃ vata me ajja suppabhātaṃ suvuṭṭhitaṃ"
+    }
+   },
+   {
+    "id": "kn-vv-5-3",
+    "unit": 17,
+    "kind": "quotation_mark",
+    "find": "theo lời nói của Ngài.",
+    "replace": "theo lời nói của Ngài.’",
+    "note": "Thiếu dấu ngoặc đóng (kệ 901 cùng câu có dấu); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 130,
+     "text": "pacchā te vacanaṃ tathevakāsiṃ"
+    }
+   },
+   {
+    "id": "kn-vv-5-5",
+    "unit": 7,
+    "kind": "quotation_mark",
+    "find": "924. Tuổi thọ",
+    "replace": "924. “Tuổi thọ",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 136,
+     "text": "924. dibbaṃ mamaṃ vassasahassamāyu"
+    }
+   },
+   {
+    "id": "kn-vv-5-14",
+    "unit": 39,
+    "kind": "quotation_mark",
+    "find": "của những người nam.”",
+    "replace": "của những người nam.",
+    "note": "Dấu ngoặc đóng thừa ở cuối phần tóm lược; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-vv-6-10",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "1109. Hội trường",
+    "replace": "1109. “Hội trường",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 178,
+     "text": "1109. yā devarājassa sabhā sudhammā"
+    }
+   },
+   {
+    "id": "kn-vv-6-10",
+    "unit": 12,
+    "kind": "quotation_mark",
+    "find": "của những người nam.”",
+    "replace": "của những người nam.",
+    "note": "Dấu ngoặc đóng thừa ở cuối phần tóm lược; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-vv-7-4",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "1135. Thiên cung",
+    "replace": "1135. “Thiên cung",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 184,
+     "text": "1135. sovaṇṇamaye pabbatasmiṃ vimānaṃ"
+    }
+   },
+   {
+    "id": "kn-vv-7-10",
+    "unit": 48,
+    "kind": "quotation_mark",
+    "find": "1276. Thưa vị Dạ-xoa",
+    "replace": "1276. “Thưa vị Dạ-xoa",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 214,
+     "text": "1276. jānāmase yaṃ tvaṃ vadesi yakkha"
+    }
+   },
+   {
+    "id": "kn-vv-7-11",
+    "unit": 14,
+    "kind": "quotation_mark",
+    "find": "của những người nam.”",
+    "replace": "của những người nam.",
+    "note": "Dấu ngoặc đóng thừa ở cuối phần tóm lược; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-pv-2-3",
+    "unit": 33,
+    "kind": "quotation_mark",
+    "find": "thế giới ngạ quỷ.”",
+    "replace": "thế giới ngạ quỷ.",
+    "note": "Dấu ngoặc đóng đặt giữa lời nói, trong khi lời nói còn tiếp ở kệ sau; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 34,
+     "text": "166. tava dānena dinnena modāmi akuto bhayā"
+    }
+   },
+   {
+    "id": "kn-pv-2-4",
+    "unit": 5,
+    "kind": "quotation_mark",
+    "find": "171. Tôi",
+    "replace": "171. “Tôi",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 36,
+     "text": "171. caṇḍī pharusavācā ca tayi cāsiṃ agāravā"
+    }
+   },
+   {
+    "id": "kn-pv-2-7",
+    "unit": 19,
+    "kind": "quotation_mark",
+    "find": "đi đến cõi Trời.”",
+    "replace": "đi đến cõi Trời.’”",
+    "note": "Lời dẫn bên trong mở ở kệ 244 chưa đóng; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 50,
+     "text": "sāmaññā hotha brahmaññā evaṃ saggaṃ gamissathā’ti"
+    }
+   },
+   {
+    "id": "kn-pv-2-8",
+    "unit": 12,
+    "kind": "quotation_mark",
+    "find": "tôi xin ra đi.”",
+    "replace": "tôi xin ra đi.’",
+    "note": "Lời nói mở bằng ‘ ở kệ 256 mà đóng bằng ”; đổi cho cùng cặp, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 52,
+     "text": "yāmyahaṃ sukhito manussadevā’ti"
+    }
+   },
+   {
+    "id": "kn-pv-2-11",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "đến thiếp.’",
+    "replace": "đến thiếp.",
+    "note": "Dấu ngoặc đóng đặt giữa lời nói, trong khi lời nói còn tiếp ở hai kệ sau; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 68,
+     "text": "345. pupphābhikiṇṇaṃ ramitaṃ vimānaṃ"
+    }
+   },
+   {
+    "id": "kn-pv-2-12",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "351. Các bậc",
+    "replace": "351. “Các bậc",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 68,
+     "text": "351. sovaṇṇa sopānaphalakā sovaṇṇa vālukasanthatā"
+    }
+   },
+   {
+    "id": "kn-pv-3-5",
+    "unit": 7,
+    "kind": "quotation_mark",
+    "find": "của thành phố này.”",
+    "replace": "của thành phố này.’",
+    "note": "Lời nói mở bằng ‘ mà đóng bằng ”; đổi cho cùng cặp, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 88,
+     "text": "ayaṃ kumāro nagarassimassa aggakulīno bhavissati bhogato ca"
+    }
+   },
+   {
+    "id": "kn-pv-4-1",
+    "unit": 84,
+    "kind": "quotation_mark",
+    "find": "cao quý thánh thiện này.”",
+    "replace": "cao quý thánh thiện này.",
+    "note": "Dấu ngoặc đóng đặt giữa lời nói, trong khi lời nói còn tiếp ở kệ sau; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 120,
+     "text": "608. cīvaraṃ piṇḍapātañca paccayaṃ sayanāsanaṃ"
+    }
+   },
+   {
+    "id": "kn-pv-4-2",
+    "unit": 48,
+    "kind": "quotation_mark",
+    "find": "659. Thưa vị Dạ-xoa",
+    "replace": "659. “Thưa vị Dạ-xoa",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 132,
+     "text": "659. jānāmase yaṃ tvaṃ vadesi yakkha"
+    }
+   },
+   {
+    "id": "kn-pv-4-3",
+    "unit": 34,
+    "kind": "quotation_mark",
+    "find": "hoàn toàn mê muội.",
+    "replace": "hoàn toàn mê muội.’",
+    "note": "Lời dẫn mở bằng ‘ ở kệ 689 chưa đóng; kệ 700 trở lại lời người kể. Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 138,
+     "text": "700. evaṃ diṭṭhi pure āsiṃ sammūḷho mohapāruto"
+    }
+   },
+   {
+    "id": "kn-pv-4-3",
+    "unit": 55,
+    "kind": "quotation_mark",
+    "find": "với người vợ của mình.”",
+    "replace": "với người vợ của mình.",
+    "note": "Dấu ngoặc đóng đặt giữa lời nói, trong khi lời nói còn tiếp ở kệ sau; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 142,
+     "text": "721. opuṇāmi mahāvāte nadiyā vā sīghagāmiyā"
+    }
+   },
+   {
+    "id": "kn-pv-4-9",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "783. Sau khi",
+    "replace": "783. “Sau khi",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 154,
+     "text": "783. gūthakūpato uggantvā kā nu dīnā hi tiṭṭhasi"
+    }
+   },
+   {
+    "id": "kn-pv-4-9",
+    "unit": 7,
+    "kind": "quotation_mark",
+    "find": "788. Kẻ",
+    "replace": "788. “Kẻ",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 154,
+     "text": "788. amitto mittavaṇṇena yo te āsi kulūpako"
+    }
+   },
+   {
+    "id": "kn-pv-4-10",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "791. Này các ông",
+    "replace": "791. “Này các ông",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời nói (có dấu đóng ở cuối); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 154,
+     "text": "791. naggā dubbaṇṇarūpāttha kisā dhamanisanthatā"
+    }
+   },
+   {
+    "id": "kn-thag-154",
+    "unit": 3,
+    "kind": "quotation_mark",
+    "find": "‘‘Các dục",
+    "replace": "‘Các dục",
+    "note": "Dấu ngoặc mở gõ hai lần; bỏ một dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 70,
+     "text": "kāmā aniccā iti cāpi āhu"
+    }
+   },
+   {
+    "id": "kn-thag-253",
+    "unit": 12,
+    "kind": "quotation_mark",
+    "find": "đã được chuyển vận này?",
+    "replace": "đã được chuyển vận này?’",
+    "note": "Lời Bà-la-môn Sela mở bằng ‘ ở kệ 825 chưa đóng; kệ 827 là lời đức Thế Tôn. Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 204,
+     "text": "ko te maṃ anuvatteti dhammacakkaṃ pavattitaṃ"
+    }
+   },
+   {
+    "id": "kn-thag-253",
+    "unit": 29,
+    "kind": "quotation_mark",
+    "find": "đảnh lễ đấng Đạo Sư.”",
+    "replace": "đảnh lễ đấng Đạo Sư.’”",
+    "note": "Lời dẫn bên trong mở ở kệ 838 chưa đóng; thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 206,
+     "text": "pāde vīra pasārehi nāgā vandantu satthuno’ti"
+    }
+   },
+   {
+    "id": "kn-thag-257",
+    "unit": 29,
+    "kind": "quotation_mark",
+    "find": "vị thế Bất Tử.",
+    "replace": "vị thế Bất Tử.’",
+    "note": "Lời dẫn mở bằng ‘ ở kệ 921 chưa đóng; kệ 948 trở lại lời kể (\"Sau khi nói điều này\"). Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 222,
+     "text": "948. idaṃ vatvā sālavane samaṇo bhāvitindriyo"
+    }
+   },
+   {
+    "id": "kn-thig-33",
+    "unit": 4,
+    "kind": "quotation_mark",
+    "find": "Hội Chúng.’”",
+    "replace": "Hội Chúng.”",
+    "note": "Dấu ’ ở cuối bài thừa, vì các lời dẫn bên trong đã đóng đủ; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 18,
+     "text": "buddhaṃ dhammañca saṅghañca upemi saraṇaṃ muninti"
+    }
+   },
+   {
+    "id": "kn-thig-49",
+    "unit": 6,
+    "kind": "quotation_mark",
+    "find": "lậu hoặc.’”",
+    "replace": "lậu hoặc.”",
+    "note": "Dấu ’ ở cuối bài thừa, vì các lời dẫn bên trong đã đóng đủ; bỏ dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 34,
+     "text": "amoghoyyāya ovādo tevijjamhi anāsavāti"
+    }
+   },
+   {
+    "id": "kn-thig-61",
+    "unit": 3,
+    "kind": "quotation_mark",
+    "find": "196. Vị tỳ khưu ni",
+    "replace": "196. “Vị tỳ khưu ni",
+    "note": "Thiếu dấu ngoặc mở ở đầu bài (cuối bài có dấu đóng); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 48,
+     "text": "196. bhikkhunī sīlasampannā indriyesu susaṃvutā"
+    }
+   },
+   {
+    "id": "kn-thig-63",
+    "unit": 3,
+    "kind": "quotation_mark",
+    "find": "213. Tư cách",
+    "replace": "213. “Tư cách",
+    "note": "Thiếu dấu ngoặc mở ở đầu bài (cuối bài có dấu đóng); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 52,
+     "text": "213. kalyāṇamittatā muninā lokaṃ ādissa vaṇṇitā"
+    }
+   },
+   {
+    "id": "kn-thig-70",
+    "unit": 2,
+    "kind": "quotation_mark",
+    "find": "337. Tôi",
+    "replace": "337. “Tôi",
+    "note": "Thiếu dấu ngoặc mở ở đầu bài (cuối bài có dấu đóng); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 74,
+     "text": "337. daharā ahaṃ suddhavasanā"
+    }
+   },
+   {
+    "id": "kn-thig-73",
+    "unit": 3,
+    "kind": "quotation_mark",
+    "find": "447. Ở thành phố",
+    "replace": "447. “Ở thành phố",
+    "note": "Thiếu dấu ngoặc mở ở đầu bài (cuối bài có dấu đóng); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 96,
+     "text": "447. mantāvatiyā nagare rañño koñcassa"
+    }
+   },
+   {
+    "id": "kn-thig-72",
+    "unit": 33,
+    "kind": "quotation_mark",
+    "find": "cơm ăn và nước uống.",
+    "replace": "cơm ăn và nước uống.’",
+    "note": "Lời người cha mở bằng ‘ ở đầu kệ chưa đóng; kệ 430 là lời đáp của người con. Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-24",
+    "late": true,
+    "pali": {
+     "page": 92,
+     "text": "429. atha maṃ bhaṇati tāto idheva puttaka carāhi"
+    }
+   },
+   {
+    "id": "kn-thig-72",
+    "unit": 34,
+    "kind": "quotation_mark",
+    "find": "nói với cha rằng: Bởi vì",
+    "replace": "nói với cha rằng: ‘Bởi vì",
+    "note": "Thiếu dấu ngoặc mở ở đầu lời người con (cuối kệ có dấu đóng); thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-24",
+    "late": true,
+    "pali": {
+     "page": 92,
+     "text": "430. athāhaṃ bhaṇāmi tātaṃ rodantī añjaliṃ paṇāmetvā"
+    }
+   }
+  ]
+ },
+ "returned_unconfirmed": {
+  "date": "2026-12-24",
+  "note": "27 chỗ viết hoa, số đoạn, tên riêng, dấu câu, \"y casa\", đổi nghĩa câu đã trả về nguyên văn PDF, chờ ngài Indacanda xác nhận (Sư quyết 24/12/2026, 18:56). Không áp vào dữ liệu; giữ lại để tra. find là chữ của PDF, replace là chữ từng sửa.",
+  "items": [
+   {
+    "id": "kn-dhp-22",
+    "unit": 3,
+    "kind": "typo",
+    "find": "y casa",
+    "replace": "y ca-sa",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 102,
+     "text": "kāsāvakaṇṭhā bahavo pāpadhammā asaññatā"
+    }
+   },
+   {
+    "id": "kn-ud-2-10",
+    "unit": 4,
+    "kind": "paragraph_no",
+    "find": "3, Khi ấy",
+    "replace": "3. Khi ấy",
+    "note": "Nguồn gõ dấu phẩy sau số đoạn; đổi thành dấu chấm, lời dịch không đổi.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 166,
+     "text": "3. atha kho bhagavā aññataraṃ bhikkhuṃ āmantesi"
+    }
+   },
+   {
+    "id": "kn-ud-5-2",
+    "unit": 2,
+    "kind": "wrong_name",
+    "find": "đại đức Meghiya",
+    "replace": "đại đức Ānanda",
+    "note": "Nhầm tên: đầu đoạn và lời đáp của đức Thế Tôn đều là Ānanda; bản Pāli BJT trang 222 ghi \"āyasmā ānando\". Sư duyệt 23/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 222,
+     "text": "ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca"
+    }
+   },
+   {
+    "id": "kn-ud-7-9",
+    "unit": 5,
+    "kind": "paragraph_no",
+    "find": "2. Sau đó",
+    "replace": "4. Sau đó",
+    "note": "Số đoạn ở nguồn lệch thứ tự; sửa cho liên tục, khớp số ở bản Pāli BJT. Lời dịch không đổi.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 286,
+     "text": "4. atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi"
+    }
+   },
+   {
+    "id": "kn-ud-8-5",
+    "unit": 21,
+    "kind": "paragraph_no",
+    "find": "2. Sau đó",
+    "replace": "13. Sau đó",
+    "note": "Số đoạn ở nguồn lệch thứ tự; sửa cho liên tục, khớp số ở bản Pāli BJT. Lời dịch không đổi.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 300,
+     "text": "13. atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi"
+    }
+   },
+   {
+    "id": "kn-iti-2-1-6",
+    "unit": 3,
+    "kind": "copy_error",
+    "find": "hai pháp này bị rơi xuống ở địa ngục",
+    "replace": "hai pháp này được sanh vào ở cõi Trời",
+    "note": "Câu kết chép nhầm từ bài 2. 1. 5.; sửa cho khớp câu đầu đoạn và bài kệ. Sư và Gemini đối chiếu Pāli 23/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 354,
+     "text": "imehi kho bhikkhave dvīhi dhammehi samannāgato puggalo yathābhataṃ nikkhitto evaṃ sagge"
+    }
+   },
+   {
+    "id": "kn-iti-2-2-7",
+    "unit": 9,
+    "kind": "paragraph_no",
+    "find": "2. “Hai bản thể",
+    "replace": "4. “Hai bản thể",
+    "note": "Số kệ ở nguồn lệch thứ tự (đứng sau đoạn 3.); sửa cho liên tục, khớp số ở bản Pāli BJT. Lời dịch không đổi.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 368,
+     "text": "4. duve imā cakkhumatā pakāsitā"
+    }
+   },
+   {
+    "id": "kn-iti-2-2-7",
+    "unit": 10,
+    "kind": "paragraph_no",
+    "find": "3. Các vị nào",
+    "replace": "5. Các vị nào",
+    "note": "Số kệ ở nguồn lệch thứ tự (đứng sau đoạn 3.); sửa cho liên tục, khớp số ở bản Pāli BJT. Lời dịch không đổi.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 368,
+     "text": "5. ye etadaññāya padaṃ asaṅkhataṃ"
+    }
+   },
+   {
+    "id": "kn-iti-2-2-11",
+    "unit": 6,
+    "kind": "typo",
+    "find": "y casa",
+    "replace": "y ca-sa",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 374,
+     "text": "kāsāvakaṇṭhā bahavo pāpadhammā asaññatā"
+    }
+   },
+   {
+    "id": "kn-iti-3-3-5",
+    "unit": 6,
+    "kind": "typo",
+    "find": "có giới tồi, có các pháp",
+    "replace": "có giới tồi, có ác pháp",
+    "note": "Lỗi gõ chữ (đoạn về con trai hạng ưu sanh cùng bài ghi \"có giới tồi, có ác pháp\"). Sư và Gemini đối chiếu Pāli 23/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 404,
+     "text": "surāmerayamajjapamādaṭṭhānā appaṭivirato, dussīlo pāpadhammo"
+    }
+   },
+   {
+    "id": "kn-iti-3-5-2",
+    "unit": 8,
+    "kind": "typo",
+    "find": "y casa",
+    "replace": "y ca-sa",
+    "note": "Lỗi gõ chữ rõ ràng ở nguồn; sửa theo thư cho phép của ngài Indacanda 21/12/2026.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 442,
+     "text": "kāsāvakaṇṭhā bahavo pāpadhammā asaññatā"
+    }
+   },
+   {
+    "id": "kn-vv-5-3",
+    "unit": 18,
+    "kind": "capital",
+    "find": "đức Như lai",
+    "replace": "đức Như Lai",
+    "note": "Viết hoa cho đồng nhất với các chỗ khác (\"Như Lai\").",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 130,
+     "text": "paṭipajjitvā tathāgatassa dhamme"
+    }
+   },
+   {
+    "id": "kn-pv-2-9",
+    "unit": "ct17",
+    "kind": "typo",
+    "find": "Petvavatthupāḷi",
+    "replace": "Petavatthupāḷi",
+    "note": "Lỗi gõ tên sách trong chú thích.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-pv-2-9",
+    "unit": 25,
+    "kind": "typo",
+    "find": "Asayaha",
+    "replace": "Asayha",
+    "note": "Tên người gõ thừa một chữ a; các kệ 273, 274, 276 viết \"Asayha\".",
+    "date": "2026-12-23",
+    "late": true,
+    "pali": {
+     "page": 58,
+     "text": "sakkassa sahavyataṃ gato asayho’ti"
+    }
+   },
+   {
+    "id": "kn-thag-97",
+    "unit": 1,
+    "kind": "punctuation",
+    "find": "97",
+    "replace": "97.",
+    "note": "Thiếu dấu chấm sau số thứ tự; các bài khác đều có.",
+    "date": "2026-12-23"
+   },
+   {
+    "id": "kn-thag-112",
+    "unit": 2,
+    "kind": "verse_no",
+    "find": "111. “Tôi",
+    "replace": "112. “Tôi",
+    "note": "Số kệ ghi lặp số của kệ trước; bài này là số 112, kệ kế là 113, BJT cũng ghi 112.",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 48,
+     "text": "112. tevijjohaṃ mahājhāyī cetosamathakovido"
+    }
+   },
+   {
+    "id": "kn-thag-149",
+    "unit": 3,
+    "kind": "capital",
+    "find": "Giáo Pháp và Hội chúng",
+    "replace": "Giáo Pháp và Hội Chúng",
+    "note": "Đứng cùng Giáo Pháp, chỉ ngôi Tam Bảo; các chỗ khác viết \"Hội Chúng\".",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 68,
+     "text": "dhammo saṅgho ca pūjito"
+    }
+   },
+   {
+    "id": "kn-thag-264",
+    "unit": 36,
+    "kind": "typo",
+    "find": "Vangīsa",
+    "replace": "Vaṅgīsa",
+    "note": "Tên người thiếu dấu chấm trên chữ ṅ; các chỗ khác viết \"Vaṅgīsa\".",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 278,
+     "text": "pāde vandati vaṅgīso"
+    }
+   },
+   {
+    "id": "kn-thig-49",
+    "unit": 5,
+    "kind": "typo",
+    "find": "Paṭācarā",
+    "replace": "Paṭācārā",
+    "note": "Tên người thiếu dấu dài ở chữ a thứ ba; các chỗ khác viết \"Paṭācārā\".",
+    "date": "2026-12-23",
+    "pali": {
+     "page": 34,
+     "text": "pabbājesi paṭācārā"
+    }
+   },
+   {
+    "id": "kn-dhp-22",
+    "unit": 8,
+    "kind": "capital",
+    "find": "phạm hạnh (nào)",
+    "replace": "Phạm hạnh (nào)",
+    "note": "Viết thường lẻ loi; các chỗ khác trong tám sách viết \"Phạm hạnh\".",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 102,
+     "text": "saṅkassaraṃ brahmacariyaṃ na taṃ hoti mahapphalaṃ"
+    }
+   },
+   {
+    "id": "kn-iti-4-1-5",
+    "unit": 10,
+    "kind": "wrong_punctuation",
+    "find": "từ bỏ ô nhiễm. làm sáng tỏ",
+    "replace": "từ bỏ ô nhiễm, làm sáng tỏ",
+    "note": "Dấu chấm đặt giữa câu, chữ sau viết thường; đổi thành dấu phẩy, không đổi chữ nào.",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 466,
+     "text": "3. te jotayanti saddhammaṃ bhāsayanti pabhaṅkarā"
+    }
+   },
+   {
+    "id": "kn-vv-1-4",
+    "unit": 2,
+    "kind": "punctuation",
+    "find": "ở trên đỉnh đám mây",
+    "replace": "ở trên đỉnh đám mây.",
+    "note": "Thiếu dấu chấm cuối kệ; các kệ khác đều có. Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 6,
+     "text": "obhāsasi vijjurivabbhakūṭaṃ"
+    }
+   },
+   {
+    "id": "kn-pv-1-3",
+    "unit": 3,
+    "kind": "capital",
+    "find": "một vị sa-môn",
+    "replace": "một vị Sa-môn",
+    "note": "Viết thường lẻ loi; các chỗ khác trong tám sách viết \"Sa-môn\".",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 4,
+     "text": "8. samaṇo ahaṃ pāpo duṭṭhavāco"
+    }
+   },
+   {
+    "id": "kn-pv-2-8",
+    "unit": "ct15",
+    "kind": "capital",
+    "find": "là vị sa-môn",
+    "replace": "là vị Sa-môn",
+    "note": "Viết thường lẻ loi; các chỗ khác trong tám sách viết \"Sa-môn\".",
+    "date": "2026-12-24",
+    "round": 2
+   },
+   {
+    "id": "kn-thag-223",
+    "unit": 12,
+    "kind": "typo",
+    "find": "Katiyāna",
+    "replace": "Kātiyāna",
+    "note": "Tên người thiếu dấu dài; bài 216 viết \"Kātiyāna\".",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 132,
+     "text": "kātiyāno migajālo jento"
+    }
+   },
+   {
+    "id": "kn-thag-247",
+    "unit": 3,
+    "kind": "punctuation",
+    "find": "từ bậc A-la-hán",
+    "replace": "từ bậc A-la-hán.",
+    "note": "Thiếu dấu chấm cuối kệ; các kệ khác đều có. Thêm dấu, không đổi chữ nào.",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 182,
+     "text": "devā’pi taṃ namassanti iti me arahato sutaṃ"
+    }
+   },
+   {
+    "id": "kn-thag-256",
+    "unit": 15,
+    "kind": "capital",
+    "find": "bậc hữu nhãn",
+    "replace": "bậc Hữu Nhãn",
+    "note": "Viết thường lẻ loi; các chỗ khác trong tám sách viết \"Hữu Nhãn\".",
+    "date": "2026-12-24",
+    "round": 2,
+    "pali": {
+     "page": 216,
+     "text": "anejo santimārabbha cakkhumā parinibbuto"
+    }
+   }
+  ]
+ },
+ "positions": {
+  "note": "Số thứ tự thật của đoạn, của kệ ở chỗ PDF in số khác. Chỉ dùng cho neo, mục lục và việc ghép; chữ hiện trên trang vẫn đúng như PDF.",
+  "items": [
+   {
+    "id": "kn-ud-2-10",
+    "unit": 4,
+    "para_no": 3
+   },
+   {
+    "id": "kn-ud-7-9",
+    "unit": 5,
+    "para_no": 4
+   },
+   {
+    "id": "kn-ud-8-5",
+    "unit": 21,
+    "para_no": 13
+   },
+   {
+    "id": "kn-iti-2-2-7",
+    "unit": 9,
+    "para_no": 4
+   },
+   {
+    "id": "kn-iti-2-2-7",
+    "unit": 10,
+    "para_no": 5
+   },
+   {
+    "id": "kn-thag-112",
+    "unit": 2,
+    "verse_no": 112
+   }
+  ]
+ },
+ "kept": [
+  {
+   "id": "kn-iti-2-2-4",
+   "unit": 7,
+   "text": "có tuệ vi tiếu",
+   "note": "Không phải lỗi: Pāli \"hāsapaññānaṃ\" (BJT trang 364), ngài dịch sát nghĩa. Sư quyết giữ nguyên văn 23/12/2026."
+  }
+ ],
+ "open": [
+  {
+   "id": "kn-vv-4-6",
+   "unit": 20,
+   "text": "rằng: ‘Được phấn chấn",
+   "note": "Dấu ‘ mở ở kệ 748 không có dấu đóng. Xin ngài cho biết lời dẫn kết thúc ở kệ 748 hay kéo dài tới kệ 755."
+  },
+  {
+   "id": "kn-iti-2-2-7",
+   "unit": 3,
+   "text": "Bản thể Niết bàn",
+   "note": "Bài này có 7 chỗ viết \"Niết bàn\", các chỗ khác viết \"Niết Bàn\". Xin ngài cho biết có nên thống nhất không."
+  },
+  {
+   "id": "kn-pv-2-6",
+   "unit": 21,
+   "text": "người anh trai vậy.”",
+   "note": "Dấu ” ở cuối kệ 226 không có dấu mở. Xin ngài cho biết đây là dấu thừa (lời kể) hay lời nói bắt đầu từ kệ nào."
+  },
+  {
+   "id": "kn-pv-2-6",
+   "unit": 20,
+   "text": "tựa như Ghata",
+   "note": "Kệ 225 viết \"Ghata\", kệ 226 và phần tóm lược viết \"Ghaṭa\"; bản BJT ở hai kệ này ghi \"ghato\", phần tóm lược ghi \"ghaṭo\". Xin ngài cho biết nên theo cách nào."
+  },
+  {
+   "id": "kn-pv-2-9",
+   "unit": 77,
+   "text": "thửa ruộng tốt.”",
+   "note": "Dấu ” ở cuối kệ 333 không có dấu mở. Xin ngài cho biết đây là dấu thừa (lời kể) hay lời nói bắt đầu từ kệ nào."
+  },
+  {
+   "id": "kn-pv-3-1",
+   "unit": 11,
+   "text": "‘Chúng tôi, trong thời quá khứ",
+   "note": "Dấu ‘ mở ở kệ 400 không có dấu đóng, còn dấu ” ở cuối kệ 412 không có dấu mở. Xin ngài cho biết lời của các ngạ quỷ kết thúc ở kệ 403 hay kệ 412."
+  },
+  {
+   "id": "kn-pv-4-1",
+   "unit": 88,
+   "text": "quả vị thấp nhất (Nhập Lưu).”",
+   "note": "Dấu ” ở cuối kệ 612 không có dấu mở. Xin ngài cho biết đây là dấu thừa (lời kể) hay lời nói bắt đầu từ kệ nào."
+  },
+  {
+   "id": "kn-pv-4-15",
+   "unit": 5,
+   "text": "nhiều điều tốt đẹp.”",
+   "note": "Bốn kệ 811 đến 814 chỉ có dấu ” ở cuối kệ 814. Xin ngài cho biết mỗi kệ là lời của một người hay cả bốn kệ là một lời."
+  },
+  {
+   "id": "kn-thag-219",
+   "unit": 4,
+   "text": "‘Này Sāriputta, hãy nhìn cậu bé trai này đang tiến đến",
+   "note": "Lời đức Phật mở bằng dấu ‘ ở kệ 431 không thấy dấu đóng. Xin ngài cho biết lời ấy kết thúc ở cuối kệ 433 hay ở cuối kệ 434."
+  },
+  {
+   "id": "kn-thag-253",
+   "unit": 29,
+   "text": "Bậc đấng Anh Hùng, xin Ngài hãy duỗi ra các bàn chân",
+   "note": "Ở kệ 841, bản BJT (tr. 206) chỉ có một chữ \"vīra\". Xin ngài cho biết \"Bậc đấng Anh Hùng\" có thừa một chữ không (\"Bậc Anh Hùng\" hay \"Đấng Anh Hùng\")."
+  },
+  {
+   "id": "kn-ud-1-8",
+   "unit": 2,
+   "text": "đại đức Sangāmaji",
+   "note": "Tựa bài và phần tóm lược viết \"Saṅgāmaji\", trong lời kinh 21 chỗ viết \"Sangāmaji\"; bản BJT ghi \"saṅgāmaji\". Xin ngài cho biết có nên thống nhất không."
+  },
+  {
+   "id": "kn-ud-1-9",
+   "unit": 3,
+   "text": "Và đức Thế tôn",
+   "note": "Ở Phật Tự Thuyết, 15 chỗ viết \"đức Thế tôn\" (các bài 1. 9., 2. 10., 3. 2., 3. 3., 3. 6., 8. 5.), các chỗ khác viết \"đức Thế Tôn\". Xin ngài cho biết có nên thống nhất không."
+  },
+  {
+   "id": "kn-iti-4-1-13",
+   "unit": 4,
+   "text": "cõi chư thiên, cõi Ma Vương, cõi Phạm thiên",
+   "note": "Bài này viết \"chư thiên\", \"Phạm thiên\"; các bài 3. 2. 4., 3. 3. 4., 3. 4. 3. (và Phật Tự Thuyết 2. 7.) có chỗ viết \"thần chết\", \"tử thần\", \"Tử thần\". Các chỗ khác viết \"chư Thiên\", \"Phạm Thiên\", \"Thần Chết\", \"Tử Thần\". Xin ngài cho biết có nên thống nhất không."
+  },
+  {
+   "id": "kn-vv-1-15",
+   "unit": 14,
+   "text": "ở quả vị Bất Lai.",
+   "note": "Bản BJT (tr. 28) ghi \"sakadāgāmiphale\" (quả vị Nhất Lai), giống bài 2. 2. mà ngài dịch là \"Nhất Lai\". Xin ngài cho biết chỗ này nên theo quả vị nào."
+  },
+  {
+   "id": "kn-vv-4-12",
+   "unit": 27,
+   "text": "Aḷambusā",
+   "note": "Kệ 165 viết \"Alambusā\"; bản BJT ở cả hai chỗ ghi \"alambusā\". Xin ngài cho biết nên theo cách nào."
+  },
+  {
+   "id": "kn-vv-7-10",
+   "unit": 35,
+   "text": "1263. tôi đã nhìn thấy",
+   "note": "Kệ mở đầu bằng chữ thường. Kệ 646 của Chuyện Ngạ Quỷ có cùng lời và mở đầu bằng \"Thưa quý vị, tôi đã nhìn thấy\". Xin ngài cho biết ở đây có sót \"Thưa quý vị,\" không."
+  }
+ ],
+ "reported": [
+  {
+   "date": "2026-12-23",
+   "note": "Sư gửi thư kèm bảng cho Tỳ khưu Indacanda tối 23/12/2026: dòng 1 đến 61, hai chỗ xin chỉ dạy, và việc đổi mã chữ Đ ở các sách trong code_books. Bảng đã gửi giữ nguyên, không dựng lại.",
+   "file": "BAO-CAO-INDACANDA-TIEU-BO.md",
+   "sha256": "3a1502a23436db9047d2dba6d2756c2ec06501e1fc7b34f58fe8cf7d72b225d0",
+   "code_books": [
+    "kn-iti",
+    "kn-vv"
+   ],
+   "open": [
+    [
+     "kn-vv-4-6",
+     20,
+     "rằng: ‘Được phấn chấn"
+    ],
+    [
+     "kn-iti-2-2-7",
+     3,
+     "Bản thể Niết bàn"
+    ]
+   ],
+   "items": [
+    [
+     "kn-khp-1",
+     8,
+     "( Quy y"
+    ],
+    [
+     "kn-khp-7",
+     13,
+     "không phải là ít."
+    ],
+    [
+     "kn-khp-8",
+     2,
+     "lợi ích cho ta."
+    ],
+    [
+     "kn-dhp-1",
+     15,
+     "tư tuy"
+    ],
+    [
+     "kn-dhp-1",
+     16,
+     "tư tuy"
+    ],
+    [
+     "kn-dhp-22",
+     3,
+     "y casa"
+    ],
+    [
+     "kn-dhp-24",
+     6,
+     "này này"
+    ],
+    [
+     "kn-dhp-26",
+     9,
+     "yên lặng ."
+    ],
+    [
+     "kn-ud-1-6",
+     3,
+     "khỉ đã thoát"
+    ],
+    [
+     "kn-ud-1-10",
+     19,
+     "đốī"
+    ],
+    [
+     "kn-ud-2-8",
+     13,
+     "rằng: Này Moggallāna"
+    ],
+    [
+     "kn-ud-2-9",
+     2,
+     "5oo"
+    ],
+    [
+     "kn-ud-2-10",
+     4,
+     "3, Khi ấy"
+    ],
+    [
+     "kn-ud-4-1",
+     19,
+     "tưởng vô thưởng"
+    ],
+    [
+     "kn-ud-4-3",
+     7,
+     "tráī"
+    ],
+    [
+     "kn-ud-4-4",
+     5,
+     "“Này đại đức Mahāmoggallāna, sức khoẻ"
+    ],
+    [
+     "kn-ud-4-4",
+     5,
+     "ở đầu của tôi.” “Này"
+    ],
+    [
+     "kn-ud-4-5",
+     5,
+     "phải phải"
+    ],
+    [
+     "kn-ud-5-2",
+     2,
+     "đại đức Meghiya"
+    ],
+    [
+     "kn-ud-5-2",
+     3,
+     "tập thế"
+    ],
+    [
+     "kn-ud-5-3",
+     10,
+     "đốī"
+    ],
+    [
+     "kn-ud-5-7",
+     2,
+     "ông Anāthapiṇḍika.Vào lúc"
+    ],
+    [
+     "kn-ud-6-1",
+     3,
+     "đức Thê Tôn"
+    ],
+    [
+     "kn-ud-6-5",
+     6,
+     "trường tồn;’ chỉ"
+    ],
+    [
+     "kn-ud-7-9",
+     5,
+     "2. Sau đó"
+    ],
+    [
+     "kn-ud-8-4",
+     4,
+     "dao dộng"
+    ],
+    [
+     "kn-ud-8-5",
+     18,
+     "chỗ nằm cho Ta,"
+    ],
+    [
+     "kn-ud-8-5",
+     20,
+     "‘‘Này"
+    ],
+    [
+     "kn-ud-8-5",
+     21,
+     "2. Sau đó"
+    ],
+    [
+     "kn-ud-8-6",
+     21,
+     "có oai lực kém ở nơi đó cho xây các dinh thự.”"
+    ],
+    [
+     "kn-iti-1-3-1",
+     8,
+     "d0 nhân"
+    ],
+    [
+     "kn-iti-2-1-6",
+     3,
+     "hai pháp này bị rơi xuống ở địa ngục"
+    ],
+    [
+     "kn-iti-2-2-7",
+     9,
+     "2. “Hai bản thể"
+    ],
+    [
+     "kn-iti-2-2-7",
+     10,
+     "3. Các vị nào"
+    ],
+    [
+     "kn-iti-2-2-11",
+     6,
+     "y casa"
+    ],
+    [
+     "kn-iti-3-2-4",
+     6,
+     "chạm dến"
+    ],
+    [
+     "kn-iti-3-3-1",
+     5,
+     "Sa- môn hoặc Bà-la- môn"
+    ],
+    [
+     "kn-iti-3-3-2",
+     4,
+     "Sa- môn hoặc Bà-la- môn"
+    ],
+    [
+     "kn-iti-3-3-5",
+     6,
+     "có giới tồi, có các pháp"
+    ],
+    [
+     "kn-iti-3-3-6",
+     4,
+     "đèn đuốc ."
+    ],
+    [
+     "kn-iti-3-3-6",
+     10,
+     "“Các người"
+    ],
+    [
+     "kn-iti-3-4-2",
+     4,
+     "Sa- môn hoặc Bà-la- môn"
+    ],
+    [
+     "kn-iti-3-4-4",
+     6,
+     "Sa- môn, bởi vị Bà-la- môn"
+    ],
+    [
+     "kn-iti-3-5-2",
+     8,
+     "y casa"
+    ],
+    [
+     "kn-iti-3-5-10",
+     11,
+     "Bà-la- môn"
+    ],
+    [
+     "kn-iti-4-1-2",
+     6,
+     "Sa- môn"
+    ],
+    [
+     "kn-iti-4-1-6",
+     5,
+     "được sanh khởi đến vị tỳ khưu."
+    ],
+    [
+     "kn-iti-4-1-11",
+     10,
+     "có bản tánh cương quyết.’"
+    ],
+    [
+     "kn-vv-3-5",
+     54,
+     "614. Tôi"
+    ],
+    [
+     "kn-vv-3-5",
+     57,
+     "chiếu sáng khắp các phương."
+    ],
+    [
+     "kn-vv-3-5",
+     58,
+     "618. Quả thật"
+    ],
+    [
+     "kn-vv-3-7",
+     6,
+     "với với"
+    ],
+    [
+     "kn-vv-5-3",
+     17,
+     "theo lời nói của Ngài."
+    ],
+    [
+     "kn-vv-5-3",
+     18,
+     "đức Như lai"
+    ],
+    [
+     "kn-vv-5-5",
+     7,
+     "924. Tuổi thọ"
+    ],
+    [
+     "kn-vv-5-14",
+     39,
+     "của những người nam.”"
+    ],
+    [
+     "kn-vv-6-10",
+     2,
+     "1109. Hội trường"
+    ],
+    [
+     "kn-vv-6-10",
+     12,
+     "của những người nam.”"
+    ],
+    [
+     "kn-vv-7-4",
+     2,
+     "1135. Thiên cung"
+    ],
+    [
+     "kn-vv-7-10",
+     48,
+     "1276. Thưa vị Dạ-xoa"
+    ],
+    [
+     "kn-vv-7-11",
+     14,
+     "của những người nam.”"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "note": "Sư gửi thư kèm bản Word cho Tỳ khưu Indacanda sáng 24/12/2026: dòng 62 đến 125, 15 câu xin chỉ dạy, ba dòng ghi thêm. Bảng đã gửi giữ nguyên, không dựng lại; lỗi tìm thấy về sau mở bảng đợt 3 từ số 126.",
+   "file": "BAO-CAO-INDACANDA-TIEU-BO-BO-SUNG.md",
+   "sha256": "8ed0825f9531000b4a3f515c692cab20fc70853c8fad4a42cefba89a22c1eaba",
+   "code_books": [],
+   "open": [
+    [
+     "kn-pv-2-6",
+     21,
+     "người anh trai vậy.”"
+    ],
+    [
+     "kn-pv-2-6",
+     20,
+     "tựa như Ghata"
+    ],
+    [
+     "kn-pv-2-9",
+     77,
+     "thửa ruộng tốt.”"
+    ],
+    [
+     "kn-pv-3-1",
+     11,
+     "‘Chúng tôi, trong thời quá khứ"
+    ],
+    [
+     "kn-pv-4-1",
+     88,
+     "quả vị thấp nhất (Nhập Lưu).”"
+    ],
+    [
+     "kn-pv-4-15",
+     5,
+     "nhiều điều tốt đẹp.”"
+    ],
+    [
+     "kn-thag-56",
+     5,
+     "Dutiyakuṭivihārittheragāthā."
+    ],
+    [
+     "kn-thag-219",
+     4,
+     "‘Này Sāriputta, hãy nhìn cậu bé trai này đang tiến đến"
+    ],
+    [
+     "kn-thag-253",
+     29,
+     "Bậc đấng Anh Hùng, xin Ngài hãy duỗi ra các bàn chân"
+    ],
+    [
+     "kn-ud-1-8",
+     2,
+     "đại đức Sangāmaji"
+    ],
+    [
+     "kn-ud-1-9",
+     3,
+     "Và đức Thế tôn"
+    ],
+    [
+     "kn-iti-4-1-13",
+     4,
+     "cõi chư thiên, cõi Ma Vương, cõi Phạm thiên"
+    ],
+    [
+     "kn-vv-1-15",
+     14,
+     "ở quả vị Bất Lai."
+    ],
+    [
+     "kn-vv-4-12",
+     27,
+     "Aḷambusā"
+    ],
+    [
+     "kn-vv-7-10",
+     35,
+     "1263. tôi đã nhìn thấy"
+    ]
+   ],
+   "items": [
+    [
+     "kn-dhp-22",
+     8,
+     "phạm hạnh (nào)"
+    ],
+    [
+     "kn-iti-4-1-5",
+     10,
+     "từ bỏ ô nhiễm. làm sáng tỏ"
+    ],
+    [
+     "kn-vv-1-4",
+     2,
+     "ở trên đỉnh đám mây"
+    ],
+    [
+     "kn-pv-1-3",
+     3,
+     "một vị sa-môn"
+    ],
+    [
+     "kn-pv-2-3",
+     33,
+     "thế giới ngạ quỷ.”"
+    ],
+    [
+     "kn-pv-2-4",
+     5,
+     "171. Tôi"
+    ],
+    [
+     "kn-pv-2-7",
+     19,
+     "đi đến cõi Trời.”"
+    ],
+    [
+     "kn-pv-2-8",
+     12,
+     "tôi xin ra đi.”"
+    ],
+    [
+     "kn-pv-2-8",
+     2,
+     "là vị sa-môn"
+    ],
+    [
+     "kn-pv-2-9",
+     11,
+     "Petvavatthupāḷi"
+    ],
+    [
+     "kn-pv-2-9",
+     25,
+     "Asayaha"
+    ],
+    [
+     "kn-pv-2-11",
+     2,
+     "đến thiếp.’"
+    ],
+    [
+     "kn-pv-2-11",
+     2,
+     "10000.000"
+    ],
+    [
+     "kn-pv-2-12",
+     2,
+     "351. Các bậc"
+    ],
+    [
+     "kn-pv-2-13",
+     18,
+     "của của"
+    ],
+    [
+     "kn-pv-3-5",
+     2,
+     "nhiều ngưởi"
+    ],
+    [
+     "kn-pv-3-5",
+     7,
+     "của thành phố này.”"
+    ],
+    [
+     "kn-pv-3-7",
+     2,
+     "kiếp sống trước dây"
+    ],
+    [
+     "kn-pv-4-1",
+     35,
+     "khôn khẻo"
+    ],
+    [
+     "kn-pv-4-1",
+     67,
+     "các vi Licchavi"
+    ],
+    [
+     "kn-pv-4-1",
+     84,
+     "cao quý thánh thiện này.”"
+    ],
+    [
+     "kn-pv-4-2",
+     48,
+     "659. Thưa vị Dạ-xoa"
+    ],
+    [
+     "kn-pv-4-3",
+     34,
+     "hoàn toàn mê muội."
+    ],
+    [
+     "kn-pv-4-3",
+     39,
+     "10000.000"
+    ],
+    [
+     "kn-pv-4-3",
+     55,
+     "với người vợ của mình.”"
+    ],
+    [
+     "kn-pv-4-9",
+     2,
+     "783. Sau khi"
+    ],
+    [
+     "kn-pv-4-9",
+     7,
+     "788. Kẻ"
+    ],
+    [
+     "kn-pv-4-10",
+     2,
+     "791. Này các ông"
+    ],
+    [
+     "kn-thag-45",
+     2,
+     "orasan ”ti"
+    ],
+    [
+     "kn-thag-97",
+     1,
+     "97"
+    ],
+    [
+     "kn-thag-112",
+     2,
+     "111. “Tôi"
+    ],
+    [
+     "kn-thag-149",
+     3,
+     "Giáo Pháp và Hội chúng"
+    ],
+    [
+     "kn-thag-154",
+     3,
+     "‘‘Các dục"
+    ],
+    [
+     "kn-thag-172",
+     4,
+     "Chánh Đẵng Giác"
+    ],
+    [
+     "kn-thag-190",
+     2,
+     "nhỏ bỏ râu"
+    ],
+    [
+     "kn-thag-219",
+     6,
+     "nhở vào vị thuần chủng"
+    ],
+    [
+     "kn-thag-223",
+     12,
+     "Katiyāna"
+    ],
+    [
+     "kn-thag-239",
+     11,
+     "Vỉ hiền trí"
+    ],
+    [
+     "kn-thag-247",
+     3,
+     "từ bậc A-la-hán"
+    ],
+    [
+     "kn-thag-253",
+     12,
+     "đã được chuyển vận này?"
+    ],
+    [
+     "kn-thag-253",
+     29,
+     "đảnh lễ đấng Đạo Sư.”"
+    ],
+    [
+     "kn-thag-256",
+     15,
+     "bậc hữu nhãn"
+    ],
+    [
+     "kn-thag-257",
+     18,
+     "tất cả cảc nghề nghiệp"
+    ],
+    [
+     "kn-thag-257",
+     29,
+     "vị thế Bất Tử."
+    ],
+    [
+     "kn-thag-260",
+     15,
+     "không tăng trường"
+    ],
+    [
+     "kn-thag-264",
+     36,
+     "Vangīsa"
+    ],
+    [
+     "kn-thag-264",
+     42,
+     "tất cả cảc vị"
+    ],
+    [
+     "kn-thig-33",
+     4,
+     "Hội Chúng.’”"
+    ],
+    [
+     "kn-thig-39",
+     3,
+     "hươngbán phấn"
+    ],
+    [
+     "kn-thig-41",
+     4,
+     "phân thích thấu đáo"
+    ],
+    [
+     "kn-thig-46",
+     4,
+     "tu lên bậc trên bậc trên"
+    ],
+    [
+     "kn-thig-46",
+     4,
+     "trưởng hợp được trở thành"
+    ],
+    [
+     "kn-thig-49",
+     5,
+     "Paṭācarā"
+    ],
+    [
+     "kn-thig-49",
+     6,
+     "lậu hoặc.’”"
+    ],
+    [
+     "kn-thig-61",
+     3,
+     "196. Vị tỳ khưu ni"
+    ],
+    [
+     "kn-thig-63",
+     3,
+     "213. Tư cách"
+    ],
+    [
+     "kn-thig-65",
+     13,
+     "tấm vải choảng"
+    ],
+    [
+     "kn-thig-68",
+     15,
+     "thị trấn , thành phố , các"
+    ],
+    [
+     "kn-thig-70",
+     2,
+     "337. Tôi"
+    ],
+    [
+     "kn-thig-71",
+     34,
+     "Thưa vi ni"
+    ],
+    [
+     "kn-thig-72",
+     33,
+     "cơm ăn và nước uống."
+    ],
+    [
+     "kn-thig-72",
+     34,
+     "nói với cha rằng: Bởi vì"
+    ],
+    [
+     "kn-thig-73",
+     3,
+     "447. Ở thành phố"
+    ],
+    [
+     "kn-thig-69",
+     "missing",
+     326
+    ]
+   ]
+  }
+ ],
+ "remarks": [
+  {
+   "after": "2026-12-23",
+   "text": "Đính chính bảng gửi ngày 23/12/2026: ở mục xin chỉ dạy số 2, bài 2. 2. 7. Phật Thuyết Như Vậy chỉ có 7 chỗ viết \"Niết bàn\", không phải 11 chỗ. Chúng con đếm nhầm."
+  },
+  {
+   "after": "2026-12-23",
+   "text": "Cuối trang Pv_02.htm (Chuyện Ngạ Quỷ) còn sót 5 chú thích của trang Vv_02.htm (Chuyện Thiên Cung), mang cùng số [1] đến [5]. Bản dữ liệu không nạp 5 chú thích ấy vào Chuyện Ngạ Quỷ."
+  },
+  {
+   "after": "2026-12-23",
+   "text": "Trang Mục Lục của Trưởng Lão Kệ (Thag_00.htm), ở Nhóm Ba, ghi số 184 hai lần: dòng \"Kệ ngôn của trưởng lão Gotama\" phải là số 183. Trang mục lục không nằm trong bản dữ liệu nên chúng con chỉ báo."
+  }
+ ],
+ "gaps": [],
+ "settled": {
+  "note": "Điều đã hỏi ngài nhưng bản PDF tự trả lời, không cần hỏi nữa (Sư duyệt 24/12/2026, 12:49). Dữ liệu theo PDF: pdf-text.json, dòng ghi ở row.",
+  "items": [
+   {
+    "id": "kn-thag-56",
+    "unit": 5,
+    "text": "Dutiyakuṭivihārittheragāthā.",
+    "note": "Dòng tiêu đề Pāli còn sót ở cuối bài 56. Ở bản BJT (tr. 26) đây là tên của bài 57, mà bài 57 đã có dòng tiếng Việt \"Kệ ngôn của trưởng lão Kuṭivihārī thứ nhì\". Xin ngài cho biết có nên bỏ dòng này không.",
+    "row": "A28"
+   },
+   {
+    "id": "kn-thig-69",
+    "from": 326,
+    "to": 334,
+    "note": "Trang gốc đi từ kệ 325 sang kệ 335, thiếu lời dịch chín kệ (từ lời người mẹ nói với Sundarī đến lúc Sundarī đến đảnh lễ đức Phật). Bản dữ liệu để trống, không tự thêm lời. Xin ngài cho chúng con bản dịch của chín kệ này khi thuận tiện.",
+    "pali": [
+     {
+      "page": 72,
+      "text": "326. hatthi gavassaṃ maṇikuṇḍalañca"
+     },
+     {
+      "page": 72,
+      "text": "334. bārāṇasito nikkhamma tava santikamāgatā"
+     }
+    ],
+    "row": "A29"
+   }
+  ]
+ }
+}

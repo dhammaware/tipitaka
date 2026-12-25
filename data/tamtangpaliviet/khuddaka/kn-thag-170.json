@@ -1,0 +1,120 @@
+{
+ "schema": 2,
+ "id": "kn-thag-170",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "170.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_01.htm",
+  "source_anchor": "2.5",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "58b8c24031a98eaccbf191273918a3a89937c323970bf3aa85e7497aabf60744",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Aṅgaṇikabhāradvāja.",
+ "group_no": 3,
+ "group_title_vi": "3. NHÓM BA",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "3. NHÓM BA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "170.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "219. “Trong khi tầm cầu sự trong sạch không đúng đường lối, tôi đã chăm sóc ngọn lửa (cúng dường Thần Lửa) ở trong rừng. Trong khi không biết về Đạo Lộ của sự trong sạch, tôi đã thực hành khổ hạnh vì sự bất tử.",
+   "verse_no": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "220. Sự an lạc (Niết Bàn) ấy đạt được với sự an lạc (của đường lối thực hành Trung Đạo); hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.",
+   "verse_no": 220,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "221. Trước đây, tôi đã là thân quyến của Phạm Thiên, giờ đây tôi quả thật là dòng dõi Phạm Thiên. Tôi có ba Minh, là người đã được tắm rửa (hoàn toàn trong sạch), tôi có các sự tốt lành, có sự hiểu biết sâu sắc.”",
+   "verse_no": 221,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Aṅgaṇikabhāradvāja đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Aṅgaṇikabhāradvāja.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

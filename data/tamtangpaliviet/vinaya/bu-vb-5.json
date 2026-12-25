@@ -1,0 +1,59 @@
+{
+ "schema": 2,
+ "id": "bu-vb-5",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "5. CHƯƠNG NISSAGGIYA",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Phân Tích Giới Tỳ Khưu, tập I (Pārājikapāḷi)",
+  "volume": 1,
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/01/01_07.htm",
+  "source_anchor": "05",
+  "retrieved": "2026-12-20",
+  "source_file_sha256": "f34ee4c18bb8bb767aac123dcbe577456f456bce138dbe3a2a7f6a3f32bcaffb",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày (phông VU Times, căn lề); mã số HTML đổi thành chữ Unicode; khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng của trang (xem NAV-DROPPED.md). Không sửa chữ. Chỗ dính chữ rõ ràng chỉ được thêm một dấu cách (xem fixes); tệp HTML gốc trong source/raw giữ nguyên.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "5. CHƯƠNG NISSAGGIYA",
+   "italic": [
+    "NISSAGGIYA"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "Bạch chư đại đức, ba mươi điều nissaggiya pācittiya này được đưa ra đọc tụng.",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

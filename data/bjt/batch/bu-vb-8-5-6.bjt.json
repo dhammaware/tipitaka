@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-5-6",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   524
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p524-1",
+   "marker": "1",
+   "page": 524,
+   "native": "ඛජ්ජකෙති පද – මඡසං න දිස්සතෙ.",
+   "latin": "khajjaketi pada – machasaṃ na dissate."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 12
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 5. 6.",
+   "latin": "8. 5. 6.",
+   "content_hash": "7dd25f27ea89176bdd9a963458f0d1ef923efa836d2e675f9ef25a1b859a19f6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ අවගණ්ඩකාරකං භුඤ්ජන්ති -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū avagaṇḍakārakaṃ bhuñjanti -pe-",
+   "content_hash": "434ac5f7cb1f6d3af49f72ecd3adc7a252473ccabe6c3cfba94b67189d645e39",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න අවගණ්ඩකාරකං භුඤ්ජිස්සාමීති සික්ඛා කරණීයා.",
+   "latin": "na avagaṇḍakārakaṃ bhuñjissāmīti sikkhā karaṇīyā.",
+   "content_hash": "b3f1f48a1737c6a3bc616cb015361f24245ee4505823d6e16fd92d571e1c7524",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      42
+     ],
+     "latin": [
+      0,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න අවගණ්ඩකාරකං භුඤ්ජිතබ්බං. යො අනාදරියං පටිච්ච එකතො වා උභතො වා ගණ්ඩං කත්වා භුඤ්ජති ආපත්ති දුක්කටස්ස.",
+   "latin": "na avagaṇḍakārakaṃ bhuñjitabbaṃ. yo anādariyaṃ paṭicca ekato vā ubhato vā gaṇḍaṃ katvā bhuñjati āpatti dukkaṭassa.",
+   "content_hash": "29e4eca3250f12ec2a5a19e6b76bb798e65b7889cc7d7ca10dadc2f01dbf9438",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, ගිලානස්ස, ඛජ්ජකෙ, ඵලාඵලෙ, ආපදාසු, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca, asatiyā, ajānantassa, gilānassa, khajjake, phalāphale, āpadāsu, ummattakassa, ādikammikassāti.",
+   "content_hash": "5bb05719ba96f3804bbaa0fe80bd543c0cecba3cbac5dfc51adde3f4abe1a533",
+   "note_refs": [
+    {
+     "ref": "p524-1",
+     "native_offset": 57,
+     "latin_offset": 62
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 524,
+    "entry": 17
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "ඡට්ඨසික්ඛාපදං.",
+   "latin": "chaṭṭhasikkhāpadaṃ.",
+   "content_hash": "d01cbe6c9473b34397c482978245ec38b32eae00ff579a828d053c7a2210cf5b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

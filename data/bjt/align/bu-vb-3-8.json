@@ -1,0 +1,305 @@
+{
+ "text_id": "bu-vb-3-8",
+ "bjt": "data/bjt/batch/bu-vb-3-8.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 8 đến 13: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k5": [
+    "số đoạn: Việt không, BJT 4",
+    "nghi lỗi nguồn BJT: dấu hai chấm ở cuối (esā ñatti:), có lẽ là dấu chấm; giữ nguyên"
+   ],
+   "k8": [
+    "khối chia 2 hàng",
+    "nghi lỗi nguồn BJT: thiếu dấu mở ngoặc kép trước amhākaṃ āvuso dabba, senāsanaṃ; giữ nguyên"
+   ],
+   "k9": [
+    "khối chia 2 hàng"
+   ],
+   "k16": [
+    "khối chia 2 hàng",
+    "nghi lỗi nguồn BJT: dấu ngoặc trong lời nói thiếu hoặc lẫn kép với đơn; giữ nguyên"
+   ],
+   "k17": [
+    "khối chia 2 hàng"
+   ],
+   "k21": [
+    "khối chia 2 hàng"
+   ],
+   "k22": [
+    "khối chia 2 hàng"
+   ],
+   "k29": [
+    "độ dài lệch"
+   ],
+   "k55": [
+    "độ dài lệch"
+   ],
+   "k2": [
+    "nghi lỗi nguồn BJT: “mayā kho … kareyya’nti (dấu mở kép, dấu đóng đơn); giữ nguyên"
+   ],
+   "k3": [
+    "nghi lỗi nguồn BJT: uddiseyyanti. thiếu dấu đóng; dấu ngoặc trong lời nói thiếu hoặc lẫn kép với đơn; sādhu sādhu dabba tena hi thiếu dấu ngắt; giữ nguyên"
+   ],
+   "k4": [
+    "nghi lỗi nguồn BJT: thừa dấu – ở cuối, sau ñāpetabbo:; giữ nguyên"
+   ],
+   "k6": [
+    "nghi lỗi nguồn BJT: dấu hai chấm ở cuối (so bhāseyya:), có lẽ là dấu chấm; giữ nguyên"
+   ],
+   "k7": [
+    "nghi lỗi nguồn BJT: tuṇhī , evametaṃ (thừa dấu cách trước dấu phẩy); giữ nguyên"
+   ],
+   "k10": [
+    "nghi lỗi nguồn BJT: thiếu dấu mở ngoặc kép trước tumhākaṃ āvuso bhattagge; giữ nguyên"
+   ],
+   "k14": [
+    "nghi lỗi nguồn BJT: bhante”ti “mayaṃ thiếu dấu chấm giữa hai lời nói; giữ nguyên"
+   ],
+   "k18": [
+    "nghi lỗi nguồn BJT: āhā,ti (dấu phẩy thay dấu đóng), chỗ dưới là āhā”ti; tenahi (dính chữ), hàng 3 là tena hi; dấu ngoặc trong lời nói thiếu hoặc lẫn kép với đơn; giữ nguyên"
+   ],
+   "k19": [
+    "nghi lỗi nguồn BJT: evamāvuso’ti thiếu dấu mở; giữ nguyên"
+   ],
+   "k38": [
+    "nghi lỗi nguồn BJT: ‘parisaṅkito mayā … vā”ti (dấu mở đơn, dấu đóng kép); giữ nguyên"
+   ],
+   "k39": [
+    "nghi lỗi nguồn BJT: tañce, codeti (thừa dấu phẩy), các hàng khác là tañce codeti; giữ nguyên"
+   ],
+   "k40": [
+    "nghi lỗi nguồn BJT: có dấu mở “diṭṭho mà không có dấu đóng; giữ nguyên"
+   ],
+   "k41": [
+    "nghi lỗi nguồn BJT: có dấu mở “diṭṭho mà không có dấu đóng; giữ nguyên"
+   ],
+   "k45": [
+    "nghi lỗi nguồn BJT: ajjhāpannoti -pe-, có lẽ là ajjhāpannosi (như các hàng bên); giữ nguyên"
+   ],
+   "k46": [
+    "nghi lỗi nguồn BJT: có dấu mở “parisaṅkito mà không có dấu đóng; giữ nguyên"
+   ],
+   "k48": [
+    "nghi lỗi nguồn BJT: vā”ti không có dấu mở; parisaṅkitaṃ no kappeti: (dấu hai chấm), hai chỗ trên là dấu phẩy; giữ nguyên"
+   ],
+   "k50": [
+    "nghi lỗi nguồn BJT: có dấu mở “parisaṅkitosi mà không có dấu đóng; giữ nguyên"
+   ],
+   "k51": [
+    "nghi lỗi nguồn BJT: : –sutosi (thừa dấu –); codāpeti; (dấu chấm phẩy), có lẽ là dấu hai chấm; giữ nguyên"
+   ],
+   "k67": [
+    "nghi lỗi nguồn BJT: paṭhama duṭṭhadosa sikkhāpadaṃ (tách chữ), hàng 1 là paṭhama-duṭṭhadosasikkhāpadaṃ; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "f258dac55999ce42"],
+   [1, 1, "1de94266bbcb00bf"]
+  ],
+  "k2": [
+   [2, 89, "7d59532d30b1c46f"]
+  ],
+  "k3": [
+   [3, 103, "f877f7cab6a95901"]
+  ],
+  "k4": [
+   [4, 37, "94e3a3c4091602f1"]
+  ],
+  "k5": [
+   [5, 17, "e06b3f080abc733d"]
+  ],
+  "k6": [
+   [6, 27, "9c5553d6ea3d4b71"]
+  ],
+  "k7": [
+   [7, 16, "c371f5988f7f8fbe"]
+  ],
+  "k8": [
+   [8, 184, "5fa5e52b96a941cc"]
+  ],
+  "k9": [
+   [8, 64, "5fa5e52b96a941cc"]
+  ],
+  "k10": [
+   [9, 85, "3654441c9ef89e81"]
+  ],
+  "k11": [
+   [10, 107, "196c3c833accdce4"]
+  ],
+  "k12": [
+   [11, 38, "61404b96d5408396"]
+  ],
+  "k13": [
+   [12, 39, "db2ac4997dc8d29e"]
+  ],
+  "k14": [
+   [13, 79, "fffd1d97a79ee9f3"]
+  ],
+  "k15": [
+   [14, 48, "582e8c4fd759770f"]
+  ],
+  "k16": [
+   [15, 133, "fe6d8d632073510c"]
+  ],
+  "k17": [
+   [15, 26, "fe6d8d632073510c"]
+  ],
+  "k18": [
+   [16, 97, "39b3503d05030370"]
+  ],
+  "k19": [
+   [17, 109, "8de00a150fc40b2b"]
+  ],
+  "k20": [
+   [18, 32, "e2cf6ab2e34d2bcd"]
+  ],
+  "k21": [
+   [19, 6, "6aaadb6b5ed21079"]
+  ],
+  "k22": [
+   [19, 7, "6aaadb6b5ed21079"]
+  ],
+  "k23": [
+   [20, 3, "1944c072de975dd8"]
+  ],
+  "k24": [
+   [21, 7, "15cfadd8802f6097"]
+  ],
+  "k25": [
+   [22, 15, "e431e37ecccbb042"]
+  ],
+  "k26": [
+   [23, 5, "927c01e1390d9d38"]
+  ],
+  "k27": [
+   [24, 4, "1ac2f34060deade7"]
+  ],
+  "k28": [
+   [25, 5, "bd57171191338bbe"]
+  ],
+  "k29": [
+   [26, 13, "f2f3958427318f7d"]
+  ],
+  "k30": [
+   [27, 14, "49a10dc711ab8b38"]
+  ],
+  "k31": [
+   [28, 8, "7a0519a6cf05d869"]
+  ],
+  "k32": [
+   [29, 4, "1517f3929dadef69"]
+  ],
+  "k33": [
+   [30, 8, "d19a99ca08f00a00"]
+  ],
+  "k34": [
+   [31, 16, "582dc34cc212f931"]
+  ],
+  "k35": [
+   [32, 5, "9dcd34ba1a9ee967"]
+  ],
+  "k36": [
+   [33, 28, "3fbaef97bd53ec7b"]
+  ],
+  "k37": [
+   [34, 28, "812f5f838ed42325"]
+  ],
+  "k38": [
+   [35, 28, "4b6b3c6a88419877"]
+  ],
+  "k39": [
+   [36, 30, "69e22b220b7685da"]
+  ],
+  "k40": [
+   [37, 22, "7840714ffb2e1934"]
+  ],
+  "k41": [
+   [38, 22, "3d079bf4a779e0cb"]
+  ],
+  "k42": [
+   [39, 32, "91566ed6f7bc387d"]
+  ],
+  "k43": [
+   [40, 32, "3311c124d87c71c6"]
+  ],
+  "k44": [
+   [41, 18, "00f6bda5460b2595"]
+  ],
+  "k45": [
+   [42, 28, "3111bfa58fa47f82"]
+  ],
+  "k46": [
+   [43, 26, "8d0c2c2688b1e2c9"]
+  ],
+  "k47": [
+   [44, 33, "154617ab598678f6"]
+  ],
+  "k48": [
+   [45, 74, "f137f986c5307b59"]
+  ],
+  "k49": [
+   [46, 27, "05ea72f449bd8850"]
+  ],
+  "k50": [
+   [47, 24, "40dfe2bdfd75154c"]
+  ],
+  "k51": [
+   [48, 63, "3eb8f927243d3a09"]
+  ],
+  "k52": [
+   [49, 27, "012108029e76a2e9"]
+  ],
+  "k53": [
+   [50, 33, "7d2a1bfbd0317e82"]
+  ],
+  "k54": [
+   [51, 67, "b5b405096abf2dd6"]
+  ],
+  "k55": [
+   [52, 9, "5828ac547627c6cd"]
+  ],
+  "k56": [
+   [53, 17, "3a5c19541ad9a414"]
+  ],
+  "k57": [
+   [54, 16, "476b3c3fe0e83e7a"]
+  ],
+  "k58": [
+   [55, 17, "86f5a8ce1fb4319f"]
+  ],
+  "k59": [
+   [56, 16, "c5789f141937ea67"]
+  ],
+  "k60": [
+   [57, 16, "cf1106d17b14f43b"]
+  ],
+  "k61": [
+   [58, 15, "ffaa648ffb31aaf9"]
+  ],
+  "k62": [
+   [59, 17, "6604c842a1e7b316"]
+  ],
+  "k63": [
+   [60, 16, "471d67fd975d0dcc"]
+  ],
+  "k64": [
+   [61, 37, "999a908f388a26cf"]
+  ],
+  "k65": [
+   [62, 39, "b71d3eb46c199f9c"]
+  ],
+  "k66": [
+   [63, 8, "8b39c892b64d7ff6"]
+  ],
+  "k67": [
+   [64, 4, "8cee38aee9d19f12"]
+  ]
+ }
+}

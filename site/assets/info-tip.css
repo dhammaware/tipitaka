@@ -1,0 +1,6 @@
+/* SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 */
+/* Hộp nổi của nút (i), đi cùng info-tip.js; màu lấy theo nền đang chọn của trang. */
+.info-tip{position:fixed;z-index:3000;box-sizing:border-box;width:-moz-max-content;width:max-content;max-width:min(34em,calc(100vw - 16px));margin:0;padding:10px 12px;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line,#D1D9E0);border-radius:8px;background:var(--surface,var(--bg,#fff));color:var(--ink,#1F2328);box-shadow:0 6px 20px rgba(0,0,0,.18);font:400 14px/1.5 Inter,system-ui,sans-serif;text-align:left;text-transform:none;letter-spacing:normal;white-space:normal;overflow-wrap:break-word}
+.info-tip[hidden]{display:none}
+.info-tip p{margin:0 0 8px}.info-tip p:last-child{margin:0}
+@media print{.info-tip{display:none}}

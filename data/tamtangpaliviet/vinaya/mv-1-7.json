@@ -1,0 +1,948 @@
+{
+ "schema": 2,
+ "id": "mv-1-7",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "I. CHƯƠNG TRỌNG YẾU:",
+ "chapter_no": 1,
+ "chapter_vi": "I. CHƯƠNG TRỌNG YẾU:",
+ "part_no": 7,
+ "closing_title_vi": "Tụng phẩm thứ bảy.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Đại Phẩm, tập I (Mahāvaggapāḷi)",
+  "volume": 4,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_04_Mv_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   199,
+   219
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "f74ee4c27c98afff916220977bb73e73fd8b71bb168e419b02d0b9b472014fee",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, trongkhi các vị thầy dạy học và thầy tế độ rời đi, hoàn tục, từ trần, chuyển qua nhóm khác, các vị tỳ khưu không biết các trường hợp đình chỉ sự nương nhờ. Các vị đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, đây là năm trường hợp đình chỉ sự nương nhờ ở thầy tế độ: Thầy tế độ rời đi, hoặc hoàn tục, hoặc từ trần, hoặc chuyển qua nhóm khác, hoặc sự ra lệnh (đuổi đi) là thứ năm. Này các tỳ khưu, đây là năm trường hợp đình chỉ sự nương nhờ ở thầy tế độ.",
+   "para_no": 1,
+   "pdf_page": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "2. Này các tỳ khưu, đây là sáu trường hợp đình chỉ sự nương nhờ ở thầy dạy học: Thầy dạy học rời đi, hoặc hoàn tục, hoặc từ trần, hoặc chuyển qua nhóm khác, hoặc sự ra lệnh (đuổi đi) là thứ năm, hoặc đã được gặp lại thầy tế độ. Này các tỳ khưu, đây là sáu trường hợp đình chỉ sự nương nhờ ở thầy dạy học.",
+   "para_no": 2,
+   "pdf_page": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "3. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không thành tựu vô học giới uẩn, không thành tựu vô học định uẩn, không thành tựu vô học tuệ uẩn, không thành tựu vô học giải thoát uẩn, không thành tựu vô học giải thoát tri kiến uẩn. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 3,
+   "pdf_page": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "4. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị thành tựu vô học giới uẩn, thành tựu vô học định uẩn, thành tựu vô học tuệ uẩn, thành tựu vô học giải thoát uẩn, thành tựu vô học giải thoát tri kiến uẩn. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 4,
+   "pdf_page": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "5. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị bản thân không thành tựu vô học giới uẩn và không là người khuyến khích kẻ khác đạt được vô học giới uẩn, bản thân không thành tựu vô học định uẩn và không là người khuyến khích kẻ khác đạt được vô học định uẩn, bản thân không thành tựu vô học tuệ uẩn và không là người khuyến khích kẻ khác đạt được vô học tuệ uẩn, bản thân không thành tựu vô học giải thoát uẩn và không là người khuyến khích kẻ khác đạt được vô học giải thoát uẩn, bản thân không thành tựu vô học giải thoát tri kiến uẩn và không là người khuyến khích kẻ khác đạt được vô học giải thoát tri kiến uẩn. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 5,
+   "pdf_page": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "6. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị bản thân thành tựu vô học giới uẩn và là người khuyến khích kẻ khác đạt được vô học giới uẩn, bản thân thành tựu vô học định uẩn và là người khuyến khích kẻ khác đạt được vô học định uẩn, bản thân thành tựu vô học tuệ uẩn và là người khuyến khích kẻ khác đạt được vô học tuệ uẩn, bản thân thành tựu vô học giải thoát uẩn và là người khuyến khích kẻ khác đạt được vô học giải thoát uẩn, bản thân thành tựu vô học giải thoát tri kiến uẩn và là người khuyến khích kẻ khác đạt được vô học giải thoát tri kiến uẩn. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 6,
+   "pdf_page": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "7. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có đức tin, không có sự hổ thẹn (tội lỗi), không có sự ghê sợ (tội lỗi), biếng nhác, có niệm bị quên lãng. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 7,
+   "pdf_page": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "8. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có đức tin, có sự hổ thẹn (tội lỗi), có sự ghê sợ (tội lỗi), có sự nỗ lực tinh tấn, có niệm được thiết lập. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 8,
+   "pdf_page": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "9. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị bị hư hỏng về giới thuộc tăng thượng giới,[1] bị hư hỏng về hạnh kiểm thuộc tăng thượng hạnh,[2] bị hư hỏng về tri kiến thuộc tri kiến cực đoan,[3] ít học hỏi, trí kém. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 9,
+   "footnotes": [
+    1,
+    2,
+    3
+   ],
+   "pdf_page": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "10. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị không bị hư hỏng về giới thuộc tăng thượng giới, không bị hư hỏng về hạnh kiểm thuộc tăng thượng hạnh, không bị hư hỏng về tri kiến thuộc tri kiến cực đoan, nghe nhiều, có trí tuệ. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 10,
+   "pdf_page": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "11. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có khả năng để phục vụ hoặc kiếm người phục vụ cho đệ tử hay học trò bị bệnh, để làm cho dịu đi hoặc nhờ người làm cho dịu đi sự bực bội (ở đệ tử hay học trò), để làm cho tan biến hoặc nhờ người làm cho tan biến đúng theo Pháp nỗi nghi hoặc đã sanh khởi (ở đệ tử hay học trò), không biết về sự phạm tội, không biết cách thoát khỏi tội. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 11,
+   "pdf_page": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "12. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có khả năng để phục vụ hoặc kiếm người phục vụ cho đệ tử hay học trò bị bệnh, để làm cho dịu đi hoặc nhờ người làm cho dịu đi sự bực bội (ở đệ tử hay học trò), để làm cho tan biến hoặc nhờ người làm cho tan biến đúng theo Pháp nỗi nghi hoặc đã sanh khởi (ở đệ tử hay học trò), biết về sự phạm tội, biết cách thoát khỏi tội. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 12,
+   "pdf_page": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "13. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có khả năng để huấn luyện các điều học thuộc về phận sự căn bản,[4] để hướng dẫn các điều học thuộc về phần đầu của Phạm hạnh,[5] để hướng dẫn về Thắng Pháp, để hướng dẫn về Thắng Luật,[6] để phân tách đúng theo Pháp xu hướng tà kiến đã sanh khởi cho đệ tử hay học trò. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 13,
+   "footnotes": [
+    4,
+    5,
+    6
+   ],
+   "pdf_page": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "14. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có khả năng để huấn luyện các điều học thuộc về phận sự căn bản, để hướng dẫn các điều học thuộc về phần đầu của Phạm hạnh, để hướng dẫn về Thắng Pháp, để hướng dẫn về Thắng Luật, để phân tách đúng theo Pháp xu hướng tà kiến đã sanh khởi cho đệ tử hay học trò. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 14,
+   "pdf_page": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "15. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không biết về sự phạm tội, không biết về sự không phạm tội, không biết về sự phạm tội nhẹ, không biết về sự phạm tội nặng, hơn nữa đối với vị này hai bộ giới bổn Pātimokkha không khéo được truyền thừa một cách chi tiết, không khéo được phân tích, không khéo thuộc nằm lòng, không khéo được xác định theo từng điều học và từng phần phụ thuộc. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 15,
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "16. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị biết về sự phạm tội, biết về sự không phạm tội, biết về sự phạm tội nhẹ, biết về sự phạm tội nặng, hơn nữa đối với vị này hai bộ giới bổn Pātimokkha khéo được truyền thừa một cách chi tiết, khéo được phân tích, khéo thuộc nằm lòng, khéo được xác định theo từng điều và từng phần phụ thuộc. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 16,
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "17. Này các tỳ khưu, vị tỳ khưu có năm yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không biết về sự phạm tội, không biết về sự không phạm tội, không biết về sự phạm tội nhẹ, không biết về sự phạm tội nặng, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 17,
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "18. Này các tỳ khưu, vị tỳ khưu có năm yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị biết về sự phạm tội, biết về sự không phạm tội, biết về sự phạm tội nhẹ, biết về sự phạm tội nặng, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có năm yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.”",
+   "para_no": 18,
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "center",
+   "vi": "Dứt mười sáu nhóm năm của phần ‘Nên ban phép tu lên bậc trên.’",
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 205,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "1. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không thành tựu vô học giới uẩn, không thành tựu vô học định uẩn, không thành tựu vô học tuệ uẩn, không thành tựu vô học giải thoát uẩn, không thành tựu vô học giải thoát tri kiến uẩn, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 1,
+   "pdf_page": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "2. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị thành tựu vô học giới uẩn, thành tựu vô học định uẩn, thành tựu vô học tuệ uẩn, thành tựu vô học giải thoát uẩn, thành tựu vô học giải thoát tri kiến uẩn, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 2,
+   "pdf_page": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "3. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị bản thân không thành tựu vô học giới uẩn và không là người khuyến khích kẻ khác đạt được vô học giới uẩn, bản thân không thành tựu vô học định uẩn và không là người khuyến khích kẻ khác đạt được vô học định uẩn, bản thân không thành tựu vô học tuệ uẩn và không là người khuyến khích kẻ khác đạt được vô học tuệ uẩn, bản thân không thành tựu vô học giải thoát uẩn và không là người khuyến khích kẻ khác đạt được vô học giải thoát uẩn, bản thân không thành tựu vô học giải thoát tri kiến uẩn và không là người khuyến khích kẻ khác đạt được vô học giải thoát tri kiến uẩn, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 3,
+   "pdf_page": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "4. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị bản thân thành tựu vô học giới uẩn và là người khuyến khích kẻ khác đạt được vô học giới uẩn, bản thân thành tựu vô học định uẩn và là người khuyến khích kẻ khác đạt được vô học định uẩn, bản thân thành tựu vô học tuệ uẩn và là người khuyến khích kẻ khác đạt được vô học tuệ uẩn, bản thân thành tựu vô học giải thoát uẩn và là người khuyến khích kẻ khác đạt được vô học giải thoát uẩn, bản thân thành tựu vô học giải thoát tri kiến uẩn và là người khuyến khích kẻ khác đạt được vô học giải thoát tri kiến uẩn, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 4,
+   "pdf_page": 207,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "5. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có đức tin, không có sự hổ thẹn (tội lỗi), không có sự ghê sợ (tội lỗi), biếng nhác, có niệm bị quên lãng, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 5,
+   "pdf_page": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "6. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có đức tin, có sự hổ thẹn (tội lỗi), có sự ghê sợ (tội lỗi), có sự nỗ lực tinh tấn, có niệm được thiết lập, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 6,
+   "pdf_page": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "7. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị bị hư hỏng về giới thuộc tăng thượng giới, bị hư hỏng về hạnh kiểm thuộc tăng thượng hạnh, bị hư hỏng về tri kiến thuộc tri kiến cực đoan, ít học hỏi, trí kém, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 7,
+   "pdf_page": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "8. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị không bị hư hỏng về giới thuộc tăng thượng giới, không bị hư hỏng về hạnh kiểm thuộc tăng thượng hạnh, không bị hư hỏng về tri kiến thuộc tri kiến cực đoan, nghe nhiều, có trí tuệ, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 8,
+   "pdf_page": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "9. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có khả năng để phục vụ hoặc kiếm người phục vụ cho đệ tử hay học trò bị bệnh, để làm cho dịu đi hoặc nhờ người làm cho dịu đi sự bực bội (ở đệ tử hay học trò), để làm cho tan biến hoặc nhờ người làm cho tan biến đúng theo Pháp nỗi nghi hoặc đã sanh khởi (ở đệ tử hay học trò), không biết về tội, không biết cách thoát khỏi tội, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 9,
+   "pdf_page": 209,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "10. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có khả năng để phục vụ hoặc kiếm người phục vụ cho đệ tử hay học trò bị bệnh, để làm cho dịu đi hoặc nhờ người làm cho dịu đi sự bực bội (ở đệ tử hay học trò), để làm cho tan biến hoặc nhờ người làm cho tan biến đúng theo Pháp nỗi nghi hoặc đã sanh khởi (ở đệ tử hay học trò), biết về tội, biết cách thoát khỏi tội, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 10,
+   "pdf_page": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "11. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không có khả năng để huấn luyện các điều học thuộc về phận sự căn bản, để hướng dẫn các điều học thuộc về phần đầu của Phạm hạnh, để hướng dẫn về Thắng Pháp, để hướng dẫn về Thắng Luật, để phân tách đúng theo Pháp xu hướng tà kiến đã sanh khởi cho đệ tử hay học trò, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "para_no": 11,
+   "pdf_page": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "12. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị có khả năng để huấn luyện các điều học thuộc về phận sự căn bản, để hướng dẫn các điều học thuộc về phần đầu của Phạm hạnh, để hướng dẫn về Thắng Pháp, để hướng dẫn về Thắng Luật, để phân tách đúng theo Pháp xu hướng tà kiến đã sanh khởi cho đệ tử hay học trò, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.",
+   "para_no": 12,
+   "pdf_page": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "13. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ: Là vị không biết về sự phạm tội, không biết về sự không phạm tội, không biết về sự phạm tội nhẹ, không biết về sự phạm tội nặng, hơn nữa đối với vị này hai bộ giới bổn Pātimokkha không khéo được truyền thừa một cách chi tiết, không khéo được phân tích, không khéo thuộc nằm lòng, không khéo được xác định theo từng điều và từng phần phụ thuộc, chưa đủ mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này không nên ban phép tu lên bậc trên, không nên cho nương nhờ, không nên để cho sa di phục vụ.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 13,
+   "pdf_page": 211,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "14. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố khác nữa nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ: Là vị biết về sự phạm tội, biết về sự không phạm tội, biết về sự phạm tội nhẹ, biết về sự phạm tội nặng, hơn nữa đối với vị này hai bộ giới bổn Pātimokkha khéo được truyền thừa một cách chi tiết, khéo được phân tích, khéo thuộc nằm lòng, khéo được xác định theo từng điều và từng phần phụ thuộc, được mười năm hoặc hơn mười năm. Này các tỳ khưu, vị tỳ khưu có sáu yếu tố này nên ban phép tu lên bậc trên, nên cho nương nhờ, nên để cho sa di phục vụ.”",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "para_no": 14,
+   "pdf_page": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "Dứt mười bốn mhóm sáu của phần ‘Nên ban phép tu lên bậc trên.’",
+   "pdf_page": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "1. Vào lúc bấy giờ, có người trước đây theo ngoại đạo trong khi được thầy tế độ nói về vấn đề thuộc Giáo Pháp đã bắt bẻ lời dạy của thầy tế độ rồi chuyển sang (tu tập ở) lãnh vực của chính ngoại đạo ấy. Người ấy đã quay trở lại lần nữa và thỉnh cầu các tỳ khưu sự tu lên bậc trên. Các tỳ khưu đã trình sự việc ấy lên đức Thế Tôn. - “Này các tỳ khưu, người nào trước đây theo ngoại đạo trong khi được thầy tế độ nói về vấn đề thuộc Giáo Pháp đã bắt bẻ lời dạy của thầy tế độ rồi chuyển sang (tu tập ở) lãnh vực của chính ngoại đạo ấy, người ấy đi đến thì không nên cho tu lên bậc trên.",
+   "para_no": 1,
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "2. Này các tỳ khưu, còn có hạng người khác, trước đây theo ngoại đạo, mong mỏi sự xuất gia trong Pháp và Luật này, mong mỏi việc tu lên bậc trên, nên ban cho vị ấy bốn tháng parivāsa.[7] Này các tỳ khưu, nên ban cho như vầy: Trước tiên, nên bảo cạo bỏ râu tóc, bảo khoác lên các tấm vải màu ca-sa, bảo đắp thượng y một bên vai, bảo đảnh lễ ở chân các vị tỳ khưu, bảo ngồi chồm hổm, bảo chắp tay lên, và nên bảo rằng: ‘Ngươi hãy nói như vầy: ‘Tôi đi đến đức Phật là nơi nương nhờ. Tôi đi đến Giáo Pháp là nơi nương nhờ. Tôi đi đến Hội Chúng là nơi nương nhờ. Lần thứ nhì, tôi đi đến đức Phật là nơi nương nhờ. Lần thứ nhì, tôi đi đến Giáo Pháp là nơi nương nhờ. Lần thứ nhì, tôi đi đến Hội Chúng là nơi nương nhờ. Lần thứ ba, tôi đi đến đức Phật là nơi nương nhờ. Lần thứ ba, tôi đi đến Giáo Pháp là nơi nương nhờ. Lần thứ ba, tôi đi đến Hội Chúng là nơi nương nhờ.’",
+   "italic": [
+    "parivāsa"
+   ],
+   "para_no": 2,
+   "footnotes": [
+    7
+   ],
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "3. Này các tỳ khưu, người trước đây theo ngoại đạo ấy nên đi đến hội chúng, nên đắp thượng y một bên vai, nên đảnh lễ ở chân các tỳ khưu, ngồi chồm hổm, chắp tay lên, và nên nói như vầy: ‘Bạch các ngài, tôi tên (như vầy) trước đây theo ngoại đạo mong mỏi việc tu lên bậc trên trong Pháp và Luật này. Bạch các ngài, tôi đây thỉnh cầu hội chúng bốn tháng parivāsa.’ Nên được thỉnh cầu lần thứ nhì. Nên được thỉnh cầu lần thứ ba.",
+   "italic": [
+    "parivāsa"
+   ],
+   "para_no": 3,
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "4. Hội chúng cần đưc thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực: ‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị này tên (như vầy) trước đây theo ngoại đạo mong mỏi việc tu lên bậc trên trong Pháp và Luật này. Vị ấy thỉnh cầu hội chúng bốn tháng parivāsa. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên ban cho vị tên (như vầy) trước đây theo ngoại đạo bốn tháng parivāsa. Đây là lời đề nghị.",
+   "italic": [
+    "parivāsa",
+    "parivāsa"
+   ],
+   "para_no": 4,
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "5. Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị này tên (như vầy) trước đây theo ngoại đạo mong mỏi việc tu lên bậc trên trong Pháp và Luật này. Vị ấy thỉnh cầu hội chúng bốn tháng parivāsa. Hội chúng ban cho vị tên (như vầy) trước đây theo ngoại đạo bốn tháng parivāsa. Đại đức nào đồng ý việc ban cho bốn tháng parivāsa đến vị tên (như vầy) trước đây theo ngoại đạo xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "italic": [
+    "parivāsa",
+    "parivāsa",
+    "parivāsa"
+   ],
+   "para_no": 5,
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "6. Bốn tháng parivāsa đã được hội chúng ban cho vị tên (như vầy) trước đây theo ngoại đạo. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "italic": [
+    "parivāsa"
+   ],
+   "para_no": 6,
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "7. Này các tỳ khưu, người trước đây theo ngoại đạo như thế này là người đạt yêu cầu, như thế này là người không đạt yêu cầu. Này các tỳ khưu, người trước đây theo ngoại đạo như thế nào là người không đạt yêu cầu? Này các tỳ khưu, trường hợp người trước đây theo ngoại đạo đi vào làng quá sớm và trở về quá trễ. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người không đạt yêu cầu.",
+   "para_no": 7,
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "8. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo lai vãng với đĩ điếm, hoặc lai vãng với góa phụ, hoặc lai vãng với gái lỡ thời, hoặc lai vãng với người vô căn, hoặc lai vãng với tỳ khưu ni. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người không đạt yêu cầu.",
+   "para_no": 8,
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "9. Này các tỳ khưu còn có điều khác nữa, có những công việc lớn nhỏ gì đó cần phải làm đối với các vị có Phạm hạnh, trong những trường hợp ấy người trước đây theo ngoại đạo lại không khéo léo, không năng động, không có sự tìm tòi cách giải quyết các vấn đề ấy, không đủ khả năng làm, không đủ khả năng hướng dẫn (người khác làm). Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người không đạt yêu cầu.",
+   "para_no": 9,
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "10. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo không có ước muốn mãnh liệt đối với việc đọc tụng, đối với việc học hỏi, đối với tăng thượng giới, đối với tăng thượng tâm, đối với tăng thượng tuệ.[8] Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người không đạt yêu cầu.",
+   "para_no": 10,
+   "footnotes": [
+    8
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "11. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo trở nên giận dữ, không hoan hỷ, không hài lòng với lời chê bai nói về vị thầy, về quan điểm, về điều mong mỏi, về điều khao khát, về điều nắm giữ của phái ngoại đạo mà từ đó người ấy đã chuyển sang; trở nên hoan hỷ, phấn chấn, hài lòng với lời chê bai nói về đức Phật, về Giáo Pháp, hoặc về Hội Chúng; trở nên hoan hỷ, phấn chấn, hài lòng với lời khen ngợi nói về vị thầy, về quan điểm, về điều mong mỏi, về điều khao khát, về điều nắm giữ của phái ngoại đạo mà từ đó người ấy đã chuyển sang; trở nên giận dữ, không hoan hỷ, không hài lòng với lời khen ngợi nói về đức Phật, về Giáo Pháp, hoặc về Hội Chúng. Này các tỳ khưu, đây là điểm chủ yếu trong việc không đạt yêu cầu của người trước đây theo ngoại đạo. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người không đạt yêu cầu. Này các tỳ khưu, người trước đây theo ngoại đạo đã đi đến (nếu) là người không đạt yêu cầu như thế ấy thì không nên cho tu lên bậc trên.",
+   "para_no": 11,
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "12. Này các tỳ khưu, người trước đây theo ngoại đạo như thế nào là người đạt yêu cầu? Này các tỳ khưu, trường hợp người trước đây theo ngoại đạo đi vào làng không quá sớm và trở về không quá trễ. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người đạt yêu cầu.",
+   "para_no": 12,
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "13. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo không lai vãng với đĩ điếm, không lai vãng với góa phụ, không lai vãng với gái lỡ thời, không lai vãng với người vô căn, không lai vãng với tỳ khưu ni. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người đạt yêu cầu.",
+   "para_no": 13,
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "14. Này các tỳ khưu còn có điều khác nữa, có những công việc lớn nhỏ gì đó cần phải làm đối với các vị có Phạm hạnh, trong những trường hợp ấy người trước đây theo ngoại đạo là khéo léo, năng động, có sự tìm tòi cách giải quyết các vấn đề ấy, có đủ khả năng làm, có đủ khả năng hướng dẫn (người khác làm). Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người đạt yêu cầu.",
+   "para_no": 14,
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "15. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo có ước muốn mãnh liệt đối với việc đọc tụng, đối với việc học hỏi, đối với tăng thượng giới, đối với tăng thượng tâm, đối với tăng thượng tuệ. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người đạt yêu cầu.",
+   "para_no": 15,
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "16. Này các tỳ khưu còn có điều khác nữa, người trước đây theo ngoại đạo trở nên hoan hỷ, phấn chấn, hài lòng với lời chê bai nói về vị thầy, về quan điểm, về điều mong mỏi, về điều khao khát, về điều nắm giữ của phái ngoại đạo mà từ đó người ấy đã chuyển sang; trở nên giận dữ, không hoan hỷ, không hài lòng với lời chê bai nói về đức Phật, về Giáo Pháp, hoặc về Hội Chúng; trở nên giận dữ, không hoan hỷ, không hài lòng với lời khen ngợi nói về vị thầy, về quan điểm, về điều mong mỏi, về điều khao khát, về điều nắm giữ của phái ngoại đạo mà từ đó người ấy đã chuyển sang; trở nên hoan hỷ, phấn chấn, hài lòng với lời khen ngợi nói về đức Phật, về Giáo Pháp, hoặc về Hội Chúng. Này các tỳ khưu, đây là điểm chủ yếu trong việc đạt yêu cầu của người trước đây theo ngoại đạo. Này các tỳ khưu, người trước đây theo ngoại đạo như thế ấy là người đạt yêu cầu. Này các tỳ khưu, người trước đây theo ngoại đạo đã đi đến (nếu) là người đạt yêu cầu như thế ấy thì nên cho tu lên bậc trên.",
+   "para_no": 16,
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "17. Này các tỳ khưu, nếu người trước đây theo ngoại đạo là trần truồng đi đến, y là trách nhiệm thuộc về thầy tế độ, cần được tìm kiếm. Nếu người có tóc chưa được cắt đi đến thì hội chúng nên được thông báo về việc cạo tóc. Này các tỳ khưu, những người nào là các vị thờ lửa là các đạo sĩ bện tóc, (nếu) các vị ấy đã đi đến thì nên cho tu lên bậc trên, không cần ban cho parivāsa đến những người ấy. Lý do của điều ấy là gì? Này các tỳ khưu, những người ấy là những người thuyết về Nghiệp, là những người thuyết về Nhân Quả. Này các tỳ khưu, nếu người trước đây theo ngoại đạo là người thuộc dòng Sakya đi đến, (nếu) người ấy đã đi đến thì nên cho tu lên bậc trên, không cần ban cho parivāsa đến người ấy. Này các tỳ khưu, ta ban cho đặc ân ngoại lệ này đến các thân quyến.”",
+   "italic": [
+    "parivāsa",
+    "parivāsa"
+   ],
+   "para_no": 17,
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "center",
+   "vi": "Dứt phần giảng về người trước đây theo ngoại đạo.",
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "center",
+   "vi": "Tụng phẩm thứ bảy.",
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Ngài Buddhaghosa giải thích rằng tăng thượng giới (adhisīla) gồm có bốn tội pārājika và mười ba tội saṅghādisesa. (VinA. v, 989).",
+   "italic": [
+    "adhisīla",
+    "pārājika",
+    "saṅghādisesa"
+   ],
+   "source": "footnote",
+   "pdf_page": 201
+  },
+  {
+   "n": 2,
+   "vi": "Tăng thượng hạnh (ajjhācāra) là các tội khác thuộc về năm nhóm tội còn lại (Sđd.).",
+   "italic": [
+    "ajjhācāra"
+   ],
+   "source": "footnote",
+   "pdf_page": 201
+  },
+  {
+   "n": 3,
+   "vi": "Tri kiến cực đoan (atidiṭṭhi) là từ bỏ chánh kiến và chấp nhận hữu biên kiến (Sđd.). Xem phần giải thích về hữu biên kiến (antaggāhikā diṭṭhi) ở Paṭisambhidāmagga - Phân Tích Đạo tập 1 (TTPV 37, trang 286-295).",
+   "italic": [
+    "atidiṭṭhi",
+    "antaggāhikā diṭṭhi",
+    "Paṭisambhidāmagga - Phân Tích Đạo"
+   ],
+   "source": "footnote",
+   "pdf_page": 201
+  },
+  {
+   "n": 4,
+   "vi": "Ngài Buddhaghosa giải thích về các điều học thuộc về phận sự căn bản (abhisamācārikā sikkhā) là các phận sự được quy định ở trong Khandhaka tức là Mahāvagga - Đại Phẩm và Cullavagga - Tiểu Phẩm (VinA. v, 990).",
+   "italic": [
+    "abhisamācārikā sikkhā",
+    "Khandhaka",
+    "Mahāvagga - Đại Phẩm",
+    "Cullavagga - Tiểu Phẩm"
+   ],
+   "source": "footnote",
+   "pdf_page": 203
+  },
+  {
+   "n": 5,
+   "vi": "Còn các điều học thuộc về phần đầu của Phạm hạnh (ādibrahmacariyikā sikkhā) là phần quy định dành cho bậc hữu học, tức là hai phần giới bổn Pātimokkha đã được quy định cho tỳ khưu và tỳ khưu ni (Sđd.).",
+   "italic": [
+    "ādibrahmacariyikā sikkhā",
+    "Pātimokkha"
+   ],
+   "source": "footnote",
+   "pdf_page": 203
+  },
+  {
+   "n": 6,
+   "vi": "Hướng dẫn về Thắng Pháp là có khả năng hướng dẫn về sự phân biệt Danh Sắc, và hướng dẫn về Thắng Luật là hướng dẫn về toàn bộ Tạng Luật (Sđd.).",
+   "italic": [],
+   "source": "footnote",
+   "pdf_page": 203
+  },
+  {
+   "n": 7,
+   "vi": "- Parivāsa: Trường hợp vị tỳ khưu phạm tội saṅghādisesa có che giấu muốn được trong sạch trở lại phải xin hành phạt cũng có tên là parivāsa. Tuy có tên gọi giống nhau nhưng phận sự thực hành không giống nhau (ND).",
+   "italic": [
+    "Parivāsa",
+    "saṅghādisesa",
+    "parivāsa"
+   ],
+   "source": "appendix",
+   "pdf_page": 215
+  },
+  {
+   "n": 8,
+   "vi": "Ngài Buddhaghosa giải thích về tăng thượng giới (adhisīla) là giới bổn Pātimokkha, tăng thượng tâm (adhicitta) là sự tu tập các loại định hợp thế, tăng thượng tuệ (adhipaññā) là sự tu tập (các tâm) Đạo Siêu Thế (VinA. v, 993).",
+   "italic": [
+    "adhisīla",
+    "Pātimokkha",
+    "adhicitta",
+    "adhipaññā"
+   ],
+   "source": "footnote",
+   "pdf_page": 217
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

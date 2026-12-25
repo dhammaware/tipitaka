@@ -1,0 +1,57 @@
+{
+ "text_id": "bu-vb-8-4-7",
+ "bjt": "data/bjt/batch/bu-vb-8-4-7.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Sekhiya phẩm 4: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 75 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k8": [
+    "số đoạn: Việt 4, BJT không"
+   ],
+   "k9": [
+    "số đoạn: Việt 5, BJT không"
+   ],
+   "k3": [
+    "nghi lỗi nguồn BJT: dấu chấm đứng trước vipācentānaṃ thay vì đứng sau; và sót một đoạn sau viññāpetvā (từ câu hỏi của đức Phật tới câu khiển trách), bản Việt có đủ; giữ nguyên"
+   ],
+   "k6": [
+    "nghi lỗi nguồn BJT: bhikkhu āmantesi, có lẽ là bhikkhū; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "413565a1c661f844"]
+  ],
+  "k2": [
+   [1, 38, "b199920e6a8149a2"]
+  ],
+  "k3": [
+   [2, 52, "fa95b7f8463c313a"]
+  ],
+  "k4": [
+   [3, 11, "2c9334954e7dffa3"]
+  ],
+  "k5": [
+   [4, 6, "0d1dcf726c22807c"]
+  ],
+  "k6": [
+   [5, 74, "685b80f4de965564"]
+  ],
+  "k7": [
+   [6, 12, "03fe686fc4ac33ee"]
+  ],
+  "k8": [
+   [7, 24, "402b2f4698f0508e"]
+  ],
+  "k9": [
+   [8, 13, "1eac4ae8d5a3e477"]
+  ],
+  "k10": [
+   [9, 1, "0bd2fa9d1364df57"]
+  ]
+ }
+}

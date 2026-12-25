@@ -1,0 +1,167 @@
+{
+ "text_id": "bu-vb-3-4",
+ "bjt": "data/bjt/batch/bu-vb-3-4.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Saṅghādisesa 4 và 5: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-23",
+  "scope": "bảng đối chiếu của lô",
+  "flags": {
+   "k4": [
+    "nghi lỗi nguồn BJT: parikkhāra tách khỏi chữ ghép …bhesajjaparikkhāra”nti; methuna dhamma”nti, có lẽ là methunaṃ dhamma”nti (73 chỗ khác); sau “kiṃ bhante”ti và “attho bhante”ti thiếu dấu chấm; giữ nguyên"
+   ],
+   "k5": [
+    "nghi lỗi nguồn BJT: hāyāmī?”ti thiếu dấu chấm cuối; giữ nguyên"
+   ],
+   "k8": [
+    "nghi lỗi nguồn BJT: appati rūpaṃ (tách chữ), 31 chỗ khác là appatirūpaṃ; giữ nguyên"
+   ],
+   "k43": [
+    "nghi lỗi nguồn BJT: assa?nti thiếu dấu đóng ngoặc kép, có lẽ là assa?”nti; giữ nguyên"
+   ],
+   "k45": [
+    "nghi lỗi nguồn BJT: thiếu dấu mở ngoặc kép trước kiṃ bhante aggadāna; giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 2, "6e5e77e7847f786f"],
+   [1, 1, "0e02749101f3c060"]
+  ],
+  "k2": [
+   [2, 49, "57af7ca5ff3a5d11"]
+  ],
+  "k3": [
+   [3, 27, "00bddebabd9db8f5"]
+  ],
+  "k4": [
+   [4, 75, "c0ed801e3322a717"]
+  ],
+  "k5": [
+   [5, 73, "42395aa95144ff88"]
+  ],
+  "k6": [
+   [6, 37, "080ab381ea5ccba1"]
+  ],
+  "k7": [
+   [7, 27, "f07827895fa2f0fc"]
+  ],
+  "k8": [
+   [8, 77, "65b9328c20a3868a"]
+  ],
+  "k9": [
+   [9, 24, "fb8cc42c89ff6d9e"]
+  ],
+  "k10": [
+   [10, 6, "40ac1f619099b26b"]
+  ],
+  "k11": [
+   [11, 7, "7a7fabc3f4805fc1"]
+  ],
+  "k12": [
+   [12, 5, "a897095871bbdcc5"]
+  ],
+  "k13": [
+   [13, 18, "2e1a5eca0dfbe916"]
+  ],
+  "k14": [
+   [14, 14, "800d331db74c43be"]
+  ],
+  "k15": [
+   [15, 6, "e92f7ddd12e2c49f"]
+  ],
+  "k16": [
+   [16, 9, "e50c73f3d3bc1dd2"]
+  ],
+  "k17": [
+   [17, 11, "a89accf3d2b81ca8"]
+  ],
+  "k18": [
+   [18, 9, "a94ac1bc98fb85d6"]
+  ],
+  "k19": [
+   [19, 9, "1a3d27ba0baf5eca"]
+  ],
+  "k20": [
+   [20, 7, "58b300370b681cc2"]
+  ],
+  "k21": [
+   [21, 3, "7915673b315b3e43"]
+  ],
+  "k22": [
+   [22, 10, "f81837b02a363565"]
+  ],
+  "k23": [
+   [23, 3, "98587d9f5cbbf919"]
+  ],
+  "k24": [
+   [24, 2, "df49b5901d8473ec"]
+  ],
+  "k25": [
+   [25, 2, "3c68fd1799afc117"]
+  ],
+  "k26": [
+   [26, 5, "6c1f11b814290150"]
+  ],
+  "k27": [
+   [27, 17, "0b3f41cff93cb224"]
+  ],
+  "k28": [
+   [28, 23, "6249d433598ac3cc"]
+  ],
+  "k29": [
+   [29, 17, "6d9c2ef7db5ff9d6"]
+  ],
+  "k30": [
+   [30, 23, "1df69b386b7ba98a"]
+  ],
+  "k31": [
+   [31, 28, "b93bee45f9f9a090"]
+  ],
+  "k32": [
+   [32, 21, "e941105a6ef567ff"]
+  ],
+  "k33": [
+   [33, 21, "a8666f3b57357c5a"]
+  ],
+  "k34": [
+   [34, 7, "7cb96073457956ca"]
+  ],
+  "k36": [
+   [35, 1, "a8333acadbad5318"]
+  ],
+  "k37": [
+   [36, 1, "52473c6ec72d9921"]
+  ],
+  "k38": [
+   [37, 14, "6433774275021799"]
+  ],
+  "k40": [
+   [38, 34, "768bbaa022d11672"]
+  ],
+  "k41": [
+   [39, 35, "8d29e2c1a57bbdb5"]
+  ],
+  "k42": [
+   [40, 35, "02da1e1148f13aa3"]
+  ],
+  "k43": [
+   [41, 34, "31fd9ffe300f7b90"]
+  ],
+  "k44": [
+   [42, 31, "c409d51b232a2279"]
+  ],
+  "k45": [
+   [43, 31, "fa5ab72b1fb56142"]
+  ],
+  "k46": [
+   [44, 34, "ea3004ea232ff228"]
+  ],
+  "k47": [
+   [45, 2, "a04efeb2104bed0e"]
+  ]
+ }
+}

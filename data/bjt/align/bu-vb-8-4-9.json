@@ -1,0 +1,43 @@
+{
+ "text_id": "bu-vb-8-4-9",
+ "bjt": "data/bjt/batch/bu-vb-8-4-9.bjt.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Lô Sekhiya phẩm 4: máy xếp, TK1 đọc từng hàng, Sư và Gemini đã rà 75 hàng (22/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "đã duyệt",
+  "by": "Sư và Gemini",
+  "date": "2026-12-22",
+  "flags": {
+   "k2": [
+    "số đoạn: Việt 1, BJT không"
+   ],
+   "k4": [
+    "số đoạn: Việt 2, BJT không"
+   ],
+   "k5": [
+    "số đoạn: Việt 3, BJT không",
+    "nghi lỗi nguồn BJT: agilānassa (không bệnh), có lẽ là gilānassa (bị bệnh); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "fe7be3052b50a0f7"]
+  ],
+  "k2": [
+   [1, 12, "a93926232280e3f3"]
+  ],
+  "k3": [
+   [2, 5, "73a6112656e2009b"]
+  ],
+  "k4": [
+   [3, 11, "d021e9230cd47739"]
+  ],
+  "k5": [
+   [4, 11, "7c5aadecc11337d0"]
+  ],
+  "k6": [
+   [5, 1, "62736512b3b41356"]
+  ]
+ }
+}

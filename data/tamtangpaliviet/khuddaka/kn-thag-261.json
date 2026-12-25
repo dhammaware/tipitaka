@@ -1,0 +1,697 @@
+{
+ "schema": 2,
+ "id": "kn-thag-261",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "261.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Mahākassapa.",
+ "group_no": 18,
+ "group_title_vi": "18. NHÓM BỐN MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "18. NHÓM BỐN MƯƠI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "261.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1056. “Không nên sống được tôn vinh bởi đồ chúng; bị bận tâm, định là điều khó đạt được. Sự giao du với nhiều hạng người là khổ sở, sau khi nhìn thấy như thế, không nên ưa thích đồ chúng.",
+   "verse_no": 1056,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "1057. Vị hiền trí không nên đi đến các gia đình; bị bận tâm, định là điều khó đạt được. Là người năng nổ, bị tham đắm ở vị nếm, vị ấy bỏ bê mục đích, nguồn đem lại sự an lạc.",
+   "verse_no": 1057,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "1058. Các vị đã tuyên bố việc đảnh lễ và cúng dường ở các gia đình chỉ là ‘bùn lầy.’ Mũi tên mảnh mai thì khó rút ra, sự tôn vinh là khó từ bỏ đối với người ti tiện.[17]",
+   "verse_no": 1058,
+   "footnotes": [
+    17
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "1059. Sau khi từ chỗ trú ngụ đi xuống, tôi đã đi vào làng để khất thực. Có người đàn ông bị cùi đang ăn, một cách nghiêm chỉnh tôi đã đứng gần gã ấy.",
+   "verse_no": 1059,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "1060. Người ấy với bàn tay bị lở loét đã dâng vắt cơm cho tôi. Trong khi người ấy để vắt cơm vào, ngón tay của gã cũng đã bị rụng xuống ở nơi ấy.",
+   "verse_no": 1060,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "1061. Và tôi đã dựa vào chân của vách tường, rồi thọ dụng vắt cơm ấy. Ngay trong khi đang ăn, hoặc đã ăn xong, sự ghê tởm không có ở nơi tôi.",
+   "verse_no": 1061,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "1062. Vị nào có vắt cơm do đã đứng (khất thực) là thức ăn, và nước tiểu hôi thối là phương thuốc, chỗ nằm ngồi là gốc cây, và vải bị quăng bỏ là y phục, sau khi thọ hưởng các thứ này, chính vị ấy là người của bốn phương.",
+   "verse_no": 1062,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "1063. Nơi nào nhiều người bị khổ nhọc trong khi leo lên ngọn núi, nơi ấy vị Kassapa, người thừa tự của đức Phật, có sự nhận biết rõ, có niệm, được hỗ trợ bởi năng lực của thần thông, leo lên.",
+   "verse_no": 1063,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "1064. Trong khi trở về sau khi khất thực, vị Kassapa trèo lên tảng đá, tham thiền, không còn chấp thủ, sự sợ hãi và khiếp đảm đã được dứt bỏ.",
+   "verse_no": 1064,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "1065. Trong khi trở về sau khi khất thực, vị Kassapa trèo lên tảng đá, tham thiền, không còn chấp thủ, được tịch tịnh giữa những kẻ đang bị thiêu đốt.",
+   "verse_no": 1065,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "1066. Trong khi trở về sau khi khất thực, vị Kassapa trèo lên tảng đá, tham thiền, không còn chấp thủ, có phận sự đã được làm xong, không còn lậu hoặc.",
+   "verse_no": 1066,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "1067. Những thửa đất, được trải rộng với những tràng hoa kareri, làm thích ý, những tảng núi đá đáng yêu ấy, vang dội tiếng rống của loài voi, khiến tôi thích thú.",
+   "italic": [
+    "kareri"
+   ],
+   "verse_no": 1067,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "1068. Có màu sắc của những đám mây xanh, những dòng chảy tinh khiết, được ưa thích, mát lạnh nhờ vào nước, những tảng núi đá ấy, được che kín bởi những con mối đỏ, khiến tôi thích thú.",
+   "verse_no": 1068,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "1069. Tương tự đỉnh chóp của đám mây xanh, tương đương với ngôi nhà mái nhọn cao quý, những tảng núi đá đáng yêu ấy, vang dội tiếng kêu của loài voi, khiến tôi thích thú.",
+   "verse_no": 1069,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "1070. Mặt đất bằng đáng yêu được đổ cơn mưa lớn, các hòn núi được các vị ẩn sĩ lai vãng, những tảng núi đá ấy, vang dội tiếng kêu bởi những con chim công, khiến tôi thích thú.",
+   "verse_no": 1070,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "1071. Vừa đủ cho tôi, người có ước muốn tham thiền, có bản tính cương quyết, có niệm. Vừa đủ cho tôi, vị tỳ khưu có ước muốn về mục đích, có bản tính cương quyết.",
+   "verse_no": 1071,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "1072. Vừa đủ cho tôi, vị tỳ khưu có ước muốn về sự thoải mái, có bản tính cương quyết. Vừa đủ cho tôi, người có ước muốn rèn luyện, có bản tính cương quyết như thế ấy.",
+   "verse_no": 1072,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "1073. Tương tự như những đóa hoa của cây sợi gai, giống như bầu trời được bao phủ bởi những đám mây, những tảng núi đá ấy, được đông đúc các giống chim nhiều loại, khiến tôi thích thú.",
+   "verse_no": 1073,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "1074. Không đông đảo những người tại gia, được lai vãng bởi những bầy nai, những tảng núi đá ấy, được đông đúc với các giống chim nhiều loại, khiến tôi thích thú.",
+   "verse_no": 1074,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "1075. Với nước trong vắt, với những tảng đá lớn, được lai vãng bởi các con khỉ và nai, được bao phủ bởi rong rêu ẩm ướt, những tảng núi đá ấy khiến tôi thích thú.[18]",
+   "verse_no": 1075,
+   "footnotes": [
+    18
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "1076. Theo tôi, sự thích thú đối với năm loại nhạc cụ là không phải thế ấy, giống như (sự thích thú) của vị có tâm chuyên nhất đang nhìn thấy rõ Giáo Pháp một cách đúng đắn.[19]",
+   "verse_no": 1076,
+   "footnotes": [
+    19
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "1077. Không nên làm việc nhiều, nên tránh xa mọi người, không nên gắng sức. Là người năng nổ, bị tham đắm ở vị nếm, vị ấy bỏ bê mục đích, nguồn đem lại sự an lạc.",
+   "verse_no": 1077,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "1078. Không nên làm việc nhiều, nên tránh xa việc không đưa đến mục đích. Thân thể bị kiệt quệ, mệt mỏi; bị khổ nhọc, vị ấy không tìm thấy sự vắng lặng.",
+   "verse_no": 1078,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "1079. Chỉ với việc mấp máy đôi môi, cũng không nhìn thấy được bản ngã. Kẻ có cái cổ cứng cỏi bước đi, nghĩ rằng: ‘Ta là tốt hơn.’",
+   "verse_no": 1079,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "1080. Không tốt hơn, kẻ ngu dốt nghĩ rằng bản thân là tốt hơn. Những người hiểu biết không khen ngợi con người có tâm ý cứng cỏi ấy.",
+   "verse_no": 1080,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "1081. Người nào không dao động ở các trạng thái tự phụ (nghĩ rằng): ‘Ta là tốt hơn,’ hoặc là ‘Ta không là tốt hơn,’ ‘Ta là kém cỏi hoặc tương đương,’ ...",
+   "verse_no": 1081,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "1082. ... vị tương tự như thế ấy, có trí tuệ, khéo chuyên chú vào các giới, được gắn bó với sự vắng lặng của tâm; quả vậy, những người hiểu biết khen ngợi vị ấy.",
+   "verse_no": 1082,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "1083. Kẻ nào không có sự kính trọng đối với các vị đồng Phạm hạnh, (kẻ ấy) bị cách xa khỏi Chánh Pháp, giống như trái đất so với bầu trời.[20]",
+   "verse_no": 1083,
+   "footnotes": [
+    20
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "1084. Còn đối với những vị nào, sự hổ thẹn và ghê sợ (tội lỗi) luôn được thiết lập một cách đúng đắn, Phạm hạnh được tiến triển, đối với những vị ấy việc tái sanh lần nữa được cạn kiệt.",
+   "verse_no": 1084,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "1085. Vị tỳ khưu tự kiêu, chao đảo, đã khoác lên với tấm vải bị quăng bỏ, tựa như con khỉ với tấm da sư tử, vị ấy không chói sáng với y ấy.",
+   "verse_no": 1085,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "1086. Vị không tự kiêu, không chao đảo, thận trọng, có giác quan đã được thu thúc, chói sáng với tấm vải bị quăng bỏ, tựa như con sư tử ở trong hang núi.",
+   "verse_no": 1086,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "1087. Nhiều vị Thiên nhân này, có thần thông, có danh tiếng, tất cả mười ngàn vị Thiên nhân ấy là thuộc về tập thể của đấng Phạm Thiên.",
+   "verse_no": 1087,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "1088. Các vị đứng, chắp tay lại, đang lễ bái vị Tướng Quân Chánh Pháp Sāriputta, bậc anh hùng, có thiền chứng lớn lao, được định tĩnh.",
+   "verse_no": 1088,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "1089. ‘Thưa bậc siêu nhân, xin kính lễ ngài. Thưa bậc tối thượng nhân, xin kính lễ ngài. Chúng tôi không thấu hiểu về việc ngài tham thiền nương vào đề mục nào.",
+   "verse_no": 1089,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "1090. Quả là điều kỳ diệu về việc chư Phật có hành xứ thâm sâu của bản thân, chúng tôi không thấu hiểu được các Ngài, (mặc dầu) được hội tụ sự (tinh tế như người bắn tên) xuyên thủng cọng tóc.’",
+   "verse_no": 1090,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "1091. Khi ấy, sau khi nhìn thấy vị Sāriputta ấy, vị xứng đáng sự tôn vinh, được tập thể chư Thiên tôn vinh như thế ấy, nụ cười đã hiện ra ở vị Kappina.",
+   "verse_no": 1091,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "1092. So sánh ở lãnh vực của chư Phật, ngoại trừ bậc Đại Hiền Trí, tôi được nổi bật về đức hạnh của các pháp từ khước, người tương tự như tôi không tìm thấy.",
+   "verse_no": 1092,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "1093. Bậc Đạo Sư đã được tôi hầu hạ, lời dạy của đức Phật đã được thực hành, vật mang nặng đã được đặt xuống, giờ đây không còn tái sanh nữa.",
+   "verse_no": 1093,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "1094. Đấng Gotama, bậc không thể đo lường, không bị vướng bận về y phục, về chỗ nằm, về vật thực, tựa như hoa sen là không lấm lem bởi nước, đã thiên về việc xuất gia, đã được thoát ra khỏi tam giới.",
+   "verse_no": 1094,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "1095. Bậc Đại Hiền Trí có sự thiết lập niệm là cái cổ, có đức tin là cánh tay, có tuệ là cái đầu. Bậc có đại trí, luôn luôn du hành, được tịch tịnh.”",
+   "verse_no": 1095,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Mahākassapa đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Mahākassapa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "center",
+   "vi": "*****",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC NHÓM NÀY",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "“Ở nhóm Bốn Mươi, vị tên Mahākassapa là vị trưởng lão độc nhất, và các câu kệ là bốn mươi hai.”",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "center",
+   "vi": "Nhóm Bốn Mươi được chấm dứt.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 17,
+   "vi": "Câu kệ 1058 tương tự câu kệ 124.",
+   "italic": []
+  },
+  {
+   "n": 18,
+   "vi": "Câu kệ 1075 giống câu kệ 113 và 601.",
+   "italic": []
+  },
+  {
+   "n": 19,
+   "vi": "Câu kệ 1076 tương tự câu kệ 398.",
+   "italic": []
+  },
+  {
+   "n": 20,
+   "vi": "Câu kệ 1083 tương tự câu kệ 278.",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

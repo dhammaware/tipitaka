@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-7-13",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   552
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 7. 13.",
+   "latin": "8. 7. 13.",
+   "content_hash": "91734be59d5dbae5ff7b8ef5a7771564c5f9d5a109c24ad597df680ceb9c55e6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ ඨිතා උච්චාරම්පි පස්සාවම්පි කරොන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū ṭhitā uccārampi passāvampi karonti -pe-",
+   "content_hash": "c0d033eabc8106429d45f70ef715690a831080a838b014ff1f13f2014cf86ae3",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න ඨිතො අගිලානො උච්චාරං වා පස්සාවං වා කරිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na ṭhito agilāno uccāraṃ vā passāvaṃ vā karissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "972a8168186e743c89cdc6e2da1bbed6e00474d1fef9ed22c2663a4fc950adcf",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      66
+     ],
+     "latin": [
+      0,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න ඨිතෙන අගිලානෙන උච්චාරො වා පස්සාවො වා කාතබ්බො. යො අනාදරියං පටිච්ච ඨිතො අගිලානො උච්චාරං වා පස්සාවං වා කරොති, ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na ṭhitena agilānena uccāro vā passāvo vā kātabbo. yo anādariyaṃ paṭicca ṭhito agilāno uccāraṃ vā passāvaṃ vā karoti, āpatti dukkaṭassa.",
+   "content_hash": "fcd839d1c83fd839a039e0f6aed990cce5ada616eb5a2dcc0d7f362061172472",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච -පෙ- ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca -pe- ādikammikassāti.",
+   "content_hash": "cc579d59b739fe20068dfd934f7bf22c71750f21060fd8f351b6ce70da75f5f1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 552,
+    "entry": 5
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "තෙරසමසික්ඛාපදං.",
+   "latin": "terasamasikkhāpadaṃ.",
+   "content_hash": "af0fdfaecdb113181939e04bd26fe95469ccba882e495089912f5f3e4d046325",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

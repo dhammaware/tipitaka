@@ -1,0 +1,508 @@
+{
+ "schema": 2,
+ "id": "kn-thag-258",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "258.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "a36e28c602e76eb2e354fba4ec2e00c12d06086bd8bdd4128f63495bb6933b6a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Phussa.",
+ "group_no": 17,
+ "group_title_vi": "17. NHÓM BA MƯƠI",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "17. NHÓM BA MƯƠI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "258.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "949. “Sau khi nhìn thấy nhiều người có tín tâm, có bản thân đã được tu tập, khéo được thu thúc, vị ẩn sĩ thuộc dòng họ Paṇḍara đã hỏi vị tên Phussa rằng:",
+   "verse_no": 949,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "950. ‘Vào thời vị lai, người ta sẽ có ước muốn thế nào, ý định thế nào, thái độ thế nào? Được hỏi, xin ngài hãy nói cho tôi điều ấy.’",
+   "verse_no": 950,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "951. ‘Này vị ẩn sĩ có tên Paṇḍara, hãy lắng nghe lời nói của tôi, hãy tiếp thu một cách nghiêm chỉnh, tôi sẽ nói về vị lai.",
+   "verse_no": 951,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "952. Vào thời vị lai, sẽ có nhiều kẻ (có bản chất) giận dữ, thù hằn, bôi nhọ, ngoan cố, lừa lọc, ganh tỵ, và nhiều lập luận khác nhau.",
+   "verse_no": 952,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "953. Những kẻ có hành xứ ở bờ (bên này), với sự tự mãn là đã biết về Giáo Pháp thâm sâu, xem nhẹ và không kính trọng Giáo Pháp, không có sự kính trọng lẫn nhau.",
+   "verse_no": 953,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "954. Vào thời vị lai, nhiều điều bất lợi sẽ sanh khởi ở thế gian. Những kẻ có trí tồi sẽ làm ô nhiễm Giáo Pháp đã khéo được thuyết giảng này.",
+   "verse_no": 954,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "955. Thậm chí những kẻ thấp thỏi về đức hạnh sẽ có tự tin trong khi phát biểu ở hội chúng; những kẻ không nghe nhiều, lắm lời, sẽ trở nên có thế lực.",
+   "verse_no": 955,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "956. Ngay cả những vị có đức hạnh, trong khi phát biểu đúng theo sự thật ở hội chúng, những vị ấy sẽ trở nên yếu thế, rụt rè, không nhiệt tâm.",
+   "verse_no": 956,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "957. Vào thời vị lai, những kẻ có trí tồi sẽ ưng thuận bạc và vàng, ruộng, vườn, dê, cừu, tôi trai, và tớ gái.",
+   "verse_no": 957,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "958. Có tánh ưa phàn nàn, ngu si, không chuyên chú vào các giới, kiêu ngạo, họ đi đó đây, thích thú việc gây gỗ như là những con thú.",
+   "verse_no": 958,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "959. Và họ sẽ trở nên tự kiêu, trùm lên lá y màu xanh, dối trá, bướng bỉnh, nói nhiều, soi mói, và sẽ cư xử tựa như bậc Thánh.",
+   "verse_no": 959,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "960. Với đầu tóc được bôi dầu, có tính chao đảo, mắt được tô màu, trùm y màu ngà, họ sẽ đi ở đường lộ.",
+   "verse_no": 960,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "961. Bị say đắm các y phục màu trắng, họ nhờm gớm y ca-sa, biểu hiện của vị A-la-hán, được khéo nhuộm, không bị nhờm gớm bởi các bậc đã được giải thoát.",
+   "verse_no": 961,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "962. Họ sẽ trở nên có sự ham muốn về lợi lộc, biếng nhác, có sự tinh tấn thấp thỏi, trong khi cảm thấy mệt nhọc về các chốn rừng rú xa xôi, họ sẽ sống ở gần các xóm làng.",
+   "verse_no": 962,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "963. Những kẻ nào luôn thích thú việc tà mạng sẽ nhận lãnh lợi lộc, chính những kẻ ấy, trong khi không học tập, sẽ đi loanh quanh, không tự kiềm chế.",
+   "verse_no": 963,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "964. Những vị nào không nhận được lợi lộc, những vị ấy sẽ không được tôn vinh. Khi ấy, ngay cả những bậc sáng trí vô cùng hiền thiện, họ cũng sẽ không thân cận.",
+   "verse_no": 964,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "965. Trong khi chê trách biểu hiện được nhuộm màu cây sung của mình, một số kẻ sẽ mặc màu trắng là biểu hiện của các ngoại đạo.",
+   "verse_no": 965,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "966. Khi ấy, sự không kính trọng y ca-sa sẽ khởi lên ở những kẻ ấy, và sự quán tưởng về y ca-sa sẽ không có ở các tỳ khưu.",
+   "verse_no": 966,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "967. Con voi khi bị thống trị bởi sự đau đớn, bị đâm xuyên bởi mũi tên, bị kích động, mặc dầu có sự kinh sợ khủng khiếp, sự quán tưởng đã khởi đến con voi là điều không thể nghĩ bàn.",
+   "verse_no": 967,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "968. Bởi vì con voi Chaddanta, vào lúc ấy, sau khi nhìn thấy biểu hiện của vị A-la-hán khéo được nhuộm màu, ngay khi ấy đã nói lên những kệ ngôn gắn liền với điều lợi ích:",
+   "verse_no": 968,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "969. ‘Kẻ nào, có uế trược chưa lìa, sẽ khoác lên tấm vải ca-sa, (nếu) bỏ bê việc rèn luyện và sự chân thật, kẻ ấy không xứng với y ca-sa.",
+   "verse_no": 969,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "970. Và vị nào có uế trược được rũ bỏ, khéo chuyên chú vào các giới, gắn bó việc rèn luyện và sự chân thật, vị ấy quả nhiên xứng với y ca-sa.’[5]",
+   "verse_no": 970,
+   "footnotes": [
+    5
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "971. Có giới bị hư hỏng, có trí tồi, buông lung, hành động theo ý thích, có tâm bị tản mạn, thiếu năng nổ, kẻ ấy không xứng với y ca-sa.",
+   "verse_no": 971,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "972. Và vị nào, được đầy đủ về giới, có luyến ái đã được xa lìa, được định tĩnh, có tâm ý và sự suy tư trong sạch, vị ấy quả nhiên xứng với y ca-sa.",
+   "verse_no": 972,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "973. Kẻ tự kiêu, kiêu ngạo, ngu dốt, đối với kẻ này thì giới không có, là kẻ xứng với y phục màu trắng, (kẻ ấy) sẽ làm gì với y ca-sa?",
+   "verse_no": 973,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "974. Vào thời vị lai, các tỳ khưu và các tỳ khưu ni, có tâm ác xấu, không có sự tôn trọng, sẽ khuấy rối đến các vị có tâm từ ái như thế ấy.",
+   "verse_no": 974,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "975. Ngay cả trong khi đang được các vị trưởng lão chỉ dạy về việc mặc y, những kẻ ngu dốt cũng sẽ không lắng nghe, có trí tồi, buông lung, hành động theo ý thích.",
+   "verse_no": 975,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "976. Những kẻ ngu dốt ấy, được học tập như vậy, không có sự kính trọng lẫn nhau, không lưu tâm đến các vị thầy tế độ, tựa như con ngựa chứng không để ý đến người đánh xe.",
+   "verse_no": 976,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "977. Như vậy sẽ là sự thực hành trong thời vị lai của các tỳ khưu và các tỳ khưu ni khi thời điểm sau cùng đã đến.",
+   "verse_no": 977,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "978. Khi điều nguy hiểm lớn lao ấy còn chưa xảy đến, trước khi nó xảy đến các vị hãy dễ dạy, nhu thuận, có sự kính trọng lẫn nhau.",
+   "verse_no": 978,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "979. Các vị hãy có tâm từ ái, có lòng bi mẫn, hãy thu thúc ở các giới, có sự nỗ lực tinh tấn, có bản tính cương quyết, thường xuyên có sự ra sức bền bỉ.",
+   "verse_no": 979,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "980. Sau khi nhìn thấy sự xao lãng là nguy hiểm, sự không xao lãng là an toàn, các vị hãy tu tập Đạo Lộ tám chi phần, trong khi đang chạm đến vị thế Bất Tử.’”",
+   "verse_no": 980,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Phussa đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Phussa.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 5,
+   "vi": "Câu kệ 969, 970 giống câu kệ số 9, 10 của Dhammapadapāḷi - Pháp Cú.",
+   "italic": [
+    "Dhammapadapāḷi - Pháp Cú"
+   ]
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

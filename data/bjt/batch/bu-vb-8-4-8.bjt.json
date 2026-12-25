@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-4-8",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   518
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 3
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 4. 8.",
+   "latin": "8. 4. 8.",
+   "content_hash": "f87c48e660d28de7d2318e6c8594dd77fdce2e99a9e598d8b1b60d4bff0f33d4",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ උජ්ඣානසඤ්ඤී පරෙසං පත්තං ඔලොකෙන්ති -පෙ-",
+   "latin": "1. sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū ujjhānasaññī paresaṃ pattaṃ olokenti -pe-",
+   "content_hash": "23c0fc816b6b69371063d854d6267494912a698dc3a5929fe9fe9617878f77e0",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      16
+     ],
+     "latin": [
+      3,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න උජ්ඣානසඤ්ඤී පරෙසං පත්තං ඔලොකෙස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "na ujjhānasaññī paresaṃ pattaṃ olokessāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "f6d60fda2bf3c860684836fda640cb4021b2495f0585a27e1dd71b706e02ff1f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      57
+     ],
+     "latin": [
+      0,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. න උජ්ඣානසඤ්ඤිනා පරෙසං පත්තො ඔලොකෙතබ්බො. යො අනාදරියං පටිච්ච උජ්ඣානසඤ්ඤී පරෙසං පත්තං ඔලොකෙති ආපත්ති දුක්කටස්ස.",
+   "latin": "2. na ujjhānasaññinā paresaṃ patto oloketabbo. yo anādariyaṃ paṭicca ujjhānasaññī paresaṃ pattaṃ oloketi āpatti dukkaṭassa.",
+   "content_hash": "e4aec5b74784a3559daf099804ff69ee005e7bd0a94fc07f9a8f50ca80ea7f72",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අනාපත්ති: අසඤ්චිච්ච අසතියා අජානන්තස්ස දස්සාමීති වා දාපෙස්සාමීති වා ඔලොකෙති න උජ්ඣානසඤ්ඤිස්ස ආපදාසු උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "3. anāpatti: asañcicca asatiyā ajānantassa dassāmīti vā dāpessāmīti vā oloketi na ujjhānasaññissa āpadāsu ummattakassa ādikammikassāti.",
+   "content_hash": "4aff5836c8bad0485bebc333dd2abe02997afad6695406f4258c8c472ebf1932",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      12
+     ],
+     "latin": [
+      3,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 8
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "අට්ඨමසික්ඛාපදං.",
+   "latin": "aṭṭhamasikkhāpadaṃ.",
+   "content_hash": "156d7fa4e9b9b9a39a73804e1ed24d2c0a6c4e38048b1e2f054438a84a0a7ed6",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

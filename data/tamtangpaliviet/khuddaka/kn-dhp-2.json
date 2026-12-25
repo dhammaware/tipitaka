@@ -1,0 +1,222 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-2",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. PHẨM KHÔNG XAO LÃNG",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "02",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. PHẨM KHÔNG XAO LÃNG",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[21] 1. Sự không xao lãng là đạo lộ Bất Tử (Niết Bàn), sự xao lãng là con đường đưa đến sự chết. Những người không xao lãng không chết, những người nào xao lãng giống như đã chết.",
+   "verse_no": 21,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[22] 2. Sau khi biết rõ điều ấy ở sự không xao lãng, thích thú trong hành xứ của các bậc Thánh, các bậc sáng suốt vui sướng ở sự không xao lãng.",
+   "verse_no": 22,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[23] 3. Có thiền chứng, kiên trì, thường xuyên có sự nỗ lực vững chãi, sáng trí, các vị ấy đạt đến Niết Bàn, sự an toàn tối thượng đối với các trói buộc.",
+   "verse_no": 23,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[24] 4. Đối với người có sự tích cực, có niệm, có việc làm trong sạch, có hành động đã được cân nhắc, tự chế ngự, sống đúng pháp, không bị xao lãng, thì danh tiếng được tăng trưởng.",
+   "verse_no": 24,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "[25] 5. Bằng sự tích cực, bằng sự không xao lãng, bằng sự tự chế ngự, và bằng sự rèn luyện, bậc thông minh nên xây dựng hòn đảo mà cơn lũ không tràn ngập được.",
+   "verse_no": 25,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[26] 6. Những kẻ ngu, trí tồi, chiều theo sự xao lãng, còn vị thông minh gìn giữ sự không xao lãng như là (gìn giữ) tài sản quý nhất.",
+   "verse_no": 26,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[27] 7. Chớ nên chiều theo sự xao lãng, chớ có (nghĩ đến) sự thân mật, thích thú trong các dục, bởi vì người không xao lãng trong khi tham thiền đạt được sự an lạc bao la.",
+   "verse_no": 27,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[28] 8. Khi nào bậc sáng suốt xua đi sự xao lãng bằng không xao lãng, (khi ấy) sau khi leo lên tòa lâu đài trí tuệ, không còn sầu muộn, bậc sáng trí nhìn xuống đám người bị sầu muộn, ví như người đứng ở ngọn núi nhìn xuống những kẻ ngu dốt đứng ở mặt đất.",
+   "verse_no": 28,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[29] 9. Là người không xao lãng giữa những kẻ bị xao lãng, là người có nhiều sự tỉnh thức giữa những kẻ bị ngủ mê, bậc sáng trí từ bỏ (những kẻ ấy) và ra đi, ví như con tuấn mã ra đi bỏ lại con ngựa yếu đuối (ở phía sau).",
+   "verse_no": 29,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[30] 10. Nhờ sự không xao lãng, đức Trời Đế Thích (Maghavā) đi đến vị trí hàng đầu trong số chư Thiên. (Người người) ngợi ca sự không xao lãng; sự xao lãng luôn luôn bị quở trách.",
+   "verse_no": 30,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[31] 11. Vị tỳ khưu thích thú ở sự không xao lãng, nhìn thấy nỗi hiểm nguy ở sự xao lãng, ra đi ví như ngọn lửa đang thiêu đốt sự trói buộc nhỏ nhoi và to lớn.",
+   "verse_no": 31,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[32] 12. Vị tỳ khưu thích thú ở sự không xao lãng, nhìn thấy nỗi hiểm nguy ở sự xao lãng, không thể đi đến thối đọa, (mà còn) ở rất gần Niết Bàn.",
+   "verse_no": 32,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Phẩm Không Xao Lãng là thứ nhì.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

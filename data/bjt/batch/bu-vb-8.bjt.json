@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   488
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p488-1",
+   "marker": "1",
+   "page": 488,
+   "native": "ධම්මිං කථං කත්වා, පාඨොයං මරම්මඡට්ඨසඞ්ගීතිපිටකෙ න දිස්සතෙ.",
+   "latin": "dhammiṃ kathaṃ katvā, pāṭhoyaṃ marammachaṭṭhasaṅgītipiṭake na dissate."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 488,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8.",
+   "latin": "8.",
+   "content_hash": "6ce012fd1056714b493ab0a7b473923e52b597bdb7cde60a0d97ef6f54e60c4d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 488,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "සෙඛියකණ්ඩො",
+   "latin": "sekhiyakaṇḍo",
+   "content_hash": "837a2bf377fa4d383b9b1e91e0f13950dde67d4420770cb5a02a4dc22c4ae315",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 488,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො සෙඛියා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto sekhiyā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "6d105a4e393ae740ea3a1337021473d18540ac23815cbf1c20d6c7ef656bd698",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

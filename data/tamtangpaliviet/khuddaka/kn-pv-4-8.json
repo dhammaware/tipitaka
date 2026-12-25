@@ -1,0 +1,168 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-8",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 8",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Ăn Phân là thứ tám.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 8",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "775. “Sau khi đi lên từ hố phân, ngươi là ai mà đứng thật thảm thương? Đương nhiên là kẻ có hành động ác xấu, tại sao ngươi lại gây tiếng ồn?”[19]",
+   "verse_no": 775,
+   "footnotes": [
+    19
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "776. “Thưa ngài đại đức, con là ngạ quỷ bị đọa đày, thuộc cõi Dạ-ma. Sau khi làm nghiệp ác, từ nơi đây con đã đi đến thế giới ngạ quỷ.”",
+   "verse_no": 776,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "777. “Vậy ác hạnh gì đã được làm, bởi thân bởi khẩu bởi ý? Do quả thành tựu của nghiệp gì mà ngươi lại trải nghiệm sự khổ đau này?”",
+   "verse_no": 777,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "778. “Vị (tỳ khưu) thường trú (ở trú xá) của con đã có sự ganh tỵ, có sự bỏn xẻn về gia đình (thí chủ). Bị dính mắc với trú xá của con, vị ấy trở nên keo kiệt, là kẻ mắng nhiếc.",
+   "verse_no": 778,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "779. Sau khi lắng nghe lời nói của vị ấy, con đã mắng nhiếc các vị tỳ khưu. Do quả thành tựu của nghiệp ấy, từ nơi đây con đã đi đến thế giới ngạ quỷ.”",
+   "verse_no": 779,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "780. “Kẻ thường tới lui với gia đình ngươi có dáng vẻ bạn hữu nhưng không phải là bạn hữu; do sự tan rã của thân xác, kẻ có trí tồi ấy sau khi chết đã đi đến cảnh giới nào?”",
+   "verse_no": 780,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "781. “Con đứng ở trên đầu, nơi chóp đỉnh, của chính kẻ có hành động ác xấu ấy, và kẻ ấy đã đạt đến vị thế khác, là người hầu hạ của riêng con.",
+   "verse_no": 781,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "782. Thưa ngài, vật nào mà những người khác thải ra, vật ấy là thức ăn của con. Và sau đó, vật mà con thải ra, kẻ ấy sống nhờ vật ấy.”",
+   "verse_no": 782,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Ăn Phân là thứ tám.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 19,
+   "vi": "Câu hỏi này là của ngài Moggallāna (PvA, 267).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

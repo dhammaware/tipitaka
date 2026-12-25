@@ -1,0 +1,3619 @@
+{
+ "schema": 2,
+ "id": "mv-front-v4",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "Lời giới thiệu, chữ viết tắt, mục lục",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Đại Phẩm, tập I (Mahāvaggapāḷi)",
+  "volume": 4,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_04_Mv_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   27,
+   45
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "f74ee4c27c98afff916220977bb73e73fd8b71bb168e419b02d0b9b472014fee",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "LỜI GIỚI THIỆU",
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Vinayapiṭaka - Tạng Luật gồm có 3 phần chính là: Suttavibhaṅga, Khandhaka, và Parivāra.",
+   "italic": [
+    "Vinayapiṭaka",
+    "Tạng Luật",
+    "Suttavibhaṅga",
+    "Khandhaka",
+    "Parivāra"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "- Suttavibhaṅga - Phân Tích Giới Bổn (3 tập): Nội dung là các điều học thuộc giới bổn Pātimokkha của hàng xuất gia gồm có các điều học dành cho tỳ khưu được trình bày ở hai tập đầu, và của tỳ khưu ni ở tập ba.",
+   "italic": [
+    "- Suttavibhaṅga",
+    "Phân Tích Giới Bổn",
+    "Pātimokkha"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "- Khandhaka - Hợp Phần (4 tập): Gồm các vấn đề có liên quan với nhau đã được sắp xếp thành từng khandhaka, có thể dịch là chương hay phần (khandha có nghĩa là khối, nhóm, uẩn, ... Tiếp vĩ ngữ -ka trong trường hợp này có ý nghĩa là thuộc về, có liên quan). Toàn bộ gồm có 22 khandhaka và được chia làm hai là: Mahāvagga - Đại Phẩm gồm có 10 khandhaka và Cullavagga - Tiểu Phẩm gồm 12 khandhaka còn lại.",
+   "italic": [
+    "- Khandhaka - Hợp Phần",
+    "khandhaka",
+    "khandha",
+    "-ka",
+    "khandhaka",
+    "Mahāvagga",
+    "Đại Phẩm",
+    "khandhaka",
+    "Cullavagga",
+    "Tiểu Phẩm",
+    "khandhaka"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "- Parivāra - Tập Yếu (2 tập): Nội dung là những điều chính yếu đã được chọn lọc từ hai phần trên, Suttavibhaṅga và Khandhaka, và đã được sắp xếp, trình bày qua những góc nhìn khác biệt.",
+   "italic": [
+    "Parivāra",
+    "Tập Yếu",
+    "Suttavibhaṅga",
+    "Khandhaka"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Tổng cọng Vinayapiṭaka - Tạng Luật sẽ được ấn tống thành 9 tập.",
+   "italic": [
+    "Vinayapiṭaka - Tạng Luật"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Mahāvagga - Đại Phẩm được trình bày thành hai tập, mỗi tập có 5 chương. Năm chương đầu thuộc Mahāvagga 1 & Đại Phẩm 1 (TTPV 04, Tam Tạng Pāḷi - Việt tập 04) có nội dung tóm lược như sau:",
+   "italic": [
+    "Mahāvagga - Đại Phẩm",
+    "Mahāvagga 1 & Đại Phẩm 1"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "- Chương 1 nói về sự khởi đầu của Giáo Pháp được tính từ lúc đức Thế Tôn chứng đắc quả Vô Thượng Chánh Đẳng Giác, việc quyết định thuyết giảng tế độ chúng sanh hữu duyên nhờ vào sự kiên trì thỉnh cầu của vị Phạm Thiên Sahampati, và quá trình hình thành Hội Chúng tỳ khưu với những tiến trình thay đổi về nghi thức xuất gia và tu lên bậc trên. Ngoài ra còn có một số vấn đề liên quan đến việc huấn luyện các vị xuất gia nữa. Chương này có tên là “mahā” (có ý nghĩa là đại, lớn, vĩ đại, quan trọng) không những vì chứa đựng nhiều lượng thông tin mà còn có những sử liệu giá trị về giai đoạn ban đầu của một tôn giáo lớn về sau này.",
+   "italic": [
+    "mahā"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "- Chương 2 giảng giải về lễ Uposatha với nguyên nhân ban đầu là lời thỉnh cầu của đức vua Seniya Bimbisāra và nhiều vấn đề có liên quan đến việc tiến hành cuộc lễ như việc ấn định ranh giới (sīmā) và nhà hành lễ Uposatha, việc trình báo tội, việc đọc tụng giới bổn Pātimokkha, v.v... Việc gìn giữ tính chất hợp nhất của hội chúng là điểm được nhấn mạnh ở chương này.",
+   "italic": [
+    "Uposatha",
+    "sīmā",
+    "Uposatha",
+    "Pātimokkha"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "- Chương 3 giảng giải về việc vào mùa (an cư) mưa. Tuy chỉ được ghi lại trong hai tụng phẩm nhưng nội dung của chương này trình bày những sự việc có liên quan trong bốn tháng, tức là một phần ba thời gian của năm, về đời sống sinh hoạt và tu tập của vị tỳ khưu. Chương này cần được xem xét kỹ lưỡng vì có những tư liệu mới chưa được trình bày trong các tài liệu về Luật đã được phổ biến.",
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "- Chương 4 giảng giải về lễ Pavāraṇā tức là một trong những hình thức góp ý nhau về đời sống tu tập có liên quan đến giới luật. Hành sự của lễ Pavāraṇā tuy chỉ được tiến hành một lần trong năm sau ba tháng cư trú mùa mưa, nhưng có tầm quan trọng tương đương với lễ Uposatha nhằm bảo tồn sự trong sạch đồng thời tính hợp nhất của hội chúng.",
+   "italic": [
+    "Pavāraṇā",
+    "Pavāraṇā",
+    "Uposatha"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "- Chương 5 nói về da thú có liên quan đến đời sống của các vị tỳ khưu ví dụ như giày dép, v.v... Câu chuyện xuất gia của thanh niên Soṇa Koḷivisa ở đầu chương giới thiệu về sự nỗ lực tinh tấn của vị tỳ khưu trẻ tuổi này, dẫu rằng do chính sự tinh tấn quá mức này đã là chướng ngại cho sự đắc chứng của vị ấy nhưng cũng là một ví dụ để chúng ta thấy được động cơ tu tập của các vị xuất gia vào thời đức Phật còn tại tiền.",
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Về hình thức, văn bản Pāḷi Roman được trình bày ở đây đã được phiên âm lại từ văn bản Pāḷi - Sinhala, ấn bản Buddha Jayanti Tripitaka Series của nước quốc giáo Sri Lanka. Nhân đây, chúng tôi cũng xin thành tâm tán dương công đức của Ven. Mettāvihārī đã hoan hỷ cho phép chúng tôi sử dụng văn bản đã được phiên âm sẵn đang phổ biến trên mạng internet. Điều này đã tiết kiệm cho chúng tôi nhiều thời gian và công sức trong việc nhận diện mặt chữ và đánh máy; tuy nhiên việc kiểm tra đối chiếu lại với văn bản chánh cũng đã chiếm khá nhiều thời gian.",
+   "italic": [
+    "Pāḷi Roman",
+    "Pāḷi - Sinhala",
+    "Buddha Jayanti Tripitaka Series",
+    "internet"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Về phương diện dịch thuật và trình bày văn bản tiếng Việt, như đã trình bày ở các tập Luật trước, chúng tôi giữ nguyên từ Pāli của một số thuật ngữ không dịch sang tiếng Việt ví dụ như tên các điều học pārājika, saṅghādisesa, hoặc tên của các nghi thức như là lễ Uposatha, lễ Pavāraṇā, v.v... Ngoài ra cũng có một số từ không tìm ra được nghĩa Việt như trường hợp tên các loại thảo mộc. Thêm vào đó, chúng tôi cũng đã sử dụng dạng chữ nghiêng cho một số chữ hoặc câu văn nhằm gợi sự chú ý của người đọc về tầm quan trọng của ý nghĩa, hoặc về tính chất thực dụng của chúng. Riêng về các câu kệ ngôn, chúng tôi đã ghi nghĩa Việt bằng văn xuôi nhằm diễn tả trọn vẹn ý nghĩa của văn bản gốc, và được trình bày bằng dạng chữ nghiêng để làm nổi bật sự khác biệt.",
+   "italic": [
+    "Pāli",
+    "pārājika",
+    "saṅghādisesa",
+    "Uposatha",
+    "Pavāraṇā",
+    "chữ nghiêng",
+    "chữ nghiêng"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Về văn phong của lời dịch, chúng tôi chủ trương ghi lại lời tiếng Việt sát theo văn bản gốc và cố gắng không bỏ sót từ nào không dịch. Lời văn tiếng Việt của chúng tôi có chứa đựng những mấu chốt giúp cho những ai có ý thích nghiên cứu Pāḷi thấy ra được cấu trúc của loại ngôn ngữ này, đống thời tạo sự thuận tiện cho công việc hiệu đính trong tương lai. Việc làm này của chúng tôi không hẳn đã được hoàn hảo, dẫu sao cũng là bước khởi đầu nhằm thúc đẩy phong trào nghiên cứu cổ ngữ Phật Học của người Việt Nam. Tuy nhiên, một số sai sót trong quá trình phiên dịch đương nhiên không thể tránh khỏi, chúng tôi xin chịu hoàn toàn trách nhiệm về trình độ yếu kém.",
+   "italic": [
+    "Pāḷi"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Nhân đây, chúng tôi cũng xin chân thành ghi nhận sự quan tâm chăm sóc trực tiếp hoặc gián tiếp đối với công tác phiên dịch của chúng tôi về phương diện vật thực bồi dưỡng và thuốc men chữa bệnh của các vị hữu ân sau: Ni Sư Kiều Đàm Di, hai vị Sư Cô ở Australia, nhóm Phật tử California do Cô Phạm Thị Thi đại điện, gia đình Nguyễn văn Hiền & Trần Hường, gia đình Phạm Trọng Độ & Ngô thị Liên, gia đình Mạc Đăng Nam, và Phật tử Hựu Huyền. Công việc soạn thảo này được thông suốt, không bị gián đoạn, chính là nhờ có sự hỗ trợ cấp thời và quý báu của quý vị. Thành tâm cầu chúc quý vị luôn giữ vững niềm tin và thành tựu được nhiều kết quả trong công việc tu tập giải thoát và hộ trì Tam Bảo.",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Một điều thiếu sót lớn nếu không đề cập đến sự nhiệt tình giúp đỡ của Phật tử Tung Thiên đã sắp xếp thời gian để đọc qua bản thảo và đã đóng góp nhiều ý kiến sâu sắc giúp cho chúng tôi tránh được một số điểm vụng về trong việc sử dụng từ ngữ tiếng Việt. Chúng tôi cũng xin thành tâm tùy hỷ và tán dương công đức của các thí chủ đã nhiệt tâm đóng góp tài chánh giúp cho Công Trình Ấn Tống Tam Tạng Song Ngữ Pāḷi - Việt được tồn tại và phát triến, mong sao phước báu Pháp thí này luôn dẫn dắt quý vị vào con đường tu tập đúng theo Chánh Pháp, thành tựu Chánh Trí, chứng ngộ Niết Bàn, không còn luân hồi sanh tử nữa.",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Nhân đây, cũng xin thành kính tri ân công đức của Ven. Wattegama Dhammawasa, Sanghanāyaka ở Australia và cũng là Tu Viện Trưởng tu viện Sri Subodharama Buddhist Centre ở Peradeniya - Sri Lanka, đã cung cấp trú xứ cho chúng tôi ở Khu Ẩn Lâm Subodha, dưới chân núi Ambuluwawa, Gampola, cách thủ đô Colombo khoảng 150 cây số. Điều kiện yên tĩnh và khí hậu mát mẻ trong lành ở đây đã giúp cho chúng tôi rất nhiều trong việc chú tâm và kiên trì thực hiện bản soạn thảo của các tập Luật. Cũng không quên nhắc đến sự phục vụ và chăm sóc về mọi mặt, nhất là vật thực của hai vị cư sĩ người Sri Lanka là Gunavardhana và Dayānanda ở trú xứ này đã giúp cho chúng tôi có thể tập trung toàn thời gian cho công việc phiên dịch này.",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Cuối cùng, ngưỡng mong phước báu phát sanh trong công việc soạn thảo tập Kinh này được thành tựu đến thầy tổ, song thân, và tất cả chúng sanh trong tam giới. Nguyện cho hết thảy đều được an vui, sức khỏe, có trí tuệ, và tinh tấn tu tập ngõ hầu thành đạt cứu cánh giải thoát, chấm dứt khổ đau.",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Kính bút,",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Khu Ẩn Lâm Subodha",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "center",
+   "vi": "ngày 15 tháng 09 năm 2009",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "center",
+   "vi": "Tỳ Khưu Indacanda (Trương đình Dũng)",
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "heading",
+   "vi": "CÁC CHỮ VIẾT TẮT:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "heading",
+   "vi": "Văn Bản Pāḷi:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Avi : ‘Ambalamgoḍa’ - Mahāvihāra - tālapaṇṇapotthakaṃ",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Javi : ‘Hikkaḍu’ - Jananandārāma vihāra - tālapaṇṇapotthakaṃ",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Tovi : ‘Toṭagamu’ - Mahāvihāra - tālapaṇṇapotthakaṃ",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "Manupa : ‘Mahanuvara - pattirippu’ potthakālaya - tālapaṇṇapotthakaṃ",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Ma : Marammachaṭṭhasaṅgītipiṭaka - potthakaṃ (Tạng Miến Điện kỳ kết tập lần thứ 6)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Syā : Syāmakkhara - Muditapotthakaṃ (Tạng Thái Lan)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "Sīmu : Sīhalakkhara - Mudditapotthakaṃ",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "PTS : Pali Text Society Edition (Tạng Anh)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "heading",
+   "vi": "Văn Bản Tiếng Việt:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "VinA. : Vinaya Aṭṭhakathā (Samantapāsādikā) - Chú Giải Tạng Luật (PTS)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "ND : Chú thích của Người Dịch",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "PTS : Nhà Xuất Bản Pali Text Society (Anh Quốc)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "Sđd. : Sách đã dẫn",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "TTPV : Tam Tạng Pāḷi - Việt",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "heading",
+   "vi": "MAHĀVAGGAPĀḶI - PAṬHAMO BHĀGO",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "heading",
+   "vi": "ĐẠI PHẨM - TẬP MỘT",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "heading",
+   "vi": "VISAYASŪCI - MỤC LỤC",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "heading",
+   "vi": "I. MAHĀKHANDHAKAṂ - CHƯƠNG TRỌNG YẾU:",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "Bodhikathā - Phần giảng về sự Giác Ngộ",
+   "italic": [
+    "Bodhikathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "Ajapālakathā - Phần giảng về (cội cây si của những) người chăn dê",
+   "italic": [
+    "Ajapālakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "Mucalindakathā - Phần giảng về cây Mucalinda",
+   "italic": [
+    "Mucalindakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "Rājāyatanakathā - Phần giảng về cây Rājāyatana",
+   "italic": [
+    "Rājāyatanakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "Brahmāyācanakathā - Phần giảng về sự thỉnh cầu của vị Phạm Thiên",
+   "italic": [
+    "Brahmāyācanakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "Pañcavaggiyakathā - Phần giảng về nhóm năm vị",
+   "italic": [
+    "Pañcavaggiyakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "Pabbajjākathā - Phần giảng về sự xuất gia",
+   "italic": [
+    "Pabbajjākathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "Mārakathā - Phần giảng về Ma Vương",
+   "italic": [
+    "Mārakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "Tīhi saraṇagamanehi pabbajjā-upasampadākathā - Phần giảng về sự xuất gia và sự tu lên bậc trên bằng ba sự đi đến nương nhờ",
+   "italic": [
+    "Tīhi saraṇagamanehi pabbajjā-upasampadākathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "Dutiyamārakathā - Phần giảng thứ nhì về Ma Vương",
+   "italic": [
+    "Dutiyamārakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "Bhaddavaggiyavatthu - Câu chuyện về những người bạn thuộc nhóm các vương tử",
+   "italic": [
+    "Bhaddavaggiyavatthu"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "Uruvelapāṭihāriyakathā - Phần giảng về điều kỳ diệu ở Uruvelā",
+   "italic": [
+    "Uruvelapāṭihāriyakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "Bimbisārasamāgamakathā - Phần giảng về việc gặp đức vua Bimbisāra",
+   "italic": [
+    "Bimbisārasamāgamakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "Sāriputtamoggallānapabbajjā - Sự xuất gia của Sāriputta và Moggallāna",
+   "italic": [
+    "Sāriputtamoggallānapabbajjā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "Upajjhāyavattaṃ - Phận sự đối với thầy tế độ",
+   "italic": [
+    "Upajjhāyavattaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "Saddhivihārikavattaṃ - Phận sự đối với đệ tử",
+   "italic": [
+    "Saddhivihārikavattaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "Panāmitakathā - Phần giảng về những kẻ bị đuổi đi",
+   "italic": [
+    "Panāmitakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "Ācariyavattaṃ - Phận sự đối với thầy dạy học",
+   "italic": [
+    "Ācariyavattaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "Antevāsikavattaṃ - Phận sự đối với học trò",
+   "italic": [
+    "Antevāsikavattaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "Panāmanā-khamāpanā - Việc đuổi đi - Việc xin lỗi",
+   "italic": [
+    "Panāmanā-khamāpanā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "Bāla-avyattavatthu - Câu chuyện về các vị ngu dốt thiếu kinh nghiệm",
+   "italic": [
+    "Bāla-avyattavatthu"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "Nissayapaṭippassaddhi - Sự đình chỉ việc nương nhờ",
+   "italic": [
+    "Nissayapaṭippassaddhi"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "Upasampādetabbapañcakaṃ - Nhóm năm của phần ‘Nên ban phép tu lên bậc trên’",
+   "italic": [
+    "Upasampādetabbapañcakaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "Upasampādetabbachakkaṃ - Nhóm sáu của phần ‘Nên ban phép tu lên bậc trên’",
+   "italic": [
+    "Upasampādetabbachakkaṃ"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "Aññatitthiyapubbakathā - Phần giảng về người trước đây theo ngoại đạo",
+   "italic": [
+    "Aññatitthiyapubbakathā"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "Pañca-ābādhavatthu - Câu chuyện về năm thứ bệnh",
+   "italic": [
+    "Pañca-ābādhavatthu"
+   ],
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "Rājabhaṭavatthu - Câu chuyện về các binh sĩ của đức vua",
+   "italic": [
+    "Rājabhaṭavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "Aṅgulimālacoravatthu - Câu chuyện về kẻ cướp có mang chuỗi ngón tay",
+   "italic": [
+    "Aṅgulimālacoravatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "Kārabhedakacoravatthu - Câu chuyện về kẻ cướp phá ngục",
+   "italic": [
+    "Kārabhedakacoravatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "Likhitakacoravatthu - Câu chuyện về kẻ cướp bị cáo thị tầm nã",
+   "italic": [
+    "Likhitakacoravatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "Kasāhatavatthu - Câu chuyện về kẻ bị phạt đánh bằng roi",
+   "italic": [
+    "Kasāhatavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "Lakkhaṇāhatavatthu - Câu chuyện về kẻ bị phạt đóng dấu",
+   "italic": [
+    "Lakkhaṇāhatavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "Iṇāyikavatthu - Câu chuyện về kẻ thiếu nợ",
+   "italic": [
+    "Iṇāyikavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "Dāsavatthu - Câu chuyện về kẻ nô tỳ",
+   "italic": [
+    "Dāsavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "Kammārabhaṇḍavatthu - Câu chuyện về người thợ bạc bị sói đầu",
+   "italic": [
+    "Kammārabhaṇḍavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "Upālidārakavatthu - Câu chuyện về thiếu niên Upāli",
+   "italic": [
+    "Upālidārakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "Ahivātakarogavatthu - Câu chuyện về bịnh dịch hạch",
+   "italic": [
+    "Ahivātakarogavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "Kaṇṭakavatthu - Câu chuyện về (sa di) Kaṇṭaka",
+   "italic": [
+    "Kaṇṭakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "Āhundarikavatthu - Câu chuyện về (hướng đi) bị tắt nghẽn",
+   "italic": [
+    "Āhundarikavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "Nissayakathā - Phần giảng về việc nương nhờ",
+   "italic": [
+    "Nissayakathā"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "Rāhulavatthu - Câu chuyện về Rāhula",
+   "italic": [
+    "Rāhulavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "Sikkhāpadakathā - Phần giảng về các điều học",
+   "italic": [
+    "Sikkhāpadakathā"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "Daṇḍakammavatthu - Câu chuyện về hành phạt",
+   "italic": [
+    "Daṇḍakammavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "Anāpucchāvaraṇavatthu - Câu chuyện về sự ngăn cấm khi chưa hỏi ý trước",
+   "italic": [
+    "Anāpucchāvaraṇavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "Apalāḷanavatthu - Câu chuyện về việc dụ dỗ",
+   "italic": [
+    "Apalāḷanavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "Kaṇṭakasāmaṇeravatthu - Câu chuyện về (sa di) Kaṇṭaka",
+   "italic": [
+    "Kaṇṭakasāmaṇeravatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "Paṇḍakavatthu - Câu chuyện về kẻ vô căn",
+   "italic": [
+    "Paṇḍakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "Theyyasaṃvāsakavatthu - Câu chuyện về kẻ trộm tướng mạo (tỳ khưu)",
+   "italic": [
+    "Theyyasaṃvāsakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "Tiracchānagatavatthu - Câu chuyện về loài thú",
+   "italic": [
+    "Tiracchānagatavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "Mātughātakavatthu - Câu chuyện về kẻ giết mẹ",
+   "italic": [
+    "Mātughātakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "Pitughātakavatthu - Câu chuyện về kẻ giết cha",
+   "italic": [
+    "Pitughātakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "Arahantaghātakavatthu - Câu chuyện về kẻ giết A-la-hán",
+   "italic": [
+    "Arahantaghātakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "Bhikkhuṇīdūsakavatthu - Câu chuyện về kẻ làm nhơ tỳ khưu ni",
+   "italic": [
+    "Bhikkhuṇīdūsakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "Ubhatobyañjanakavatthu - Câu chuyện về người lưỡng căn",
+   "italic": [
+    "Ubhatobyañjanakavatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "Anupajjhāyakādivatthu - Câu chuyện về người không có thầy tế độ, v.v...",
+   "italic": [
+    "Anupajjhāyakādivatthu"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "Apattakādivatthūni - Các câu chuyện về người không có bình bát, v.v...",
+   "italic": [
+    "Apattakādivatthūni"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "Na upasampādetabbavīsati - Hai mươi trường hợp không nên cho tu lên bậc trên",
+   "italic": [
+    "Na upasampādetabbavīsati"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "Hatthacchinnakādi na pabbājetabbadvattiṃsa - Ba mươi hai trường hợp không nên cho xuất gia: người bị đứt cánh tay, v.v...",
+   "italic": [
+    "Hatthacchinnakādi na pabbājetabbadvattiṃsa"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "Alajjinissayavatthūni - Các câu chuyện về sự nương nhờ vị không có liêm sỉ",
+   "italic": [
+    "Alajjinissayavatthūni"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "Gamikādicattāri anissitavatthūni - Bốn câu chuyện về (sống) không nương nhờ: vị xuất hành, v.v...",
+   "italic": [
+    "Gamikādicattāri anissitavatthūni"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "Gottena anusāvaṇānujānanā - Sự cho phép đọc tuyên ngôn với tên của dòng họ",
+   "italic": [
+    "Gottena anusāvaṇānujānanā"
+   ],
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "Dve upasampadāpekkhā - Hai người có ý muốn tu lên bậc trên",
+   "italic": [
+    "Dve upasampadāpekkhā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "Gabbhavīsūpasampadā - Việc tu lên bậc trên của người hai mươi (tuổi) tính theo thai bào",
+   "italic": [
+    "Gabbhavīsūpasampadā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "Upasampadāya antarāyikadhammapucchā - Việc hỏi các pháp chướng ngại đối với người có ý muốn tu lên bậc trên",
+   "italic": [
+    "Upasampadāya antarāyikadhammapucchā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "Cattāro nissayā - Bốn vật nương nhờ",
+   "italic": [
+    "Cattāro nissayā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "Cattāri akaranīyāni - Bốn điều không nên làm",
+   "italic": [
+    "Cattāri akaranīyāni"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "Āpattiyā adassanādisu ukkhittakā - Các vị bị án treo trong việc không nhìn nhận tội, v.v...",
+   "italic": [
+    "Āpattiyā adassanādisu ukkhittakā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "Uddānagāthā - Các câu kệ tóm lược",
+   "italic": [
+    "Uddānagāthā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "heading",
+   "vi": "II. UPOSATHAKKHANDHAKAṂ - CHƯƠNG UPOSATHA:",
+   "italic": [
+    "UPOSATHA"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "Uposathasannipātakathā - Phần giảng về việc tụ hội vào ngày lễ Uposatha",
+   "italic": [
+    "Uposathasannipātakathā",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "Pātimokkhuddeso - Việc đọc tụng giới bổn Pātimokkha",
+   "italic": [
+    "Pātimokkhuddeso",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "body",
+   "vi": "Mahākappinavisuddhikathā - Phần giảng về sự thanh tịnh của vị Mahākappina",
+   "italic": [
+    "Mahākappinavisuddhikathā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "body",
+   "vi": "Sīmāsammuti - Việc ấn định ranh giới",
+   "italic": [
+    "Sīmāsammuti"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "Uposathāgārasammuti - Việc chỉ định nhà hành lễ Uposatha",
+   "italic": [
+    "Uposathāgārasammuti",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "Uposathāgārasamūhataṃ - Việc hủy bỏ nhà hành lễ Uposatha",
+   "italic": [
+    "Uposathāgārasamūhataṃ",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "Upsathappamukhasammuti - Việc ấn định mặt tiền của chỗ hành lễ Uposatha",
+   "italic": [
+    "Upsathappamukhasammuti",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "Avippavāsasīmāsammuti - Việc ấn định ranh giới không (bị phạm tội vì) xa lìa ba y",
+   "italic": [
+    "Avippavāsasīmāsammuti"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "Sīmāsamūhanaṃ - Việc hủy bỏ ranh giới",
+   "italic": [
+    "Sīmāsamūhanaṃ"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "Gāmādisīmākathā - Phần giảng về các ranh giới: làng, v.v...",
+   "italic": [
+    "Gāmādisīmākathā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "Dve uposathā - Hai lễ Uposatha",
+   "italic": [
+    "Dve uposathā",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "Cattāri uposathakammāni - Bốn hành sự Uposatha",
+   "italic": [
+    "Cattāri uposathakammāni",
+    "Uposatha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "Pañcapātimokkhuddeso - Năm cách đọc tụng giới bổn Pātimokkha",
+   "italic": [
+    "Pañcapātimokkhuddeso",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "Saṅkhittena pātimokkhudeso - Việc đọc tụng giới bổn Pātimokkha một cách tóm tắt",
+   "italic": [
+    "Saṅkhittena pātimokkhudeso",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "Pātimokkhuddesassantarāyā - Các trường hợp nguy hiểm đối với việc đọc tụng giới bổn Pātimokkha",
+   "italic": [
+    "Pātimokkhuddesassantarāyā",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "Vinayapucchā - Việc hỏi về Luật",
+   "italic": [
+    "Vinayapucchā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "Vinayavissajjanā - Việc trả lời về Luật",
+   "italic": [
+    "Vinayavissajjanā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "Codanā - Việc buộc tội",
+   "italic": [
+    "Codanā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "Adhammakammapaṭikkosanā - Việc phản đối hành sự sai Pháp",
+   "italic": [
+    "Adhammakammapaṭikkosanā"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "Sagahaṭṭhaparisāya pātimokkhuddesapaṭikkhepo - Sự ngăn cấm việc đọc tụng giới bổn Pātimokkha ở hội chúng có sự hiện diện của cư sĩ",
+   "italic": [
+    "Sagahaṭṭhaparisāya pātimokkhuddesapaṭikkhepo",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "Pātimokkhuddesaka-ajjhesanā - Việc thỉnh mời vị đọc tụng giới bổn Pātimokkha",
+   "italic": [
+    "Pātimokkhuddesaka-ajjhesanā",
+    "Pātimokkha"
+   ],
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "Pakkhagaṇanādi uggahaṇaṃ - Việc học cách tính toán (ngày) của nửa tháng, v.v...",
+   "italic": [
+    "Pakkhagaṇanādi uggahaṇaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "Uposathārocanā - Việc thông báo về ngày lễ Uposatha",
+   "italic": [
+    "Uposathārocanā",
+    "Uposatha"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "body",
+   "vi": "Pubbakaraṇāni - Các việc làm trước",
+   "italic": [
+    "Pubbakaraṇāni"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "Disaṅgamikādi vatthu - Câu chuyện về các vị lên đường đi xa, v.v...",
+   "italic": [
+    "Disaṅgamikādi vatthu"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "Pārisuddhidānaṃ - Việc bày tỏ sự trong sạch",
+   "italic": [
+    "Pārisuddhidānaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "Chandadānaṃ - Việc bày tỏ sự tùy thuận",
+   "italic": [
+    "Chandadānaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "Ñātakādiggahaṇaṃ - Việc nắm giữ của các thân quyến, v.v...",
+   "italic": [
+    "Ñātakādiggahaṇaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "Ummattakasammuti - Sự đồng ý về bệnh điên",
+   "italic": [
+    "Ummattakasammuti"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "Saṅghuposathādi uposathappabhedā - Sự phân loại các lễ Uposatha: Lễ Uposatha của hội chúng, v.v...",
+   "italic": [
+    "Saṅghuposathādi uposathappabhedā",
+    "Uposatha",
+    "Uposatha"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "body",
+   "vi": "Āpattipaṭikammaṃ - Việc sửa chữa tội (đã phạm)",
+   "italic": [
+    "Āpattipaṭikammaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "Sabhāgāpattipaṭikammaṃ - Việc sửa chữa tội đã phạm giống nhau",
+   "italic": [
+    "Sabhāgāpattipaṭikammaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "Anāpatti paṇṇarasakaṃ - Mười lăm trường hợp vô tội",
+   "italic": [
+    "Anāpatti paṇṇarasakaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "Vaggāvaggasaññī paṇṇarasakaṃ - Mười lăm trường hợp là phe nhóm và có sự nhận biết là phe nhóm",
+   "italic": [
+    "Vaggāvaggasaññī paṇṇarasakaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "body",
+   "vi": "Vematikapaṇṇarasakaṃ - Mười lăm trường hợp có sự nghi ngờ",
+   "italic": [
+    "Vematikapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "body",
+   "vi": "Kukkuccapakatapaṇṇarasakaṃ - Mười lăm trường hợp đã bỏ qua sự ngần ngại",
+   "italic": [
+    "Kukkuccapakatapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "body",
+   "vi": "Bhedapurekkhārapaṇṇarasakaṃ - Mười lăm trường hợp có dự tính chia rẽ",
+   "italic": [
+    "Bhedapurekkhārapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "Sīmokkantikapeyyālaṃ - Phần tương tợ có liên quan đến các vị đi vào trong ranh giới",
+   "italic": [
+    "Sīmokkantikapeyyālaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "Āvāsikākāraliṅgādidassanaṃ - Việc nhìn thấy sự biểu hiện, đặc điểm, v.v... của việc cư trú",
+   "italic": [
+    "Āvāsikākāraliṅgādidassanaṃ"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "Nānāsaṃvāsakādīhi uposathakaraṇaṃ - Việc tiến hành lễ Uposatha với các vị thuộc nhóm cộng trú khác, v.v...",
+   "italic": [
+    "Nānāsaṃvāsakādīhi uposathakaraṇaṃ",
+    "Uposatha"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "Nagantabbavārā - Các trường hợp không nên đi",
+   "italic": [
+    "Nagantabbavārā"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "Gantabbavārā - Các trường hợp có thể đi",
+   "italic": [
+    "Gantabbavārā"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "Vajjanīyapuggaladassanādi - Về sự hiện diện (ở lễ Uposatha) của những nhân vật cần phải tránh, v.v...",
+   "italic": [
+    "Vajjanīyapuggaladassanādi",
+    "Uposatha"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "body",
+   "vi": "Uddānagāthā - Các câu kệ tóm lược",
+   "italic": [
+    "Uddānagāthā"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "heading",
+   "vi": "III. VASSŪPANĀYIKAKKHANDHAKAṂ - CHƯƠNG VÀO MÙA MƯA:",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "Dve vassūpanāyikā - Hai thời điểm vào mùa (an cư) mưa",
+   "italic": [
+    "Dve vassūpanāyikā"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "Vassāne cārikapaṭikkhepo - Sự ngăn cấm việc ra đi trong mùa (an cư) mưa",
+   "italic": [
+    "Vassāne cārikapaṭikkhepo"
+   ],
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "Vassukkaḍḍhanaṃ - Việc dời lại mùa (an cư) mưa",
+   "italic": [
+    "Vassukkaḍḍhanaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "Sattāhakaraṇīyakathā - Phần giảng về công việc có thể giải quyết trong bảy ngày",
+   "italic": [
+    "Sattāhakaraṇīyakathā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "Antarāye anāpatti vassacchedassa - Vô tội cho việc cắt đứt mùa (an cư) mưa khi có chướng ngại",
+   "italic": [
+    "Antarāye anāpatti vassacchedassa"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "Saṅghabhede anāpatti vassacchedassa - Vô tội cho việc cắt đứt mùa (an cư) mưa khi có sự chia rẽ hội chúng",
+   "italic": [
+    "Saṅghabhede anāpatti vassacchedassa"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "Vajādīsu vassūpagamanaṃ - Việc vào mùa (an cư) mưa ở khu rào gia súc, v.v...",
+   "italic": [
+    "Vajādīsu vassūpagamanaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "Vassaṃ anupagantabbaṭṭhānāni - Các nơi chốn không nên vào mùa (an cư) mưa",
+   "italic": [
+    "Vassaṃ anupagantabbaṭṭhānāni"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "Akattabbakatikā - Điều thỏa thuận không nên thực hiện",
+   "italic": [
+    "Akattabbakatikā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "body",
+   "vi": "Paṭissave dukkaṭāpatti - Tội dukkaṭa ở sự nhận lời",
+   "italic": [
+    "Paṭissave dukkaṭāpatti",
+    "dukkaṭa"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "body",
+   "vi": "Uddānagāthā - Các câu kệ tóm lược",
+   "italic": [
+    "Uddānagāthā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "heading",
+   "vi": "IV. PAVĀRAṆAKKHANDHAKAṂ - CHƯƠNG PAVĀRAṆĀ:",
+   "italic": [
+    "PAVĀRAṆĀ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "body",
+   "vi": "Phāsuka-aphāsukavihārādikathā - Phần giảng về việc cư ngụ thoải mái và không thoải mái, v.v...",
+   "italic": [
+    "Phāsuka-aphāsukavihārādikathā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "Pavāraṇavidhi-anujānanā - Cách thức và việc cho phép về lễ Pavāraṇā",
+   "italic": [
+    "Pavāraṇavidhi-anujānanā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "body",
+   "vi": "Dve pavāraṇā - Hai lễ Pavāraṇā",
+   "italic": [
+    "Dve pavāraṇā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "Cattāri pavāraṇakammāni - Bốn hành sự Pavāraṇā",
+   "italic": [
+    "Cattāri pavāraṇakammāni",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "Pavāraṇadānaṃ - Việc bày tỏ lời thỉnh cầu",
+   "italic": [
+    "Pavāraṇadānaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "Chandadānaṃ - Việc bày tỏ sự tùy thuận",
+   "italic": [
+    "Chandadānaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "Ñātakādiggahaṇaṃ - Việc nắm giữ của các thân quyến, v.v...",
+   "italic": [
+    "Ñātakādiggahaṇaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "Saṅghapavāraṇādi pavāraṇabhedā - Sự phân loại các lễ Pavāraṇā: Lễ Pavāraṇā của hội chúng, v.v...",
+   "italic": [
+    "Saṅghapavāraṇādi pavāraṇabhedā",
+    "Pavāraṇā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "Āpattipaṭikammaṃ - Việc sửa chữa tội (đã phạm)",
+   "italic": [
+    "Āpattipaṭikammaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "Āpatti-āvīkaraṇaṃ - Việc bày tỏ về tội (đã phạm)",
+   "italic": [
+    "Āpatti-āvīkaraṇaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "Sabhāgāpattipaṭikammaṃ - Việc sửa chữa tội đã phạm giống nhau",
+   "italic": [
+    "Sabhāgāpattipaṭikammaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "body",
+   "vi": "Anāpatti paṇṇarasakaṃ - Mười lăm trường hợp vô tội",
+   "italic": [
+    "Anāpatti paṇṇarasakaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "body",
+   "vi": "Vaggāvaggasaññī paṇṇarasakaṃ - Mười lăm trường hợp là phe nhóm và có sự nhận biết là phe nhóm",
+   "italic": [
+    "Vaggāvaggasaññī paṇṇarasakaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "Vematikapaṇṇarasakaṃ - Mười lăm trường hợp có sự nghi ngờ",
+   "italic": [
+    "Vematikapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "Kukkuccapakatapaṇṇarasakaṃ - Mười lăm trường hợp đã bỏ qua sự ngần ngại",
+   "italic": [
+    "Kukkuccapakatapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "Bhedapurekkhārapaṇṇarasakaṃ - Mười lăm trường hợp có dự tính chia rẽ",
+   "italic": [
+    "Bhedapurekkhārapaṇṇarasakaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "body",
+   "vi": "Sīmokkantikapeyyālaṃ - Phần tương tợ có liên quan đến các vị đi vào trong ranh giới",
+   "italic": [
+    "Sīmokkantikapeyyālaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "body",
+   "vi": "Cātuddasikādidivasanānattaṃ - Tính chất khác biệt về các ngày mười bốn, v.v...",
+   "italic": [
+    "Cātuddasikādidivasanānattaṃ"
+   ],
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "body",
+   "vi": "Āvāsikākāraliṅgādidassanaṃ - Việc nhìn thấy sự biểu hiện, đặc điểm, v.v... của việc cư trú",
+   "italic": [
+    "Āvāsikākāraliṅgādidassanaṃ"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "Nanāsaṃvāsakādīhi pavāraṇā - Lễ Pavāraṇā với các vị thuộc nhóm cộng trú khác, v.v...",
+   "italic": [
+    "Nanāsaṃvāsakādīhi pavāraṇā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "Nagantabbavārā - Các trường hợp không nên đi",
+   "italic": [
+    "Nagantabbavārā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "Gantabbavārā - Các trường hợp có thể đi",
+   "italic": [
+    "Gantabbavārā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "Vajjanīyapuggaladassanaṃ - Về sự hiện diện (ở lễ Pavāraṇā) của những nhân vật cần phải tránh",
+   "italic": [
+    "Vajjanīyapuggaladassanaṃ",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "Dvevācikādipavāraṇā - Sự thỉnh cầu hai lần đọc",
+   "italic": [
+    "Dvevācikādipavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "Pavāraṇassa antarāyā - Các sự nguy hiểm đối với lễ Pavāraṇā",
+   "italic": [
+    "Pavāraṇassa antarāyā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "body",
+   "vi": "Pavāraṇaṭṭhapanaṃ - Việc đình chỉ lễ Pavāraṇā",
+   "italic": [
+    "Pavāraṇaṭṭhapanaṃ",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "Thullaccayavatthu - Câu chuyện về tội thullaccaya",
+   "italic": [
+    "Thullaccayavatthu",
+    "thullaccaya"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "Vatthuṭhapanaṃ - Sự đình chỉ vì sự việc",
+   "italic": [
+    "Vatthuṭhapanaṃ"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "Bhaṇḍanakārakavatthu - Câu chuyện về các vị thường gây nên sự xung đột",
+   "italic": [
+    "Bhaṇḍanakārakavatthu"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "body",
+   "vi": "Phāsuvihārādhigamo - Sự đạt đến trạng thái trú ngụ thoải mái",
+   "italic": [
+    "Phāsuvihārādhigamo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "body",
+   "vi": "Pavāraṇasaṅgahā - Việc hoãn lại ngày lễ Pavāraṇā",
+   "italic": [
+    "Pavāraṇasaṅgahā",
+    "Pavāraṇā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 208,
+   "kind": "body",
+   "vi": "Uddānagāthā - Các câu kệ tóm lược",
+   "italic": [
+    "Uddānagāthā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 209,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 210,
+   "kind": "heading",
+   "vi": "V. CAMMAKKHANDHAKAṂ - CHƯƠNG DA THÚ:",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 211,
+   "kind": "body",
+   "vi": "Soṇakoḷivīsavatthu - Câu chuyện về Soṇa Koḷivīsa",
+   "italic": [
+    "Soṇakoḷivīsavatthu"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 212,
+   "kind": "body",
+   "vi": "Diguṇādi-upāhanapaṭikkhepo - Việc ngăn cấm các đôi dép loại hai lớp, v.v...",
+   "italic": [
+    "Diguṇādi-upāhanapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 213,
+   "kind": "body",
+   "vi": "Sabbanīlikādi-upāhanapaṭikkhepo - Việc ngăn cấm các đôi dép toàn màu xanh, v.v...",
+   "italic": [
+    "Sabbanīlikādi-upāhanapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 214,
+   "kind": "body",
+   "vi": "Ganaṅganūpāhanānujānanā - Việc cho phép các đôi dép loại nhiều lớp",
+   "italic": [
+    "Ganaṅganūpāhanānujānanā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 215,
+   "kind": "body",
+   "vi": "Ajjhārāme upāhanapaṭikkhepo - Sự ngăn cấm việc (mang) dép trong khuôn viên tu viện",
+   "italic": [
+    "Ajjhārāme upāhanapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 216,
+   "kind": "body",
+   "vi": "Pādukādipaṭikkhepo - Việc ngăn cấm các đôi guốc, v.v...",
+   "italic": [
+    "Pādukādipaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 217,
+   "kind": "body",
+   "vi": "Yānapaṭikkhepo - Việc ngăn cấm (di chuyển bằng) xe",
+   "italic": [
+    "Yānapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 218,
+   "kind": "body",
+   "vi": "Uccāsayana-mahāsayanapaṭikkhepo - Việc ngăn cấm chỗ nằm cao và chỗ nằm rộng lớn",
+   "italic": [
+    "Uccāsayana-mahāsayanapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 219,
+   "kind": "body",
+   "vi": "Sabbacammapaṭikkhepo - Việc ngăn cấm tất cả các loại da thú",
+   "italic": [
+    "Sabbacammapaṭikkhepo"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 220,
+   "kind": "body",
+   "vi": "Gihīvikaṭānujānanā - Việc cho phép về chỗ (ngồi) đã được làm sẵn bởi cư sĩ",
+   "italic": [
+    "Gihīvikaṭānujānanā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 221,
+   "kind": "body",
+   "vi": "Soṇakuṭikaṇṇavatthu - Câu chuyện về vị Soṇa Kuṭikaṇṇa",
+   "italic": [
+    "Soṇakuṭikaṇṇavatthu"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 222,
+   "kind": "body",
+   "vi": "Paccantimajanapadesu vinayadharapañcamena upasampadā-anujānanā - Sự cho phép việc tu lên bậc trên với nhóm có vị thứ năm rành rẽ về Luật ở các xứ thuộc vùng biên địa",
+   "italic": [
+    "Paccantimajanapadesu vinayadharapañcamena upasampadā-anujānanā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 223,
+   "kind": "body",
+   "vi": "Uddānagāthā - Các câu kệ tóm lược",
+   "italic": [
+    "Uddānagāthā"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 224,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 225,
+   "kind": "heading",
+   "vi": "TẠNG LUẬT",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 226,
+   "kind": "heading",
+   "vi": "ĐẠI PHẨM",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 227,
+   "kind": "heading",
+   "vi": "TẬP MỘT",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 228,
+   "kind": "center",
+   "vi": "Kính lễ đức Thế Tôn, bậc A-la-hán, đấng Chánh Biến Tri!",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 229,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

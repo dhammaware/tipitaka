@@ -1,0 +1,187 @@
+{
+ "schema": 2,
+ "id": "kn-vv-4-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 1",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "cb11bced58d360d56e9edf88f59a4ef3fde01eb514f9d2f8c54bee3e142be670",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung Màu Đỏ Tía.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. PHẨM MAÑJEṬṬHAKA",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "4. 1",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "690. “Ở Thiên cung màu đỏ tía, được trải cát bằng vàng, nàng vui thích về phần trình tấu khéo léo với năm loại nhạc cụ.",
+   "verse_no": 690,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "691. Từ Thiên cung đã được hóa hiện ra, làm bằng châu ngọc ấy, nàng đã bước xuống, rồi đã đi sâu vào khu rừng cây sālā được trổ hoa vào mọi thời điểm.",
+   "italic": [
+    "sālā"
+   ],
+   "verse_no": 691,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "692. Này nàng tiên, tại mỗi một gốc cây sālā mà nàng dừng lại, loài cây cao quý nhất ấy, từng cây một, đều nghiêng xuống và thả rơi các bông hoa.",
+   "italic": [
+    "sālā"
+   ],
+   "verse_no": 692,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "693. Được lay động bởi gió, được gió thổi, khu rừng cây sālā đã được các loài chim lai vãng; giống như cây mañjūsaka, hương thơm (của khu rừng) thổi đi khắp các phương.",
+   "italic": [
+    "sālā",
+    "mañjūsaka"
+   ],
+   "verse_no": 693,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "694. Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”",
+   "verse_no": 694,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "695. “Tôi, khi là con người ở cõi nhân loại, đã là tỳ nữ ở gia đình của người chồng. Sau khi nhìn thấy đức Phật đang ngồi, tôi đã rải rắc với những bông hoa sālā.",
+   "italic": [
+    "sālā"
+   ],
+   "verse_no": 695,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "696. Được tịnh tín, tôi đã tự tay hiến dâng đến đức Phật vòng hoa đội đầu làm bằng bông hoa sālā và đã được làm khéo léo.",
+   "italic": [
+    "sālā"
+   ],
+   "verse_no": 696,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "697. Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh.”",
+   "verse_no": 697,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "center",
+   "vi": "Thiên Cung Màu Đỏ Tía.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

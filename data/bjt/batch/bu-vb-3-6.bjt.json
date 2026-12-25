@@ -1,0 +1,2003 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-3-6",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-3-4.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "0bae69496b3bdc424b0fdb1ce8f1285a4eba4ccddd48baa0c7ac34a47ca18957",
+  "pages": [
+   374,
+   376,
+   378,
+   380,
+   382,
+   384,
+   386,
+   388,
+   390,
+   392,
+   394,
+   396,
+   398,
+   400,
+   402,
+   404
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p380-1",
+   "marker": "1",
+   "page": 380,
+   "native": "තථා පක්කන්තොව – මඡසං; තදා පක්කන්තොව – සීමු",
+   "latin": "tathā pakkantova – machasaṃ; tadā pakkantova – sīmu"
+  },
+  {
+   "id": "p380-2",
+   "marker": "2",
+   "page": 380,
+   "native": "ජිගීසෙ – මඡසං",
+   "latin": "jigīse – machasaṃ"
+  },
+  {
+   "id": "p380-3",
+   "marker": "3",
+   "page": 380,
+   "native": "විදෙස්සො – මඡසං; දෙස්සො ච – ස්යා",
+   "latin": "videsso – machasaṃ; desso ca – syā"
+  },
+  {
+   "id": "p380-4",
+   "marker": "4",
+   "page": 380,
+   "native": "කිමඞ්ගං – මඡසං",
+   "latin": "kimaṅgaṃ – machasaṃ"
+  },
+  {
+   "id": "p382-1",
+   "marker": "1",
+   "page": 382,
+   "native": "විදෙස්සනා – මඡසං, සීමු",
+   "latin": "videssanā – machasaṃ, sīmu"
+  },
+  {
+   "id": "p382-2",
+   "marker": "2",
+   "page": 382,
+   "native": "සංහතානිපි – සීමු",
+   "latin": "saṃhatānipi – sīmu"
+  },
+  {
+   "id": "p382-3",
+   "marker": "3",
+   "page": 382,
+   "native": "සංහතෙසුපි – සීමු",
+   "latin": "saṃhatesupi – sīmu"
+  },
+  {
+   "id": "p382-4",
+   "marker": "4",
+   "page": 382,
+   "native": "පරසුං මඡසං – සීමු",
+   "latin": "parasuṃ machasaṃ – sīmu"
+  },
+  {
+   "id": "p384-1",
+   "marker": "1",
+   "page": 384,
+   "native": "සම්මුති – මඡසං",
+   "latin": "sammuti – machasaṃ"
+  },
+  {
+   "id": "p386-1",
+   "marker": "1",
+   "page": 386,
+   "native": "සංචරණ – අට්ඨකථා",
+   "latin": "saṃcaraṇa – aṭṭhakathā"
+  },
+  {
+   "id": "p398-1",
+   "marker": "1",
+   "page": 398,
+   "native": "දෙසිතවත්ථුකා – මඡසං",
+   "latin": "desitavatthukā – machasaṃ"
+  },
+  {
+   "id": "p398-2",
+   "marker": "2",
+   "page": 398,
+   "native": "කාරුකානං – ස්යා",
+   "latin": "kārukānaṃ – syā"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 374,
+    "entry": 4
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "3. 6.",
+   "latin": "3. 6.",
+   "content_hash": "9c845bb564dc5a640d206cd0a7e6ca5a5668962793604dde3db663ac69cdfbcf",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 374,
+    "entry": 5
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "කුටිකාරසික්ඛාපදං",
+   "latin": "kuṭikārasikkhāpadaṃ",
+   "content_hash": "506ec7e1be0b0aa4c827a77e32aca95a6d7d06b9dbae2b1d03b92408f3e45693",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 374,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා රාජගහෙ විහරති වෙළුවනෙ කලන්දකනිවාපෙ. තෙන ඛො පන සමයෙන ආළවකා භික්ඛූ සඤ්ඤාචිකායො කුටියො කාරාපෙන්ති අස්සාමිකායො අත්තුද්දෙසිකායො අප්පමාණිකායො, තායො න නිට්ඨානං ගච්ඡන්ති. තෙ යාචනබහුලා විඤ්ඤත්තිබහුලා විහරන්ති: “පුරිසං දෙථ, පුරිසත්ථකරං දෙථ, ගොණං දෙථ, සකටං දෙථ, වාසිං දෙථ, ඵරසුං දෙථ, කුඨාරිං දෙථ, කුද්දාලං දෙථ, නිඛාදනං දෙථ, වල්ලිං දෙථ, වෙළුං දෙථ, මුඤ්ජං දෙථ, බබ්බජං දෙථ, තිණං දෙථ, මත්තිකං දෙථා”ති. මනුස්සා උපද්දුතා යාචනාය උපද්දුතා විඤ්ඤත්තියා භික්ඛූ දිස්වා උබ්බිජ්ජන්තිපි උත්තසන්තිපි පලායන්තිපි අඤ්ඤෙනපි ගච්ඡන්ති අඤ්ඤෙනපි මුඛං කරොන්ති ද්වාරම්පි ථකෙන්ති, ගාවිම්පි දිස්වා පලායන්ති, භික්ඛූති මඤ්ඤමානා.",
+   "latin": "1. tena samayena buddho bhagavā rājagahe viharati veḷuvane kalandakanivāpe. tena kho pana samayena āḷavakā bhikkhū saññācikāyo kuṭiyo kārāpenti assāmikāyo attuddesikāyo appamāṇikāyo, tāyo na niṭṭhānaṃ gacchanti. te yācanabahulā viññattibahulā viharanti: “purisaṃ detha, purisatthakaraṃ detha, goṇaṃ detha, sakaṭaṃ detha, vāsiṃ detha, pharasuṃ detha, kuṭhāriṃ detha, kuddālaṃ detha, nikhādanaṃ detha, valliṃ detha, veḷuṃ detha, muñjaṃ detha, babbajaṃ detha, tiṇaṃ detha, mattikaṃ dethā”ti. manussā upaddutā yācanāya upaddutā viññattiyā bhikkhū disvā ubbijjantipi uttasantipi palāyantipi aññenapi gacchanti aññenapi mukhaṃ karonti dvārampi thakenti, gāvimpi disvā palāyanti, bhikkhūti maññamānā.",
+   "content_hash": "b4916859e8d21e49a46a6caa9383016f665a97d490b2940bd6119581b12bc9cc",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      31
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      39,
+      46
+     ],
+     "latin": [
+      50,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 374,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. අථ ඛො ආයස්මා මහාකස්සපො රාජගහෙ වස්සං වුත්ථො යෙන ආළවී තෙන පක්කාමි. අනුපුබ්බෙන යෙන ආළවී තදවසරි. තත්ර සුදං ආයස්මා මහාකස්සපො ආළවියං විහරති අග්ගාළවෙ චෙතියෙ. අථ ඛො ආයස්මා මහාකස්සපො පුබ්බණ්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය ආළවිං පිණ්ඩාය පාවිසි. මනුස්සා ආයස්මන්තං මහාකස්සපං පස්සිත්වා උබ්බිජ්ජන්තිපි උත්තසන්තිපි පලායන්තිපි අඤ්ඤෙනපි ගච්ඡන්ති අඤ්ඤෙනපි මුඛං කරොන්ති ද්වාරම්පි ථකෙන්ති. අථ ඛො ආයස්මා මහාකස්සපො ආළවියං පිණ්ඩාය චරිත්වා පච්ඡාභත්තං පිණ්ඩපාතප්පටික්කන්තො භික්ඛූ ආමන්තෙසි:",
+   "latin": "2. atha kho āyasmā mahākassapo rājagahe vassaṃ vuttho yena āḷavī tena pakkāmi. anupubbena yena āḷavī tadavasari. tatra sudaṃ āyasmā mahākassapo āḷaviyaṃ viharati aggāḷave cetiye. atha kho āyasmā mahākassapo pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya āḷaviṃ piṇḍāya pāvisi. manussā āyasmantaṃ mahākassapaṃ passitvā ubbijjantipi uttasantipi palāyantipi aññenapi gacchanti aññenapi mukhaṃ karonti dvārampi thakenti. atha kho āyasmā mahākassapo āḷaviyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātappaṭikkanto bhikkhū āmantesi:",
+   "content_hash": "c9b90baf4a32dabe1e3d621df8e7aa52bd89c487d22b16381a6c9e17a52b9a10",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      16,
+      25
+     ],
+     "latin": [
+      19,
+      30
+     ]
+    },
+    {
+     "native": [
+      50,
+      54
+     ],
+     "latin": [
+      59,
+      64
+     ]
+    },
+    {
+     "native": [
+      137,
+      145
+     ],
+     "latin": [
+      162,
+      170
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 376,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“පුබ්බායං ආවුසො ආළවි සුභික්ඛා අහොසි සුලභපිණ්ඩා සුකරා උඤ්ඡෙන පග්ගහෙන යාපෙතුං. එතරහි පනායං ආළවී දුබ්භික්ඛා දුල්ලභපිණ්ඩා න සුකරා උඤ්ඡෙන පග්ගහෙන යාපෙතුං. කො නු ඛො ආවුසො හෙතු කො පච්චයො යෙනායං ආළවි දුබ්භික්ඛා දුල්ලභපිණ්ඩා න සුකරා උඤ්ඡෙන පග්ගහෙන යාපෙතු”න්ති. අථ ඛො තෙ භික්ඛූ ආයස්මතො මහාකස්සපස්ස එතමත්ථං ආරොචෙසුං.",
+   "latin": "“pubbāyaṃ āvuso āḷavi subhikkhā ahosi sulabhapiṇḍā sukarā uñchena paggahena yāpetuṃ. etarahi panāyaṃ āḷavī dubbhikkhā dullabhapiṇḍā na sukarā uñchena paggahena yāpetuṃ. ko nu kho āvuso hetu ko paccayo yenāyaṃ āḷavi dubbhikkhā dullabhapiṇḍā na sukarā uñchena paggahena yāpetu”nti. atha kho te bhikkhū āyasmato mahākassapassa etamatthaṃ ārocesuṃ.",
+   "content_hash": "576e427539891cf7d58da0ab7ac5a9728a91f7d303bea3109b8e8842f177dfae",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 376,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අථ ඛො භගවා රාජගහෙ යථාභිරන්තං විහරිත්වා යෙන ආළවි තෙන චාරිකං පක්කාමි. අනුපුබ්බෙන චාරිකං චරමානො යෙන ආළවී තදවසරි. තත්ර සුදං භගවා ආළවියං විහරති අග්ගාළවෙ චෙතියෙ. අථ ඛො ආයස්මා මහාකස්සපො යෙන භගවා, තෙනුපසඞ්කමි. උපසඞ්කමිත්වා භගවන්තං අභිවාදෙත්වා එකමන්තං නිසීදි. එකමන්තං නිසින්නො ඛො මහාකස්සපො භගවතො එතමත්ථං ආරොචෙසි.",
+   "latin": "3. atha kho bhagavā rājagahe yathābhirantaṃ viharitvā yena āḷavi tena cārikaṃ pakkāmi. anupubbena cārikaṃ caramāno yena āḷavī tadavasari. tatra sudaṃ bhagavā āḷaviyaṃ viharati aggāḷave cetiye. atha kho āyasmā mahākassapo yena bhagavā, tenupasaṅkami. upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho mahākassapo bhagavato etamatthaṃ ārocesi.",
+   "content_hash": "012e8f31c936a235f3f5f527f71328b5c20e9b35b8154ec8b336ed7a308be572",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      172,
+      181
+     ],
+     "latin": [
+      209,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 376,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආළවකෙ භික්ඛූ පටිපුච්ඡි: “සච්චං කිර තුම්හෙ භික්ඛවෙ සඤ්ඤාචිකායො කුටියො කාරාපෙථ අස්සාමිකායො අත්තුද්දෙසිකායො අප්පමාණිකායො. තායො න නිට්ඨානං ගච්ඡන්ති. තෙ තුම්හෙ යාචනබහුලා විඤ්ඤත්තිබහුලා විහරථ, පුරිසං දෙථ, පුරිසත්ථකරං දෙථ, -පෙ- තිණං දෙථ, මත්තිකං දෙථා”ති. මනුස්සා උපද්දුතා යාචනාය, උපද්දුතා විඤ්ඤත්තියා භික්ඛූ දිස්වා උබ්බිජ්ජන්තිපි උත්තසන්තිපි පලායන්තිපි අඤ්ඤෙනපි ගච්ඡන්ති අඤ්ඤෙනපි මුඛං කරොන්ති ද්වාරම්පි ථකෙන්ති, ගාවිම්පි දිස්වා පලායන්ති භික්ඛූති මඤ්ඤමානා”ති. “සච්චං භගවා.”",
+   "latin": "4. atha kho bhagavā etasmiṃ nidāne etasmiṃ pakaraṇe bhikkhusaṅghaṃ sannipātāpetvā āḷavake bhikkhū paṭipucchi: “saccaṃ kira tumhe bhikkhave saññācikāyo kuṭiyo kārāpetha assāmikāyo attuddesikāyo appamāṇikāyo. tāyo na niṭṭhānaṃ gacchanti. te tumhe yācanabahulā viññattibahulā viharatha, purisaṃ detha, purisatthakaraṃ detha, -pe- tiṇaṃ detha, mattikaṃ dethā”ti. manussā upaddutā yācanāya, upaddutā viññattiyā bhikkhū disvā ubbijjantipi uttasantipi palāyantipi aññenapi gacchanti aññenapi mukhaṃ karonti dvārampi thakenti, gāvimpi disvā palāyanti bhikkhūti maññamānā”ti. “saccaṃ bhagavā.”",
+   "content_hash": "6bd699d054c43dd34e1b51be7ad49f0b02d5cb99a173e0a66f57d45a52b18bdb",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 376,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. විගරහි බුද්ධො භගවා: “කථං හි නාම තුම්හෙ මොඝපුරිසා සඤ්ඤාචිකායො කුටියො කාරාපෙස්සථ අස්සාමිකායො අත්තුද්දෙසිකායො අප්පමාණිකායො, තායො න නිට්ඨානං ගච්ඡන්ති. තෙ තුම්හෙ යාචනබහුලා විඤ්ඤත්තිබහුලා විහරිස්සථ: පුරිසං දෙථ පුරිසත්ථකරං දෙථ -පෙ- තිණං දෙථ මත්තිකං දෙථා”ති. නෙතං මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- විගරහිත්වා ධම්මිං කථං කත්වා භික්ඛූ ආමන්තෙසි:",
+   "latin": "5. vigarahi buddho bhagavā: “kathaṃ hi nāma tumhe moghapurisā saññācikāyo kuṭiyo kārāpessatha assāmikāyo attuddesikāyo appamāṇikāyo, tāyo na niṭṭhānaṃ gacchanti. te tumhe yācanabahulā viññattibahulā viharissatha: purisaṃ detha purisatthakaraṃ detha -pe- tiṇaṃ detha mattikaṃ dethā”ti. netaṃ moghapurisā appasannānaṃ vā pasādāya -pe- vigarahitvā dhammiṃ kathaṃ katvā bhikkhū āmantesi:",
+   "content_hash": "6306ce990d813cf45df82299230d02409b1ad92858f2794d1b8394717952a4ce",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 378,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 6,
+   "native": "6. භූතපුබ්බං භික්ඛවෙ ද්වෙ භාතරො ඉසයො ගඞ්ගං නදිං උපනිස්සාය විහරිංසු. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා ගඞ්ගං නදිං උත්තරිත්වා යෙන කණිට්ඨො ඉසි තෙනුපසඞ්කමි උපසඞ්කමිත්වා කණිට්ඨං ඉසිං සත්තක්ඛත්තුං භොගෙහි පරික්ඛිපිත්වා උපරි මුද්ධනි මහන්තං ඵණං කරිත්වා අට්ඨාසි. අථ ඛො භික්ඛවෙ කණිට්ඨො ඉසි තස්ස නාගස්ස භයා කිසො අහොසි ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො. අද්දස ඛො භික්ඛවෙ ජෙට්ඨො ඉසි කණිට්ඨං ඉසිං කිසං ලූඛං දුබ්බණ්ණං උප්පණ්ඩුප්පණ්ඩුකජාතං ධමනිසන්ථතගත්තං, දිස්වාන කණිට්ඨං ඉසිං එතදවොච: “කිස්ස ත්වං භො කිසො ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො”ති. ඉධ භො මණිකණ්ඨො නාගරාජා ගඞ්ගං නදිං උත්තරිත්වා යෙනාහං තෙනුපසඞ්කමි. උපසඞ්කමිත්වා මං සත්තක්ඛත්තුං භොගෙහි පරික්ඛිපිත්වා උපරි මුද්ධනි මහන්තං ඵණං කරිත්වා අට්ඨාසි. තස්සාහං භො නාගස්ස භයා’ම්හි කිසො ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො”ති. “ඉච්ඡසි පන ත්වං භො තස්ස නාගස්ස අනාගමනන්ති.” “ඉච්ඡාමහං භො තස්ස නාගස්ස අනාගමනන්ති.” “අපි පන ත්වං භො තස්ස නාගස්ස කිඤ්චි පස්සසී”ති. “පස්සාමහං භො මණිමස්ස කණ්ඨෙ පිලන්ධන”න්ති. “තෙන හි ත්වං භො තං නාගං මණිං යාච, මණිං මෙ භො දෙහි, මණිනා මෙ අත්ථො”ති.",
+   "latin": "6. bhūtapubbaṃ bhikkhave dve bhātaro isayo gaṅgaṃ nadiṃ upanissāya vihariṃsu. atha kho bhikkhave maṇikaṇṭho nāgarājā gaṅgaṃ nadiṃ uttaritvā yena kaṇiṭṭho isi tenupasaṅkami upasaṅkamitvā kaṇiṭṭhaṃ isiṃ sattakkhattuṃ bhogehi parikkhipitvā upari muddhani mahantaṃ phaṇaṃ karitvā aṭṭhāsi. atha kho bhikkhave kaṇiṭṭho isi tassa nāgassa bhayā kiso ahosi lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto. addasa kho bhikkhave jeṭṭho isi kaṇiṭṭhaṃ isiṃ kisaṃ lūkhaṃ dubbaṇṇaṃ uppaṇḍuppaṇḍukajātaṃ dhamanisanthatagattaṃ, disvāna kaṇiṭṭhaṃ isiṃ etadavoca: “kissa tvaṃ bho kiso lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto”ti. idha bho maṇikaṇṭho nāgarājā gaṅgaṃ nadiṃ uttaritvā yenāhaṃ tenupasaṅkami. upasaṅkamitvā maṃ sattakkhattuṃ bhogehi parikkhipitvā upari muddhani mahantaṃ phaṇaṃ karitvā aṭṭhāsi. tassāhaṃ bho nāgassa bhayā’mhi kiso lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto”ti. “icchasi pana tvaṃ bho tassa nāgassa anāgamananti.” “icchāmahaṃ bho tassa nāgassa anāgamananti.” “api pana tvaṃ bho tassa nāgassa kiñci passasī”ti. “passāmahaṃ bho maṇimassa kaṇṭhe pilandhana”nti. “tena hi tvaṃ bho taṃ nāgaṃ maṇiṃ yāca, maṇiṃ me bho dehi, maṇinā me attho”ti.",
+   "content_hash": "1c29744452070cbe1733aa97dd37668c6f65c890ed111041229d428587857acd",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      82,
+      90
+     ],
+     "latin": [
+      97,
+      107
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 378,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 7,
+   "native": "7. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා ගඞ්ගං නදිං උත්තරිත්වා යෙන කණිට්ඨො ඉසි තෙනුපසඞ්කමි. උපසඞ්කමිත්වා එකමන්තං අට්ඨාසි. එකමන්තං ඨිතං ඛො භික්ඛවෙ මණිකණ්ඨං නාගරාජානං කණිට්ඨො ඉසි එතදවොච: “මණිං මෙ භො දෙහි, මණිනා මෙ අත්ථො”ති. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා “භික්ඛු මණිං යාචති, භික්ඛුස්ස මණිනා අත්ථො’ති ඛිප්පඤ්ඤෙව අගමාසි. දුතියම්පි ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා ගඞ්ගං නදිං උත්තරිත්වා යෙන කණිට්ඨො ඉසි තෙනුපසඞ්කමි. අද්දසා ඛො භික්ඛවෙ කණිට්ඨො ඉසි මණිකණ්ඨං නාගරාජානං දූරතොව ආගච්ඡන්තං දිස්වාන මණිකණ්ඨං නාගරාජානං එතදවොච: “මණිං මෙ භො දෙහි, මණිනා මෙ අත්ථො”ති. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා “භික්ඛු මණිං යාචති, භික්ඛුස්ස මණිනා අත්ථො”ති තතොව පටිනිවත්ති. තතියම්පි ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා ගඞ්ගං නදිං උත්තරති. අද්දසා ඛො භික්ඛවෙ කණිට්ඨො ඉසි මණිකණ්ඨං නාගරාජානං ගඞ්ගං නදිං උත්තරන්තං. දිස්වාන මණිකණ්ඨං නාගරාජානං එතදවොච: “මණිං මෙ භො දෙහි, මණිනා මෙ අත්ථො”ති. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා කණිට්ඨං ඉසිං ගාථාහි අජ්ඣභාසි:",
+   "latin": "7. atha kho bhikkhave maṇikaṇṭho nāgarājā gaṅgaṃ nadiṃ uttaritvā yena kaṇiṭṭho isi tenupasaṅkami. upasaṅkamitvā ekamantaṃ aṭṭhāsi. ekamantaṃ ṭhitaṃ kho bhikkhave maṇikaṇṭhaṃ nāgarājānaṃ kaṇiṭṭho isi etadavoca: “maṇiṃ me bho dehi, maṇinā me attho”ti. atha kho bhikkhave maṇikaṇṭho nāgarājā “bhikkhu maṇiṃ yācati, bhikkhussa maṇinā attho’ti khippaññeva agamāsi. dutiyampi kho bhikkhave maṇikaṇṭho nāgarājā gaṅgaṃ nadiṃ uttaritvā yena kaṇiṭṭho isi tenupasaṅkami. addasā kho bhikkhave kaṇiṭṭho isi maṇikaṇṭhaṃ nāgarājānaṃ dūratova āgacchantaṃ disvāna maṇikaṇṭhaṃ nāgarājānaṃ etadavoca: “maṇiṃ me bho dehi, maṇinā me attho”ti. atha kho bhikkhave maṇikaṇṭho nāgarājā “bhikkhu maṇiṃ yācati, bhikkhussa maṇinā attho”ti tatova paṭinivatti. tatiyampi kho bhikkhave maṇikaṇṭho nāgarājā gaṅgaṃ nadiṃ uttarati. addasā kho bhikkhave kaṇiṭṭho isi maṇikaṇṭhaṃ nāgarājānaṃ gaṅgaṃ nadiṃ uttarantaṃ. disvāna maṇikaṇṭhaṃ nāgarājānaṃ etadavoca: “maṇiṃ me bho dehi, maṇinā me attho”ti. atha kho bhikkhave maṇikaṇṭho nāgarājā kaṇiṭṭhaṃ isiṃ gāthāhi ajjhabhāsi:",
+   "content_hash": "2ec7a33a5dca69b371b316d1c32044186c23fd663f3e0cc55d4b6e375e10259c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 378,
+    "entry": 2
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "“මමන්නපානං විපුලං උළාරං උප්පජ්ජතීමස්ස මණිස්ස හෙතු,\nතං තෙ න දස්සං අතියාචකො’සි න චාපි තෙ අස්සමමාගමිස්සං.",
+   "latin": "“mamannapānaṃ vipulaṃ uḷāraṃ uppajjatīmassa maṇissa hetu,\ntaṃ te na dassaṃ atiyācako’si na cāpi te assamamāgamissaṃ.",
+   "content_hash": "23a09d87837e449bebcbad64eb28ee41081da4793b7eb1c39310d1919e33217d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 378,
+    "entry": 3
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "“සුසූ යථා සක්ඛරධොතපාණී තාසෙසි මං සෙලං යාචමානො,\nතං තෙ න දස්සං අතියාචකො’සි න චාපි තෙ අස්සමමාගමිස්ස’න්ති.",
+   "latin": "“susū yathā sakkharadhotapāṇī tāsesi maṃ selaṃ yācamāno,\ntaṃ te na dassaṃ atiyācako’si na cāpi te assamamāgamissa’nti.",
+   "content_hash": "bb5a334de516649355c48e026b3e2eb78b6443447e21e63aab2066c0bddf2685",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 380,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 8,
+   "native": "8. අථ ඛො භික්ඛවෙ මණිකණ්ඨො නාගරාජා “භික්ඛු මණිං යාචති, භික්ඛුස්ස මණිනා අත්ථො”ති පක්කාමි. තථා පක්කන්තො පක්කන්තොව අහොසි, න පුන පච්චාගඤ්ඡි. අථ ඛො භික්ඛවෙ කණිට්ඨො ඉසි තස්ස නාගස්ස දස්සනීයස්ස අදස්සනෙන භිය්යොසොමත්තාය කිසො අහොසි ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො. අද්දසා ඛො භික්ඛවෙ ජෙට්ඨො ඉසි කණිට්ඨං ඉසිං භිය්යොසොමත්තාය කිසං ලූඛං දුබ්බණ්ණං උප්පණ්ඩුප්පණ්ඩුකජාතං ධමනිසන්ථතගත්තං. දිස්වාන කණිට්ඨං ඉසිං එතදවොච: “කිස්ස ත්වං භො භිය්යොසොමත්තාය කිසො ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො”ති. තස්සාහං භො නාගස්ස දස්සනීයස්ස අදස්සනෙන. භිය්යොසොමත්තාය කිසො ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො”ති. අථ ඛො භික්ඛවෙ ජෙට්ඨො ඉසි කණිට්ඨං ඉසිං ගාථාය අජ්ඣභාසි:-",
+   "latin": "8. atha kho bhikkhave maṇikaṇṭho nāgarājā “bhikkhu maṇiṃ yācati, bhikkhussa maṇinā attho”ti pakkāmi. tathā pakkanto pakkantova ahosi, na puna paccāgañchi. atha kho bhikkhave kaṇiṭṭho isi tassa nāgassa dassanīyassa adassanena bhiyyosomattāya kiso ahosi lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto. addasā kho bhikkhave jeṭṭho isi kaṇiṭṭhaṃ isiṃ bhiyyosomattāya kisaṃ lūkhaṃ dubbaṇṇaṃ uppaṇḍuppaṇḍukajātaṃ dhamanisanthatagattaṃ. disvāna kaṇiṭṭhaṃ isiṃ etadavoca: “kissa tvaṃ bho bhiyyosomattāya kiso lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto”ti. tassāhaṃ bho nāgassa dassanīyassa adassanena. bhiyyosomattāya kiso lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto”ti. atha kho bhikkhave jeṭṭho isi kaṇiṭṭhaṃ isiṃ gāthāya ajjhabhāsi:-",
+   "content_hash": "bdbe56e0e94eebd9cd4989abcaff4e014afacd50d33bcd2fecb24c9c5926050b",
+   "note_refs": [
+    {
+     "ref": "p380-1",
+     "native_offset": 110,
+     "latin_offset": 126
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 380,
+    "entry": 1
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "“න තං යාචෙ යස්ස පියං ජිගිංසෙ දෙස්සො හොති අතියාචනාය,\nනාගො මණිං යාචිතො බ්රාහ්මණෙන අදස්සනඤ්ඤෙව තදජ්ඣගමාති.",
+   "latin": "“na taṃ yāce yassa piyaṃ jigiṃse desso hoti atiyācanāya,\nnāgo maṇiṃ yācito brāhmaṇena adassanaññeva tadajjhagamāti.",
+   "content_hash": "c18d7829dcc2b833aadbe77ab3d348935df511b342db0ed71f9801a968a9268c",
+   "note_refs": [
+    {
+     "ref": "p380-2",
+     "native_offset": 28,
+     "latin_offset": 32
+    },
+    {
+     "ref": "p380-3",
+     "native_offset": 35,
+     "latin_offset": 38
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 380,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තෙසං හි නාම භික්ඛවෙ තිරච්ඡානගතානං පාණානං අමනාපා භවිස්සති යාචනා අමනාපා විඤ්ඤත්ති. කිමඞ්ග පන මනුස්සභූතානං.”",
+   "latin": "tesaṃ hi nāma bhikkhave tiracchānagatānaṃ pāṇānaṃ amanāpā bhavissati yācanā amanāpā viññatti. kimaṅga pana manussabhūtānaṃ.”",
+   "content_hash": "ee3889c01bfd3b238f672d01c4aa72230640f091893b378759272e86caae2337",
+   "note_refs": [
+    {
+     "ref": "p380-4",
+     "native_offset": 87,
+     "latin_offset": 101
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 380,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 9,
+   "native": "9. “භූතපුබ්බං භික්ඛවෙ අඤ්ඤතරො භික්ඛු හිමවන්තපස්සෙ විහරති අඤ්ඤතරස්මිං වනසණ්ඩෙ. තස්ස ඛො භික්ඛවෙ වනසණ්ඩස්ස අවිදූරෙ මහන්තං නින්නං පල්ලලං. අථ ඛො භික්ඛවෙ මහාසකුණසඞ්ඝො තස්මිං පල්ලලෙ දිවසං ගොචරං චරිත්වා සායං තං වනසණ්ඩං වාසාය උපගච්ඡති. අථ ඛො භික්ඛවෙ සො භික්ඛු තස්ස සකුණසඞ්ඝස්ස සද්දෙන උබ්බාළ්හො යෙනාහං තෙනුපසඞ්කමි. උපසඞ්කමිත්වා මං අභිවාදෙත්වා එකමන්තං නිසීදි. එකමන්තං නිසින්නං ඛො අහං භික්ඛවෙ තං භික්ඛුං එතදවොච “කච්චි භික්ඛු ඛමනීයං, කච්චි යාපනීයං, කච්චිසි අප්පකිලමථෙන අද්ධානං ආගතො, කුතො ච ත්වං භික්ඛු ආගච්ඡසී”ති. “ඛමනීයං භගවා යාපනීයං භගවා. අප්පකිලමථෙන චාහං භන්තෙ අද්ධානං ආගතො. අත්ථි භන්තෙ හිමවන්තපස්සෙ මහාවනසණ්ඩො. තස්ස ඛො පන භන්තෙ වනසණ්ඩස්ස අවිදූරෙ මහන්තං නින්නං පල්ලලං. අථ ඛො භන්තෙ මහාසකුණසඞ්ඝො තස්මිං පල්ලලෙ දිවසං ගොචරං චරිත්වා සායං තං වනසණ්ඩං වාසාය උපගච්ඡති. තතො අහං භගවා ආගච්ඡාමි තස්ස සකුණසඞ්ඝස්ස සද්දෙන උබ්බාළ්හො”ති. “ඉච්ඡසි පන ත්වං භික්ඛු තස්ස සකුණසඞ්ඝස්ස අනාගමන”න්ති. “ඉච්ඡාමහං භගවා තස්ස සකුණසඞ්ඝස්ස අනාගමන”න්ති. ‘තෙන හි ත්වං භික්ඛු තත්ථ ගන්ත්වා තං වනසණ්ඩං අජ්ඣොගහෙත්වා රත්තියා පඨමං යාමං තික්ඛත්තුං සද්දමනුස්සාවෙහි: “සුණන්තු මෙ භොන්තො සකුණා, යාවතිකා ඉමස්මිං වනසණ්ඩෙ වාසං උපගතා, පත්තෙන මෙ අත්ථො, එකෙකං මෙ භොන්තො පත්තං දදන්තු”ති. රත්තියා මජ්ඣිමං යාමං -පෙ- රත්තියා පච්ඡිමං යාමං තික්ඛත්තුං සද්දමනුස්සාවෙහි: “සුණන්තු මෙ භොන්තො සකුණා යාවතිකා ඉමස්මිං වනසණ්ඩෙ වාසං උපගතා, පත්තෙන මෙ අත්ථො, එකෙකං මෙ භොන්තො පත්තං දදන්තූ”ති.",
+   "latin": "9. “bhūtapubbaṃ bhikkhave aññataro bhikkhu himavantapasse viharati aññatarasmiṃ vanasaṇḍe. tassa kho bhikkhave vanasaṇḍassa avidūre mahantaṃ ninnaṃ pallalaṃ. atha kho bhikkhave mahāsakuṇasaṅgho tasmiṃ pallale divasaṃ gocaraṃ caritvā sāyaṃ taṃ vanasaṇḍaṃ vāsāya upagacchati. atha kho bhikkhave so bhikkhu tassa sakuṇasaṅghassa saddena ubbāḷho yenāhaṃ tenupasaṅkami. upasaṅkamitvā maṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinnaṃ kho ahaṃ bhikkhave taṃ bhikkhuṃ etadavoca “kacci bhikkhu khamanīyaṃ, kacci yāpanīyaṃ, kaccisi appakilamathena addhānaṃ āgato, kuto ca tvaṃ bhikkhu āgacchasī”ti. “khamanīyaṃ bhagavā yāpanīyaṃ bhagavā. appakilamathena cāhaṃ bhante addhānaṃ āgato. atthi bhante himavantapasse mahāvanasaṇḍo. tassa kho pana bhante vanasaṇḍassa avidūre mahantaṃ ninnaṃ pallalaṃ. atha kho bhante mahāsakuṇasaṅgho tasmiṃ pallale divasaṃ gocaraṃ caritvā sāyaṃ taṃ vanasaṇḍaṃ vāsāya upagacchati. tato ahaṃ bhagavā āgacchāmi tassa sakuṇasaṅghassa saddena ubbāḷho”ti. “icchasi pana tvaṃ bhikkhu tassa sakuṇasaṅghassa anāgamana”nti. “icchāmahaṃ bhagavā tassa sakuṇasaṅghassa anāgamana”nti. ‘tena hi tvaṃ bhikkhu tattha gantvā taṃ vanasaṇḍaṃ ajjhogahetvā rattiyā paṭhamaṃ yāmaṃ tikkhattuṃ saddamanussāvehi: “suṇantu me bhonto sakuṇā, yāvatikā imasmiṃ vanasaṇḍe vāsaṃ upagatā, pattena me attho, ekekaṃ me bhonto pattaṃ dadantu”ti. rattiyā majjhimaṃ yāmaṃ -pe- rattiyā pacchimaṃ yāmaṃ tikkhattuṃ saddamanussāvehi: “suṇantu me bhonto sakuṇā yāvatikā imasmiṃ vanasaṇḍe vāsaṃ upagatā, pattena me attho, ekekaṃ me bhonto pattaṃ dadantū”ti.",
+   "content_hash": "55e62741ee41aab9ad4c78a74f1ab94a61bcfd81d4dfc1d089245542a5a23d47",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 10,
+   "native": "10. අථ ඛො භික්ඛවෙ සො භික්ඛු තත්ථ ගන්ත්වා තං වනසණ්ඩං අජ්ඣොගාහෙත්වා රත්තියා පඨමං යාමං තික්ඛත්තුං සද්දමනුස්සාවෙසි: “සුණන්තු මෙ භොන්තො සකුණා යාවතිකා ඉමස්මිං වනසණ්ඩෙ වාසං උපගතා, පත්තෙන මෙ අත්ථො, එකෙකං මෙ භොන්තො පත්තං දදන්තූ”ති. රත්තියා මජ්ඣිමං යාමං -පෙ- රත්තියා පච්ඡිමං යාමං තික්ඛත්තුං සද්දමනුස්සාවෙසි: “සුණන්තු මෙ භොන්තො සකුණා යාවතිකා ඉමස්මිං වනසණ්ඩෙ වාසං උපගතා, පත්තෙන මෙ අත්ථො, එකෙකං මෙ භොන්තො පත්තං දදන්තූ”ති. අථ ඛො භික්ඛවෙ සො සකුණසඞ්ඝො භික්ඛු පත්තං යාචති, භික්ඛුස්ස පත්තෙන අත්ථො”ති. තම්හා වනසණ්ඩා පක්කාමි. තථා පක්කන්තො පක්කන්තොව අහොසි. න පුන පච්චාගඤ්ඡි. තෙසං හි නාම භික්ඛවෙ තිරච්ඡානගතානං පාණානං අමනාපා භවිස්සති යාචනා අමනාපා විඤ්ඤත්ති, කිමඞ්ග පන මනුස්සභූතානං.",
+   "latin": "10. atha kho bhikkhave so bhikkhu tattha gantvā taṃ vanasaṇḍaṃ ajjhogāhetvā rattiyā paṭhamaṃ yāmaṃ tikkhattuṃ saddamanussāvesi: “suṇantu me bhonto sakuṇā yāvatikā imasmiṃ vanasaṇḍe vāsaṃ upagatā, pattena me attho, ekekaṃ me bhonto pattaṃ dadantū”ti. rattiyā majjhimaṃ yāmaṃ -pe- rattiyā pacchimaṃ yāmaṃ tikkhattuṃ saddamanussāvesi: “suṇantu me bhonto sakuṇā yāvatikā imasmiṃ vanasaṇḍe vāsaṃ upagatā, pattena me attho, ekekaṃ me bhonto pattaṃ dadantū”ti. atha kho bhikkhave so sakuṇasaṅgho bhikkhu pattaṃ yācati, bhikkhussa pattena attho”ti. tamhā vanasaṇḍā pakkāmi. tathā pakkanto pakkantova ahosi. na puna paccāgañchi. tesaṃ hi nāma bhikkhave tiracchānagatānaṃ pāṇānaṃ amanāpā bhavissati yācanā amanāpā viññatti, kimaṅga pana manussabhūtānaṃ.",
+   "content_hash": "dadc11dbefa93f541454ad89383d6618fa99ddd1772535f372c9f2c7cddd15f1",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 11,
+   "native": "11. භූතපුබ්බං භික්ඛවෙ රට්ඨපාලස්ස කුලපුත්තස්ස පිතා රට්ඨපාලං කුලපුත්තං ගාථාය අජ්ඣභාසි.:",
+   "latin": "11. bhūtapubbaṃ bhikkhave raṭṭhapālassa kulaputtassa pitā raṭṭhapālaṃ kulaputtaṃ gāthāya ajjhabhāsi.:",
+   "content_hash": "99ee12942a6812e6acba4130f95f92c036876e58d6e7eac38bfeffca52e38f0f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      22,
+      29
+     ],
+     "latin": [
+      26,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 2
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "“අපාහං තෙ න ජානාමි රට්ඨපාල බහුජ්ජනා,\nතෙ මං සඞ්ගම්ම යාචන්ති කස්මා මං ත්වං න යාචසීති.",
+   "latin": "“apāhaṃ te na jānāmi raṭṭhapāla bahujjanā,\nte maṃ saṅgamma yācanti kasmā maṃ tvaṃ na yācasīti.",
+   "content_hash": "31d5c19aff0bf76144c9503925f9dd138085c66c3141d6a2b6957ee61ce7fc40",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 3
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "යාචකො අප්පියො හොති යාචං අදදමප්පියො,\nතස්මාහං තං න යාචාමි මා මෙ විදෙස්සනා අහූ”ති.",
+   "latin": "yācako appiyo hoti yācaṃ adadamappiyo,\ntasmāhaṃ taṃ na yācāmi mā me videssanā ahū”ti.",
+   "content_hash": "8b6edbd92790d70a28a50d494656cc0251df3d52333b1f98a9037d8c79d08766",
+   "note_refs": [
+    {
+     "ref": "p382-1",
+     "native_offset": 71,
+     "latin_offset": 77
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 12,
+   "native": "12. සො හි නාම භික්ඛවෙ රට්ඨපාලො කුලපුත්තො සකං පිතරං එවං වක්ඛති කිමඞ්ග පන ජනො ජනං. ගිහීනං හි භික්ඛවෙ දුස්සංහරානි භොගානි සම්භතානි’පි දුරනුක්ඛියානි. තත්ථ නාම තුම්හෙ මොඝපුරිසා එවං දුස්සංහරෙසු භොගෙසු සංභතෙසුපි දුරනුරක්ඛියෙසු යාචනබහුලා විඤ්ඤත්තිබහුලා විහරිස්සථ: “පුරිසං දෙථ, පුරිසත්ථකරං දෙථ, ගොණං දෙථ, සකටං දෙථ, වාසිං දෙථ, ඵරසුං දෙථ, කුඨාරිං දෙථ, කුද්දාලං දෙථ, නිඛාදනං දෙථ, වල්ලිං දෙථ, වෙළුං දෙථ, මුඤ්ජං දෙථ, බබ්බජං දෙථ, තිණං දෙථ, මත්තිකං දෙථා”ති. නෙතං, මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:”",
+   "latin": "12. so hi nāma bhikkhave raṭṭhapālo kulaputto sakaṃ pitaraṃ evaṃ vakkhati kimaṅga pana jano janaṃ. gihīnaṃ hi bhikkhave dussaṃharāni bhogāni sambhatāni’pi duranukkhiyāni. tattha nāma tumhe moghapurisā evaṃ dussaṃharesu bhogesu saṃbhatesupi duranurakkhiyesu yācanabahulā viññattibahulā viharissatha: “purisaṃ detha, purisatthakaraṃ detha, goṇaṃ detha, sakaṭaṃ detha, vāsiṃ detha, pharasuṃ detha, kuṭhāriṃ detha, kuddālaṃ detha, nikhādanaṃ detha, valliṃ detha, veḷuṃ detha, muñjaṃ detha, babbajaṃ detha, tiṇaṃ detha, mattikaṃ dethā”ti. netaṃ, moghapurisā appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:”",
+   "content_hash": "3888371f2bc1f9b70b4d2c78ee23b27e3745f79ea73cfbc915890ad13f2f6fb7",
+   "note_refs": [
+    {
+     "ref": "p382-2",
+     "native_offset": 129,
+     "latin_offset": 154
+    },
+    {
+     "ref": "p382-3",
+     "native_offset": 203,
+     "latin_offset": 239
+    },
+    {
+     "ref": "p382-4",
+     "native_offset": 321,
+     "latin_offset": 387
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සඤ්ඤාචිකාය පන භික්ඛුනා කුටිං කාරයමානෙන අස්සාමිකං අත්තුද්දෙසං පමාණිකා කාරෙතබ්බා. තත්රිදං පමාණං: දීඝසො ද්වාදසවිදත්ථියො, සුගතවිදත්ථියා තිරියං සත්තන්තරා, භික්ඛූ අභිනෙතබ්බා වත්ථුදෙසනාය. තෙහි භික්ඛූහි වත්ථුං දෙසෙතබ්බං අනාරම්භං සපරික්කමනං. සාරම්භෙ චෙ භික්ඛු වත්ථුස්මිං අපරික්කමනෙ සඤ්ඤාචිකාය කුටිං කාරෙය්ය, භික්ඛූ වා අනභිනෙය්ය වත්ථුදෙසනාය, පමාණං වා අතික්කාමෙය්ය සඞ්ඝාදිසෙසො”ති.",
+   "latin": "“saññācikāya pana bhikkhunā kuṭiṃ kārayamānena assāmikaṃ attuddesaṃ pamāṇikā kāretabbā. tatridaṃ pamāṇaṃ: dīghaso dvādasavidatthiyo, sugatavidatthiyā tiriyaṃ sattantarā, bhikkhū abhinetabbā vatthudesanāya. tehi bhikkhūhi vatthuṃ desetabbaṃ anārambhaṃ saparikkamanaṃ. sārambhe ce bhikkhu vatthusmiṃ aparikkamane saññācikāya kuṭiṃ kāreyya, bhikkhū vā anabhineyya vatthudesanāya, pamāṇaṃ vā atikkāmeyya saṅghādiseso”ti.",
+   "content_hash": "07aa60e15944683eba6b368014ed24034521f02b537172e5de37d0729f700f23",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      367
+     ],
+     "latin": [
+      0,
+      413
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 13,
+   "native": "13. සඤ්ඤාචිකා නාම: සයං යාචිත්වා පුරිසම්පි පුරිසත්ථකරම්පි ගොණම්පි සකටම්පි වාසිම්පි පරසුම්පි කුඨාරිම්පි කුද්දාලම්පි නිඛාදනම්පි වල්ලිම්පි වෙළුම්පි මුඤ්ජම්පි බබ්බජම්පි තිණම්පි මත්තිකම්පි.",
+   "latin": "13. saññācikā nāma: sayaṃ yācitvā purisampi purisatthakarampi goṇampi sakaṭampi vāsimpi parasumpi kuṭhārimpi kuddālampi nikhādanampi vallimpi veḷumpi muñjampi babbajampi tiṇampi mattikampi.",
+   "content_hash": "92d1200d0862386af1ee9e0ac8589e39d320f4b52f25d719796d82bae60cd442",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      4,
+      13
+     ],
+     "latin": [
+      4,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කුටිනාම: උල්ලිත්තා වා හොති අවලිත්තා වා උල්ලිත්තාවලිත්තා වා.",
+   "latin": "kuṭināma: ullittā vā hoti avalittā vā ullittāvalittā vā.",
+   "content_hash": "26c5e4c825f0b8bac4287e7604a5c42c29b06caf9330a6d8dfcb64bca174a984",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      4
+     ],
+     "latin": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 382,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කාරයමානෙනාති කරොන්තො වා කාරාපෙන්තො වා.",
+   "latin": "kārayamānenāti karonto vā kārāpento vā.",
+   "content_hash": "f17d0396747402a424d8b69da4e7d2fb475460575657921f0440179af40a2c50",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අස්සාමිකන්ති න අඤ්ඤො කොචි සාමිකො හොති ඉත්ථී වා පුරිසො වා ගහට්ඨො වා පබ්බජිතො වා.",
+   "latin": "assāmikanti na añño koci sāmiko hoti itthī vā puriso vā gahaṭṭho vā pabbajito vā.",
+   "content_hash": "8346df7647b273838a938bb1056bc54fe7951a9bc721ed99e105ca0f25aeeae1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අත්තුද්දෙසන්ති අත්තනො අත්ථාය.",
+   "latin": "attuddesanti attano atthāya.",
+   "content_hash": "36009fc965fe911c0ff360b13b94782ac0c1b28a84b44f196851e448e63a0529",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "පමාණිකා කාරෙතබ්බා තත්රිදං පමාණං: දීඝසො ද්වාදස විදත්ථියො සුගතවිදත්ථියා ති බාහිරිමෙන මානෙන.",
+   "latin": "pamāṇikā kāretabbā tatridaṃ pamāṇaṃ: dīghaso dvādasa vidatthiyo sugatavidatthiyā ti bāhirimena mānena.",
+   "content_hash": "7b5a66d36ce2dbe2d9fbf395d23c28e7d5532d3fb4d9f27e7588dbd1ed9b1d5f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      70
+     ],
+     "latin": [
+      0,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තිරියං සත්තන්තරා ති අබ්භන්තරිමෙන මානෙන.",
+   "latin": "tiriyaṃ sattantarā ti abbhantarimena mānena.",
+   "content_hash": "1cabd65527678fc908cb26d52da7e38dfe9acfb170afd98bd335f591a39b0af5",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      17
+     ],
+     "latin": [
+      0,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛූ අභිනෙතබ්බා වත්ථු දෙසනායාති-තෙන කුටිකාරකෙන භික්ඛුනා කුටිවත්ථුං සොධෙත්වා සඞ්ඝං උපසඞ්කමිත්වා එකංසං උත්තරාසඞ්ගං කරිත්වා වුඩ්ඪානං භික්ඛූනං පාදෙ වන්දිත්වා උක්කුටිකං නිසීදිත්වා අඤ්ජලිං පග්ගහෙත්වා එවමස්ස වචනීයො: “අහං භන්තෙ සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං. සොහං භන්තෙ සඞ්ඝං කුටිවත්ථු ඔලොකනං යාචාමී”ති. දුතියම්පි යාචිතබ්බා. තතියම්පි යාචිතබ්බො. සචෙ සබ්බො සඞ්ඝො උස්සහති කුටිවත්ථුං ඔලොකෙතුං, සබ්බෙන සඞ්ඝෙන ඔලොකෙතබ්බං. නො චෙ සබ්බො සඞ්ඝො උස්සහති කුටිවත්ථුං ඔලොකෙතුං, යෙ තත්ථ හොන්ති භික්ඛූ ව්යත්තා පටිබලා සාරම්භං අනාරම්භං සපරික්කමනං අපරික්කමනං ජානිතුං, තෙ යාචිත්වා සම්මන්නිතබ්බා. එවඤ්ච පන භික්ඛවෙ සම්මන්නිතබ්බා ව්යත්තෙන භික්ඛුනා පටිබලෙන සඞ්ඝො ඤාපෙතබ්බො:",
+   "latin": "bhikkhū abhinetabbā vatthu desanāyāti-tena kuṭikārakena bhikkhunā kuṭivatthuṃ sodhetvā saṅghaṃ upasaṅkamitvā ekaṃsaṃ uttarāsaṅgaṃ karitvā vuḍḍhānaṃ bhikkhūnaṃ pāde vanditvā ukkuṭikaṃ nisīditvā añjaliṃ paggahetvā evamassa vacanīyo: “ahaṃ bhante saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ. sohaṃ bhante saṅghaṃ kuṭivatthu olokanaṃ yācāmī”ti. dutiyampi yācitabbā. tatiyampi yācitabbo. sace sabbo saṅgho ussahati kuṭivatthuṃ oloketuṃ, sabbena saṅghena oloketabbaṃ. no ce sabbo saṅgho ussahati kuṭivatthuṃ oloketuṃ, ye tattha honti bhikkhū vyattā paṭibalā sārambhaṃ anārambhaṃ saparikkamanaṃ aparikkamanaṃ jānituṃ, te yācitvā sammannitabbā. evañca pana bhikkhave sammannitabbā vyattena bhikkhunā paṭibalena saṅgho ñāpetabbo:",
+   "content_hash": "64b04f5e10e21a28c3fe8c68816bcbc3f96500f3c826216504b92b668d403915",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      31
+     ],
+     "latin": [
+      0,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සුණාතු මෙ භන්තෙ සඞ්ඝො අයං ඉත්ථන්නාමො භික්ඛු සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං, සො සඞ්ඝං කුටිවත්ථු ඔලොකනං යාචති. යදි සඞ්ඝස්ස පත්තකල්ලං, සඞ්ඝො ඉත්ථන්නාමඤ්ච ඉත්ථන්නාමඤ්ච භික්ඛූ සම්මන්නෙය්ය ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං ඔලොකෙතුං. එසා ඤත්ති.",
+   "latin": "“suṇātu me bhante saṅgho ayaṃ itthannāmo bhikkhu saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ, so saṅghaṃ kuṭivatthu olokanaṃ yācati. yadi saṅghassa pattakallaṃ, saṅgho itthannāmañca itthannāmañca bhikkhū sammanneyya itthannāmassa bhikkhuno kuṭivatthuṃ oloketuṃ. esā ñatti.",
+   "content_hash": "b6fe539205961b7f2474e09c756d3fa050328b8e1ef4cca246ab44de5649c39b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සුණාතු මෙ භන්තෙ සඞ්ඝො. අයං ඉත්ථන්නාමො භික්ඛු සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං. සො සඞ්ඝං කුටිවත්ථු ඔලොකනං යාචති. සඞ්ඝො ඉත්ථන්නාමඤ්ච ඉත්ථන්නාමඤ්ච භික්ඛූ සම්මන්නති ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං ඔලොකෙතුං. යස්සායස්මතො ඛමති ඉත්ථන්නාමස්ස ච ඉත්ථන්නාමස්ස ච භික්ඛූනං සම්මති ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං ඔලොකෙතුං. සො තුණ්හස්ස. යස්ස නක්ඛමති, සො භාසෙය්ය.",
+   "latin": "suṇātu me bhante saṅgho. ayaṃ itthannāmo bhikkhu saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ. so saṅghaṃ kuṭivatthu olokanaṃ yācati. saṅgho itthannāmañca itthannāmañca bhikkhū sammannati itthannāmassa bhikkhuno kuṭivatthuṃ oloketuṃ. yassāyasmato khamati itthannāmassa ca itthannāmassa ca bhikkhūnaṃ sammati itthannāmassa bhikkhuno kuṭivatthuṃ oloketuṃ. so tuṇhassa. yassa nakkhamati, so bhāseyya.",
+   "content_hash": "9ca9f4f7621f5000de9cedd06468dc6d3e741037adaaf2db07a68d42de0f823b",
+   "note_refs": [
+    {
+     "ref": "p384-1",
+     "native_offset": 282,
+     "latin_offset": 311
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 384,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සම්මතා සඞ්ඝෙන ඉත්ථන්නාමො ච ඉත්ථන්නාමො ච භික්ඛූ ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං ඔලොකෙතුං. ඛමති සඞ්ඝස්ස, තස්මා තුණ්හී, එවමෙතං ධාරයාමී”ති.",
+   "latin": "sammatā saṅghena itthannāmo ca itthannāmo ca bhikkhū itthannāmassa bhikkhuno kuṭivatthuṃ oloketuṃ. khamati saṅghassa, tasmā tuṇhī, evametaṃ dhārayāmī”ti.",
+   "content_hash": "1436a1c8258060f244c2dc0437f1e09b79e5401541ca614c403b187e4e436a77",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තෙහි සම්මතෙහි භික්ඛූහි තත්ථ ගන්ත්වා කුටිවත්ථු ඔලොකෙතබ්බං සාරම්භං අනාරම්භං, සපරික්කමනං අපරික්කමනං ජානිතබ්බං. සචෙ සාරම්භං හොති අපරික්කමනං, ‘මා ඉධ කරීති වත්තබ්බො. සචෙ අනාරම්භං හොති සපරික්කමනං සඞ්ඝස්ස ආරොචෙතබ්බං අනාරම්භං සපරික්කමනන්ති. තෙන කුටිකාරකෙන භික්ඛුනා සඞ්ඝං උපසඞ්කමිත්වා එකංසං උත්තරාසඞ්ගං කරිත්වා බුඩ්ඪානං භික්ඛූනං පාදෙ වන්දිත්වා උක්කුටිකං නිසීදිත්වා අඤ්ජලිං පග්ගහෙත්වා එවමස්ස වචනීයො: “අහං භන්තෙ සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං, සොහං භන්තෙ සඞ්ඝං කුටිවත්ථුදෙසනං යාචාමී”ති. දුතියම්පි යාචිතබ්බො. තතියම්පි යාචිතබ්බො. ව්යත්තෙන භික්ඛුනා පටිබලෙන සඞ්ඝො ඤාපෙතබ්බො:",
+   "latin": "tehi sammatehi bhikkhūhi tattha gantvā kuṭivatthu oloketabbaṃ sārambhaṃ anārambhaṃ, saparikkamanaṃ aparikkamanaṃ jānitabbaṃ. sace sārambhaṃ hoti aparikkamanaṃ, ‘mā idha karīti vattabbo. sace anārambhaṃ hoti saparikkamanaṃ saṅghassa ārocetabbaṃ anārambhaṃ saparikkamananti. tena kuṭikārakena bhikkhunā saṅghaṃ upasaṅkamitvā ekaṃsaṃ uttarāsaṅgaṃ karitvā buḍḍhānaṃ bhikkhūnaṃ pāde vanditvā ukkuṭikaṃ nisīditvā añjaliṃ paggahetvā evamassa vacanīyo: “ahaṃ bhante saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ, sohaṃ bhante saṅghaṃ kuṭivatthudesanaṃ yācāmī”ti. dutiyampi yācitabbo. tatiyampi yācitabbo. vyattena bhikkhunā paṭibalena saṅgho ñāpetabbo:",
+   "content_hash": "1a511a4918178d8190a83ad34c2f7c3f45fd607c0704a8a35a01c9a3d4282065",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“සුණාතු මෙ භන්තෙ සඞ්ඝො අයං ඉත්ථන්නාමො භික්ඛු සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං, සො සඞ්ඝං කුටිවත්ථුදෙසනං යාචති. යදි සඞ්ඝස්ස පත්තකල්ලං සඞ්ඝො ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං දෙසෙය්ය. එසා ඤත්ති.",
+   "latin": "“suṇātu me bhante saṅgho ayaṃ itthannāmo bhikkhu saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ, so saṅghaṃ kuṭivatthudesanaṃ yācati. yadi saṅghassa pattakallaṃ saṅgho itthannāmassa bhikkhuno kuṭivatthuṃ deseyya. esā ñatti.",
+   "content_hash": "94fa8ec1fce3e82ea9f3ad5acd30f01d4c2bba35463d0cc066a5d286ed56df42",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සුණාතු මෙ භන්තෙ සඞ්ඝො අයං ඉත්ථන්නාමො භික්ඛු සඤ්ඤාචිකාය කුටිං කත්තුකාමො අස්සාමිකං අත්තුද්දෙසං, සො සඞ්ඝං කුටිවත්ථු දෙසනං යාචති, සඞ්ඝො ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුං දෙසෙති, යස්සායස්මතො ඛමති ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථුස්ස දෙසනා සො තුණ්හස්ස, යස්ස නක්ඛමති, සො භාසෙය්ය.",
+   "latin": "suṇātu me bhante saṅgho ayaṃ itthannāmo bhikkhu saññācikāya kuṭiṃ kattukāmo assāmikaṃ attuddesaṃ, so saṅghaṃ kuṭivatthu desanaṃ yācati, saṅgho itthannāmassa bhikkhuno kuṭivatthuṃ deseti, yassāyasmato khamati itthannāmassa bhikkhuno kuṭivatthussa desanā so tuṇhassa, yassa nakkhamati, so bhāseyya.",
+   "content_hash": "b4963040e573f02520b3c4f2b1c7f5833f03b4da55f2b60f1336c9ecd34262e5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "දෙසිතං සඞ්ඝෙන ඉත්ථන්නාමස්ස භික්ඛුනො කුටිවත්ථු. ඛමති සඞ්ඝස්ස, තස්මා තුණ්හී, එවමෙතං ධාරයාමී”ති.",
+   "latin": "desitaṃ saṅghena itthannāmassa bhikkhuno kuṭivatthu. khamati saṅghassa, tasmā tuṇhī, evametaṃ dhārayāmī”ti.",
+   "content_hash": "2efb35b082df9f6493c33933e85f3e085ac35888ababba8728a1ffbf486c58ef",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාරම්භං නාම: කිපිල්ලිකානං වා ආසයො හොති. උපචිකානං වා ආසයො හොති. උන්දූරානං වා ආසයො හොති. අහීනං වා ආසයො හොති. විච්ඡිකානං වා ආසයො හොති. සතපදීනං වා ආසයො හොති. හත්ථීනං වා ආසයො හොති. සීහානං වා ආසයො හොති. ව්යග්ඝානං වා ආසයො හොති. දීපීනං වා ආසයො හොති. අච්ඡානං වා ආසයො හොති. තරච්ඡානං වා ආසයො හොති. යෙසං කෙසඤ්චි තිරච්ඡානගතානං පාණානං ආසයො හොති. පුබ්බන්නනිස්සිතං වා හොති. අපරන්නනිස්සිතං වා හොති. අබ්භාඝාතනිස්සිතං වා හොති. ආඝාතනිස්සිතං වා හොති. සුසානනිස්සිතං වා හොති. උය්යානනිස්සිතං වා හොති. රාජවත්ථුනිස්සිතං වා හොති. හත්ථිසාලානිස්සිතං වා හොති. අස්සසාලානිස්සිතං වා හොති. බන්ධනාගාරනිස්සිතං වා හොති. පානාගාරනිස්සිතං වා හොති. සූනනිස්සිතං වා හොති. රච්ඡානිස්සිතං වා හොති. චච්චරනිස්සිතං වා හොති. සභානිස්සිතං වා හොති. සංසරණ නිස්සිතං වා හොති. එතං සාරම්භං නාම.",
+   "latin": "sārambhaṃ nāma: kipillikānaṃ vā āsayo hoti. upacikānaṃ vā āsayo hoti. undūrānaṃ vā āsayo hoti. ahīnaṃ vā āsayo hoti. vicchikānaṃ vā āsayo hoti. satapadīnaṃ vā āsayo hoti. hatthīnaṃ vā āsayo hoti. sīhānaṃ vā āsayo hoti. vyagghānaṃ vā āsayo hoti. dīpīnaṃ vā āsayo hoti. acchānaṃ vā āsayo hoti. taracchānaṃ vā āsayo hoti. yesaṃ kesañci tiracchānagatānaṃ pāṇānaṃ āsayo hoti. pubbannanissitaṃ vā hoti. aparannanissitaṃ vā hoti. abbhāghātanissitaṃ vā hoti. āghātanissitaṃ vā hoti. susānanissitaṃ vā hoti. uyyānanissitaṃ vā hoti. rājavatthunissitaṃ vā hoti. hatthisālānissitaṃ vā hoti. assasālānissitaṃ vā hoti. bandhanāgāranissitaṃ vā hoti. pānāgāranissitaṃ vā hoti. sūnanissitaṃ vā hoti. racchānissitaṃ vā hoti. caccaranissitaṃ vā hoti. sabhānissitaṃ vā hoti. saṃsaraṇa nissitaṃ vā hoti. etaṃ sārambhaṃ nāma.",
+   "content_hash": "047f850ea296501bbf3faa6b49fd7a35dcdc8ef4d90c21d67dcb5b29bad8032f",
+   "note_refs": [
+    {
+     "ref": "p386-1",
+     "native_offset": 701,
+     "latin_offset": 764
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      7
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 386,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අපරික්කමනං නාම: න සක්කා හොති යථායුත්තෙන සකටෙන අනුපරිගන්තුං, සමන්තා නිස්සෙනියා අනුපරිගන්තුං. එතං අපරික්කමනං නාම.",
+   "latin": "aparikkamanaṃ nāma: na sakkā hoti yathāyuttena sakaṭena anuparigantuṃ, samantā nisseniyā anuparigantuṃ. etaṃ aparikkamanaṃ nāma.",
+   "content_hash": "689f7b770fc70be53ac440641fc5aaa4184e4633953c589db4a28e6ca82cfb1d",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාරම්භං නාම: න කිපිල්ලිකානං වා ආසයො හොති -පෙ- න සංසරණනිස්සිතං වා හොති. එතං අනාරම්භං නාම.",
+   "latin": "anārambhaṃ nāma: na kipillikānaṃ vā āsayo hoti -pe- na saṃsaraṇanissitaṃ vā hoti. etaṃ anārambhaṃ nāma.",
+   "content_hash": "a681ec5b67dd5900a209e70a8fa48bdd64c1446b162dc9352fc1dfd8bd02bb30",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සපරික්කමනං නාම: සක්කා හොති යථා යුත්තෙන සකටෙන අනුපරිගන්තුං, සමන්තා නිස්සෙනියා අනුපරිගන්තුං, එතං සපරික්කමනං නාම.",
+   "latin": "saparikkamanaṃ nāma: sakkā hoti yathā yuttena sakaṭena anuparigantuṃ, samantā nisseniyā anuparigantuṃ, etaṃ saparikkamanaṃ nāma.",
+   "content_hash": "47521c8d472fbfc1764d30b4287e1fe8db2c7274d9e96f9620c3a8f5a4435399",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සඤ්ඤාචිකා නාම සයං යාචිත්වා පුරිසම්පි පුරිසත්ථකරම්පි -පෙ- මත්තිකම්පි.",
+   "latin": "saññācikā nāma sayaṃ yācitvā purisampi purisatthakarampi -pe- mattikampi.",
+   "content_hash": "d31209176a5fda14dcd1958bfac6141c775281a7b93e61b13b45b7261c85c2d6",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කුටි නාම: උල්ලිත්තා වා හොති වා අවලිත්තා වා උල්ලිත්තාවලිත්තා වා.",
+   "latin": "kuṭi nāma: ullittā vā hoti vā avalittā vā ullittāvalittā vā.",
+   "content_hash": "7499947ba1b9f3eff6cc82ae8e5da6294d0b5825e4a4d80f8ec684561cd233c2",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      4
+     ],
+     "latin": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කාරෙය්යාති කරොති වා කාරාපෙති වා.",
+   "latin": "kāreyyāti karoti vā kārāpeti vā.",
+   "content_hash": "625e6ad88bae47e8cd37b23527f97a56307204a75d7c1ef4951554a383cab4a1",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛූ වා අනභිනෙය්ය, වත්ථුදෙසනාය පමාණං වා අතික්කාමෙය්යාති: ඤත්තිදුතියෙන කම්මෙන කුටිවත්ථුං න දෙසාපෙත්වා ආයාමතො වා විත්ථාරතො වා අන්තමසො කෙසග්ගමත්තම්පි අතික්කාමෙත්වා කරොති වා කාරාපෙති වා පයොගෙ පයොගෙ දුක්කටං, එකං පිණ්ඩං අනාගතෙ ආපත්ති ථුල්ලච්චයස්ස; තස්මිං පිණ්ඩෙ ආගතෙ ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "bhikkhū vā anabhineyya, vatthudesanāya pamāṇaṃ vā atikkāmeyyāti: ñattidutiyena kammena kuṭivatthuṃ na desāpetvā āyāmato vā vitthārato vā antamaso kesaggamattampi atikkāmetvā karoti vā kārāpeti vā payoge payoge dukkaṭaṃ, ekaṃ piṇḍaṃ anāgate āpatti thullaccayassa; tasmiṃ piṇḍe āgate āpatti saṅghādisesassa.",
+   "content_hash": "d5a687ebeba237c7a9a334fca97e17f71a14f1a2515f04ad97e7a80f9482660f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      55
+     ],
+     "latin": [
+      0,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සඞ්ඝාදිසෙසොති -පෙ- තෙනපි වුච්චති සඞ්ඝාදිසෙසොති.",
+   "latin": "saṅghādisesoti -pe- tenapi vuccati saṅghādisesoti.",
+   "content_hash": "9dcd34ba1a9ee9677a1334821c03d3bde434e5d0483ef889b6dea76b6e4a390a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      11
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං,",
+   "latin": "1. bhikkhu kuṭiṃ karoti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ,",
+   "content_hash": "55186a03b2e215c7c576750c4b14fa7d8969c04aed860b6fcb54c548346b8c8a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං සාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ sārambhaṃ saparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa.",
+   "content_hash": "634baed72c9e866c1e6ba06f2efe575abbdf8290531e819fa06a23babefda767",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa.",
+   "content_hash": "9d91710a0c6585782a1883d61587099f07b876e083a4b344fece991707c0edc4",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "1182b7122b049ad3c32fd2227c6eac132e305fa66be80540855684bbd3bc45e6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 12
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "b399f170fc48e6b2edefc7424fe88e6b7bc58f84baa686f163f6f1e398f19f56",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "78993dd0433d57670a6925efb87f0bd3d18c3f5ddd2abc645add693a80dd5457",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "80ab85201cf01606f03288f50ea1b014727dee44b2eb32630b5e635f9874d196",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "ab599db8e03ed50fdf0610efc61a9229ee8caf688fd4db714c4e9e2bea1ab0e2",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 388,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "2fa894cbd9d80edc08ca64990416cbca421105c0c3a8cf3b0582e92e5a468f49",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණාතික්කන්තං සාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇātikkantaṃ sārambhaṃ saparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa.",
+   "content_hash": "ca5363c9738b88e4a6c22d65383341ef6ac5d2a1ecccf2c0ebec1439572fc2ff",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණාතික්කන්තං අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇātikkantaṃ anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa.",
+   "content_hash": "320d054832c29f01d45681116706f1e81125e0c607f1f66f868e09086b20931d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණාතික්කන්තං අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇātikkantaṃ anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "583d5ac69c7fc2a6229963dbde8b8f4c223f783f3e7c727d9f0181f0ffec1c6a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "a25e27ce91db9b968e6bd6972eb9de20781fe0bb4ffa52c054e3061bb7346688",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණිකං සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇikaṃ sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "c201a9ffbaf9a027f704f33808e812efcb6161d3c2ccb35b33c9291d554b558d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණිකං අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇikaṃ anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "88b4141d5196938799f093bc737b0f2c80b05828188d5e0c3e44b2009332d04c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති පමාණිකං අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "bhikkhu kuṭiṃ karoti pamāṇikaṃ anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "2259fa5344b838384ff3240040711b2d8afcfd5e782b18f035bd29393d25d6f9",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "91831651cbee7856e115c4b28603784a957a5c87005c118256004c2db63ce91d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa.",
+   "content_hash": "ccb16fcd84e72b7be1e4a98d51ba227dc9f2936f0b1c0917b26c525b0a7b5fac",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං පමාණාතික්කන්තං අනාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ pamāṇātikkantaṃ anārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa.",
+   "content_hash": "f820fc84cf364a77ab1446dc896cf199a3c7472018d07bb06a9b8103b8a7bf1a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති අදෙසිතවත්ථුකං පමාණාතික්කන්තං අනාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසානං.",
+   "latin": "bhikkhu kuṭiṃ karoti adesitavatthukaṃ pamāṇātikkantaṃ anārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesānaṃ.",
+   "content_hash": "01ec66752111b75352c5518847ab0de9adba0df372b59888f3da6a1e988ba004",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "88f02f86f7d6d6e9e6e17efdda6906fd001278965cebe67e394de328c32df67f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 12
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං පමාණිකං සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ pamāṇikaṃ sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "5b1e6a41bf9b2273a1198d5cc7a8921d291fcc56d23094a2ce83d5ae4ed46c56",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං පමාණිකං අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ pamāṇikaṃ anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa.",
+   "content_hash": "ce41c1724432900fcce2586bb2e1b53b179632a87db1db3846bd35240d556862",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 390,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු කුටිං කරොති දෙසිතවත්ථුකං පමාණිකං අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "bhikkhu kuṭiṃ karoti desitavatthukaṃ pamāṇikaṃ anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "2b363af6713393c48fd6857d5d000cd111d094bd4de0eded2765329d192dac05",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති, තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං. ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "2. bhikkhu samādisati kuṭiṃ me karothāti, tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ. āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "627e8b4af3c203ccaebbae02ed36cbadedd27d8d8f65f5602a6261300aa62ee5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති, තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "3. bhikkhu samādisati kuṭiṃ me karothāti, tassa kuṭiṃ karonti desitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "9b2f00c4d04be9a705baeba6f908b06962f4cc068a47fd5de1a4fc7e43b58770",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති. තස්ස කුටිං කරොන්ති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "4. bhikkhu samādisati kuṭiṃ me karothāti. tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "ce8a43c2b901be208e55e4584aa9ad9103eb6b3d669e56a2935517fbf0c9b494",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති, තස්ස කුටිං කරොන්ති පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "5. bhikkhu samādisati kuṭiṃ me karothāti, tassa kuṭiṃ karonti pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "bb4a5b6be81b5dfe4724f2bc7c23a95a44c91642765a119c4aeebecfc8fd2480",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 6,
+   "native": "6. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසානං.",
+   "latin": "6. bhikkhu samādisati kuṭiṃ me karothāti. tassa kuṭiṃ karonti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesānaṃ.",
+   "content_hash": "edab181db630674e387475cbcd57c363e96d538a82b1862abecbdb995ce49098",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 7,
+   "native": "7. භික්ඛු සමාදිසති කුටිං මෙ කරොථාති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "7. bhikkhu samādisati kuṭiṃ me karothāti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "ab7801efc2262eff52790445decfc8ca11e63627f129a1ac5096dc962f5b3c11",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 392,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 8,
+   "native": "8. භික්ඛු සමාදිසිත්වා පක්කමති කුටිං මෙ කරොථාති. න ච සමාදිසති දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චාති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "8. bhikkhu samādisitvā pakkamati kuṭiṃ me karothāti. na ca samādisati desitavatthukā ca hotu anārambhā ca saparikkamanā cāti. tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "081a3e2ba928e1610da17cd09a85b26884ac3937ab999af798a8b7c36febf7c1",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 9,
+   "native": "9. භික්ඛු සමාදිසිත්වා පක්කමති: “කුටිං මෙ කරොථාති. න ච සමාදිසති, දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා ච”ාති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "9. bhikkhu samādisitvā pakkamati: “kuṭiṃ me karothāti. na ca samādisati, desitavatthukā ca hotu anārambhā ca saparikkamanā ca”ාti. tassa kuṭiṃ karonti desitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "a35dfd3834eadd4b4da76ea76b3c7c27d902a745f0f1beed8a4d3ccdfe74e2fb",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 10,
+   "native": "10. භික්ඛු සමාදිසිත්වා පක්කමති “කුටිං මෙ කරොථා’ති. න ච සමාදිසති, පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "10. bhikkhu samādisitvā pakkamati “kuṭiṃ me karothā’ti. na ca samādisati, pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti saṅghādisesassa.",
+   "content_hash": "a518ece7161eca02a4105fb1eb87520df87f97c8c9ff45511cee1c8bc93d507d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 11,
+   "native": "11. භික්ඛු සමාදිසිත්වා පක්කමති “කුටිං මෙ කරොථාති න ච සමාදිසති’ පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "11. bhikkhu samādisitvā pakkamati “kuṭiṃ me karothāti na ca samādisati’ pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "f0650256bd6c71b8d96ea1c5527993aea5102cf7be271ab78738d1f6520d4581",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 12,
+   "native": "12. භික්ඛු සමාදිසිත්වා පක්කමති “කුටිං මෙ කරොථාති න ච සමාදිසති – ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසානං.",
+   "latin": "12. bhikkhu samādisitvā pakkamati “kuṭiṃ me karothāti na ca samādisati – ‘desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, āpatti dvinnaṃ saṅghādisesānaṃ.",
+   "content_hash": "cc9e4f95f56b4f0e08ea7a1fcfe5ee34abf3bb7f5b8ee9bf56ee9f601f17e919",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 13,
+   "native": "13. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. න ච සමාදිසති – ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති ද්වින්නං දුක්කටානං, -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති දුක්කටස්ස. -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "13. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. na ca samādisati – ‘desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti dvinnaṃ dukkaṭānaṃ, -pe- sārambhaṃ saparikkamanaṃ, āpatti dukkaṭassa. -pe- anārambhaṃ aparikkamanaṃ, āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "08751319b6e60ac11fbae9d0f24fc67c375bbe9730cfc84b5731dd7b8689d7ea",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 394,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 14,
+   "native": "14. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, සො සුණාති “කුටි කිර මෙ කයිරති අදෙසිතවත්ථුකා සාරම්භා අපරික්කමනා”ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො. ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. නො චෙ සාමං වා ගච්ඡෙය්ය. දූතං වා පහිණෙය්ය ආපත්ති දුක්කටස්ස.",
+   "latin": "14. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, so suṇāti “kuṭi kira me kayirati adesitavatthukā sārambhā aparikkamanā”ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo. ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. no ce sāmaṃ vā gaccheyya. dūtaṃ vā pahiṇeyya āpatti dukkaṭassa.",
+   "content_hash": "ae15efe92aeeceb187c7de70459943b1032a79826c88ab681af90b1c177b3039",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 15,
+   "native": "15. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං සපරික්කමනං. සො සුණාති කුටි කිර මෙ කයිරති අදෙසිතවත්ථුකා සාරම්භා සපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො “දෙසිතවත්ථුකා ච හොතු අනාරම්භා චා”ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "15. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ saparikkamanaṃ. so suṇāti kuṭi kira me kayirati adesitavatthukā sārambhā saparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo “desitavatthukā ca hotu anārambhā cā”ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "824305d7803778cc94b18c66a5426e808526a29df506445ebf8e864db575643f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 16,
+   "native": "16. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති සමාදිසති ච දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං අනාරම්භං අපරික්කමනං සො සුණාති ‘කුටි කිර මෙ කයිරති අදෙසිතවත්ථුකා අනාරම්භා අපරික්කමනා’ති, තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො. ‘දෙසිතවත්ථුකා ච හොතු සපරික්කමනා චා”ති, නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය ආපත්ති දුක්කටස්ස.",
+   "latin": "16. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti samādisati ca desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ anārambhaṃ aparikkamanaṃ so suṇāti ‘kuṭi kira me kayirati adesitavatthukā anārambhā aparikkamanā’ti, tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo. ‘desitavatthukā ca hotu saparikkamanā cā”ti, no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya āpatti dukkaṭassa.",
+   "content_hash": "090d93844a28a635e4edc4d7bf4e55f839ae96924cd2f66904ed2bb805f44f07",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 17,
+   "native": "17. භික්ඛු සමාදිසිත්වා පක්කමති “කුටිං මෙ කරොථා’ති. සමාදිසති ච දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං අනාරම්භං සපරික්කමනං. සො සුණාති “කුටි කිර මෙ කයිරති අදෙසිතවත්ථුකා අනාරම්භා සපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො දෙසිතවත්ථුකා හොතු’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "17. bhikkhu samādisitvā pakkamati “kuṭiṃ me karothā’ti. samādisati ca desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ anārambhaṃ saparikkamanaṃ. so suṇāti “kuṭi kira me kayirati adesitavatthukā anārambhā saparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo desitavatthukā hotu’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "9d627a39af3c04dd3739b60276ad045158434760fc513e0f089ca4b153b50d21",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 18,
+   "native": "18. භික්ඛු සමාදිසිත්වා පක්කමති කුටිං මෙ කරොථා’ති. සමාදිසති ච දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති. දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං. සො සුණාති කුටි කිර මෙ කයිරති දෙසිතවත්ථුකා සාරම්භා අපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං, දූතො වා පාහෙතබ්බො ‘අනාරම්භා ච හොතු සපරික්කමනා චා’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය. ආපත්ති දුක්කටස්ස.",
+   "latin": "18. bhikkhu samādisitvā pakkamati kuṭiṃ me karothā’ti. samādisati ca desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti. desitavatthukaṃ sārambhaṃ aparikkamanaṃ. so suṇāti kuṭi kira me kayirati desitavatthukā sārambhā aparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo ‘anārambhā ca hotu saparikkamanā cā’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya. āpatti dukkaṭassa.",
+   "content_hash": "abebab42080d7a40b6a5d8d5d54d2214fe282d690352e229f47494a616633109",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 19,
+   "native": "19. භික්ඛු සමාදිසිත්වා පක්කමති කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං සාරම්භං සපරික්කමනං. සො සුණාති “කුටි කිර මෙ කයිරති දෙසිතවත්ථුකා සාරම්භා සපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො ‘අනාරම්භා හොතූ’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "19. bhikkhu samādisitvā pakkamati kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ sārambhaṃ saparikkamanaṃ. so suṇāti “kuṭi kira me kayirati desitavatthukā sārambhā saparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo ‘anārambhā hotū’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "a2a34b5d0fe324b035af3fc91b062963dfb118f4e466df8f0cc3c517562869a5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 20,
+   "native": "20. භික්ඛු සමාදිසිත්වා පක්කමති කුටිං මෙ කරොථා’ති. සමාදිසති ච දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං අනාරම්භං අපරික්කමනං. සො සුණාති ‘කුටි කිර මෙ කයිරති දෙසිතවත්ථුකා අනාරම්භා අපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො. සපරික්කමනා හොතූ’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "20. bhikkhu samādisitvā pakkamati kuṭiṃ me karothā’ti. samādisati ca desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ anārambhaṃ aparikkamanaṃ. so suṇāti ‘kuṭi kira me kayirati desitavatthukā anārambhā aparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo. saparikkamanā hotū’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "3f80e2a770cc359004e05e025caef266cd2044c31352a5e299445830ec1e6822",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 396,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 21,
+   "native": "21. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "21. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "c2817f83618867479fb9669aa5234bb84d4bb756b862b7d19221739a2aa1f2c5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 398,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 22,
+   "native": "22. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං. සො සුණාති ‘කුටි කිර මෙ කයිරති පමාණාතික්කන්තා සාරම්භා අපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චාති -පෙ- පමාණිකා ච හොතු අනාරම්භා චාති -පෙ- පමාණිකා ච හොතු සපරික්කමනා චා’ති -පෙ- පමාණිකා හොතූ’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "22. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ. so suṇāti ‘kuṭi kira me kayirati pamāṇātikkantā sārambhā aparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo pamāṇikā ca hotu anārambhā ca saparikkamanā cāti -pe- pamāṇikā ca hotu anārambhā cāti -pe- pamāṇikā ca hotu saparikkamanā cā’ti -pe- pamāṇikā hotū’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "5f9524d9a76396103e58703486e6b4a294d3e14e64259de9f1cdab0f7f70611b",
+   "note_refs": [
+    {
+     "ref": "p398-1",
+     "native_offset": 284,
+     "latin_offset": 317
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 398,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 23,
+   "native": "23. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණිකං සාරම්භං අපරික්කමනං. සො සුණාති ‘කුටි කිර මෙ කයිරති පමාණිකා සාරම්භා අපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං දූතො වා පාහෙතබ්බො ‘අනාරම්භා ච හොතු සපරික්කමනා චා’ති -පෙ- අනාරම්භා හොතූ’ති -පෙ- සපරික්කමනා හොතූ’ති -පෙ- අනාපත්ති.",
+   "latin": "23. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇikaṃ sārambhaṃ aparikkamanaṃ. so suṇāti ‘kuṭi kira me kayirati pamāṇikā sārambhā aparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo ‘anārambhā ca hotu saparikkamanā cā’ti -pe- anārambhā hotū’ti -pe- saparikkamanā hotū’ti -pe- anāpatti.",
+   "content_hash": "0d1d39f227bea4402fcb7f83bbca00ec2aa9fe2a3f444a5946a6a41e17256b78",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 398,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 24,
+   "native": "24. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං. සො සුණාති ‘කුටි කිර මෙ කයිරති අදෙසිතවත්ථුකා පමාණාතික්කන්තා සාරම්භා අපරික්කමනා’ති තෙන භික්ඛුනා සාමං වා ගන්තබ්බං, දූතො වා පාහෙතබ්බො දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති -පෙ- ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා චා’ති -පෙ- ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච සපරික්කමනා චා’ති -පෙ- දෙසිතවත්ථුකා ච හොතු පමාණිකා චා’ති. නො චෙ සාමං වා ගච්ඡෙය්ය දූතං වා පහිණෙය්ය, ආපත්ති දුක්කටස්ස.",
+   "latin": "24. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti samādisati ca ‘desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ. so suṇāti ‘kuṭi kira me kayirati adesitavatthukā pamāṇātikkantā sārambhā aparikkamanā’ti tena bhikkhunā sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti -pe- ‘desitavatthukā ca hotu pamāṇikā ca anārambhā cā’ti -pe- ‘desitavatthukā ca hotu pamāṇikā ca saparikkamanā cā’ti -pe- desitavatthukā ca hotu pamāṇikā cā’ti. no ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa.",
+   "content_hash": "786af29b13df2756ad6132de59fe48849ba9df23e7263dc9d13c084635ec31ac",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 398,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 25,
+   "native": "25. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච – ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං. සො සුණාති ‘කුටි කිර මෙ කයිරති දෙසිතවත්ථුකා පමාණිකා සාරම්භා අපරික්කමනා’ති. තෙන භික්ඛුනා සාමං වා ගන්තබ්බං, දූතො වා පාහෙතබ්බො අනාරම්භා ච හොතු සපරික්කමනා චා’ති -පෙ- අනාරම්භා හොතූ’ති -පෙ- සපරික්කමනා හොතූ”ති -පෙ- අනාපත්ති.",
+   "latin": "25. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca – ‘desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ. so suṇāti ‘kuṭi kira me kayirati desitavatthukā pamāṇikā sārambhā aparikkamanā’ti. tena bhikkhunā sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo anārambhā ca hotu saparikkamanā cā’ti -pe- anārambhā hotū’ti -pe- saparikkamanā hotū”ti -pe- anāpatti.",
+   "content_hash": "133d8f179e440f3bd0595a019b65b80bb27eb048559e285bdc7ccfb997b380ce",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 398,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 26,
+   "native": "26. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච “දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං තිණ්ණං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස.",
+   "latin": "26. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca “desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ tiṇṇaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- anārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- anārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa.",
+   "content_hash": "2016360ed6954a51698446513a096b9600ed89069ee36c4265c9abbb06b26f76",
+   "note_refs": [
+    {
+     "ref": "p398-2",
+     "native_offset": 179,
+     "latin_offset": 206
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 400,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 27,
+   "native": "27. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "27. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "7141e3b2640f2d850d14e0f372023b32c874d86d123b7e37d5f6fd0fb9cd1c1e",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 400,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 28,
+   "native": "28. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං තිණ්ණං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරුකානං ද්වින්නං දුක්කටානං -පෙ- අනාරම්භං සපරික්කමනං ආපත්ති කාරකානං දුක්කටස්ස.",
+   "latin": "28. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ tiṇṇaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- anārambhaṃ aparikkamanaṃ, āpatti kārukānaṃ dvinnaṃ dukkaṭānaṃ -pe- anārambhaṃ saparikkamanaṃ āpatti kārakānaṃ dukkaṭassa.",
+   "content_hash": "8774eb0be0915c0201ab5483d98671809cfba0de3824028c3ee530cf57429d23",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 400,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 29,
+   "native": "29. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘පමාණිකා ච හොතු අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "29. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘pamāṇikā ca hotu anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "8da7be597b3fb34a208c43dc6c5f5d1a730c73a358211154f8daa5a603eb36e5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 400,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 30,
+   "native": "30. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා”ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං චතුන්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං තිණ්ණං දුක්කටානං -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරකානං තිණ්ණං දුක්කටානං -පෙ- අනාරම්භං සපරික්කමනං, ආපත්ති කාරුකානං ද්වින්නං දුක්කටානං.",
+   "latin": "30. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā”ti. tassa kuṭiṃ karonti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ catunnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ tiṇṇaṃ dukkaṭānaṃ -pe- anārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ tiṇṇaṃ dukkaṭānaṃ -pe- anārambhaṃ saparikkamanaṃ, āpatti kārukānaṃ dvinnaṃ dukkaṭānaṃ.",
+   "content_hash": "26513c6a518ae002ab1b7ede211a9dc195b02f0a608695334efc1b47ecc0bf78",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 400,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 31,
+   "native": "31. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. සමාදිසති ච ‘දෙසිතවත්ථුකා ච හොතු පමාණිකා ච අනාරම්භා ච සපරික්කමනා චා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං, ආපත්ති කාරකානං ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, ආපත්ති කාරකානං දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, අනාපත්ති.",
+   "latin": "31. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. samādisati ca ‘desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā’ti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, āpatti kārakānaṃ dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, anāpatti.",
+   "content_hash": "70fd6cb637c195360075d38754252c54ec5860797546146be0ecd2fcae9fb615",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 402,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 32,
+   "native": "32. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, සො චෙ විප්පකතෙ ආගච්ඡති, තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා. නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "32. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, so ce vippakate āgacchati, tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā. no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, -pe- āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, -pe- āpatti saṅghādisesassa.",
+   "content_hash": "76f642eef4f5d74c338dd1ac9845c3d6ec89fe298896a362bf053554d1466f92",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 402,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 33,
+   "native": "33. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං සාරම්භං අපරික්කමනං, සො චෙ විප්පකතෙ ආගච්ඡති. තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා. නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං -පෙ- ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, -පෙ- අනාපත්ති.",
+   "latin": "33. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti desitavatthukaṃ sārambhaṃ aparikkamanaṃ, so ce vippakate āgacchati. tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā. no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ -pe- āpatti dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, -pe- anāpatti.",
+   "content_hash": "276299fa796c6e6ca1b300bd4768f48de1c04a8d3a8472a97cb9af9da96958e7",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 402,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 34,
+   "native": "34. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, සො චෙ විප්පකතෙ ආගච්ඡති. තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා. නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, -පෙ- ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "34. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, so ce vippakate āgacchati. tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā. no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, -pe- āpatti saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, -pe- āpatti saṅghādisesassa.",
+   "content_hash": "5b1870d62a27983e4ab38119e1e5df2dbba212b9fe52e03a59b4b7a488e590fe",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 402,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 35,
+   "native": "35. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති පමාණිකං සාරම්භං අපරික්කමනං, සො චෙ විප්පකතෙ ආගච්ඡති. තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා. නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, -පෙ- ආපත්ති දුක්කටස්ස. -පෙ- අනාරම්භං සපරික්කමනං, -පෙ- අනාපත්ති.",
+   "latin": "35. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti pamāṇikaṃ sārambhaṃ aparikkamanaṃ, so ce vippakate āgacchati. tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā. no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, -pe- āpatti dukkaṭassa. -pe- anārambhaṃ saparikkamanaṃ, -pe- anāpatti.",
+   "content_hash": "8d99950d0c34feb541f041f827a83369bd5a39932e570e60b4aff57bb97cba17",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 402,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 36,
+   "native": "36. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති අදෙසිතවත්ථුකං පමාණාතික්කන්තං සාරම්භං අපරික්කමනං, සො චෙ විප්පකතෙ ආගච්ඡති. තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා . නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, -පෙ- ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසෙන දුක්කටස්ස -පෙ- අනාරම්භං සපරික්කමනං, -පෙ- ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසානං.",
+   "latin": "36. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti adesitavatthukaṃ pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, so ce vippakate āgacchati. tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā . no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti dvinnaṃ saṅghādisesena dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, -pe- āpatti dvinnaṃ saṅghādisesena dukkaṭassa -pe- anārambhaṃ saparikkamanaṃ, -pe- āpatti dvinnaṃ saṅghādisesānaṃ.",
+   "content_hash": "f7c1234e63b1816a5756b767053edeedfa1b94faa1595d39e481a0930956b6e6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 404,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 37,
+   "native": "37. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං සාරම්භං අපරික්කමනං. සො චෙ විප්පකතෙ ආගච්ඡති. තෙන භික්ඛුනා සා කුටි අඤ්ඤස්ස වා දාතබ්බා භින්දිත්වා වා පුන කාතබ්බා, නො චෙ අඤ්ඤස්ස වා දදෙය්ය භින්දිත්වා වා පුන කාරෙය්ය, ආපත්ති ද්වින්නං දුක්කටානං -පෙ- සාරම්භං සපරික්කමනං, -පෙ- ආපත්ති දුක්කටස්ස -පෙ- අනාරම්භං අපරික්කමනං, -පෙ- ආපත්ති දුක්කටස්ස. භික්ඛු සමාදිසිත්වා පක්කමති ‘කුටිං මෙ කරොථා’ති. තස්ස කුටිං කරොන්ති දෙසිතවත්ථුකං පමාණිකං අනාරම්භං සපරික්කමනං අනාපත්ති.",
+   "latin": "37. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ sārambhaṃ aparikkamanaṃ. so ce vippakate āgacchati. tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā, no ce aññassa vā dadeyya bhinditvā vā puna kāreyya, āpatti dvinnaṃ dukkaṭānaṃ -pe- sārambhaṃ saparikkamanaṃ, -pe- āpatti dukkaṭassa -pe- anārambhaṃ aparikkamanaṃ, -pe- āpatti dukkaṭassa. bhikkhu samādisitvā pakkamati ‘kuṭiṃ me karothā’ti. tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ anārambhaṃ saparikkamanaṃ anāpatti.",
+   "content_hash": "6a2c78188dac046a272cbe7569c1a253b8afa012bab92bb243e9a92f3d32ea72",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 404,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 38,
+   "native": "38. අත්තනා විප්පකතං අත්තනා පරියොසාපෙති, ආපත්ති සඞ්ඝාදිසෙසස්ස. අත්තනා විප්පකතං පරෙහි පරියොසාපෙති ආපත්ති සඞ්ඝාදිසෙසස්ස. පරෙහි විප්පකතං අත්තනා පරියොසාපෙති, ආපත්ති සඞ්ඝාදිසෙසස්ස. පරෙහි විප්පකතං පරෙහි පරියොසාපෙති ආපත්ති සඞ්ඝාදිසෙසස්ස.",
+   "latin": "38. attanā vippakataṃ attanā pariyosāpeti, āpatti saṅghādisesassa. attanā vippakataṃ parehi pariyosāpeti āpatti saṅghādisesassa. parehi vippakataṃ attanā pariyosāpeti, āpatti saṅghādisesassa. parehi vippakataṃ parehi pariyosāpeti āpatti saṅghādisesassa.",
+   "content_hash": "e3dd01873c420b18706a235b1a1408e59264364a83c8853de7a837d12a60d879",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 404,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 39,
+   "native": "39. අනාපත්ති ලෙනෙ ගුහාය තිණකුටිකාය අඤ්ඤස්සත්ථාය, වාසාගාරං ඨපෙත්වා සබ්බත්ථ, අනාපත්ති උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "39. anāpatti lene guhāya tiṇakuṭikāya aññassatthāya, vāsāgāraṃ ṭhapetvā sabbattha, anāpatti ummattakassa ādikammikassāti.",
+   "content_hash": "06266c9b710363cc6829d3b032d35dd4214baf04396bb6834232265ac412debd",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 404,
+    "entry": 3
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "කුටිකාරසික්ඛාපදං නිට්ඨිතං.",
+   "latin": "kuṭikārasikkhāpadaṃ niṭṭhitaṃ.",
+   "content_hash": "56651d34efb196da3196217eaca08005aca3d1fb9a9b5a465d525da3f77a5c9c",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "schema": 2,
+ "id": "kn-vv-2-4",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "2. 4",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_01.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "943cab0155090e3854280ab9b15821f27729908a3fda0809d0624ac32aa9e76a",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Người Nữ Dòng Hạ Tiện.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "2. 4",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "193. “Này bà lão dòng hạ tiện, bà hãy đảnh lễ các bàn chân của đức Gotama có danh tiếng. Bậc Ẩn Sĩ tối thượng đã đứng lại vì lòng thương tưởng dành cho chính bà.[4]",
+   "verse_no": 193,
+   "footnotes": [
+    4
+   ],
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "194. Bà hãy khởi tâm tịnh tín ở bậc A-la-hán như thế ấy. Hãy mau chắp tay lại đảnh lễ, mạng sống của bà là ngắn ngủi.”",
+   "verse_no": 194,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "195. Được khuyến khích bởi vị có bản thân đã được tu tập đang mang thân mạng cuối cùng, bà lão dòng hạ tiện đã đảnh lễ các bàn chân của đức Gotama có danh tiếng.",
+   "verse_no": 195,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "196. Có con bò cái đã húc chết bà lão dòng hạ tiện ấy đấy, trong khi bà đứng chắp tay, đang lễ bái đấng Toàn Giác, bậc tạo ra ánh sáng ở bóng tối.",
+   "verse_no": 196,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "197. “Thưa bậc anh hùng có đại oai lực, tôi đã đạt được thần lực của chư Thiên, tôi đi đến và đảnh lễ ngài, bậc có lậu hoặc đã được cạn kiệt, có bụi bặm đã được xa lìa, không còn dục vọng, đã ngồi cô độc một mình ở khu rừng.”",
+   "verse_no": 197,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "198. “Nàng có sắc của vàng, rực sáng, có danh tiếng lớn lao, được tô điểm nhiều màu sắc, được tháp tùng bởi đoàn tiên nữ, đã hạ xuống từ Thiên cung, hỡi nàng tiên xinh đẹp, nàng là ai mà đảnh lễ ta?”",
+   "verse_no": 198,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "199. “Thưa ngài đại đức, tôi là người nữ dòng hạ tiện đã được khích lệ bởi ngài, bởi vị anh hùng. Tôi đã đảnh lễ các bàn chân của bậc A-la-hán Gotama có danh tiếng.",
+   "verse_no": 199,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "200. Tôi đây, sau khi đảnh lễ các bàn chân, đã từ trần khỏi dòng dõi hạ tiện, tôi được tái sanh ở Thiên cung tốt đẹp về mọi phương diện, ở (khu vườn) Nandana.",
+   "verse_no": 200,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "201. Một trăm ngàn tiên nữ đứng tháp tùng. Trong số họ, tôi là người quý cao, hạng nhất về sắc đẹp, về danh tiếng, về tuổi thọ.",
+   "verse_no": 201,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "202. Thưa ngài, với nhiều việc tốt đẹp đã làm, có sự nhận biết rõ, có niệm, tôi đi đến để đảnh lễ ngài, bậc hiền trí, có lòng bi mẫn ở thế gian.”",
+   "verse_no": 202,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "203. Sau khi nói xong điều ấy, người nữ dòng hạ tiện, có sự biết ơn, có sự nhận biết việc đã làm, đã đảnh lễ các bàn chân của vị A-la-hán, rồi đã biến mất ngay tại chỗ ấy.",
+   "verse_no": 203,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "center",
+   "vi": "Thiên Cung của Người Nữ Dòng Hạ Tiện.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 4,
+   "vi": "Hai câu kệ 193, 194 là lời của ngài Mahāmoggallāna nói với bà lão dòng hạ tiện (Sđd. 105).",
+   "italic": []
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

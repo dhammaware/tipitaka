@@ -1,0 +1,147 @@
+{
+ "schema": 2,
+ "id": "kn-thag-218",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "218.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Jenta.",
+ "group_no": 6,
+ "group_title_vi": "6. NHÓM SÁU",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "218.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "423. “Tôi bị đắm say với sự kiêu hãnh về dòng dõi, về của cải và về uy quyền. Tôi đã sống, bị đắm say với sự kiêu hãnh về màu da và dáng vóc của thân hình.",
+   "verse_no": 423,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "424. Bị hủy hoại bởi sự ngã mạn quá lố, ngu dốt, bướng bỉnh, có ngọn cờ (ngã mạn) đã được dương lên, tôi đã nghĩ rằng không có cái gì bằng và hơn được bản thân tôi.",
+   "verse_no": 424,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "425. Bướng bỉnh vì ngã mạn, không có sự tôn trọng, tôi đã không đảnh lễ bất cứ người nào, dầu là mẹ, và cha, luôn cả những người khác được xem là đáng tôn kính.",
+   "verse_no": 425,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "426. Sau khi nhìn thấy đấng Hướng Đạo cao cả, bậc Điều Ngự cao quý tối thượng, tựa như mặt trời đang chói sáng, được Hội Chúng tỳ khưu tôn vinh.",
+   "verse_no": 426,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "427. Sau khi quăng bỏ ngã mạn và kiêu hãnh, với tâm ý vô cùng tịnh tín, tôi đã đê đầu đảnh lễ bậc Tối Thượng của tất cả chúng sanh.",
+   "verse_no": 427,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "428. Sự ngã mạn quá lố và sự khinh miệt đã được dứt bỏ, đã khéo được xóa sạch, bản ngã ‘tôi là’ đã được trừ tuyệt, tất cả ngã mạn các loại đã được tiêu diệt.”",
+   "verse_no": 428,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Jenta đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Jenta.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

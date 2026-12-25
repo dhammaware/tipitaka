@@ -1,0 +1,131 @@
+{
+ "schema": 2,
+ "id": "kn-vv-5-1",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "5. 1",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Thiên Cung (Vimānavatthupāḷi)",
+  "volume": "30a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30a/Vv_03.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "720f31dd51993dbb280b5b22cef1216d80adfe1abea8dfdb7108e042d44b27e9",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Thiên Cung của Thiên tử Ếch.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "B. THIÊN CUNG NAM GIỚI",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "5. PHẨM CỖ XE LỚN",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "vi": "5. 1",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "858. “Người nào, trong khi đang chói sáng nhờ vào thần lực và danh tiếng, trong khi đang làm cho khắp các phương sáng rực lên nhờ vào màu da nổi bật, mà đảnh lễ các bàn chân của Ta?”",
+   "verse_no": 858,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "859. “Trước đây, con đã là con ếch ở nước, là loài có sự kiếm ăn ở nước. Trong khi con đang lắng nghe Giáo Pháp của Ngài, có người chăn bò đã hại chết con.",
+   "verse_no": 859,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "860. Xin Ngài hãy nhìn xem thần lực và danh tiếng của con, xin Ngài hãy nhìn xem năng lực của con, và xin Ngài hãy nhìn xem màu da và sự sáng chói của con, kẻ có niềm tịnh tín ở tâm trong chốc lát.",
+   "verse_no": 860,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "861. Bạch đức Gotama, còn những người nào đã lắng nghe Giáo Pháp trong thời gian lâu dài, những người ấy đã đạt đến vị thế không bị dao động, là nơi không sầu muộn sau khi đi đến.”",
+   "verse_no": 861,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "Thiên Cung của Thiên tử Ếch.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

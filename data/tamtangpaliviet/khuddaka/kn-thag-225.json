@@ -1,0 +1,163 @@
+{
+ "schema": 2,
+ "id": "kn-thag-225",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "225.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Trưởng Lão Kệ (Theragāthāpāḷi)",
+  "volume": "31a",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/31a/Thag_02.htm",
+  "source_anchor": null,
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "773cffb86507923eb8ace66b6619f7a72ef3f767bc61f2897984264e9b93b15e",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Kệ ngôn của trưởng lão Lakuṇṭakabhaddiya.",
+ "group_no": 7,
+ "group_title_vi": "7. NHÓM BẢY",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "225.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "466. “Ở cụm rừng thuộc phần khác của khu vườn Ambāṭaka, vị Bhaddiya hiền thiện, sau khi trừ diệt tham ái luôn cả gốc rễ, tham thiền tại nơi ấy.",
+   "verse_no": 466,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "467. Nhiều người thích thú với các trống con, các đàn vīṇā, và các chập chõa, còn tôi, ở nơi gốc cây, được thích thú trong Giáo Pháp của đức Phật.",
+   "italic": [
+    "vīṇā"
+   ],
+   "verse_no": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "468. Nếu đức Phật có thể ban cho tôi ân huệ, và ân huệ ấy có thể được nhận lãnh bởi tôi, thì tôi sẽ chọn lấy cho tất cả thế gian (pháp môn) niệm thường xuyên được đặt ở thân.",
+   "verse_no": 468,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "469. Những ai đã xét đoán tôi theo hình dáng, và những ai đã đi theo tôi vì giọng nói, những người ấy, nhận chịu sự tác động bởi mong muốn và luyến ái, không nhận biết được tôi.",
+   "verse_no": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "470. Không nhận biết bên trong, và không nhìn thấy bên ngoài, kẻ ngu với sự che lấp ở xung quanh, chính kẻ ấy bị lôi cuốn theo giọng nói.",
+   "verse_no": 470,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "471. Không nhận biết bên trong, và nhìn thấy rõ bên ngoài, với sự nhìn thấy kết quả ở bên ngoài, kẻ ấy cũng bị lôi cuốn theo giọng nói.",
+   "verse_no": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "472. Nhận biết được bên trong, và nhìn thấy rõ bên ngoài, với sự nhìn thấy không bị che lấp, người ấy không bị lôi cuốn theo giọng nói.”",
+   "verse_no": 472,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Đại đức trưởng lão Lakuṇṭakabhaddiya đã nói những lời kệ như thế.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "Kệ ngôn của trưởng lão Lakuṇṭakabhaddiya.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

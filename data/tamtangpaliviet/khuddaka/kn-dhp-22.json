@@ -1,0 +1,259 @@
+{
+ "schema": 2,
+ "id": "kn-dhp-22",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "22. PHẨM ĐỊA NGỤC",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Pháp Cú (Dhammapadapāḷi)",
+  "volume": "28",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/28/Kh_02.htm",
+  "source_anchor": "22",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "3b54c15de4b265039f786e974d0b08c18597ead872fb201e01aff6335d290c4b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "22. PHẨM ĐỊA NGỤC",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "[306] 1. Kẻ có lời nói không thật đi đến địa ngục, hoặc thậm chí người nào, sau khi làm, đã nói là: ‘Tôi không làm;’ cả hai hạng người có nghiệp hạ liệt ấy, sau khi chết, là giống như nhau ở cảnh giới khác.",
+   "verse_no": 306,
+   "para_no": 1,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "[307] 2. Có nhiều kẻ, cổ quấn y casa, (hành) theo pháp ác, không tự chế ngự, những kẻ xấu xa ấy, do các nghiệp ác, bị sanh vào địa ngục.",
+   "verse_no": 307,
+   "para_no": 2,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "[308] 3. Hòn sắt, bị cháy rực tựa như ngọn lửa được ăn vào là tốt hơn so với kẻ có giới tồi, không tự chế ngự, ăn đồ ăn khất thực của xứ sở.",
+   "verse_no": 308,
+   "para_no": 3,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "[309] 4. Nam nhân phóng dật quyến rũ vợ người khác gánh chịu bốn trường hợp: nhận lãnh điều vô phước, ngủ không thoải mái, sự chê trách là thứ ba, địa ngục là thứ tư.",
+   "verse_no": 309,
+   "para_no": 4,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "verse",
+   "vi": "[310] 5. Sự nhận lãnh điều vô phước và cảnh giới tái sanh xấu xa, sự vui thích của người nam bị hoảng sợ với người nữ bị hoảng sợ là ít ỏi, và đức vua áp dụng hành phạt nặng nề; vì thế nam nhân không nên ve vãn vợ người khác.",
+   "lines": [
+    "[310] 5. Sự nhận lãnh điều vô phước và cảnh giới tái sanh xấu xa,",
+    "sự vui thích của người nam bị hoảng sợ với người nữ bị hoảng sợ là ít ỏi,",
+    "và đức vua áp dụng hành phạt nặng nề;",
+    "vì thế nam nhân không nên ve vãn vợ người khác."
+   ],
+   "verse_no": 310,
+   "para_no": 5,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "[311] 6. Giống như cọng cỏ kusa được nắm vụng về cắt đứt bàn tay (cầm nó). Cũng vậy, đời Sa-môn được duy trì cẩu thả kéo lôi (kẻ ấy) vào địa ngục.",
+   "italic": [
+    "kusa"
+   ],
+   "verse_no": 311,
+   "para_no": 6,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "[312] 7. Bất cứ hành động nào bị chểnh mảng, bất cứ hành trì nào bị nhiễm ô, (bất cứ) phạm hạnh (nào) bị ngờ vực, (các) việc ấy là không có quả báu lớn.",
+   "verse_no": 312,
+   "para_no": 7,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "[313] 8. Nếu cần phải làm (điều gì) thì nên làm điều ấy, nên ra sức cho việc ấy một cách bền bỉ, bởi vì vị xuất gia bị chểnh mảng làm khuấy động bụi bẩn còn nhiều hơn.",
+   "verse_no": 313,
+   "para_no": 8,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "[314] 9. Ác hạnh không làm thì tốt hơn, ác hạnh gây bực bội về sau này; còn thiện hạnh được làm thì tốt hơn, sau khi làm điều ấy không tiếc nuối.",
+   "verse_no": 314,
+   "para_no": 9,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "[315] 10. Giống như thành trì có vùng ven được canh phòng trong ngoài, ngươi hãy gìn giữ bản thân như vậy. Chớ để thời khắc trôi qua đối với ngươi, bởi vì những kẻ để thời khắc trôi qua than vãn khi bị đọa vào địa ngục.",
+   "verse_no": 315,
+   "para_no": 10,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "[316] 11. Xấu hổ về điều không đáng xấu hổ, không xấu hổ về điều đáng xấu hổ, các chúng sanh có sự nắm giữ tà kiến đi đến khổ cảnh.",
+   "verse_no": 316,
+   "para_no": 11,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "[317] 12. Thấy sợ hãi về điều không đáng sợ hãi, và thấy không sợ hãi về điều đáng sợ hãi, các chúng sanh có sự nắm giữ tà kiến đi đến khổ cảnh.",
+   "verse_no": 317,
+   "para_no": 12,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "[318] 13. Nghĩ là tội lỗi về điều không tội lỗi, và thấy không tội lỗi về điều tội lỗi, các chúng sanh có sự nắm giữ tà kiến đi đến khổ cảnh.",
+   "verse_no": 318,
+   "para_no": 13,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "[319] 14. Sau khi biết rằng tội lỗi là tội lỗi, và không tội lỗi là không tội lỗi, các chúng sanh có sự nắm giữ chánh kiến đi đến nhàn cảnh.",
+   "verse_no": 319,
+   "para_no": 14,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "center",
+   "vi": "Phẩm Địa Ngục là thứ hai mươi hai.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

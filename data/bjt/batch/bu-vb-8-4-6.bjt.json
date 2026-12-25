@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-4-6",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   514
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p514-1",
+   "marker": "1",
+   "page": 514,
+   "native": "ථුපකතො – මඡසං",
+   "latin": "thupakato – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 12
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 4. 6.",
+   "latin": "8. 4. 6.",
+   "content_hash": "1b0aae539b47ae09746f2eb6f358399f106ac7edc634e2bdfcd5831ffcd9ebad",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ සූපම්පි බ්යඤ්ජනම්පි ඔදනෙන පටිච්ඡාදෙන්ති භිය්යොකම්යතං උපාදාය -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū sūpampi byañjanampi odanena paṭicchādenti bhiyyokamyataṃ upādāya -pe-",
+   "content_hash": "739be15b71ea2469f14f6e161b5407056ad492f4a5318b55a3da613e0fe5b30f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 14
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සූපං වා බ්යඤ්ජනං වා ඔදනෙන පටිච්ඡාදෙස්සාමි භිය්යොකම්යතං උපාදායාති සික්ඛා කරණීයා’ති.",
+   "latin": "na sūpaṃ vā byañjanaṃ vā odanena paṭicchādessāmi bhiyyokamyataṃ upādāyāti sikkhā karaṇīyā’ti.",
+   "content_hash": "af6e4bd7ee37b070d7c07b5b8a6287aa9e6a188e4454b34d27211f03e8f74e1e",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      81
+     ],
+     "latin": [
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 15
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "න සූපං වා බ්යඤ්ජනං වා ඔදනෙන පටිච්ඡාදෙතබ්බං භිය්යොකම්යතං උපාදාය. යො අනාදරියං පටිච්ච සූපං වා බ්යඤ්ජනං වා ඔදනෙන පටිච්ඡාදෙති භිය්යොකම්යතං උපාදාය ආපත්ති දුක්කටස්ස.",
+   "latin": "na sūpaṃ vā byañjanaṃ vā odanena paṭicchādetabbaṃ bhiyyokamyataṃ upādāya. yo anādariyaṃ paṭicca sūpaṃ vā byañjanaṃ vā odanena paṭicchādeti bhiyyokamyataṃ upādāya āpatti dukkaṭassa.",
+   "content_hash": "4e13ee92aab4cf0ca3111fb5561000af0a2123aa7fc7bd6df8483a3907c675ee",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 16
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච අසතියා අජානන්තස්ස සාමිකා පටිච්ඡාදෙත්වා දෙන්ති. න භිය්යොකම්යතං උපාදාය, ආපදාසු උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca asatiyā ajānantassa sāmikā paṭicchādetvā denti. na bhiyyokamyataṃ upādāya, āpadāsu ummattakassa ādikammikassāti.",
+   "content_hash": "cea6fc34c5679774240a6b67e4d70771ad8a6b3247b58a3a3e81249489d38565",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 514,
+    "entry": 17
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "ඡට්ඨසික්ඛාපදං.",
+   "latin": "chaṭṭhasikkhāpadaṃ.",
+   "content_hash": "d01cbe6c9473b34397c482978245ec38b32eae00ff579a828d053c7a2210cf5b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

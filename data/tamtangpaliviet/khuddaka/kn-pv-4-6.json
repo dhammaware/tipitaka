@@ -1,0 +1,146 @@
+{
+ "schema": 2,
+ "id": "kn-pv-4-6",
+ "pitaka": "sutta",
+ "collection": "khuddaka",
+ "title_pali": null,
+ "title_vi": "4. 6",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Chuyện Ngạ Quỷ (Petavatthupāḷi)",
+  "volume": "30b",
+  "source_url": "https://www.tamtangpaliviet.net/VHoc/30b/Pv_02.htm",
+  "source_anchor": "03",
+  "retrieved": "2026-12-23",
+  "source_file_sha256": "59c0cbf577c60e1109c7d00b6f18c2c011d248805c7f615dc675ef40a1f5656b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Bỏ thẻ trình bày; mã số HTML đổi thành chữ Unicode; chữ Đ gõ nhầm mã (U+00D0) đổi về Đ (U+0110); khoảng trắng liền nhau gộp một dấu cách; bỏ thanh điều hướng và phần đầu trang lặp tên tập. Kệ giữ từng dòng của nguồn ở lines; vi là các dòng ấy nối bằng một dấu cách. Không sửa lời dịch; chỗ lỗi kỹ thuật đã sửa ghi ở fixes.",
+  "fixes": []
+ },
+ "closing_title_vi": "Chuyện Ngạ Quỷ Hai Người Thanh Niên là thứ sáu.",
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "4. 6",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "755. Ở sườn núi Hy-mã-lạp có thành phố tên là Sāvatthi. Tôi đã được nghe rằng: ‘Có hai thanh niên, con trai của đức vua, đã ngụ tại nơi ấy.’",
+   "verse_no": 755,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "756. Bị say đắm ở các sự ái luyến, vui thích sự khoái lạc ở các dục, tham đắm ở sự sung sướng trong hiện tại, họ đã không nhìn về tương lai.",
+   "verse_no": 756,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "757. Và họ đã chết đi, lìa bản thể nhân loại, từ nơi đây họ đã đi đến thế giới khác. Ở nơi này, trong khi không được nhìn thấy, họ kêu than về việc xấu xa đã làm của bản thân trong thời quá khứ (nói rằng):",
+   "verse_no": 757,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "758. “Hỡi ôi, khi các bậc đạo đức có nhiều, khi các vật bố thí được sẵn sàng, chúng tôi đã không thể làm chút ít việc đem lại sự an lạc cho bản thân.",
+   "verse_no": 758,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "759. Có thể có việc gì tồi tệ hơn thế ấy, là việc chúng tôi đã chết đi từ dòng dõi vua chúa rồi bị sanh vào cảnh giới ngạ quỷ, bị gánh chịu sự đói khát?”",
+   "verse_no": 759,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "760. Họ đã là những người chủ ở nơi đây, và không còn là những người chủ ở nơi khác. Lúc là loài người, họ đã được nâng cao, và (giờ đây) bị hạ thấp, họ lang thang trong sự đói khát.",
+   "verse_no": 760,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "761. Sau khi biết được điều bất lợi ấy có nguồn sanh khởi là sự say đắm quyền lực, sau khi dứt bỏ sự say đắm quyền lực, con người có thể đi đến cõi Trời; do sự tan rã của thân xác, người có trí tuệ ấy được sanh lên cõi Trời.",
+   "verse_no": 761,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "center",
+   "vi": "Chuyện Ngạ Quỷ Hai Người Thanh Niên là thứ sáu.",
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

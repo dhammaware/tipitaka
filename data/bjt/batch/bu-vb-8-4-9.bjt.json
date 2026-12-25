@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-8-4-9",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-2.json",
+  "commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+  "sha256": "cd4cc1aad409effaacc570d928aa21951016c160b1f353186d3dd1721634158b",
+  "pages": [
+   518
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 9
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "8. 4. 9.",
+   "latin": "8. 4. 9.",
+   "content_hash": "fe7be3052b50a0f7c073fa495affa45596f79d87df49f85b7234cbfea5a9916e",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සාවත්ථිනිදානං – තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ මහන්තං කබළං කරොන්ති -පෙ-",
+   "latin": "sāvatthinidānaṃ – tena kho pana samayena chabbaggiyā bhikkhū mahantaṃ kabaḷaṃ karonti -pe-",
+   "content_hash": "a93926232280e3f39322a8d612eb95b9fe07f4b150a05a8e215c2f9193452f58",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 11
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "නාතිමහන්තං කබළං කරිස්සාමීති සික්ඛා කරණීයා’ති.",
+   "latin": "nātimahantaṃ kabaḷaṃ karissāmīti sikkhā karaṇīyā’ti.",
+   "content_hash": "73a6112656e2009bcb1136c28da4c7547bcd882fbda15cb4e7922afc030ec792",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      42
+     ],
+     "latin": [
+      0,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 12
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "නාතිමහන්තො කබළො කාතබ්බො. යො අනාදරියං පටිච්ච මහන්තං කබළං කරොති ආපත්ති දුක්කටස්ස.",
+   "latin": "nātimahanto kabaḷo kātabbo. yo anādariyaṃ paṭicca mahantaṃ kabaḷaṃ karoti āpatti dukkaṭassa.",
+   "content_hash": "d021e9230cd47739e546c5e74811ae6cd52d97a9d4f565ada66615632f8c9a69",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 13
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච අසතියා අජානන්තස්ස අගිලානස්ස ඛජ්ජකෙ ඵලාඵලෙ උත්තරිභඞ්ගෙ ආපදාසු උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca asatiyā ajānantassa agilānassa khajjake phalāphale uttaribhaṅge āpadāsu ummattakassa ādikammikassāti.",
+   "content_hash": "7c5aadecc11337d095bef32d873950df495b5c35629dbd8117e8e4140c9114d5",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 518,
+    "entry": 14
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "නවමසික්ඛාපදං.",
+   "latin": "navamasikkhāpadaṃ.",
+   "content_hash": "62736512b3b4135641080c0e1e0c892fd26bf5f19ce5120d20e36eb9035dd43f",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}
