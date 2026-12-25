@@ -2,6 +2,9 @@
   // Đăng site/ lên Cloudflare Workers (lệnh đăng: npx wrangler deploy). Tên phải trùng tên Worker trên Cloudflare.
   "name": "tipitaka",
   "compatibility_date": "2026-12-01",
+  // Bản xem trước cho từng PR (lệnh dựng nhánh: npx wrangler preview).
+  "preview_urls": true,
+  "previews": {},
   "assets": {
     "directory": "./site",
     // Workers không tự tìm 404.html như Pages: thiếu dòng này thì địa chỉ sai hiện trang trắng.
