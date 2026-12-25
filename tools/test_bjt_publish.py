@@ -1,11 +1,5 @@
 # Chốt chặn công khai: chữ BJT chỉ được có ở trang của bài trong data/bjt/PUBLISH.txt, và ở trang đọc /pali/bjt/ của các bài đã nạp vào data/pali/bjt/.
 # Soi mọi tệp chữ trong site/ theo ba lớp: dấu hiệu của bộ dựng, chữ Sinhala, cụm 4 chữ liền nhau trùng với nguồn BJT.
-# Kho công khai không có HTML gốc và pdf-text.json của bản dịch ngài Indacanda: không có nguồn thô thì bỏ qua phép kiểm này.
-import os as _os, sys as _sys
-_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'tamtangpaliviet')
-if not (_os.path.isdir(_os.path.join(_DATA, 'source', 'raw')) and _os.path.exists(_os.path.join(_DATA, 'pdf-text.json'))):
-    print('BỎ QUA: kho này không có nguồn thô của bản dịch ngài Indacanda (HTML gốc, pdf-text.json)')
-    _sys.exit(0)
 import glob
 import html
 import json

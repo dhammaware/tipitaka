@@ -1,10 +1,4 @@
 # Kiểm trang cột Việt: chữ trên trang trùng từng khối trong dữ liệu (không thêm gì), chú thích đủ, noindex, liên kết nội bộ có đích.
-# Kho công khai không có HTML gốc và pdf-text.json của bản dịch ngài Indacanda: không có nguồn thô thì bỏ qua phép kiểm này.
-import os as _os, sys as _sys
-_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'tamtangpaliviet')
-if not (_os.path.isdir(_os.path.join(_DATA, 'source', 'raw')) and _os.path.exists(_os.path.join(_DATA, 'pdf-text.json'))):
-    print('BỎ QUA: kho này không có nguồn thô của bản dịch ngài Indacanda (HTML gốc, pdf-text.json)')
-    _sys.exit(0)
 import os, re, sys, json
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

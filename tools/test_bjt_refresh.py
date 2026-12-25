@@ -1,11 +1,5 @@
 # Giả lập nguồn đổi trên bản chép tạm của kho, kiểm mọi bài trong PUBLISH.txt: chỉ đổi commit, sửa một chữ, thêm một chữ,
 # thêm và bớt trong cùng khối (số chữ giữ nguyên), đổi chữ trong khối được chia hàng, mất mã mục.
-# Kho công khai không có HTML gốc và pdf-text.json của bản dịch ngài Indacanda: không có nguồn thô thì bỏ qua phép kiểm này.
-import os as _os, sys as _sys
-_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'tamtangpaliviet')
-if not (_os.path.isdir(_os.path.join(_DATA, 'source', 'raw')) and _os.path.exists(_os.path.join(_DATA, 'pdf-text.json'))):
-    print('BỎ QUA: kho này không có nguồn thô của bản dịch ngài Indacanda (HTML gốc, pdf-text.json)')
-    _sys.exit(0)
 import hashlib
 import json
 import os
