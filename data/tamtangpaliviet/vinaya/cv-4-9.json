@@ -1,0 +1,2001 @@
+{
+ "schema": 2,
+ "id": "cv-4-9",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "IV. CHƯƠNG DÀN XẾP:",
+ "chapter_no": 4,
+ "chapter_vi": "IV. CHƯƠNG DÀN XẾP:",
+ "part_no": 9,
+ "part_title_vi": "9. CÁCH GIẢI QUYẾT SỰ TRANH TỤNG:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tiểu Phẩm, tập I (Cullavaggapāḷi)",
+  "volume": 6,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_06_Cv_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   439,
+   477
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "e0b65d601a2f8a4a2de44a295ad1c1c0a32f6eb81f32d7497cd7880ffea34cc4",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "9. CÁCH GIẢI QUYẾT SỰ TRANH TỤNG:",
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "HÀNH XỬ LUẬT VỚI SỰ HIỆN DIỆN:",
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "42. Sự tranh tụng liên quan đến tranh cãi được lắng dịu bởi bao nhiêu cách dàn xếp? - Sự tranh tụng liên quan đến tranh cãi được lắng dịu bởi hai cách dàn xếp: bằng cách hành xử Luật với sự hiện diện và bằng cách thuận theo số đông.",
+   "para_no": 42,
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Nếu sự tranh tụng liên quan đến tranh cãi không đi đến một cách dàn xếp là thuận theo số đông, thì có thể được lắng dịu bằng một cách dàn xếp là cách hành xử Luật với sự hiện diện hay không? - Nên trả lời rằng: ‘Có thể.’ Như vậy là thế nào? - Trường hợp các tỳ khưu tranh cãi: ‘Đây là Pháp,’ hoặc ‘Đây không phải là Pháp,’ hoặc ‘Đây là Luật,’ hoặc ‘Đây không phải là Luật,’ hoặc ‘Điều ấy đã được đấng Thiện Thệ thuyết giảng và nói đến,’ hoặc ‘Điều ấy đã không được đấng Thiện Thệ thuyết giảng và nói đến,’ hoặc ‘Điều ấy đã được đấng Thiện Thệ thực hành,’ hoặc ‘Điều ấy đã không được đấng Thiện Thệ thực hành,’ hoặc ‘Điều ấy đã được đấng Thiện Thệ quy định,’ hoặc ‘Điều ấy đã không được đấng Thiện Thệ quy định,’ hoặc ‘Điều ấy là phạm tội,’ hoặc ‘Điều ấy là không phạm tội,’ hoặc ‘Điều ấy là tội nhẹ,’ hoặc ‘Điều ấy là tội nặng,’ hoặc ‘Tội còn dư sót,’ hoặc ‘Tội không còn dư sót,’ hoặc ‘Tội xấu xa,’ hoặc ‘Tội không xấu xa.’ Này các tỳ khưu, nếu các tỳ khưu ấy có thể giải quyết sự tranh tụng ấy, này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện.",
+   "italic": [
+    "Đây là Pháp",
+    "Đây không phải là Pháp",
+    "Đây là Luật",
+    "Đây không phải là Luật",
+    "Điều ấy đã được đấng Thiện Thệ thuyết giảng và nói đến",
+    "Điều ấy đã không được đấng Thiện Thệ thuyết giảng và nói đến",
+    "Điều ấy đã được đấng Thiện Thệ thực hành",
+    "Điều ấy đã không được đấng Thiện Thệ thực hành",
+    "Điều ấy đã được đấng Thiện Thệ quy định",
+    "Điều ấy đã không được đấng Thiện Thệ quy định",
+    "Điều ấy là phạm tội",
+    "Điều ấy là không phạm tội",
+    "Điều ấy là tội nhẹ",
+    "Điều ấy là tội nặng",
+    "Tội còn dư sót",
+    "Tội không còn dư sót",
+    "Tội xấu xa",
+    "Tội không xấu xa"
+   ],
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "43. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự.",
+   "para_no": 43,
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của hội chúng là gì? - Các tỳ khưu theo số lượng cần thiết cho hành sự đã đi đến, sự tùy thuận của các vị xứng đáng gởi sự tùy thuận đã được đem lại, các vị hiện diện không phản đối; ở đây, điều ấy là sự hiện diện của hội chúng.",
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của Pháp, sự hiện diện của Luật là gì? - Với Pháp nào, với Luật nào, với lời giảng dạy nào của bậc Đạo Sư, sự tranh tụng ấy được giải quyết; ở đây, điều ấy là sự hiện diện của Pháp, là sự hiện diện của Luật.",
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của nhân sự là gì? - Vị tranh cãi, vị tranh cãi với vị ấy, cả hai phe đối địch với nhau đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự.",
+   "pdf_page": 439,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu ấy không thể giải quyết sự tranh tụng ấy tại trú xứ ấy, này các tỳ khưu, các tỳ khưu ấy nên đi đến trú xứ có nhiều tỳ khưu hơn. Này các tỳ khưu, trong lúc đang đi trên đường đến trú xứ kia, nếu các tỳ khưu ấy có thể giải quyết sự tranh tụng ấy; này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự.",
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "44. Và ở đây, sự hiện diện của hội chúng là gì? - Các tỳ khưu theo số lượng cần thiết cho hành sự đã đi đến, sự tùy thuận của các vị xứng đáng gởi sự tùy thuận đã được đem lại, các vị hiện diện không phản đối; ở đây, điều ấy là sự hiện diện của hội chúng.",
+   "para_no": 44,
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của Pháp, sự hiện diện của Luật là gì? - Với Pháp nào, với Luật nào, với lời giảng dạy nào của bậc Đạo Sư sự tranh tụng ấy được giải quyết; ở đây, điều ấy là sự hiện diện của Pháp, là sự hiện diện của Luật.",
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của nhân sự là gì? - Vị tranh cãi, vị tranh cãi với vị ấy, cả hai phe đối địch với nhau đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự. Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu ấy trong lúc đang đi trên đường đến trú xứ kia, không thể giải quyết sự tranh tụng ấy; này các tỳ khưu, sau khi đi đến trú xứ kia, các tỳ khưu ấy nên nói các tỳ khưu thường trú như vầy: ‘Này các đại đức, sự tranh tụng này đã sanh khởi như vầy, đã diễn tiến như vầy, lành thay xin các đại đức hãy giải quyết sự tranh tụng này theo Pháp theo Luật theo lời dạy của bậc Đạo sư; như thế sự tranh tụng này có thể đã được giải quyết tốt đẹp.’",
+   "pdf_page": 441,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu thường trú thâm niên hơn và các tỳ khưu đi đến là kém thâm niên, này các tỳ khưu, các tỳ khưu thường trú nên nói với các tỳ khưu đi đến như vầy: ‘Này các đại đức, các vị hãy sang một bên trong chốc lát để chúng tôi còn hội ý.’ Này các tỳ khưu, nếu các tỳ khưu thường trú kém thâm niên và các tỳ khưu đi đến là thâm niên hơn, này các tỳ khưu, các tỳ khưu thường trú nên nói với các tỳ khưu đi đến như vầy: ‘Này các đại đức, chính vì điều ấy xin các vị hãy chờ tại đây trong chốc lát để chúng tôi còn hội ý.’",
+   "pdf_page": 443,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "45. Này các tỳ khưu, nếu các tỳ khưu thường trú trong lúc hội ý khởi lên như vầy: ‘Chúng ta không thể giải quyết sự tranh tụng này theo Pháp theo Luật theo lời dạy của bậc Đạo sư được,’ các tỳ khưu thường trú không nên nhận lãnh sự tranh tụng ấy.",
+   "para_no": 45,
+   "pdf_page": 443,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu thường trú trong lúc hội ý khởi lên như vầy: ‘Chúng ta có thể giải quyết sự tranh tụng này theo Pháp theo Luật theo lời dạy của bậc Đạo sư;’ này các tỳ khưu, các tỳ khưu thường trú ấy nên nói với các tỳ khưu đi đến như vầy: ‘Này các đại đức, nếu các vị trình bày cho chúng tôi sự tranh tụng này đã sanh khởi như thế nào đã diễn tiến như thế nào, chúng tôi sẽ giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư theo cách sẽ được giải quyết tốt đẹp; như vậy chúng tôi sẽ nhận lãnh sự tranh tụng này. Này các đại đức, nếu các vị không trình bày cho chúng tôi sự tranh tụng này đã sanh khởi như thế nào đã diễn tiến như thế nào, chúng tôi sẽ giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư theo cách sẽ không đã được giải quyết tốt đẹp; như vậy chúng tôi sẽ không nhận lãnh sự tranh tụng này.’ Này các tỳ khưu, sau khi xem xét kỹ lưỡng như vậy, các tỳ khưu thường trú nên nhận lãnh sự tranh tụng ấy.",
+   "pdf_page": 443,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "46. Này các tỳ khưu, các tỳ khưu đi đến ấy nên nói với các tỳ khưu thường trú như vầy: ‘Chúng tôi sẽ trình bày cho các đại đức sự tranh tụng này đã sanh khởi như thế nào đã diễn tiến như thế nào. Nếu các đại đức có thể giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư trong khoảng thời gian chừng này hoặc chừng này, như thế (sự tranh tụng) sẽ được giải quyết tốt đẹp; như vậy, chúng tôi sẽ giao phó sự tranh tụng này cho các đại đức. Nếu các đại đức không thể giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư trong khoảng thời gian chừng này hoặc chừng này, như thế (sự tranh tụng) sẽ không đã được giải quyết tốt đẹp; như vậy, chúng tôi sẽ không giao phó sự tranh tụng này cho các đại đức, chính chúng tôi sẽ là người chủ trì sự tranh tụng này.’",
+   "para_no": 46,
+   "pdf_page": 443,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, sau khi xem xét kỹ lưỡng như vậy, các tỳ khưu đi đến nên giao phó sự tranh tụng ấy cho các tỳ khưu thường trú. Này các tỳ khưu, nếu các tỳ khưu ấy có thể giải quyết sự tranh tụng ấy, này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết.",
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "center",
+   "vi": "CÁCH GIẢI QUYẾT THEO LỐI ĐẠI BIỂU:",
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "47. Này các tỳ khưu, trong khi các tỳ khưu ấy phán xét sự tranh tụng ấy, nếu các lời bàn cãi vô bổ được sanh khởi và không lời phát biểu nào có ý nghĩa; này các tỳ khưu, ta cho phép giải quyết sự tranh tụng như thế ấy theo lối đại biểu.",
+   "para_no": 47,
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Theo lối đại biểu, cần chỉ định vị tỳ khưu có được mười yếu tố: Là vị có giới hạnh, sống thu thúc theo sự thu thúc của giới bổn Pātimokkha, thành tựu về hạnh kiểm và chốn đi lại, thấy được sự nguy hiểm trong những tội lỗi nhỏ nhặt, thọ trì và thực hành theo các điều học; là vị nghe nhiều, nắm giữ và tích lũy các điều đã được nghe, các pháp nào là tốt đẹp phần đầu, tốt đẹp phần giữa, tốt đẹp phần cuối, thành tựu về ý nghĩa, thành tựu về văn tự, giảng giải về Phạm hạnh thanh tịnh một cách trọn vẹn và đầy đủ; các pháp có hình thức như thế được (vị ấy) nghe nhiều, ghi nhớ, ôn đọc ra lời, dùng trí quán sát, dùng tri kiến phân tích; cả hai bộ giới bổn Pātimokkha đã khéo được truyền thừa với chi tiết đến vị ấy, khéo được phân tích, khéo được ứng dụng, khéo được xác định theo từng điều học, theo từng từ ngữ; là vị tinh xảo về Luật không có bối rối; là vị có năng lực làm cho cả hai phe đối địch với nhau hiểu biết được, làm cho suy nghĩ lại, làm cho suy tư, làm cho thấy được, và làm cho hoan hỷ; khéo léo giải quyết sự sanh khởi của cuộc tranh tụng; vị hiểu biết sự tranh tụng; hiểu biết nguyên cớ của cuộc tranh tụng; hiểu biết sự chấm dứt của cuộc tranh tụng; hiểu biết đường lối thực hành để chấm dứt cuộc tranh tụng. Này các tỳ khưu, ta cho phép chỉ định theo lối đại biểu vị tỳ khưu có được mười yếu tố này.",
+   "italic": [
+    "Pātimokkha",
+    "Pātimokkha"
+   ],
+   "pdf_page": 445,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, nên chỉ định như vầy: Trước hết, vị tỳ khưu cần được yêu cầu; sau khi yêu cầu, hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Trong khi chúng ta phán xét sự tranh tụng này, các lời bàn cãi vô bổ được sanh khởi và không lời phát biểu nào có ý nghĩa. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên chỉ định vị tỳ khưu tên (như vầy) và tên (như vầy) để giải quyết sự tranh tụng này theo lối đại biểu. Đây là lời đề nghị.",
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Trong khi chúng ta phán xét sự tranh tụng này, các lời bàn cãi vô bổ được sanh khởi và không lời phát biểu nào có ý nghĩa. Hội chúng chỉ định vị tỳ khưu tên (như vầy) và tên (như vầy) để giải quyết sự tranh tụng này theo lối đại biểu. Đại đức nào đồng ý việc chỉ định vị tỳ khưu tên (như vầy) và tên (như vầy) để giải quyết sự tranh tụng này theo lối đại biểu xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Vị tỳ khưu tên (như vầy) và tên (như vầy) đã được hội chúng chỉ định để giải quyết sự tranh tụng này theo lối đại biểu. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu ấy có thể giải quyết sự tranh tụng ấy theo lối đại biểu, này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật. ―(như trên)― Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, trong khi các tỳ khưu ấy đang phán xét sự tranh tụng ấy, nếu ở đó, có vị tỳ khưu là Pháp sư nhưng vị ấy là không được truyền thừa về Kinh điển, về sự phân tích giới bổn, vị ấy trong khi không xem xét ý nghĩa lại phủ nhận ý nghĩa ẩn sau các văn tự. Các tỳ khưu ấy cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 447,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "‘Bạch chư đại đức, xin hãy lắng nghe tôi. Vị tỳ khưu tên (như vầy) là Pháp sư nhưng vị ấy là không được truyền thừa về Kinh điển, về sự phân tích giới bổn, vị ấy trong khi không xem xét ý nghĩa lại phủ nhận ý nghĩa ẩn sau các văn tự. Nếu là thời điểm thích hợp cho chư đại đức, chúng ta nên loại ra vị tỳ khưu tên (như vầy) và những người còn lại (chúng ta) sẽ giải quyết sự tranh tụng này.’",
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu ấy sau khi loại vị tỳ khưu ấy ra có thể giải quyết sự tranh tụng ấy; này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, trong khi các vị tỳ khưu ấy đang phán xét sự tranh tụng ấy, nếu ở đó, có vị tỳ khưu là Pháp sư bởi vì vị ấy là được truyền thừa về Kinh điển (nhưng) thiếu về sự phân tích giới bổn, vị ấy trong khi không xem xét ý nghĩa lại phủ nhận ý nghĩa ẩn sau các văn tự. Các tỳ khưu ấy cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "‘Bạch chư đại đức, xin hãy lắng nghe tôi. Vị tỳ khưu tên (như vầy) là Pháp sư bởi vì vị ấy là được truyền thừa về Kinh điển (nhưng) thiếu về sự phân tích giới bổn, vị ấy trong khi không xem xét ý nghĩa lại phủ nhận ý nghĩa ẩn sau các văn tự. Nếu là thời điểm thích hợp cho chư đại đức, chúng ta nên loại ra vị tỳ khưu tên (như vầy) và những người còn lại (chúng ta) sẽ giải quyết sự tranh tụng này.’",
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu các tỳ khưu ấy sau khi loại vị tỳ khưu ấy ra có thể giải quyết sự tranh tụng ấy; này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 449,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "center",
+   "vi": "CÁCH HÀNH XỬ LUẬT THUẬN THEO SỐ ĐÔNG:",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "48. Này các tỳ khưu, nếu các tỳ khưu ấy không thể giải quyết sự tranh tụng ấy theo lối đại biểu, này các tỳ khưu, các tỳ khưu ấy nên giao lại sự tranh tụng ấy cho hội chúng: - ‘Bạch các ngài, chúng tôi không thể giải quyết sự tranh tụng này theo lối đại biểu. Hãy để hội chúng giải quyết sự tranh tụng này.’ Này các tỳ khưu, ta cho phép giải quyết thuận theo số đông sự tranh tụng có hình thức như thế.",
+   "para_no": 48,
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Cần chỉ định vị phân phát thẻ là vị tỳ khưu có năm yếu tố: Vị không thể bị chi phối bởi sự ưa thích, không thể bị chi phối bởi sự sân hận, không thể bị chi phối bởi sự si mê, không thể bị chi phối bởi sự sợ hãi, và vị biết (thẻ) đã được nhận hay chưa được nhận. ―(như trên)― Và này các tỳ khưu, nên chỉ định như vầy: Trước hết, vị tỳ khưu cần được yêu cầu. Sau khi yêu cầu, hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên chỉ định vị tỳ khưu tên (như vầy) là vị phân phát thẻ. Đây là lời đề nghị.",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Hội chúng chỉ định tỳ khưu tên (như vầy) là vị phân phát thẻ. Đại đức nào đồng ý việc chỉ định tỳ khưu tên (như vầy) là vị phân phát thẻ xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "Tỳ khưu tên (như vầy) đã được hội chúng chỉ định là vị phân phát thẻ. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Vị tỳ khưu phân phát thẻ ấy nên phân phát các thẻ. (Trường hợp) các tỳ khưu là các vị nói đúng Pháp có (số lượng) nhiều hơn nói (nên giải quyết) như thế nào, thì sự tranh tụng ấy nên được giải quyết như thế ấy. Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và thuận theo số đông. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. Và ở đây, sự hiện diện của hội chúng là gì? - Các tỳ khưu theo số lượng cần thiết cho hành sự đã đi đến, sự tùy thuận của các vị xứng đáng gởi sự tùy thuận đã được đem lại, các vị hiện diện không phản đối; ở đây, điều ấy là sự hiện diện của hội chúng.",
+   "pdf_page": 451,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của Pháp, sự hiện diện của Luật là gì? - Với Pháp nào, với Luật nào, với lời giảng dạy nào của bậc Đạo Sư sự tranh tụng ấy được giải quyết; ở đây điều ấy là sự hiện diện của Pháp, là sự hiện diện của Luật.",
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của nhân sự là gì? - Vị tranh cãi, vị tranh cãi với vị ấy, cả hai phe đối địch với nhau đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự.",
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "Và ở đây, điều gì là liên quan đến thuận theo số đông? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự thuận theo số đông; ở đây điều ấy là liên quan đến thuận theo số đông.",
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.”",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "center",
+   "vi": "BA CÁCH PHÂN PHÁT THẺ:",
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "49. Vào lúc bấy giờ, ở Sāvatthi có sự tranh tụng đã xảy ra như vầy, đã sanh khởi như vầy. Khi ấy, các vị tỳ khưu ấy không hài lòng với lối giải quyết tranh tụng của hội chúng ở Sāvatthi và đã nghe rằng: “Nghe nói ở trú xứ kia có nhiều trưởng lão cư ngụ là các vị nghe nhiều, kinh điển được truyền thừa, rành rẽ về Pháp, rành rẽ về Luật, rành rẽ về các đầu đề, là các bậc sáng trí, có khả năng, thông minh, khiêm nhường, có hối hận, ưa thích sự học tập. Nếu các trưởng lão ấy có thể giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư, như vậy sự tranh tụng này sẽ được giải quyết tốt đẹp.” Sau đó, các tỳ khưu ấy đã đi đến trú xứ ấy và đã nói với các trưởng lão ấy điều này: - “Thưa các ngài, sự tranh tụng này đã sanh khởi như vầy, đã diễn tiến như vầy. Thưa các ngài, lành thay các trưởng lão hãy giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư, như vậy sự tranh tụng này sẽ được giải quyết tốt đẹp.”",
+   "para_no": 49,
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "50. Khi ấy, các trưởng lão ấy (nghĩ rằng): ‘Sự tranh tụng đã được hội chúng ở Sāvatthi giải quyết như thế ấy là đã được giải quyết tốt đẹp’ rồi đã giải quyết sự tranh tụng ấy như thế.",
+   "para_no": 50,
+   "pdf_page": 453,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "Sau đó, các tỳ khưu ấy không hài lòng với lối giải quyết tranh tụng của hội chúng ở Sāvatthi, không hài lòng với lối giải quyết tranh tụng của nhiều vị trưởng lão và đã nghe rằng: “Nghe nói ở trú xứ kia có ba vị trưởng lão cư ngụ―(như trên)―có hai vị trưởng lão cư ngụ―(như trên)― có một vị trưởng lão cư ngụ là vị nghe nhiều, kinh điển được truyền thừa, rành rẽ về Pháp, rành rẽ về Luật, rành rẽ về các đầu đề, sáng trí, có khả năng, thông minh, khiêm nhường, có hối hận, ưa thích sự học tập. Nếu trưởng lão ấy có thể giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư, như vậy sự tranh tụng này sẽ được giải quyết tốt đẹp.”",
+   "pdf_page": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "51. Sau đó, các tỳ khưu ấy đã đi đến trú xứ ấy và đã nói với vị trưởng lão ấy điều này: - “Thưa ngài, sự tranh tụng này đã sanh khởi như vầy, đã diễn tiến như vầy. Thưa ngài, lành thay ngài trưởng lão hãy giải quyết sự tranh tụng này theo Pháp, theo Luật, theo lời dạy của bậc Đạo sư, như thế sự tranh tụng này sẽ được giải quyết tốt đẹp.”",
+   "para_no": 51,
+   "pdf_page": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "Khi ấy, vị trưởng lão ấy (nghĩ rằng): ‘Sự tranh tụng đã được hội chúng ở Sāvatthi giải quyết như thế ấy, sự tranh tụng đã được nhiều vị trưởng lão giải quyết như thế ấy, sự tranh tụng đã được ba vị trưởng lão giải quyết như thế ấy, sự tranh tụng đã được hai vị trưởng lão giải quyết như thế ấy là đã được giải quyết tốt đẹp,’ rồi đã giải quyết sự tranh tụng ấy như thế.",
+   "pdf_page": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "52. Sau đó, các tỳ khưu ấy không hài lòng với lối giải quyết tranh tụng của hội chúng ở Sāvatthi, không hài lòng với lối giải quyết tranh tụng của nhiều vị trưởng lão, không hài lòng với lối giải quyết tranh tụng của ba vị trưởng lão, không hài lòng với lối giải quyết tranh tụng của hai vị trưởng lão, không hài lòng với lối giải quyết tranh tụng của một vị trưởng lão nên đã đi đến gặp đức Thế Tôn, sau khi đến đã trình sự việc ấy lên đức Thế Tôn. Đức Thế Tôn đã nói điều này:",
+   "para_no": 52,
+   "pdf_page": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "- “Này các tỳ khưu, sự tranh tụng này đã được dứt điểm, đã được yên lặng, và đã được giải quyết, đã được giải quyết tốt đẹp. Này các tỳ khưu, vì sự nhận thức rõ ràng của các tỳ khưu ấy, ta cho phép ba cách phân phát thẻ: lối kín đáo, sự nói nhỏ vào tai, lối công khai.”",
+   "pdf_page": 455,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, thế nào là cách phân phát thẻ theo lối kín đáo? - Vị tỳ khưu phân phát thẻ nên làm các thẻ khác nhau rồi đi đến gặp từng vị tỳ khưu một và nên nói như vầy: ‘Thẻ này là cho vị nói như vầy, thẻ này là cho vị nói như kia. Đại đức thích cái nào thì nhận cái ấy.’ Khi giao nên nói rằng: ‘Và chớ cho bất cứ ai thấy.’ Nếu vị ấy biết rằng: ‘Các vị nói sai Pháp là nhiều hơn,’ nên thâu hồi lại (nói rằng): ‘(Các thẻ) bị lấy lầm lẫn.’ Nếu vị ấy biết rằng: ‘Các vị nói đúng Pháp là nhiều hơn,’ nên công bố rằng: ‘(Các thẻ) được nhận lấy tốt đẹp.’ Này các tỳ khưu, như vậy là cách phân phát thẻ theo lối kín đáo.",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, thế nào là cách phân phát thẻ với sự nói nhỏ vào tai? - Vị tỳ khưu phân phát thẻ nên nói vào tai của từng vị tỳ khưu một rằng: ‘Thẻ này là cho vị nói như vầy, thẻ này là cho vị nói như kia. Đại đức thích cái nào thì nhận cái ấy.’ Khi giao nên nói rằng: ‘Và chớ nói cho bất cứ ai.’ Nếu vị ấy biết rằng: ‘Các vị nói sai Pháp là nhiều hơn,’ nên thâu hồi lại (nói rằng): ‘(Các thẻ) bị lấy lầm lẫn.’ Nếu vị ấy biết rằng: ‘Các vị nói đúng Pháp là nhiều hơn,’ nên công bố rằng: ‘(Các thẻ) được nhận lấy tốt đẹp.’ Này các tỳ khưu, như vậy là cách phân phát thẻ với sự nói nhỏ vào tai.",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, thế nào là cách phân phát thẻ theo lối công khai? - Nếu vị ấy biết rằng: ‘Các vị nói đúng Pháp là nhiều hơn,’ chính nhờ vào sự quả quyết nên phân phát (thẻ) bằng cách phân phát thẻ theo lối công khai. Này các tỳ khưu, như vậy là cách phân phát thẻ theo lối công khai.",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, đây là ba cách phân phát thẻ.”",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "center",
+   "vi": "HÀNH XỬ LUẬT BẰNG SỰ GHI NHỚ:",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "53. Sự tranh tụng liên quan đến khiển trách được lắng dịu bởi bao nhiêu cách dàn xếp? - Sự tranh tụng liên quan đến khiển trách được lắng dịu bởi bốn cách dàn xếp: bằng cách hành xử Luật với sự hiện diện, bằng cách hành xử Luật bằng sự ghi nhớ, bằng cách hành xử Luật khi không điên cuồng, và theo tội của vị ấy.",
+   "para_no": 53,
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "Nếu sự tranh tụng liên quan đến khiển trách không đi đến hai cách dàn xếp là cách hành xử Luật khi không điên cuồng và theo tội của vị ấy thì có thể được lắng dịu bằng hai cách dàn xếp là cách hành xử Luật với sự hiện diện và cách hành xử Luật bằng sự ghi nhớ hay không? - Nên trả lời rằng: ‘Có thể.’",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "Như vậy là thế nào? - Trường hợp các tỳ khưu bôi nhọ vị tỳ khưu với sự hư hỏng về giới không có nguyên cớ. Này các tỳ khưu, đối với vị tỳ khưu được thành tựu đầy đủ về sự ghi nhớ, cách hành xử Luật bằng sự ghi nhớ nên được ban cho.",
+   "pdf_page": 457,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, nên ban cho như vầy: Này các tỳ khưu, vị tỳ khưu ấy nên đi đến hội chúng, đắp thượng y một bên vai, rồi ngồi chồm hổm, chắp tay lại, và nên nói như vầy: ‘Bạch các ngài, các tỳ khưu bôi nhọ tôi với sự hư hỏng về giới không có nguyên cớ. Bạch các ngài, là người được thành tựu đầy đủ về sự ghi nhớ, tôi đây thỉnh cầu hội chúng cách hành xử Luật bằng sự ghi nhớ.’ Nên thỉnh cầu đến lần thứ nhì. Nên thỉnh cầu đến lần thứ ba.",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "Hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Các tỳ khưu bôi nhọ vị tỳ khưu tên (như vầy) với sự hư hỏng về giới không có nguyên cớ. Là người được thành tựu đầy đủ về sự ghi nhớ, vị ấy thỉnh cầu hội chúng cách hành xử Luật bằng sự ghi nhớ. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên ban cho cách hành xử Luật bằng sự ghi nhớ đến vị tỳ khưu tên (như vầy), là người thành tựu đầy đủ về sự ghi nhớ. Đây là lời đề nghị.",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Các tỳ khưu bôi nhọ vị tỳ khưu tên (như vầy) với sự hư hỏng về giới không có nguyên cớ. Là người thành tựu đầy đủ về sự ghi nhớ, vị ấy thỉnh cầu hội chúng cách hành xử Luật bằng sự ghi nhớ. Hội chúng ban cho cách hành xử Luật bằng sự ghi nhớ đến vị tỳ khưu tên (như vầy) là người thành tựu đầy đủ về sự ghi nhớ. Đại đức nào đồng ý việc ban cho cách hành xử Luật bằng sự ghi nhớ đến vị tỳ khưu tên (như vầy) là người thành tựu đầy đủ về sự ghi nhớ xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ nhì. ―(như trên)―",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ ba. ―(như trên)―",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "Cách hành xử Luật bằng sự ghi nhớ đã được hội chúng ban cho vị tỳ khưu tên (như vầy) là người thành tựu đầy đủ về sự ghi nhớ. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và cách hành xử Luật bằng sự ghi nhớ. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Và ở đây, sự hiện diện của nhân sự là gì? - Vị khiển trách và vị bị vị ấy khiển trách, cả hai phe đối địch với nhau đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự. Và ở đây, điều gì là ở trong cách hành xử Luật bằng sự ghi nhớ? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự hành xử Luật bằng sự ghi nhớ; ở đây điều ấy là ở trong cách hành xử Luật bằng sự ghi nhớ. Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 459,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "center",
+   "vi": "HÀNH XỬ LUẬT KHI KHÔNG ĐIÊN CUỒNG:",
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "54. Nếu sự tranh tụng liên quan đến khiển trách không đi đến hai cách dàn xếp là cách hành xử Luật bằng sự ghi nhớ và theo tội của vị ấy thì có thể được lắng dịu bằng hai cách dàn xếp là cách hành xử Luật với sự hiện diện và cách hành xử Luật khi không điên cuồng hay không? - Nên trả lời rằng: ‘Có thể.’",
+   "para_no": 54,
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "Như vậy là thế nào? - Trường hợp vị tỳ khưu bị điên, bị thay đổi tâm tính. Nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành bởi vị ấy khi bị điên, bị thay đổi tâm tính. Các tỳ khưu buộc tội vị ấy với tội đã được thực hiện khi bị điên, bị thay đổi tâm tính: ‘Vị đại đức có nhớ là đã phạm tội như thế này không?’ Vị ấy nói như vầy: ‘Này các đại đức, tôi đã bị điên, đã bị thay đổi tâm tính. Nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành bởi tôi đây khi bị điên, bị thay đổi tâm tính. Tôi không nhớ được điều ấy. Điều ấy đã được làm bởi tôi khi bị điên cuồng.’ Mặc dầu được vị ấy nói như vậy, các vị vẫn khiển trách rằng: ‘Vị đại đức có nhớ là đã phạm tội như thế này không?’ Này các tỳ khưu, nên ban cho cách hành xử Luật khi không điên cuồng đến vị tỳ khưu ấy khi không bị điên cuồng.",
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, nên ban cho như vầy: Này các tỳ khưu, vị tỳ khưu ấy nên đi đến hội chúng, đắp thượng y một bên vai, đảnh lễ ở bàn chân các tỳ khưu trưởng thượng, rồi ngồi chồm hổm, chắp tay lại, và nên nói như vầy:",
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "“Bạch các ngài, tôi đã bị điên, đã bị thay đổi tâm tính. Nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành bởi tôi đây khi bị điên, bị thay đổi tâm tính. Các tỳ khưu khiển trách tôi với tội đã được thực hiện khi bị điên, bị thay đổi tâm tính: ‘Vị đại đức có nhớ là đã phạm tội như thế này không?’ Tôi nói với các vị ấy như vầy: ‘Này các đại đức, tôi đã bị điên, đã bị thay đổi tâm tính. Nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành bởi tôi đây khi bị điên, bị thay đổi tâm tính. Tôi không nhớ được điều ấy. Điều ấy đã được làm bởi tôi khi bị điên cuồng.’ Mặc dầu được vị ấy nói như vậy, các vị vẫn khiển trách rằng: ‘Vị đại đức có nhớ là đã phạm tội như thế này không?’ Bạch các ngài, giờ không bị điên cuồng tôi đây thỉnh cầu hội chúng cách hành xử Luật khi không điên cuồng.”",
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "Nên thỉnh cầu đến lần thứ nhì. Nên thỉnh cầu đến lần thứ ba.",
+   "pdf_page": 461,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "Hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "“Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị tỳ khưu tên (như vầy) đã bị điên, đã bị thay đổi tâm tính. Nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành bởi vị ấy khi bị điên, bị thay đổi tâm tính. Các tỳ khưu đã khiển trách vị ấy với tội đã được thực hiện khi bị điên, bị thay đổi tâm tính: ‘Vị đại đức có nhớ là đã phạm tội như thế này không?’ Vị ấy nói như vầy: ‘Này các đại đức, tôi đã bị điên, ―(như trên)― Giờ không bị điên cuồng, vị ấy thỉnh cầu hội chúng cách hành xử Luật khi không điên cuồng. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên ban cho cách hành xử Luật khi không điên cuồng đến vị tỳ khưu tên (như vầy) khi không bị điên cuồng. Đây là lời đề nghị.",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị tỳ khưu này tên (như vầy) đã bị điên, đã bị thay đổi tâm tính. ―(như trên)― Vị ấy nói như vầy: ‘Này các đại đức, tôi đã bị điên, đã bị thay đổi tâm tính. ―(như trên)― Giờ không bị điên cuồng, vị ấy thỉnh cầu hội chúng cách hành xử Luật khi không điên cuồng. Hội chúng ban cho cách hành xử Luật khi không điên cuồng đến tỳ khưu tên (như vầy) khi không điên cuồng. Đại đức nào đồng ý việc ban cho cách hành xử Luật khi không điên cuồng đến tỳ khưu tên (như vầy) khi không bị điên cuồng xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ nhì. ―(như trên)―",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ ba. ―(như trên)―",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "Cách hành xử Luật khi không điên cuồng đã được hội chúng ban cho tỳ khưu tên (như vầy) khi không bị điên cuồng. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.”",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và cách hành xử Luật khi không điên cuồng. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. Và ở đây, điều gì là ở trong cách hành xử Luật khi không điên cuồng? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự hành xử Luật khi không điên cuồng; ở đây điều ấy là ở trong cách hành xử Luật khi không điên cuồng. Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 463,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "center",
+   "vi": "THEO TỘI CỦA VỊ ẤY:",
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "55. Nếu sự tranh tụng liên quan đến khiển trách không đi đến hai cách dàn xếp là cách hành xử Luật bằng sự ghi nhớ và cách hành xử Luật khi không điên cuồng thì có thể được lắng dịu bằng hai cách dàn xếp là cách hành xử Luật với sự hiện diện và theo tội của vị ấy hay không? - Nên trả lời rằng: ‘Có thể.’",
+   "para_no": 55,
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "Như vậy là thế nào? - Trường hợp vị tỳ khưu buộc tội vị tỳ khưu (khác) giữa hội chúng với tội nặng: ‘Đại đức có nhớ là đã phạm tội nặng như thế này, là tội pārājika hoặc gần với tội pārājika không?’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "Vị ấy nói như vầy: ‘Này đại đức, tôi không nhớ là đã phạm tội nặng như thế ấy, là tội pārājika hoặc gần với tội pārājika.’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "Trong khi vị ấy chối từ, vị kia lại già lý lẽ hơn nữa: ‘Này đại đức hãy suy xét thật kỹ lưỡng xem thử có nhớ lại là đã phạm tội nặng như thế này, là tội pārājika hoặc gần với tội pārājika không?’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "Vị ấy nói như vầy: ‘Này đại đức, tôi không nhớ là đã phạm tội như thế ấy, là tội pārājika hoặc gần với tội pārājika, tôi chỉ nhớ là đã phạm tội nhỏ nhoi như thế ấy.’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "Trong khi vị ấy chối từ, vị kia lại già lý lẽ hơn nữa: ‘Này đại đức, hãy suy xét thật kỹ lưỡng xem thử có nhớ lại là đã phạm tội nặng như thế này, là tội pārājika hoặc gần với tội pārājika không?’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "Vị ấy nói như vầy: ‘Này đại đức, bởi vì sau khi phạm tội ấy, cho dầu là nhỏ nhoi tôi sẽ thú nhận dầu không được hỏi đến. Sau khi phạm tội nặng như thế ấy, là tội pārājika hoặc gần với tội pārājika, không lẽ tôi lại không thú nhận khi được hỏi đến hay sao?’",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "Vị kia nói như vầy: ‘Này đại đức, bởi vì sau khi phạm tội ấy, mặc dù là nhỏ nhoi đại đức sẽ không thú nhận khi không được hỏi đến. Thì sau khi phạm tội nặng như thế ấy, là tội pārājika hoặc gần với tội pārājika, không lẽ đại đức lại thú nhận khi không được hỏi đến? Này đại đức, hãy suy xét thật kỹ lưỡng xem thử có nhớ lại là đã phạm tội nặng như thế này là tội pārājika hoặc gần với tội pārājika không?’",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 465,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "Vị ấy nói như vầy: ‘Này đại đức, tôi nhớ ra là đã phạm tội như thế ấy, là tội pārājika hoặc gần với tội pārājika. Điều nói rằng: Tôi không nhớ là đã phạm tội như thế ấy, là tội pārājika hoặc gần với tội pārājika, điều này được tôi nói vội, điều này được tôi nói theo thói quen.’",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika",
+    "pārājika,"
+   ],
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "56. Này các tỳ khưu, hành sự theo tội của vị ấy nên được ban cho tỳ khưu ấy. Và này các tỳ khưu, nên thực hiện như vầy: Hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực:",
+   "para_no": 56,
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị tỳ khưu này tên (như vầy) trong khi được tra hỏi tội nặng giữa hội chúng đã phủ nhận rồi thừa nhận, đã thừa nhận rồi phủ nhận, tránh né tội ấy bằng một tội khác, cố tình nói lời dối trá. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên thực hiện hành sự theo tội của vị ấy đến tỳ khưu tên (như vầy). Đây là lời đề nghị.",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị tỳ khưu này tên (như vầy) trong khi được tra hỏi tội nặng giữa hội chúng đã phủ nhận rồi thừa nhận, đã thừa nhận rồi phủ nhận, tránh né tội ấy bằng một tội khác, cố tình nói lời dối trá. Hội chúng thực hiện hành sự theo tội của vị ấy đến tỳ khưu tên (như vầy). Đại đức nào đồng ý việc thực hiện hành sự theo tội của vị ấy đến tỳ khưu tên (như vầy) xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ nhì. ―(như trên)―",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "Tôi xin thông báo sự việc này lần thứ ba. ―(như trên)―",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "Hành sự theo tội của vị ấy đã được hội chúng thực hiện đến tỳ khưu tên (như vầy). Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và theo tội của vị ấy. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Và ở đây, điều gì là ở trong (cách giải quyết) theo tội của vị ấy? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự theo tội của vị ấy; ở đây điều ấy là ở trong (cách giải quyết) theo tội của vị ấy. Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 467,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "center",
+   "vi": "VIỆC PHÁN XỬ THEO TỘI ĐÃ ĐƯỢC THỪA NHẬN:",
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "57. Sự tranh tụng liên quan đến tội được lắng dịu bởi bao nhiêu cách dàn xếp? - Sự tranh tụng liên quan đến tội được lắng dịu bởi ba cách dàn xếp: bằng cách hành xử Luật với sự hiện diện, bằng việc phán xử theo tội đã được thừa nhận, và bằng cách dùng cỏ che lấp.",
+   "para_no": 57,
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "Nếu sự tranh tụng liên quan đến tội không đi đến một cách dàn xếp là cách dùng cỏ che lấp thì có thể được lắng dịu bằng hai cách dàn xếp là cách hành xử Luật với sự hiện diện và việc phán xử theo tội đã được thừa nhận hay không? - Nên trả lời rằng: ‘Có thể.’",
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "Như vậy là thế nào? - Trường hợp này, vị tỳ khưu là phạm tội nhẹ. Này các tỳ khưu, vị tỳ khưu ấy nên đi đến gặp một vị tỳ khưu (khác), đắp thượng y một bên vai, rồi ngồi chồm hổm, chắp tay lại, và nên nói như vầy: - ‘Thưa đại đức, tôi đã phạm tội tên (như vầy), tôi xin trình tội ấy.’ Vị kia nên nói rằng: - ‘Đại đức có nhận thấy (tội) không?’ - ‘Thưa có, tôi nhận thấy.’ - ‘Đại đức hãy thu thúc trong tương lai.’",
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và việc phán xử theo tội đã được thừa nhận. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Và ở đây, sự hiện diện của nhân sự là gì? - Vị khai báo (tội) và vị chứng minh vị ấy khai báo (tội), cả hai đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự. Và ở đây, điều gì là ở trong việc phán xử theo tội đã được thừa nhận? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự phán xử theo tội đã được thừa nhận; ở đây điều ấy là ở trong việc phán xử theo tội đã được thừa nhận. Này các tỳ khưu, khi đã được giải quyết như thế, nếu vị ghi nhận (tội) khơi lại sự tranh tụng, vị khơi lại phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "58. Nếu vị ấy chấp nhận như thế, theo đó việc ấy là tốt đẹp. Nếu vị ấy không chấp nhận như thế, này các tỳ khưu, vị tỳ khưu ấy nên đi đến gặp nhiều vị tỳ khưu, đắp thượng y một bên vai, đảnh lễ ở bàn chân các tỳ khưu trưởng thượng, rồi ngồi chồm hổm, chắp tay lại, và nên nói như vầy: - ‘Thưa các ngài, tôi đã phạm tội tên (như vầy), tôi xin trình tội ấy.’",
+   "para_no": 58,
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "Các vị tỳ khưu ấy cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực: - ‘Bạch chư đại đức, xin hãy lắng nghe tôi. Vị tỳ khưu này tên (như vầy) nhớ được, bộc lộ ra, nói ra bằng lời, trình ra sự phạm tội. Nếu là thời điểm thích hợp cho chư đại đức, tôi nên ghi nhận tội của vị tỳ khưu tên (như vầy).’",
+   "pdf_page": 469,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "Vị ấy nên nói rằng: - ‘Đại đức có nhận thấy (tội) không?’ - ‘Thưa có, tôi nhận thấy.’ - ‘Đại đức hãy thu thúc trong tương lai.’",
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và việc phán xử theo tội đã được thừa nhận. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Và ở đây, sự hiện diện của nhân sự là gì? - Vị khai báo (tội) và vị chứng minh vị ấy khai báo (tội), cả hai đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự. Và ở đây, điều gì là ở trong việc phán xử theo tội đã được thừa nhận? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự phán xử theo tội đã được thừa nhận; ở đây điều ấy là ở trong việc phán xử theo tội đã được thừa nhận. Này các tỳ khưu, khi đã được giải quyết như thế, nếu vị ghi nhận (tội) khơi lại sự tranh tụng, vị khơi lại phạm tội pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "59. Nếu vị ấy chấp nhận như thế, theo đó việc ấy là tốt đẹp. Nếu vị ấy không chấp nhận như thế, này các tỳ khưu, vị tỳ khưu ấy nên đi đến hội chúng, đắp thượng y một bên vai, đảnh lễ ở bàn chân các tỳ khưu trưởng thượng, rồi ngồi chồm hổm, chắp tay lại, và nên nói như vầy: - ‘Bạch các ngài, tôi đã phạm tội tên (như vầy), tôi xin trình tội ấy.’",
+   "para_no": 59,
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "Hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực: ‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Vị tỳ khưu này tên (như vầy) nhớ được, bộc lộ ra, nói ra bằng lời, trình ra sự phạm tội. Nếu là thời điểm thích hợp cho hội chúng, tôi nên ghi nhận tội của vị tỳ khưu tên (như vầy).’",
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "Vị ấy nên nói rằng: - ‘Đại đức có nhận thấy (tội) không?’ -Thưa có, tôi nhận thấy.’ - ‘Đại đức hãy thu thúc trong tương lai.’",
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và việc phán xử theo tội đã được thừa nhận. Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự. ―(như trên)― Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 471,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "center",
+   "vi": "CÁCH DÙNG CỎ CHE LẤP:",
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "body",
+   "vi": "60. Nếu sự tranh tụng liên quan đến tội không đi đến một cách dàn xếp là việc phán xử theo tội đã được thừa nhận thì có thể được lắng dịu bằng hai cách dàn xếp là cách hành xử Luật với sự hiện diện và cách dùng cỏ che lấp hay không? - Nên trả lời rằng: ‘Có thể.’",
+   "para_no": 60,
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "Như vậy là thế nào? - Trường hợp các tỳ khưu trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành. Trong trường hợp ấy nếu các tỳ khưu (nghĩ) như vầy: ‘Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, có nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành. Nếu chúng ta xử lý lẫn nhau bằng các tội này, sự tranh tụng ấy còn có thể đưa đưa đến lủng củng, đưa đến sôi động, đưa đến chia rẽ (hội chúng) nữa.’ Này các tỳ khưu, ta cho phép giải quyết sự tranh tụng có hình thức như thế bằng cách dùng cỏ che lấp.",
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "Và này các tỳ khưu, nên giải quyết như vậy: Tất cả nên tụ họp lại một chỗ; sau khi tụ họp lại, hội chúng cần được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực: ‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành. Nếu chúng ta xử lý lẫn nhau bằng các tội này, sự tranh tụng ấy còn có thể đưa đến lủng củng, đưa đến sôi động, đưa đến chia rẽ (hội chúng) nữa. Nếu là thời điểm thích hợp cho hội chúng, hội chúng nên giải quyết sự tranh tụng này bằng cách dùng cỏ che lấp, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ.’",
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "Một vị tỳ khưu kinh nghiệm, có năng lực trong số các tỳ khưu cùng thuộc về một phe nên thông báo đến phe của mình rằng: ‘Bạch chư đại đức, xin hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, nhiều việc không xứng là Sa-môn bằng lời nói và hành động đã được thực hành. Nếu chúng ta xử lý lẫn nhau bằng các tội này, sự tranh tụng ấy còn có thể đưa đến lủng củng, đưa đến sôi động, đưa đến chia rẽ (hội chúng) nữa. Nếu là thời điểm thích hợp cho chư đại đức, tôi sẽ trình báo bằng cách dùng cỏ che lấp giữa hội chúng tội của chính chư đại đức và tội của tôi vì sự lợi ích của chính chư đại đức và vì sự lợi ích của tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ.’",
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "Rồi một vị tỳ khưu kinh nghiệm, có năng lực trong số các tỳ khưu cùng thuộc về phe kia nên thông báo đến phe của mình rằng: ‘Bạch chư đại đức, xin hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, ―(như trên)― tôi sẽ trình báo bằng cách dùng cỏ che lấp giữa hội chúng ―(như trên)― ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ.’",
+   "pdf_page": 473,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "Sau đó, hội chúng nên được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực trong số các tỳ khưu cùng thuộc về một phe rằng:",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, nhiều việc không xứng là Sa-môn ―(như trên)― đã được thực hành. Nếu chúng ta xử lý lẫn nhau bằng các tội này, sự tranh tụng ấy còn có thể đưa đến lủng củng, đưa đến sôi động, đưa đến chia rẽ (hội chúng) nữa. Nếu là thời điểm thích hợp cho hội chúng, tôi xin trình báo bằng cách dùng cỏ che lấp giữa hội chúng tội của chính các đại đức này và tội của tôi vì sự lợi ích của chính các đại đức này và vì sự lợi ích của tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Đây là lời đề nghị.",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, ―(như trên)― tôi xin trình báo bằng cách dùng cỏ che lấp giữa hội chúng tội của chính các đại đức này và tội của tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Đại đức nào đồng ý việc trình báo bằng cách dùng cỏ che lấp giữa hội chúng đối với các tội này của chúng tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ, xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "Các tội này của chúng tôi đã được trình báo bằng cách dùng cỏ che lấp giữa hội chúng, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "Rồi hội chúng nên được thông báo bởi vị tỳ khưu kinh nghiệm, có năng lực trong số các tỳ khưu cùng thuộc về phe kia rằng:",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "‘Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, ―(như trên)― tôi xin trình báo bằng cách dùng cỏ che lấp giữa hội chúng ―(như trên)― ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Đây là lời đề nghị.",
+   "pdf_page": 475,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "Bạch các ngài, xin hội chúng hãy lắng nghe tôi. Chúng ta trong khi sống có nảy sinh các sự xung đột, các sự gây gỗ, đưa đến tranh cãi, ―(như trên)― tôi xin trình báo bằng cách dùng cỏ che lấp giữa hội chúng tội của chính các đại đức này và tội của tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Đại đức nào đồng ý việc trình báo bằng cách dùng cỏ che lấp giữa hội chúng đối với các tội này của chúng tôi, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ, xin im lặng; vị nào không đồng ý có thể nói lên.",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "Các tội này của chúng tôi đã được trình báo bằng cách dùng cỏ che lấp giữa hội chúng, ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ. Sự việc được hội chúng đồng ý nên mới im lặng, tôi ghi nhận sự việc này là như vậy.’",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "61. Này các tỳ khưu, điều ấy được gọi là sự tranh tụng đã được giải quyết. Được giải quyết nhờ vào điều gì? - Nhờ vào cách hành xử Luật với sự hiện diện và cách dùng cỏ che lấp.",
+   "para_no": 61,
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "Và ở đây, điều gì là ở trong cách hành xử Luật với sự hiện diện? - Sự hiện diện của hội chúng, sự hiện diện của Pháp, sự hiện diện của Luật, sự hiện diện của nhân sự.",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "Và ở đây, sự hiện diện của hội chúng là gì? - Các tỳ khưu theo số lượng cần thiết cho hành sự đã đi đến, sự tùy thuận của các vị xứng đáng gởi sự tùy thuận đã được đem lại, các vị hiện diện không phản đối; ở đây, điều ấy là sự hiện diện của hội chúng. Và ở đây, sự hiện diện của Pháp, sự hiện diện của Luật là gì? - Với Pháp nào, với Luật nào, với lời giảng dạy nào của bậc Đạo Sư sự tranh tụng ấy được giải quyết; ở đây điều ấy là sự hiện diện của Pháp, là sự hiện diện của Luật. Và ở đây, sự hiện diện của nhân sự là gì? - Vị khai báo (tội) và vị chứng minh vị ấy khai báo (tội), cả hai đều hiện diện; ở đây, điều ấy là sự hiện diện của nhân sự.",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "Và ở đây, điều gì là ở trong việc dùng cỏ che lấp? - Điều nào là sự thực hiện, sự hành động, sự đạt đến, sự thỏa thuận, sự chấp nhận, sự không phản đối thuộc về hành sự dùng cỏ che lấp; ở đây điều ấy là ở trong việc dùng cỏ che lấp. Này các tỳ khưu, nếu có vị khơi lại sự tranh tụng đã được giải quyết như thế, vị khơi lại phạm tội pācittiya; (nếu) vị gởi thỏa thuận phê phán, vị phê phán phạm tội pācittiya.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "Sự tranh tụng liên quan đến nhiệm vụ được lắng dịu bởi bao nhiêu cách dàn xếp? - Sự tranh tụng liên quan đến nhiệm vụ được lắng dịu bởi một cách dàn xếp: bằng cách hành xử Luật với sự hiện diện.”",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "center",
+   "vi": "Dứt Chương Dàn Xếp là thứ tư.",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 477,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

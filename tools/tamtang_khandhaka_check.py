@@ -29,7 +29,17 @@ SUSPECTS = [   # (mã bài, chữ trong PDF, số lần, loại); chỉ ghi ch�
     ('mv-8-3', 'bệnh bệnh', 1, 'chữ lặp'), ('mv-8-3', 'cho đên', 1, 'chữ gõ'), ('mv-9-1', 'không ?', 1, 'dấu cách thừa'),
     ('mv-9-2', '19 - ', 1, 'thiếu dấu chấm sau số đoạn'), ('mv-9-3', 'pārivāsa', 2, 'chữ Pāli'), ('mv-10-1', 'điều nầy', 1, 'chữ gõ'),
     ('mv-10-2', 'rằng: :', 1, 'dấu câu'), ('mv-10-2', 'Mahā-cunda', 1, 'gạch nối giữa chữ'), ('mv-10-2', 'Anātha-piṇḍika', 1, 'gạch nối giữa chữ'),
-    ('mv-appendix-v5', 'nội dụng', 1, 'chữ gõ')]
+    ('mv-appendix-v5', 'nội dụng', 1, 'chữ gõ'),
+    # Tập 6
+    ('cv-front-v6', 'đại điện', 1, 'chữ gõ'), ('cv-front-v6', 'phát triến', 1, 'chữ gõ'), ('cv-front-v6', 'Ā kaṅkhamāna', 6, 'chữ Pāli rời ở mục lục'),
+    ('cv-front-v6', 'ukkhepanīya-kammaṃ', 1, 'gạch nối giữa chữ'), ('cv-front-v6', 'PĀRIVĀSIKAKKKHANDHAKAṂ', 1, 'chữ Pāli ở mục lục'),
+    ('cv-front-v6', 'Abbhanāraha', 1, 'chữ Pāli ở mục lục'), ('cv-front-v6', 'Pakkapaṭicchanna', 1, 'chữ Pāli ở mục lục'),
+    ('cv-1-3', 'bị bị', 1, 'chữ lặp'), ('cv-3-1', 'Dứt hình phạt parivāsa của nhóm ba tội', 1, 'câu kết khác tiêu đề'),
+    ('cv-3-2', 'tháng.―', 3, 'dấu câu'), ('cv-3-2', 'hay là nên thỉnh', 1, 'thiếu chữ'), ('cv-3-6', 'nghi ngờ,vị', 1, 'dính chữ'),
+    ('cv-3-9', 'saṅghā-disesa', 1, 'gạch nối giữa chữ'), ('cv-3-11', 'hphạt', 2, 'chữ gõ'),
+    ('cv-3-11', 'không được trong sạch thứ nhì', 1, 'câu kết khác tiêu đề'), ('cv-4-2', 'Daba Mallaputta', 1, 'chữ Pāli'),
+    ('cv-4-2', 'Malla-putta', 1, 'gạch nối giữa chữ'), ('cv-4-5', 'đúngPháp', 1, 'dính chữ'), ('cv-4-6', 'kếtvới', 1, 'dính chữ'),
+    ('cv-4-9', 'đưa đưa', 1, 'chữ lặp'), ('cv-appendix-v6', 'Luậṭ', 1, 'chữ gõ'), ('cv-appendix-v6', 'Rhydavis', 1, 'tên riêng')]
 VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách không khớp nhau])
     4: ('mv', 'Đại Phẩm I', 'từ trang 3 đến 517', [
         'Trang tệp 311 (trang in 269): phần phụ chú có mục "Chừa ra khoảng cách giữa các ranh giới", trong câu không có dấu [*] trỏ tới. Mục này chỉ nằm ở `mv-appendix-v4`.',
@@ -39,7 +49,14 @@ VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách
         'Trang tệp 418 in lại y nguyên phần tóm lược chương X của trang 417, đầu trang tiếng Pāli, số trang 380. Đây là trang in lặp nên không nạp.',
         'Trang in 207 (trang tệp 247): hai chỗ trong câu cùng trỏ tới một chú thích số 1. Ở `mv-8-3` cả hai cùng mang số [1].',
         'Trang in 175 (trang tệp 215): hai đoạn liền nhau cùng in số 52, đoạn sau là số 53 ở BJT.',
-        'Chương VII: "Dứt tụng phẩm ‘cầm lấy.’" là câu kết tụng phẩm duy nhất của chương, phần còn lại là `mv-7-2`.'])}
+        'Chương VII: "Dứt tụng phẩm ‘cầm lấy.’" là câu kết tụng phẩm duy nhất của chương, phần còn lại là `mv-7-2`.']),
+    6: ('cv', 'Tiểu Phẩm I', 'từ trang 3 đến 435', [
+        'Tập này không có câu kết tụng phẩm. Bài chia theo mục có đánh số của sách (chương I có 7 mục, II có 5, III có 11, IV có 9), khớp mục lục và cách chia của BJT; `part_title_vi` ghi nguyên văn tiêu đề mục.',
+        'Bài `cv-3-1`: tiêu đề in "HÌNH PHẠT MĀNATTA CỦA NHÓM BA TỘI", câu kết in "Dứt hình phạt parivāsa của nhóm ba tội." BJT: "tikāpattimānattaṃ niṭṭhitaṃ".',
+        'Bài `cv-3-11`: tiêu đề in "CHÍN TRƯỜNG HỢP ĐƯỢC TRONG SẠCH THỨ NHÌ", câu kết in "Dứt chín trường hợp không được trong sạch thứ nhì". BJT: "dutiyamūlāyapaṭikassanavisuddhinavakaṃ niṭṭhitaṃ", tức là được trong sạch.',
+        'Chương IV, mục 9: mục lục ghi "Cách làm lắng dịu sự tranh tụng", tiêu đề ở chánh văn in "CÁCH GIẢI QUYẾT SỰ TRANH TỤNG".',
+        'Trang tệp 478 là trang trắng có in số 437, trang 479 (phần phụ chú) cũng in số 437. Không có chữ nào bị bỏ. Trong chánh văn không có trang in lặp, không có mục phụ chú nào in nhầm số trang.',
+        'Chỗ lược "―nt―" và "―(như trên)―" cùng dùng xen nhau trong tập; giữ nguyên như in.'])}
 
 
 def load(path):
@@ -59,7 +76,11 @@ def chapters(prefix, volume):
 
 def pali_numbers(prefix, chapter):
     """[(trang BJT, số đoạn)] của một chương; ranh giới chương lấy ở units-bjt.json."""
-    starts = [u['start'] for u in load(os.path.join(D, 'pali', 'units-bjt.json'))['units'] if re.match(r'vp-%s-\d+$' % prefix, u['id'])]
+    first = {}    # chương -> chỗ bắt đầu của bài đầu tiên (Tiểu Phẩm: vp-cv-1-1, vp-cv-3-1-1)
+    for u in load(os.path.join(D, 'pali', 'units-bjt.json'))['units']:
+        m = re.match(r'vp-%s-(\d+)(-|$)' % prefix, u['id'])
+        if m: first.setdefault(int(m[1]), u['start'])
+    starts = [first[n] for n in sorted(first)]
     (name, page, entry), after = starts[chapter - 1], starts[chapter] if chapter < len(starts) else None
     out = []
     for p in load(os.path.join(BJT, name + '.json'))['pages']:
