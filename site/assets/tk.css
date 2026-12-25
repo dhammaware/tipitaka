@@ -488,3 +488,9 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .pol h2{margin:32px 0 12px;padding-top:28px;border-top:1px solid var(--line);font:600 1.24em/1.35 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .pol p{margin:0 0 1em}.pol p:last-child{margin-bottom:0}
 @media (max-width:700px){.read.pol{margin:10px 8px 4px;padding:22px 16px 24px}.pol h2{margin-top:26px;padding-top:22px}}
+/* Lối sang bản kia của cùng một bài (Pāli BJT ↔ bản dịch Việt của Tạng Luật): nhãn đứng trước, nút viền mảnh bọc dòng */
+.xlink{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 16px;font:400 14px/1.4 Inter,system-ui,sans-serif;color:var(--muted)}
+.xlink ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.xlink a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);color:var(--ink);text-decoration:none}
+.xlink a:hover{border-color:var(--brand);color:var(--brand);background:var(--soft)}
+.xlink a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
