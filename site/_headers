@@ -3,6 +3,8 @@
 # Chỉ có tác dụng khi Cloudflare để Browser Cache TTL của dhammaware.org là "Respect Existing Headers".
 /assets/tk.css
   Cache-Control: no-cache
+/assets/councils.css
+  Cache-Control: no-cache
 /assets/fonts.css
   Cache-Control: no-cache
 /assets/tk.js

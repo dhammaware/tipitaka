@@ -1,0 +1,29 @@
+/* Trang Các kỳ Kết tập (vi/councils.html, en/councils.html): phần riêng, dùng cùng khung .read.pol của tk.css */
+.cn .src{margin-bottom:16px}
+.cn h3{margin:26px 0 8px;font:600 1.08em/1.4 "Source Serif 4",Georgia,serif;color:var(--h2)}
+.cn .after{margin-top:14px}
+.cn .ibtn{vertical-align:middle}
+.cn .tag{margin-top:0}
+/* Liên kết trong lời văn: để như chữ thường, rê chuột hoặc chạm phím Tab mới hiện; mục lục, bảng, dòng nguồn giữ màu */
+.cn p:not(.src) a{color:inherit;text-decoration:none}
+.cn p:not(.src) a:hover,.cn p:not(.src) a:focus-visible{color:var(--brand);text-decoration:underline}
+.ctoc{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14.5px}
+.ctoc a{display:inline-flex;align-items:center;min-height:40px}
+.layers{margin:0 0 1em;border-top:1px solid var(--rule)}
+.layers div{display:grid;grid-template-columns:11em 1fr;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.layers dt{font-weight:600}
+.layers dd{margin:0}
+/* Bốn cột trong khung 42em: cho chữ dài xuống hàng, không đẩy bảng ra ngoài */
+.cn table.cov td,.cn table.cov th{overflow-wrap:break-word}
+.ev{border:1px solid var(--line);border-radius:8px;padding:0 16px;margin-top:18px}
+.ev summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font:600 15px/1.4 Inter,system-ui,sans-serif}
+.ev summary::before{content:"›";margin-right:10px;color:var(--muted)}
+.ev[open] summary::before{transform:rotate(90deg)}
+.ev>p{font-size:.92em;color:var(--muted)}
+.ev ol{margin:0 0 14px;padding-left:1.7em}
+.ev li{padding:8px 0;border-top:1px solid var(--rule)}
+.ev li b,.ev li q,.ev li span{display:block}
+.ev li b{font:600 14px/1.5 Inter,system-ui,sans-serif}
+.ev li q{quotes:none;overflow-wrap:break-word}
+.ev li span{font:400 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
+@media (max-width:600px){.layers div{grid-template-columns:1fr}}
