@@ -16,10 +16,8 @@ FRONT = {'bu-vb-front-v1': 'Tập 1: mục lục, lời giới thiệu, chữ vi
 
 @functools.lru_cache(maxsize=None)
 def order():
-    # Đọc cả ba tập mất hơn một giây; nhớ lại để dựng nhiều bài trong một lần chạy không phải đọc lại. Người gọi không sửa danh sách trả về.
-    ing.EXISTING = {}
-    docs, _, _, _ = ing.run()
-    return ['bu-vb-ay2' if d['id'] == 'bu-vb-4-2' else d['id'] for d in docs]
+    # Thứ tự bài ghi sẵn ở vinaya-order.json, vì kho công khai không có bản gốc để đọc lại. Người gọi không sửa danh sách trả về.
+    with open(os.path.join(ing.ROOT, 'vinaya-order.json'), encoding='utf-8') as f: return json.load(f)['ids']
 
 def load(i): return json.load(open(os.path.join(V, i + '.json'), encoding='utf-8'))
 

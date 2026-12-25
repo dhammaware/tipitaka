@@ -21,7 +21,9 @@ NOTED = json.load(open(os.path.join(DATA, 'tech-fixes-khuddaka.json'), encoding=
 TECH = NOTED['fixes']
 POSITIONS = NOTED['positions']['items']
 GAPS = NOTED['gaps']        # chỗ nguồn thiếu lời dịch: để trống, chỉ ghi ở missing_verses của bài
-MANIFEST = json.load(open(os.path.join(RAW, 'MANIFEST-tieu-bo-28-31.json'), encoding='utf-8'))
+# Kho công khai không có bản gốc: vẫn nạp được mô-đun để kiểm báo cáo và dựng trang, chỉ không nạp lại được bản dịch.
+MANIFEST_PATH = os.path.join(RAW, 'MANIFEST-tieu-bo-28-31.json')
+MANIFEST = json.load(open(MANIFEST_PATH, encoding='utf-8')) if os.path.exists(MANIFEST_PATH) else None
 # Mã sách theo tên tệp BJT (kn-khp); thêm sách mới ở đây khi tới bước của sách ấy.
 # verse: cách nguồn trình bày kệ. 'stanza' nhóm dòng mở bằng số kệ; 'label' nhóm dòng mở bằng nhãn [01]; 'italic' các dòng in nghiêng trọn dòng;
 # 'number' mỗi kệ là một đoạn liền, mở bằng số kệ đếm suốt cả sách (ghi ở verse_no).
