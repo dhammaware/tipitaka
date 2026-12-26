@@ -13,12 +13,15 @@ VOLUMES = {4: {'work': 'Đại Phẩm, tập I (Mahāvaggapāḷi)', 'prefix': '
                'unmarked': {311: 1}},    # mục phụ chú có trong sách mà trong câu không có dấu [*] trỏ tới
            5: {'work': 'Đại Phẩm, tập II (Mahāvaggapāḷi)', 'prefix': 'mv', 'retrieved': '2026-12-25', 'offset': 40, 'unmarked': {},
                'misprinted': {119: 219}},    # phụ chú in "TRANG 79" nhưng dấu [*] và lời câu ở trang in 179: {trang tệp theo sách: trang thật}
-           6: {'work': 'Tiểu Phẩm, tập I (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 42, 'unmarked': {}}}
+           6: {'work': 'Tiểu Phẩm, tập I (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 42, 'unmarked': {}},
+           7: {'work': 'Tiểu Phẩm, tập II (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 38, 'unmarked': {}}}
 STARS = {'*****', '--ooOoo--'}
 CHAPTER = re.compile(r'^([IVX]+)\. CHƯƠNG ')
 CLOSING = re.compile(r'^(Dứt )?tụng phẩm ', re.I)
+RECITATION = re.compile(r'^TỤNG PHẨM THỨ ')    # tiêu đề tụng phẩm in hoa, chỉ thấy ở tập 7
 SECTION = re.compile(r'^(\d+)\. ')    # tiêu đề mục có đánh số ở Tiểu Phẩm: "1. HÀNH SỰ KHIỂN TRÁCH:"
 PARA = re.compile(r'^(\d+)\.(?=\s|[^\d\s])')
+NOTE = re.compile(r'⟦[^⟧]*⟧')
 MARK = re.compile(r'\s*⟦(\[\*\])?(\d*)⟧')
 ROMAN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12}
 
@@ -87,6 +90,8 @@ def paragraphs(rows, left, indent):
             assert abs(r['x0'] + r['x1'] - 595.2) < 5 or r['part'] == 'intro' and r['x0'] > 250, ('dòng lạ', r)
             kind = 'heading' if big or plain(t).startswith('TÓM LƯỢC') else 'center'
             last = units[-1] if units else None
+            if big and last and last['kind'] == 'heading' and CHAPTER.match(plain(last['t'])) and not MARK.sub('', plain(last['t'])).endswith(':') and last['page'] == r['page']:    # tên chương dài hai dòng (chương IX)
+                last['t'] = join(last['t'], t); continue
             if last and last['kind'] == kind == 'center' and last['page'] == r['page'] and abs(r['x0'] + r['x1'] - 595.2) < 5 and plain(last['t']) not in STARS | {plain(last['t']).upper()} \
                     and not re.search(r'[.!:”’\]]$', plain(last['t'])):
                 last['t'] = join(last['t'], t); continue
@@ -151,7 +156,7 @@ def section_title(units, k):
 
 def parts(units):
     """Chia bài: mỗi chương, trong chương mỗi tụng phẩm (Đại Phẩm) hoặc mỗi mục có đánh số (Tiểu Phẩm).
-    PDF không có tiêu đề tụng phẩm, chỉ có câu kết ở cuối; mục có đánh số thì có tiêu đề, chia ngay trước tiêu đề."""
+    Tụng phẩm chia sau câu kết ở cuối (PDF ít khi có tiêu đề tụng phẩm); mục có đánh số thì có tiêu đề, chia ngay trước tiêu đề."""
     out = []; begin = True
     for k, u in enumerate(units):
         t = plain(u['t'])
@@ -160,7 +165,7 @@ def parts(units):
         out[-1].append(u)
         # Câu kết tụng phẩm, rồi dấu sao, rồi còn chánh văn thì sang tụng phẩm kế; câu đếm sự việc và phần tóm lược vẫn thuộc bài cũ.
         after = units[k + 1] if k + 1 < len(units) else None
-        if t in STARS and any(CLOSING.match(plain(x['t'])) and x['kind'] == 'center' for x in units[max(0, k - 2):k]) and after and after['kind'] == 'body': begin = True
+        if t in STARS and any(CLOSING.match(plain(x['t'])) and x['kind'] == 'center' for x in units[max(0, k - 2):k]) and after and (after['kind'] == 'body' or RECITATION.match(plain(after['t']))): begin = True
     return out
 
 
@@ -215,13 +220,15 @@ def run(vol):
     chapters = {}
     for p in parts(units[first:]):
         m = CHAPTER.match(plain(p[0]['t']))
-        if m: chapter = plain(p[0]['t']); chapters[chapter] = []
+        if m: chapter = NOTE.sub('', plain(p[0]['t'])).strip(); chapters[chapter] = []    # tên chương có khi kèm số chú thích (chương VI)
         chapters[chapter].append(p)
     for chapter, ps in chapters.items():
         no = ROMAN[CHAPTER.match(chapter)[1]]
+        titles = [next((x for x in (section_title(p, j) for j in range(min(2, len(p)))) if x), None) for p in ps]
+        if sum(map(bool, titles)) < 2: titles = [None] * len(ps)    # chương chỉ in một số mục "1." (chương V) thì vẫn chia theo tụng phẩm
         for k, p in enumerate(ps, 1):
-            close = next((plain(u['t']) for u in reversed(p) if u['kind'] == 'center' and CLOSING.match(plain(u['t']))), None)
-            title = next((x for x in (section_title(p, j) for j in range(min(2, len(p)))) if x), None)
+            close = next((plain(u['t']) for u in reversed(p) if u['kind'] == 'center' and CLOSING.match(plain(u['t'])) and not RECITATION.match(plain(u['t']))), None)
+            title = titles[k - 1]
             assert not title or int(SECTION.match(title)[1]) == k, ('số mục không liền', title)
             place = {'title_vi': chapter, 'chapter_no': no, 'chapter_vi': chapter, **({'part_no': k, **({'part_title_vi': title} if title else {'closing_title_vi': close})} if len(ps) > 1 else {})}
             pieces.append(('%s-%d-%d' % (prefix, no, k) if len(ps) > 1 else '%s-%d' % (prefix, no), place, p))
