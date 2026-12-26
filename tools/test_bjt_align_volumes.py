@@ -10,6 +10,8 @@ import bjt_align_volumes as A
 EXPECTED = {
     4: (1616, 55850, 7),
     5: (1313, 45475, 0),
+    6: (1763, 44655, 30),
+    7: (2421, 52439, 1),
 }
 assert set(EXPECTED) == set(A.VOLUMES), 'tập mới phải ghi số hàng và số chữ ở đây'
 

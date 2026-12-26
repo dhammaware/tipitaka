@@ -1,0 +1,41 @@
+{
+ "text_id": "cv-3-3",
+ "bjt": "data/pali/bjt/vp-cv-3.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
+ "review": {"status": "chờ duyệt", "flags": {
+  "k2": ["số đoạn: Việt không, BJT 1"],
+  "k3": ["số đoạn: Việt 1, BJT 2"],
+  "k4": ["số đoạn: Việt 2, BJT không"],
+  "k6": ["số đoạn: Việt 4, BJT không", "máy nghi lệch hàng"],
+  "k7": ["số đoạn: Việt 5, BJT không"],
+  "k8": ["số đoạn: Việt 6, BJT 4"],
+  "k9": ["số đoạn: Việt 7, BJT không"],
+  "k10": ["số đoạn: Việt 8, BJT không"],
+  "k11": ["số đoạn: Việt 9, BJT 5"],
+  "k12": ["số đoạn: Việt 17, BJT 6"],
+  "k13": ["số đoạn: Việt 25, BJT 7"],
+  "k14": ["số đoạn: Việt 26, BJT 8"],
+  "k15": ["số đoạn: Việt 33, BJT 9"],
+  "k16": ["số đoạn: Việt 34, BJT 10"]
+ }},
+ "rows": {
+  "k1": [[277, 0, 2, "dea3208b206f0ba1"]],
+  "k2": [[278, 0, 18, "a7ef70a51506b27b"]],
+  "k3": [[279, 0, 30, "71167de025e81f9f"]],
+  "k4": [[280, 0, 30, "7af57646d9eaa08c"]],
+  "k5": [[281, 0, 32, "ab7b67ddacabaaa8"]],
+  "k6": [[282, 0, 31, "3c7225affc671253"]],
+  "k7": [[283, 0, 23, "792e977613bfccf5"]],
+  "k8": [[284, 0, 24, "8c13e6a4f9985436"]],
+  "k9": [[285, 0, 15, "ef716b727da275af"]],
+  "k10": [[286, 0, 32, "b311e719aac8ef12"]],
+  "k11": [[287, 0, 85, "7c8b5fa9d49a2ab6"]],
+  "k12": [[288, 0, 85, "551582fdea4ee9ee"]],
+  "k13": [[289, 0, 39, "dcc0165323395c01"]],
+  "k14": [[290, 0, 62, "438e423f8bd980cb"]],
+  "k15": [[291, 0, 39, "a3d7d2beb66f170a"]],
+  "k16": [[292, 0, 61, "74281770c26a3706"]],
+  "k17": [[293, 0, 3, "f6703983a36eee7f"]]
+ }
+}

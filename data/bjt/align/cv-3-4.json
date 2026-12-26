@@ -1,0 +1,18 @@
+{
+ "text_id": "cv-3-4",
+ "bjt": "data/pali/bjt/vp-cv-3.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
+ "review": {"status": "chờ duyệt", "flags": {
+  "k6": ["số đoạn: Việt 10, BJT không"]
+ }},
+ "rows": {
+  "k1": [[294, 0, 3, "af152f2472d1a1da"]],
+  "k2": [[295, 0, 17, "cf2779faba21bea0"]],
+  "k3": [[296, 0, 22, "6ae13bdfd8895672"]],
+  "k4": [[297, 0, 23, "eb9407cad3dacf45"]],
+  "k5": [[298, 0, 42, "ae216c66f925b517"]],
+  "k6": [[299, 0, 58, "062675019344431d"]],
+  "k7": [[300, 0, 2, "23f986b4a6e646d6"]]
+ }
+}
