@@ -74,6 +74,15 @@ for lang in ('vi', 'en'):
         assert lang == 'vi' or '/pali/' not in href or 'lang=en' in href, ('trang Anh phải mở trang Pāli bằng tiếng Anh', href)
     for button in re.findall(r'aria-controls="(i-[^"]+)"', main):
         assert button in ids, 'nút (i) thiếu lời giải'
+    # Khung tóm tắt hai kỳ đầu: liên kết vẫn mở trang Luật, khối chữ có thật, đúng số vị và số năm
+    summaries = dict(re.findall(r'<div class="itip" id="(s-[^"]+)" hidden>(.*?)</div>', main))
+    linked = re.findall(r'<a href="[^"]*vinaya/(cv-[\d-]+)\.html" data-summary="([^"]+)"', main)
+    assert linked == [('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali')] and set(summaries) == {key for _, key in linked}, ('khung tóm tắt', lang)
+    facts = {'vi': (('Ba tháng', 'năm trăm', 'Dīpavaṃsa'), ('Một trăm năm', 'bảy trăm', 'mười điều')),
+             'en': (('Three months', 'five hundred', 'Dīpavaṃsa'), ('A hundred years', 'seven hundred', 'ten points'))}[lang]
+    for words, (_, key) in zip(facts, linked):
+        assert all(word in text(summaries[key]) for word in words), ('khung tóm tắt thiếu dữ kiện', lang, key)
+    assert 'src="../assets/councils.js"' in raw, lang
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
