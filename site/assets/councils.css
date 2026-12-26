@@ -3,6 +3,8 @@
 .cn h3{margin:26px 0 8px;font:600 1.08em/1.4 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .cn .after{margin-top:14px}
 .cn .ibtn{vertical-align:middle}
+/* Màn hẹp ẩn đầu bảng, nên nút (i) của cột đứng ở câu ngay trên bảng */
+@media (min-width:601px){.cn .ibtn.narrow{display:none}}
 .cn .tag{margin-top:0}
 /* Liên kết trong lời văn: để như chữ thường, rê chuột hoặc chạm phím Tab mới hiện; mục lục, bảng, dòng nguồn giữ màu */
 .cn p:not(.src) a{color:inherit;text-decoration:none}
