@@ -108,7 +108,7 @@ for ed, rows in items.items():
             assert [t['unit'] for t in p['texts']] == p['units']
             continue
         assert [P.unit_of(ed, p['key'], t['number']) for t in p['texts']] == p['units']
-assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 94], 'ms': [35, 149, 0, 0, 0, 0, 0]}
+assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 0, 0, 0, 0, 0]}
 assert [p['title'] for p in items['bjt']][:3] == ['Brahmajālasutta', 'Sāmaññaphalasutta', 'Ambaṭṭhasutta']
 
 # 2. BJT: ghép mọi trang lại ra đúng từng mục và từng chú thích của dữ liệu; dựng ngược từng mẩu chữ ra đúng chữ Sinhala
@@ -253,7 +253,7 @@ for p in sn:
     assert ('<details class="txs ui" id="texts" open>' in raw) == (P.LIST_FROM <= many <= P.LIST_OPEN), p['id']
 index = parsed['bjt/index.html']
 toc = [h for h, _ in index.links if h.startswith('sutta/sn-')]
-assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 + 4 and 'sn-' not in parsed['ms/index.html'].raw
+assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 + 7 and 'sn-' not in parsed['ms/index.html'].raw
 
 
 def walk(nodes):
@@ -392,7 +392,9 @@ strays = {}      # dấu Sinhala lạc chỗ trong nguồn: đúng năm dấu S�
 for name, page in parsed.items():
     assert len(page.ids) == len(set(page.ids)), ('neo trùng', name)
     assert '<meta name="robots" content="noindex, nofollow">' in page.raw and page.raw.count('<h1') == 1, name
-    assert len(page.raw.encode('utf-8')) <= 250 * 1024, ('trang quá 250 KB', name)
+    # Puggalakathā là một bài liền mạch, Sư chốt 25/12/2026 giữ một trang
+    # mục lục BJT liệt kê đủ Tam Tạng, 8.355 bài (nén còn khoảng 27 KB khi tải)
+    assert len(page.raw.encode('utf-8')) <= {'bjt/abhidhamma/ap-kvu-1-1.html': 270, 'bjt/index.html': 280}.get(name, 250) * 1024, ('trang quá mức cho phép', name)
     assert page.raw.count('class="lv"') == page.raw.count('class="le"'), name
     text = re.sub(r' data-native="[^"]*"', '', page.raw)
     signs = re.findall(r'<span class="stray" lang="pi-Sinh">(.)</span>([^<]*)<span class="stray ui"><button', text)

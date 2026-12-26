@@ -66,10 +66,10 @@ NIKAYAS = {
            'own': ('mn', 'nc', 'ps', 'nett', 'petk')},      # plain: sách không chia phẩm, tựa cấp 2 là tên bài
     'vp': {'name': PITAKAS['vinaya'], 'pali': 'Vinayapiṭaka', 'last': 641, 'only': 'bjt', 'fold': 0, 'pitaka': 'vinaya',
            'books': ('prj', 'pct', 'mv', 'cv', 'pv')},
-    # Tạng Thắng Pháp, đợt 1: Dhammasaṅgaṇī, Vibhaṅga, Dhātukathā, Puggalapaññatti, 284 bài; đợt 2, 3 thêm yam, kvu, pat vào books.
+    # Tạng Thắng Pháp, đủ bảy bộ, 916 bài.
     # Thứ tự books là thứ tự truyền thống (Sư chốt 25/12/2026), không theo số tập in: tệp kê xếp kvu thứ ba.
-    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 284, 'only': 'bjt', 'fold': 0, 'pitaka': 'abhidhamma',
-           'books': ('dhs', 'vbh', 'dhk', 'pug')},
+    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 916, 'only': 'bjt', 'fold': 0, 'pitaka': 'abhidhamma',
+           'books': ('dhs', 'vbh', 'dhk', 'pug', 'kvu', 'yam', 'pat')},
 }
 EDITIONS = {
     'bjt': {
@@ -423,7 +423,7 @@ COUNT_TAIL = re.compile(r'\.? \(\d+\)$')
 def abhidhamma_title(text):
     """Tên ở mục lục từ dòng tựa Tạng Thắng Pháp: như vinaya_title, bỏ thêm chữ kết, số đếm trong ngoặc và ngoặc đơn ôm cả tên."""
     text = ' '.join(plain(text).split())
-    text = COUNT_TAIL.sub('', CLOSING_TAIL.sub('', text))
+    text = COUNT_TAIL.sub('', CLOSING_TAIL.sub('', text)).rstrip(' :')      # "anulomaṃ:" (Indriyayamaka): dấu hai chấm là dấu câu của nguồn, không thuộc tên
     return vinaya_title(re.sub(r'^\(([^()]*)\)\.?$', r'\1', text))
 
 
@@ -530,9 +530,11 @@ def abhidhamma_name(rows, ident):
     items = [(r.kind, r.level, ' '.join(r.lines)) for r in rows]
     title, _, at = abhidhamma_parse(items)
     text = items[title][2] if title is not None else ''
-    own = re.match(r'(\d+)\. ', plain(text))
+    # số ở đầu tựa: "57. cetasika dukaṃ", thiếu dấu chấm "11 rūpī dukaṃ", dải số "32-37. oghagocchakaṃ" (Dukapaṭṭhāna gộp các cặp cùng cách)
+    own = re.match(r'(\d+(?:-\d+)?)\.? ', plain(text))
     printed = re.sub(r'\. +', '.', plain(items[at][2]).strip()).rstrip('.') if at is not None else own.group(1) if own else ''
-    return printed.split('.')[-1], printed.replace('-', '–'), bare_name(abhidhamma_title(text)) if text else ''
+    printed = printed.replace('-', '–')
+    return printed.split('.')[-1], printed, bare_name(abhidhamma_title(plain(text)[own.end():] if own else text)) if text else ''
 
 
 def vinaya_name(rows, ident):
