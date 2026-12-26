@@ -47,7 +47,7 @@
     var link = [].slice.call(main.querySelectorAll('a[href]')).filter(function (a) { return a.getAttribute('href').split(/[?#]/)[0].split('/').pop() === h[1] + '.html'; })[0];
     if (!link) return;
     var r = items.filter(function (x) { return x.depth === +h[2] && x.sub.length && firstText(x.n) === h[1]; })[0], to = link;
-    if (r) [].slice.call(main.querySelectorAll('.vwork,.vgrp,.pg,.bk-g,.bk-n,.bk-n .lv,.bk-n .le,.sg summary > span,.sg-p > span,.sg-v > span')).forEach(function (e) {
+    if (r) [].slice.call(main.querySelectorAll('.vwork,.vgrp,.pg,.bk-g,.bk-p,.bk-n,.bk-n .lv,.bk-n .le,.sg summary > span,.sg-p > span,.sg-v > span')).forEach(function (e) {
       if (e.compareDocumentPosition(link) & 4 && e.textContent.split(' › ').some(function (t) { return fold(t) === fold(r.t); })) to = e;   // tên phẩm ở mục lục có thể ghép nhiều tầng: "A › B"
     });
     for (var d = link.parentElement; d; d = d.parentElement) if (d.tagName === 'DETAILS') d.open = true;

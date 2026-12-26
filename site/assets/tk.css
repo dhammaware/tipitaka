@@ -56,6 +56,9 @@ body .info-tip{font-style:italic;color:var(--tip)}
 /* Hộp ghi chú nổi của mốc [n] (note-tip.js): nền nhấn nhẹ khác nền trang, viền nhấn, chữ nghiêng màu --tip (đủ tương phản ở mọi nền); chữ Pāli trong ghi chú đứng thẳng để vẫn nổi bật */
 body #note-tip{background:var(--soft);border-color:var(--brand);color:var(--tip);font-style:italic}
 body #note-tip i{font-style:normal}
+body #note-tip.short{max-height:7.8em;padding:7px 10px;font-size:13px!important;line-height:1.45}
+body #note-tip .about{margin:0 0 4px;font-style:normal;font-size:12px;color:var(--muted)}
+@media (hover:hover){[data-note],.sg a[data-note]{text-decoration:underline dotted var(--muted) 1px;text-underline-offset:5px}}
 .list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .list li{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--surface);font:400 16px/1.45 Inter,system-ui,sans-serif;flex-wrap:wrap}
 .list li:last-child{border-bottom:0}
@@ -490,6 +493,28 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .bk-l li{padding:5px 0;break-inside:avoid;overflow-wrap:break-word}.bk-l a{color:var(--ink);text-decoration:none}.bk-l a:hover{color:var(--brand);text-decoration:underline}
 .bk-l .m{margin-left:4px;font-size:13px;color:var(--muted);white-space:nowrap}
 @media (min-width:860px){.bk-l{columns:2;column-gap:28px}}
+/* Khung bấm mở nằm trong khung sách: tương ưng, chương, phẩm (mục lục /pali/ và Tạng Luật) */
+.sg{margin:0 16px;border-top:1px solid var(--rule)}.bk-g0+.sg{margin-top:4px}
+.bk .sg summary{align-items:center;min-height:44px;padding:6px 0 6px 22px;font:500 15px/1.45 Inter,system-ui,sans-serif;color:var(--ink)}
+.bk .sg summary::before{left:3px;top:18px;border-color:var(--brand);transform:rotate(-45deg)}
+.bk .sg[open]>summary::before{top:16px;transform:rotate(45deg)}
+.sg summary:hover{color:var(--brand)}
+.sg summary:focus-visible,.sg a:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;border-radius:4px}
+.sg-c{color:var(--muted);font-weight:400;font-size:13px;white-space:nowrap}
+.sg ol{list-style:none;margin:0;padding:0 0 10px 22px;font:400 15px/1.45 Inter,system-ui,sans-serif}
+.sg a{display:inline-flex;align-items:center;min-height:40px;margin-right:4px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.sg a:hover{color:var(--brand);text-decoration:underline}
+.sg-p{margin-top:10px}.sg-p>span{font-weight:600;color:var(--head)}.sg-p>ol{padding:0 0 6px 18px}.sg-v{padding:9px 0 2px}.sg-i{padding-left:18px}
+/* Mục lục Tạng Luật: khung lồng nhau, bài đứng riêng cạnh các chương, và hàng ô số của chương Sekhiya */
+.vtoc .bk>summary::before{border-color:var(--c-vin)}
+.vtoc .bk-b{padding:0 0 8px}.vtoc .bk-b>.sg:first-child{border-top:0}
+.vtoc .sg .sg{margin:0}.vtoc .sg li:first-child>.sg{border-top:0}
+.sg-1{padding:2px 0 2px 22px;font:500 15px/1.45 Inter,system-ui,sans-serif}
+.sg-n{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:6px 0 8px}
+.sg .sg-n a{justify-content:center;min-width:40px;margin:0;border:1px solid var(--line);border-radius:6px;font-variant-numeric:tabular-nums}
+.sg .sg-n a:hover{background:var(--soft);text-decoration:none}
+.vtoc .sg li>a{padding:5px 0;box-sizing:border-box}
+@media (max-width:560px){.vtoc .bk>summary{padding-right:10px}.vtoc .bk-c{padding:0;margin:0}}
 @media (max-width:560px){.kn .rw .vn{font-size:18px}.kn .rw.ct .vn{font-size:16px}.vs .vn{padding-left:0}.vno{position:static;display:block;margin-bottom:2px}.vq .vn{padding-left:16px}.bk-c{margin-left:0;flex-basis:100%}.vj a{min-width:36px;height:36px}.vj-long{max-height:178px;overflow-y:auto}}
 /* Trang Chính sách (Sư dặn 24/12/2026): tờ giấy viền mảnh trên nền trang; một đường kẻ dịu phía trên mỗi mục, đường của mục 1 cũng tách phần tên trang và ngày hiệu lực */
 .read.pol{max-width:42em;box-sizing:border-box;margin:24px auto 8px;padding:36px 48px 32px;background:var(--paper);border:1px solid var(--frame);border-radius:10px;box-shadow:var(--sh)}
