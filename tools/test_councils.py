@@ -26,6 +26,9 @@ bhinditvā mūlasaṃgahaṃ aññaṃ akaṃsu saṃgahaṃ
 navamāsaṃ tatiyasaṅgītiṃ akāsi
 āyasmantaṃ ānandaṃ paṭicchāpesuṃ'''.split('\n')
 
+# Các vị có khung giải thích trong bảng Dòng thời gian, theo thứ tự hàng
+PEOPLE = ['Devānampiyatissa', 'Mahāariṭṭha', 'Vaṭṭagāmaṇi', 'Dhātusena', 'Kumāradhātusena', 'Parakkamabāhu', 'Dhammakitti', 'Tilokarāja', 'Rama I', 'Hikkaḍuve Siri Sumaṅgala', 'Mindon']
+
 
 def read(path):
     with open(os.path.join(SITE, path), encoding='utf-8') as f:
@@ -80,6 +83,14 @@ for lang in ('vi', 'en'):
               for href, key in re.findall(r'<a href="([^"]+)" data-summary="([^"]+)"', main)]
     assert linked == [('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali'), ('vp-pv-1-1-1', 's-lineage'), ('bjt', 's-bjt'), ('ms', 's-mahasangiti'),
                       ('vinaya', 's-vietnamese'), ('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali'), ('vp-pv-1-1-1', 's-lineage')], ('liên kết có khung', lang, linked)
+    # Khung nhân vật: mỗi vị một lần trong bảng Dòng thời gian, mỗi khung ghi nguồn
+    people = re.findall(r'<span class="who" role="button" tabindex="0" data-summary="(p-[^"]+)">([^<]+)</span>', main)
+    figures = dict(re.findall(r'<div class="itip" id="(p-[^"]+)" hidden>(.*?)</div>', main))
+    assert [name for _, name in people] == PEOPLE and main.count('class="who"') == len(PEOPLE), ('nhân vật có khung', lang, people)
+    assert list(figures) == [key for key, _ in people], ('khung nhân vật thừa hoặc thiếu', lang)
+    for key, name in people:
+        assert name in text(figures[key].split('</b>')[0]) and re.search(r'<p class="from">(Theo|From) ', figures[key]), ('khung nhân vật', lang, key)
+    assert lang == 'en' or not re.search(r'\b[Nn]gài\b|nhập diệt|Niết [Bb]àn', ' '.join(figures.values())), 'cách gọi trong khung nhân vật'
     assert set(summaries) == {key for _, key in linked}, ('khung thừa hoặc thiếu', lang)
     assert len(re.findall(r'<a [^>]*?href="[^"#]*(?:vinaya|pali)/', main)) == len(linked), ('liên kết kinh điển chưa có khung', lang)
     facts = {'vi': {'s-rajagaha': ('Ba tháng', 'năm trăm', 'Dīpavaṃsa'), 's-vesali': ('Một trăm năm', 'bảy trăm', 'mười điều', 'tụng phẩm thứ nhất'), 's-lineage': ('trưởng lão Upāli', 'trưởng lão Mahinda', '1–14')},
