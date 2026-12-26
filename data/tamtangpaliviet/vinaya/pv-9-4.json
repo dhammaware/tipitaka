@@ -1,0 +1,427 @@
+{
+ "schema": 2,
+ "id": "pv-9-4",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "SƯU TẬP VỀ CÁC BÀI KỆ:",
+ "chapter_no": 9,
+ "chapter_vi": "SƯU TẬP VỀ CÁC BÀI KỆ:",
+ "part_no": 4,
+ "part_title_vi": "TỘI PĀRĀJIKA, v.v...:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   143,
+   145
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "TỘI PĀRĀJIKA, v.v...:",
+   "italic": [
+    "PĀRĀJIKA"
+   ],
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Điều nào được gọi là ‘tội pārājika,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Là kẻ đã bị chết, đã bị thua trận, và đã bị té ngã, bởi vì đã bị khước từ ra khỏi Chánh Pháp, ngay cả việc đồng cộng trú ở nơi ấy cũng không còn, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào được gọi là ‘tội pārājika,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Là kẻ đã bị chết, đã bị thua trận, và đã bị té ngã, bởi vì đã bị khước từ ra khỏi Chánh Pháp, ngay cả việc đồng cộng trú ở nơi ấy cũng không còn, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 1,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Điều nào đã được gọi là ‘tội saṅghādisesa,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Chính hội chúng ban cho hình phạt parivāsa, đưa về lại (hình phạt) ban đầu, ban cho hình phạt mānatta, và giải cho khỏi tội, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội saṅghādisesa,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Chính hội chúng ban cho hình phạt parivāsa, đưa về lại (hình phạt) ban đầu, ban cho hình phạt mānatta, và giải cho khỏi tội, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 2,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Điều nào đã được gọi là ‘tội aniyata,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Aniyata là không chắc chắn, là điều học không được xác định, là một sự kiện nào đó trong ba, nên được gọi là ‘aniyata.’",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội aniyata,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Aniyata là không chắc chắn, là điều học không được xác định, là một sự kiện nào đó trong ba, nên được gọi là ‘aniyata"
+   ],
+   "para_no": 3,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Điều nào đã được gọi là ‘tội thullaccaya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị nào khai trình tội ở chân của vị khác, và vị nào ghi nhận điều ấy, do đó sự vi phạm được yên lặng, không còn gây hại cho vị ấy, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội thullaccaya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị nào khai trình tội ở chân của vị khác, và vị nào ghi nhận điều ấy, do đó sự vi phạm được yên lặng, không còn gây hại cho vị ấy, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 4,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "5. Điều nào đã được gọi là ‘tội nissaggiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Ở giữa hội chúng, ở giữa nhóm, đến chỉ mỗi một vị, sau khi xả bỏ rồi sám hối, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội nissaggiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Ở giữa hội chúng, ở giữa nhóm, đến chỉ mỗi một vị, sau khi xả bỏ rồi sám hối, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 5,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "6. Điều nào đã được gọi là ‘tội pācittiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị đánh rơi thiện pháp, đối nghịch lại Thánh đạo, có sự mê mờ của tâm, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội pācittiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị đánh rơi thiện pháp, đối nghịch lại Thánh đạo, có sự mê mờ của tâm, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 6,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "7. Điều nào đã được gọi là ‘tội pāṭidesanīya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị tỳ khưu trong khi không là thân quyến, đối với vật thực của vị ni khó nhọc mới thành đạt, sau khi tự mình nhận lãnh rồi thọ thực, được gọi ‘đáng chê trách.’",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội pāṭidesanīya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Vị tỳ khưu trong khi không là thân quyến, đối với vật thực của vị ni khó nhọc mới thành đạt, sau khi tự mình nhận lãnh rồi thọ thực, được gọi ‘đáng chê trách"
+   ],
+   "para_no": 7,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "8. Giữa những vị được mời, trong lúc đang thọ thực, nơi ấy có vị tỳ khưu ni hướng dẫn theo ý thích, sau khi không ngăn cản, vị thọ thực ở đó, được gọi ‘đáng chê trách.’",
+   "italic": [
+    "Giữa những vị được mời, trong lúc đang thọ thực, nơi ấy có vị tỳ khưu ni hướng dẫn theo ý thích, sau khi không ngăn cản, vị thọ thực ở đó, được gọi ‘đáng chê trách"
+   ],
+   "para_no": 8,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "9. Sau khi đi đến gia đình có tâm tín thành, ít của cải, nghèo, vị (tỳ khưu), không bệnh, thọ thực ở nơi ấy, được gọi ‘đáng chê trách.’",
+   "italic": [
+    "Sau khi đi đến gia đình có tâm tín thành, ít của cải, nghèo, vị (tỳ khưu), không bệnh, thọ thực ở nơi ấy, được gọi ‘đáng chê trách"
+   ],
+   "para_no": 9,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "10. Nếu là vị đang sống ở khu rừng, có sự kinh hoàng, có sự nguy hiểm, không báo cho biết, rồi thọ thực ở nơi ấy, được gọi ‘đáng chê trách.’",
+   "italic": [
+    "Nếu là vị đang sống ở khu rừng, có sự kinh hoàng, có sự nguy hiểm, không báo cho biết, rồi thọ thực ở nơi ấy, được gọi ‘đáng chê trách"
+   ],
+   "para_no": 10,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "11. Tỳ khưu ni, trong khi không là thân quyến, đối với vật được người khác ưa thích là bơ lỏng, dầu ăn, mật ong, đường mía, cá thịt, rồi luôn cả sữa tươi, và sữa đông, vị tỳ khưu ni yêu cầu vật ấy phạm tội đáng chê trách trong giáo pháp của đức Thiện Thệ.",
+   "italic": [
+    "Tỳ khưu ni, trong khi không là thân quyến, đối với vật được người khác ưa thích là bơ lỏng, dầu ăn, mật ong, đường mía, cá thịt, rồi luôn cả sữa tươi, và sữa đông, vị tỳ khưu ni yêu cầu vật ấy phạm tội đáng chê trách trong giáo pháp của đức Thiện Thệ"
+   ],
+   "para_no": 11,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "12. Điều nào đã được gọi là ‘tội dukkaṭa,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Sự việc đã bị thua trận, đã bị thất bại, và đã bị lỗi lầm là tội dukkaṭa.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội dukkaṭa,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Sự việc đã bị thua trận, đã bị thất bại, và đã bị lỗi lầm là tội dukkaṭa"
+   ],
+   "para_no": 12,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "13. Người làm điều ác ấy công khai hoặc là kín đáo, người ta tuyên bố là ‘dukkaṭa,’ vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Người làm điều ác ấy công khai hoặc là kín đáo, người ta tuyên bố là ‘dukkaṭa,’ vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 13,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "14. Điều nào đã được gọi là ‘tội dubbhāsita,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Câu nói nào là ác khẩu, được nói lên sái quấy, và hoàn toàn bị ô nhiễm, và điều nào các bậc tri thức chê trách, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội dubbhāsita,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. Câu nói nào là ác khẩu, được nói lên sái quấy, và hoàn toàn bị ô nhiễm, và điều nào các bậc tri thức chê trách, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 14,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "15. Điều nào đã được gọi là ‘tội sekhiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. (Đây) là dành cho vị hữu học, đang còn học tập, đang tiến theo con đường thẳng tắp.",
+   "italic": [
+    "Điều nào đã được gọi là ‘tội sekhiya,’ ngươi hãy lắng nghe điều ấy theo như lời giảng giải. (Đây) là dành cho vị hữu học, đang còn học tập, đang tiến theo con đường thẳng tắp"
+   ],
+   "para_no": 15,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "16. Và sự thực hành này là việc trước tiên, đứng đầu, là sự kiểm soát, và thu thúc, sự học tập như vầy là không có, vì thế điều này được gọi như vậy.",
+   "italic": [
+    "Và sự thực hành này là việc trước tiên, đứng đầu, là sự kiểm soát, và thu thúc, sự học tập như vầy là không có, vì thế điều này được gọi như vậy"
+   ],
+   "para_no": 16,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "17. Nước mưa bị văng lại ở vật đã được che đậy, không văng lại ở vật đã được mở ra. Vì thế, hãy mở ra vật đã được che đậy, như vậy, ở vật ấy nước mưa không văng lại.",
+   "italic": [
+    "Nước mưa bị văng lại ở vật đã được che đậy, không văng lại ở vật đã được mở ra. Vì thế, hãy mở ra vật đã được che đậy, như vậy, ở vật ấy nước mưa không văng lại"
+   ],
+   "para_no": 17,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "18. Núi rừng là cảnh giới của các loài thú vật, không gian là cảnh giới của các loài có cánh, biến hoại là cảnh giới của các pháp (hữu vi), Niết Bàn là cảnh giới của bậc A-la-hán.",
+   "italic": [
+    "Núi rừng là cảnh giới của các loài thú vật, không gian là cảnh giới của các loài có cánh, biến hoại là cảnh giới của các pháp (hữu vi), Niết Bàn là cảnh giới của bậc A-la-hán"
+   ],
+   "para_no": 18,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "center",
+   "vi": "Dứt Sưu Tập về Các Bài Kệ.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Ở trong bảy thành phố, điều đã được quy định và bốn sự hư hỏng, các điều quy định chung và riêng của các tỳ khưu và của các tỳ khưu ni, chương ‘Sưu Tập Các Bài Kệ’ này nhằm nâng đỡ giáo pháp.",
+   "italic": [
+    "Ở trong bảy thành phố, điều đã được quy định và bốn sự hư hỏng, các điều quy định chung và riêng của các tỳ khưu và của các tỳ khưu ni, chương ‘Sưu Tập Các Bài Kệ’ này nhằm nâng đỡ giáo pháp"
+   ],
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

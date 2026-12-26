@@ -1,0 +1,363 @@
+{
+ "schema": 2,
+ "id": "pv-15-1",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "PHÂN TÍCH KAṬHINA:",
+ "chapter_no": 15,
+ "chapter_vi": "PHÂN TÍCH KAṬHINA:",
+ "part_no": 1,
+ "part_title_vi": "VẤN ĐÁP:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   213,
+   219
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "VẤN ĐÁP:",
+   "pdf_page": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "Đối với sự tiến hành, các pháp nào là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên, là duyên thông qua tiền sanh duyên, là duyên thông qua hậu sanh duyên, là duyên thông qua đồng sanh duyên? Đối với việc làm trước, các pháp nào là duyên thông qua vô gián duyên, ―(như trên)― Đối với việc nguyện xả (y), các pháp nào ―(như trên)― Đối với việc chú nguyện (y), các pháp nào ―(như trên)― Đối với sự thành tựu (Kaṭhina), các pháp nào ―(như trên)― Đối với các tiêu đề và các điều vướng bận, các pháp nào ―(như trên)― Đối với sự vật,[1] các pháp nào là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên, là duyên thông qua tiền sanh duyên, là duyên thông qua hậu sanh duyên, là duyên thông qua đồng sanh duyên?",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "footnotes": [
+    1
+   ],
+   "pdf_page": 213,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Đối với sự tiến hành, việc làm trước là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với việc làm trước, sự tiến hành là duyên thông qua tiền sanh duyên. Đối với sự tiến hành, việc làm trước là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Đối với việc làm trước, sự nguyện xả (y) là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với sự nguyện xả (y), việc làm trước là duyên thông qua tiền sanh duyên. Đối với việc làm trước, sự nguyện xả (y) là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Đối với sự nguyện xả (y), sự chú nguyện (y) là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với sự chú nguyện (y), sự nguyện xả (y) là duyên thông qua tiền sanh duyên. Đối với sự nguyện xả (y), sự chú nguyện (y) là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Đối với sự chú nguyện (y), sự thành tựu (Kaṭhina) là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với sự thành tựu (Kaṭhina), sự chú nguyện (y) là duyên thông qua tiền sanh duyên. Đối với sự chú nguyện (y), sự thành tựu (Kaṭhina) là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "italic": [
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina"
+   ],
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Đối với sự thành tựu (Kaṭhina), các tiêu đề và các sự vướng bận là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với các tiêu đề và các sự vướng bận, sự thành tựu (Kaṭhina) là duyên thông qua tiền sanh duyên. Đối với sự thành tựu (Kaṭhina), các tiêu đề và các sự vướng bận là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "italic": [
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina"
+   ],
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Đối với sự vật, niềm mong mỏi và không mong mỏi là duyên thông qua vô gián duyên, là duyên thông qua đẳng vô gián duyên, là duyên thông qua y chỉ duyên, là duyên thông qua cận y duyên. Đối với niềm mong mỏi và không mong mỏi, sự vật là duyên thông qua tiền sanh duyên. Đối với sự vật, niềm mong mỏi và không mong mỏi là duyên thông qua hậu sanh duyên. Mười lăm pháp là duyên thông qua đồng sanh duyên.",
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Việc làm trước có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Sự nguyện xả (y) có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Sự chú nguyện (y) có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Sự thành tựu (Kaṭhina) có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi?",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 215,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Các tiêu đề và các sự vướng bận có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Niềm mong mỏi và không mong mỏi có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi?",
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "– Việc làm trước có sự tiến hành là sự mở đầu, có sự tiến hành là sự phát sanh, có sự tiến hành là sự sanh lên, có sự tiến hành là sự hiện khởi, có sự tiến hành là sự cốt yếu, có sự tiến hành là nguồn sanh khởi.",
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Sự nguyện xả (y) có việc làm trước là sự mở đầu, có việc làm trước là sự phát sanh, có việc làm trước là sự sanh lên, có việc làm trước là sự hiện khởi, có việc làm trước là sự cốt yếu, có việc làm trước là nguồn sanh khởi.",
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Sự chú nguyện (y) có sự nguyện xả (y) là sự mở đầu, có sự nguyện xả (y) là sự phát sanh, có sự nguyện xả (y) là sự sanh lên, có sự nguyện xả (y) là sự hiện khởi, có sự nguyện xả (y) là sự cốt yếu, có sự nguyện xả (y) là nguồn sanh khởi.",
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Sự thành tựu (Kaṭhina) có sự chú nguyện (y) là sự mở đầu, có sự chú nguyện (y) là sự phát sanh, có sự chú nguyện (y) là sự sanh lên, có sự chú nguyện (y) là sự hiện khởi, có sự chú nguyện (y) là sự cốt yếu, có sự chú nguyện (y) là nguồn sanh khởi.",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Các tiêu đề và các sự vướng bận có sự thành tựu (Kaṭhina) là sự mở đầu, có sự thành tựu (Kaṭhina) là sự phát sanh, có sự thành tựu (Kaṭhina) là sự sanh lên, có sự thành tựu (Kaṭhina) là sự hiện khởi, có sự thành tựu (Kaṭhina) là sự cốt yếu, có sự thành tựu (Kaṭhina) là nguồn sanh khởi.",
+   "italic": [
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina",
+    "Kaṭhina"
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "Niềm mong mỏi và không mong mỏi có sự vật (y) là sự mở đầu, có sự vật (y) là sự phát sanh, có sự vật (y) là sự sanh lên, có sự vật (y) là sự hiện khởi, có sự vật (y) là sự cốt yếu, có sự vật (y) là nguồn sanh khởi.",
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Sự tiến hành có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Việc làm trước ―nt― Sự nguyện xả (y) ―nt― Sự chú nguyện (y) ―nt― Sự thành tựu (Kaṭhina) ―nt― Các tiêu đề và các sự vướng bận ―nt― Sự vật (y) ―nt― Niềm mong mỏi và không mong mỏi có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi?",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "− Sự tiến hành có nhân là sự mở đầu, có nhân là sự phát sanh, có nhân là sự sanh lên, có nhân là sự hiện khởi, có nhân là sự cốt yếu, có nhân là nguồn sanh khởi. Việc làm trước ―nt― Sự nguyện xả (y) ―nt― Sự chú nguyện (y) ―nt― Sự thành tựu (Kaṭhina) ―nt― Các tiêu đề và các sự vướng bận ―nt― Sự vật (y) ―nt― Niềm mong mỏi và không mong mỏi có nhân là sự mở đầu, có nhân là sự phát sanh, có nhân là sự sanh lên, có nhân là sự hiện khởi, có nhân là sự cốt yếu, có nhân là nguồn sanh khởi.",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Sự tiến hành có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi? Việc làm trước ―nt― Sự nguyện xả (y) ―nt― Sự chú nguyện (y) ―nt― Sự thành tựu (Kaṭhina) ―nt― Các tiêu đề và các sự vướng bận ―nt― Sự vật (y) ―nt― Niềm mong mỏi và không mong mỏi có điều gì là sự mở đầu, điều gì là sự phát sanh, điều gì là sự sanh lên, điều gì là sự hiện khởi, điều gì là sự cốt yếu, điều gì là nguồn sanh khởi?",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 217,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "− Sự tiến hành có duyên là sự mở đầu, có duyên là sự phát sanh, có duyên là sự sanh lên, có duyên là sự hiện khởi, có duyên là sự cốt yếu, có duyên là nguồn sanh khởi. Việc làm trước ―(như trên)― Sự nguyện xả (y) ―(như trên)― Sự chú nguyện (y) ―(như trên)― Sự thành tựu (Kaṭhina) ―(như trên)― Các tiêu đề và các sự vướng bận ―(như trên)― Sự vật (y) ―(như trên)― Niềm mong mỏi và không mong mỏi có duyên là sự mở đầu, có duyên là sự phát sanh, có duyên là sự sanh lên, có duyên là sự hiện khởi, có duyên là sự cốt yếu, có duyên là nguồn sanh khởi.",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 219,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Đối với sự vật của Kaṭhina, nghĩa là y hai lớp, hoặc thượng y, hoặc y nội (VinA. vii, 1369).",
+   "italic": [
+    "Kaṭhina",
+    "VinA. vii"
+   ],
+   "source": "footnote",
+   "pdf_page": 213
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

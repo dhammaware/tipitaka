@@ -1,0 +1,1508 @@
+{
+ "schema": 2,
+ "id": "pv-6-4",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "TĂNG THEO TỪNG BẬC:",
+ "chapter_no": 6,
+ "chapter_vi": "TĂNG THEO TỪNG BẬC:",
+ "part_no": 4,
+ "part_title_vi": "NHÓM BỐN:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   77,
+   89
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "NHÓM BỐN:",
+   "pdf_page": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Có loại tội vi phạm do lời nói của bản thân, thoát khỏi (tội) do lời nói của người khác; có loại tội vi phạm do lời nói của người khác, thoát khỏi (tội) do lời nói của bản thân; có loại tội vi phạm do lời nói của bản thân, thoát khỏi (tội) do lời nói của bản thân; có loại tội vi phạm do lời nói của người khác, thoát khỏi (tội) do lời nói của người khác.[1]",
+   "para_no": 1,
+   "footnotes": [
+    1
+   ],
+   "pdf_page": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm do thân thoát khỏi (tội) do khẩu, có loại tội vi phạm do khẩu thoát khỏi (tội) do thân,[2] có loại tội vi phạm do thân thoát khỏi (tội) do thân, có loại tội vi phạm do khẩu thoát khỏi (tội) do khẩu.",
+   "footnotes": [
+    2
+   ],
+   "pdf_page": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm khi ngủ thoát khỏi (tội) khi thức, có loại tội vi phạm khi thức thoát khỏi (tội) khi ngủ, có loại tội vi phạm khi ngủ thoát khỏi (tội) khi ngủ, có loại tội vi phạm khi thức thoát khỏi (tội) khi thức.",
+   "pdf_page": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm vô ý thức thoát khỏi (tội) có ý thức, có loại tội vi phạm có ý thức thoát khỏi (tội) vô ý thức, có loại tội vi phạm vô ý thức thoát khỏi (tội) vô ý thức, có loại tội vi phạm có ý thức thoát khỏi (tội) có ý thức.[3]",
+   "footnotes": [
+    3
+   ],
+   "pdf_page": 77,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Có loại tội trong lúc vi phạm thì sám hối, trong lúc sám hối thì vi phạm, có loại tội trong lúc vi phạm thì thoát khỏi (tội), trong lúc thoát khỏi (tội) thì vi phạm.[4]",
+   "footnotes": [
+    4
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm do hành sự (của hội chúng) thoát khỏi (tội) không do hành sự (của hội chúng), có loại tội vi phạm không do hành sự thoát khỏi (tội) do hành sự, có loại tội vi phạm do hành sự thoát khỏi (tội) do hành sự, có loại tội vi phạm không do hành sự thoát khỏi (tội) không do hành sự.[5]",
+   "footnotes": [
+    5
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "2. Bốn sự phát biểu không thánh thiện:[6] không thấy nói đã thấy, không nghe nói đã nghe, không cảm giác nói đã cảm giác, không nhận thức nói đã nhận thức.",
+   "para_no": 2,
+   "footnotes": [
+    6
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Bốn sự phát biểu thánh thiện: không thấy nói không thấy, không nghe nói không nghe, không cảm giác nói không cảm giác, không nhận thức nói không nhận thức.",
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "Bốn sự phát biểu không thánh thiện khác nữa: đã thấy nói không thấy, đã nghe nói không nghe, đã cảm giác nói không cảm giác, đã nhận thức nói không nhận thức.",
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Bốn sự phát biểu thánh thiện khác nữa: đã thấy nói đã thấy, đã nghe nói đã nghe, đã cảm giác nói đã cảm giác, đã nhận thức nói đã nhận thức.",
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "3. Bốn điều pārājika của các tỳ khưu là chung với (có liên quan đến) các tỳ khưu ni. Bốn điều pārājika của các tỳ khưu ni là không chung với (không có liên quan đến) các tỳ khưu.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 3,
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Bốn loại vật dụng: có loại vật dụng nên được bảo quản, nên được gìn giữ, nên xem là của mình, nên được sử dụng; có loại vật dụng nên được bảo quản, nên được gìn giữ, nên xem là của mình, không nên được sử dụng; có loại vật dụng nên được bảo quản, nên được gìn giữ, không nên xem là của mình, không nên được sử dụng; có loại vật dụng không nên được bảo quản, không nên được gìn giữ, không nên xem là của mình, không nên được sử dụng.[7]",
+   "footnotes": [
+    7
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm với sự hiện diện, thoát khỏi (tội) với sự vắng mặt; có loại tội vi phạm với sự vắng mặt, thoát khỏi (tội) với sự hiện diện; có loại tội vi phạm với sự hiện diện, thoát khỏi (tội) với sự hiện diện; có loại tội vi phạm với sự vắng mặt, thoát khỏi (tội) với sự vắng mặt.[8]",
+   "footnotes": [
+    8
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm trong khi không biết, thoát khỏi (tội) trong khi biết; có loại tội vi phạm trong khi biết, thoát khỏi (tội) trong khi không biết; có loại tội vi phạm trong khi không biết, thoát khỏi (tội) trong khi không biết; có loại tội vi phạm trong khi biết, thoát khỏi (tội) trong khi biết.[9]",
+   "footnotes": [
+    9
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "4. Vị vi phạm tội với bốn cách biểu hiện: vi phạm do thân, vi phạm do khẩu, vi phạm do thân do khẩu, vi phạm do tuyên ngôn hành sự. Vị vi phạm tội với bốn cách biểu hiện khác nữa: ở giữa hội chúng, ở giữa nhóm, trong sự hiện diện của cá nhân, do sự xuất hiện của phái tính.[10]",
+   "para_no": 4,
+   "footnotes": [
+    10
+   ],
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Vị thoát khỏi tội với bốn cách biểu hiện: thoát khỏi (tội) do thân, thoát khỏi (tội) do khẩu, thoát khỏi (tội) do thân do khẩu, thoát khỏi (tội) do tuyên ngôn hành sự.",
+   "pdf_page": 79,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Vị thoát khỏi tội với bốn cách biểu hiện khác nữa: ở giữa hội chúng, ở giữa nhóm, trong sự hiện diện của cá nhân, do sự xuất hiện của phái tính.[11] Với sự đạt được, vị (ấy) từ bỏ (giới tính) trước đây, được xác định trong (giới tính) sau này, các sự yêu cầu được thâu hồi, các điều quy định được hủy bỏ. Với sự đạt được, vị (ấy) từ bỏ (giới tính) sau này, được xác định trong (giới tính) trước đây, các sự yêu cầu được thâu hồi, các điều quy định được hủy bỏ.",
+   "footnotes": [
+    11
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "5. Bốn sự cáo tội: vị cáo tội với sự hư hỏng về giới, vị cáo tội với sự hư hỏng về hạnh kiểm, vị cáo tội với sự hư hỏng về quan điểm, vị cáo tội với sự hư hỏng về nuôi mạng.",
+   "para_no": 5,
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Bốn hình phạt parivāsa: hình phạt parivāsa có che giấu, hình phạt parivāsa không có che giấu, hình phạt parivāsa từ mốc trong sạch, hình phạt parivāsa kết hợp.",
+   "italic": [
+    "parivāsa",
+    "parivāsa",
+    "parivāsa",
+    "parivāsa",
+    "parivāsa"
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Bốn hình phạt mānatta: hình phạt mānatta có che giấu, hình phạt mānatta không có che giấu, hình phạt mānatta nửa tháng, hình phạt mānatta kết hợp.",
+   "italic": [
+    "mānatta",
+    "mānatta",
+    "mānatta",
+    "mānatta",
+    "mānatta"
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Bốn sự đứt đêm của vị tỳ khưu hành mānatta: sự cư ngụ chung, sự cư ngụ tách rời, sự không trình báo, vị thực hành ở nhóm không đủ (tỳ khưu).[12]",
+   "italic": [
+    "mānatta"
+   ],
+   "footnotes": [
+    12
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Bốn pháp dung hòa.[13]",
+   "footnotes": [
+    13
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "6. Bốn vật dụng được thọ lãnh: vật dùng đến hết ngọ, vật dùng đến hết đêm, vật dùng trong bảy ngày, vật dùng đến suốt đời.",
+   "para_no": 6,
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Bốn vật dơ có tính quan trọng là: phân, nước tiểu, tro, và đất sét.[14]",
+   "footnotes": [
+    14
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "Bốn loại hành sự: hành sự với lời công bố, hành sự với lời đề nghị, hành sự có lời đề nghị đến lần thứ nhì, hành sự có lời đề nghị đến lần thứ tư.",
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "Bốn loại hành sự khác nữa: hành sự theo nhóm sai pháp, hành sự hợp nhất sai pháp, hành sự theo nhóm sai pháp, hành sự hợp nhất đúng pháp.[15]",
+   "footnotes": [
+    15
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Bốn sự hư hỏng: sự hư hỏng về giới, sự hư hỏng về hạnh kiểm, sự hư hỏng về quan điểm, sự hư hỏng về sự nuôi mạng.",
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Bốn sự tranh tụng: sự tranh tụng liên quan đến tranh cãi, sự tranh tụng liên quan đến khiển trách, sự tranh tụng liên quan đến tội, và sự tranh tụng liên quan đến nhiệm vụ.[16]",
+   "footnotes": [
+    16
+   ],
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Bốn điều làm ô uế tập thể: vị tỳ khưu giới hạnh tồi có ác pháp là điều làm ô uế tập thể, vị tỳ khưu ni giới hạnh tồi có ác pháp là điều làm ô uế tập thể, vị nam cư sĩ giới hạnh tồi có ác pháp là điều làm ô uế tập thể, vị nữ cư sĩ giới hạnh tồi có ác pháp là điều làm ô uế tập thể.",
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Bốn điều làm rạng rỡ tập thể: vị tỳ khưu có giới có thiện pháp là điều làm rạng rỡ tập thể, vị tỳ khưu ni có giới có thiện pháp là điều làm rạng rỡ tập thể, vị nam cư sĩ có giới có thiện pháp là điều làm rạng rỡ tập thể, vị nữ cư sĩ có giới có thiện pháp là điều làm rạng rỡ tập thể.",
+   "pdf_page": 81,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "7. Có loại tội vị vãng lai vi phạm vị thường trú không (vi phạm), có loại tội vị thường trú vi phạm vị vãng lai không (vi phạm), có loại tội vị vãng lai luôn cả vị thường trú đều vi phạm, có loại tội vị vãng lai luôn cả vị thường trú đều không vi phạm.[17]",
+   "para_no": 7,
+   "footnotes": [
+    17
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Có loại tội vị xuất hành vi phạm vị thường trú không (vi phạm), có loại tội vị thường trú vi phạm vị xuất hành không (vi phạm), có loại tội vị xuất hành luôn cả vị thường trú đều vi phạm, có loại tội vị xuất hành luôn cả vị thường trú đều không vi phạm.",
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Có sự khác biệt về sự việc không có sự khác biệt về tội vi phạm, có sự khác biệt về tội vi phạm không có sự khác biệt về sự việc, có sự khác biệt về sự việc và có sự khác biệt về tội vi phạm, không có sự khác biệt về sự việc và không có sự khác biệt về tội vi phạm.[18]",
+   "footnotes": [
+    18
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "Có sự giống nhau về sự việc không có sự giống nhau về tội vi phạm, có sự giống nhau về tội vi phạm không có sự giống nhau về sự việc, có sự giống nhau về sự việc và có sự giống nhau về tội vi phạm, không có sự giống nhau về sự việc và không có sự giống nhau về tội vi phạm.",
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "Có loại tội thầy tế độ vi phạm đệ tử không (vi phạm), có loại tội đệ tử vi phạm thầy tế độ không (vi phạm), có loại tội thầy tế độ luôn cả đệ tử đều vi phạm, có loại tội thầy tế độ và đệ tử đều không vi phạm.[19]",
+   "footnotes": [
+    19
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "Có loại tội thầy dạy học vi phạm học trò không (vi phạm), có loại tội học trò vi phạm thầy dạy học không (vi phạm), có loại tội thầy dạy học luôn cả học trò đều vi phạm, có loại tội thầy dạy học và học trò đều không vi phạm.",
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "8. Bốn duyên cớ của việc đứt mùa (an cư) mưa không phạm tội: hoặc là hội chúng bị chia rẽ, hoặc là có những người có ý định chia rẽ hội chúng, hoặc là có nguy hiểm đến mạng sống, hoặc là có nguy hiểm đến Phạm hạnh.[20]",
+   "para_no": 8,
+   "footnotes": [
+    20
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Bốn ác hạnh về khẩu: lời nói dối, lời nói đâm thọc, lời nói dữ tợn, lời nói nhảm nhí.",
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "Bốn thiện hạnh về khẩu: lời nói thật, lời nói không đâm thọc, lời nói nhỏ nhẹ, lời nói có mục đích.",
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "Có (trường hợp) trong khi lấy đi vi phạm tội nặng trong khi ra lệnh vi phạm tội nhẹ,[21] có (trường hợp) trong khi lấy đi vi phạm tội nhẹ trong khi ra lệnh vi phạm tội nặng, có (trường hợp) trong khi lấy đi lẫn trong khi ra lệnh vi phạm tội nặng, có (trường hợp) trong khi lấy đi lẫn trong khi ra lệnh vi phạm tội nhẹ.",
+   "footnotes": [
+    21
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "9. Có người xứng đáng việc đảnh lễ không xứng đáng việc đứng dậy, có người xứng đáng việc đứng dậy không xứng đáng việc đảnh lễ, có người xứng đáng việc đảnh lễ và xứng đáng việc đứng dậy, có người không xứng đáng việc đảnh lễ cũng không xứng đáng việc đứng dậy.[22]",
+   "para_no": 9,
+   "footnotes": [
+    22
+   ],
+   "pdf_page": 83,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Có người xứng đáng với chỗ ngồi không xứng đáng việc đảnh lễ, có người xứng đáng việc đảnh lễ không xứng đáng với chỗ ngồi, có người xứng đáng với chỗ ngồi và xứng đáng việc đảnh lễ, có người không xứng đáng với chỗ ngồi cũng không xứng đáng việc đảnh lễ.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "10. Có loại tội vi phạm lúc đúng thời không (vi phạm) lúc sái thời, có loại tội vi phạm lúc sái thời không (vi phạm) lúc đúng thời, có loại tội vi phạm lúc đúng thời luôn cả lúc sái thời, có loại tội không vi phạm lúc đúng thời luôn cả lúc sái thời.[23]",
+   "para_no": 10,
+   "footnotes": [
+    23
+   ],
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "Có vật thọ lãnh được phép lúc đúng thời không (được phép) lúc sái thời, có vật thọ lãnh được phép lúc sái thời không (được phép) lúc đúng thời, có vật thọ lãnh được phép lúc đúng thời luôn cả lúc sái thời, có vật thọ lãnh không được phép lúc đúng thời luôn cả lúc sái thời.[24]",
+   "footnotes": [
+    24
+   ],
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm trong các quốc độ ở biên địa không (vi phạm) ở trung tâm, có loại tội vi phạm trong các quốc độ ở trung tâm không (vi phạm) ở biên địa, có loại tội vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm, có loại tội không vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm.[25]",
+   "footnotes": [
+    25
+   ],
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "Có việc được phép trong các quốc độ ở biên địa không (được phép) ở trung tâm, có việc được phép trong các quốc độ ở trung tâm không (được phép) ở biên địa, có việc được phép trong các quốc độ ở biên địa luôn cả ở trung tâm, có việc không được phép trong các quốc độ ở biên địa luôn cả ở trung tâm.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm ở bên trong không (vi phạm) ở bên ngoài, có loại tội vi phạm ở bên ngoài không (vi phạm) ở bên trong, có loại tội vi phạm ở bên trong luôn cả ở bên ngoài, có loại tội không vi phạm ở bên trong luôn cả ở bên ngoài.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm ở bên trong ranh giới không (vi phạm) ở bên ngoài ranh giới, có loại tội vi phạm ở bên ngoài ranh giới không (vi phạm) ở bên trong ranh giới, có loại tội vi phạm ở bên trong ranh giới luôn cả ở bên ngoài ranh giới, có loại tội không vi phạm ở bên trong ranh giới luôn cả ở bên ngoài ranh giới.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "Có loại tội vi phạm ở làng không (vi phạm) ở rừng, có loại tội vi phạm ở rừng không (vi phạm) ở làng, có loại tội vi phạm ở làng luôn cả ở rừng, có loại tội không vi phạm ở làng luôn cả ở rừng.[26]",
+   "footnotes": [
+    26
+   ],
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "11. Bốn sự cáo tội: do thấy rõ sự việc, do thấy rõ tội vi phạm, khước từ việc đồng cộng trú, khước từ phận sự đúng đắn.",
+   "para_no": 11,
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "Bốn nhiệm vụ đầu tiên.[27] Bốn thời điểm thích hợp.[28] Bốn tội pācittiya không vì nguyên nhân khác.[29] Bốn sự đồng ý của các tỳ khưu.[30]",
+   "italic": [
+    "pācittiya"
+   ],
+   "footnotes": [
+    27,
+    28,
+    29,
+    30
+   ],
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "Bốn sự thiên vị: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "Bốn sự không thiên vị: không thiên vị vì thương, không thiên vị vì ghét, không thiên vị vì si mê, không thiên vị vì sợ hãi.",
+   "pdf_page": 85,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "12. Vị tỳ khưu vô liêm sỉ chia rẽ hội chúng có bốn yếu tố: trong khi thiên vị vì thương, trong khi thiên vị vì ghét, trong khi thiên vị vì si mê, trong khi thiên vị vì sợ hãi.",
+   "para_no": 12,
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "Vị tỳ khưu hiền thiện làm hợp nhất hội chúng đã bị chia rẽ có bốn yếu tố: trong khi không thiên vị vì thương, trong khi không thiên vị vì ghét, trong khi không thiên vị vì si mê, trong khi không thiên vị vì sợ hãi.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "Không nên hỏi về Luật (ở) vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "Vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi không nên hỏi về Luật.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "Không nên trả lời về Luật cho vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "Vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi không nên trả lời về Luật.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "Không nên ban cho sự thẩm vấn (về Luật) đến vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "Không nên thảo luận về Luật với vị tỳ khưu có bốn yếu tố: thiên vị vì thương, thiên vị vì ghét, thiên vị vì si mê, thiên vị vì sợ hãi.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "13. Có loại tội vị bị bệnh vi phạm vị không bị bệnh không (vi phạm), có loại tội vị không bị bệnh vi phạm vị bị bệnh không (vi phạm), có loại tội vị bị bệnh luôn cả vị không bị bệnh đều vi phạm, có loại tội vị bị bệnh và cả vị không bị bệnh đều không vi phạm.[31]",
+   "para_no": 13,
+   "footnotes": [
+    31
+   ],
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "14. Bốn sự đình chỉ giới bổn Pātimokkha sai pháp. Bốn sự đình chỉ giới bổn Pātimokkha đúng pháp.[32]",
+   "italic": [
+    "Pātimokkha",
+    "Pātimokkha"
+   ],
+   "para_no": 14,
+   "footnotes": [
+    32
+   ],
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "center",
+   "vi": "Dứt Nhóm Bốn.",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "1. Do lời nói của bản thân, do thân, khi ngủ, và vô ý thức, trong khi vi phạm, và do hành sự, bốn sự phát biểu là tương tợ.",
+   "italic": [
+    "Do lời nói của bản thân, do thân, khi ngủ, và vô ý thức, trong khi vi phạm, và do hành sự, bốn sự phát biểu là tương tợ"
+   ],
+   "para_no": 1,
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "2. Của các tỳ khưu và của các tỳ khưu ni, vật dụng, và có sự hiện diện, vào thời điểm không biết, và ở giữa (hội chúng), vị thoát tội, có hai cách tương tợ.",
+   "italic": [
+    "Của các tỳ khưu và của các tỳ khưu ni, vật dụng, và có sự hiện diện, vào thời điểm không biết, và ở giữa (hội chúng), vị thoát tội, có hai cách tương tợ"
+   ],
+   "para_no": 2,
+   "pdf_page": 87,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "3. Sự đạt được, và sự cáo tội, và các hình phạt parivāsa được đề cập đến, vị hành mānatta, (bốn) pháp dung hòa, (bốn) sự thọ lãnh.",
+   "italic": [
+    "Sự đạt được, và sự cáo tội, và các hình phạt parivāsa được đề cập đến, vị hành mānatta, (bốn) pháp dung hòa, (bốn) sự thọ lãnh"
+   ],
+   "para_no": 3,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "4. (Bốn) vật dơ quan trọng, các hành sự, lại thêm các hành sự, và các sự hư hỏng, các sự tranh tụng, và các hạng có giới hạnh tồi, các điều làm rạng rỡ, và với vị vãng lai.",
+   "italic": [
+    "(Bốn) vật dơ quan trọng, các hành sự, lại thêm các hành sự, và các sự hư hỏng, các sự tranh tụng, và các hạng có giới hạnh tồi, các điều làm rạng rỡ, và với vị vãng lai"
+   ],
+   "para_no": 4,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "5. Vị (tỳ khưu) xuất hành, có sự khác biệt về sự việc, và có sự giống nhau, với vị thầy tế độ, thầy dạy học, và duyên cớ, ác hạnh, thiện hạnh.",
+   "italic": [
+    "Vị (tỳ khưu) xuất hành, có sự khác biệt về sự việc, và có sự giống nhau, với vị thầy tế độ, thầy dạy học, và duyên cớ, ác hạnh, thiện hạnh"
+   ],
+   "para_no": 5,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "6. Trong khi lấy, và nhân vật, và các vị xứng đáng với chỗ ngồi, và lúc đúng thời, luôn cả điều được phép, được phép ở các xứ ở biên địa.",
+   "italic": [
+    "Trong khi lấy, và nhân vật, và các vị xứng đáng với chỗ ngồi, và lúc đúng thời, luôn cả điều được phép, được phép ở các xứ ở biên địa"
+   ],
+   "para_no": 6,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "7. Ở bên trong, và ở trong ranh giới, ở làng, và về việc cáo tội, nhiệm vụ đầu tiên, thời điểm được thích hợp, không vì nguyên nhân khác, và với các sự đồng ý.",
+   "italic": [
+    "Ở bên trong, và ở trong ranh giới, ở làng, và về việc cáo tội, nhiệm vụ đầu tiên, thời điểm được thích hợp, không vì nguyên nhân khác, và với các sự đồng ý"
+   ],
+   "para_no": 7,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "8. Thiên vị, và luôn cả không thiên vị, vị vô liêm sỉ, và với vị hiền thiện, cả hai phần nên vấn, hai phần nên đáp là tương tợ, việc thẩm vấn, và thảo luận, vị bị bệnh và với sự đình chỉ.",
+   "italic": [
+    "Thiên vị, và luôn cả không thiên vị, vị vô liêm sỉ, và với vị hiền thiện, cả hai phần nên vấn, hai phần nên đáp là tương tợ, việc thẩm vấn, và thảo luận, vị bị bệnh và với sự đình chỉ"
+   ],
+   "para_no": 8,
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 89,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "- [a] Có tội vi phạm do lời nói của bản thân là phạm tội do khẩu, thoát tội do lời nói của bản thân là do việc sám hối, có tội vi phạm do lời nói của người khác là tội có tuyên ngôn nhắc nhở, thoát tội do lời nói của người khác là thoát tội do tuyên ngôn hành sự trong việc giải tội saṅghādisesa (VinA. vii, 1328-1329).",
+   "italic": [
+    "saṅghādisesa",
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 77
+  },
+  {
+   "n": 2,
+   "vi": "- [b] Thoát khỏi tội do thân là cách dùng cỏ che lấp của pháp dàn xếp tranh tụng (Sđd. 1329).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 77
+  },
+  {
+   "n": 3,
+   "vi": "- [c] Có tội vi phạm vô ý thức là vị vi phạm tội không có sự liên quan của tâm, thoát tội có ý thức là vị thoát khỏi tội có sự liên quan của tâm, có tội vi phạm có ý thức là vị vi phạm tội có sự liên quan của tâm, thoát tội vô ý thức là cách dùng cỏ che lấp (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 77
+  },
+  {
+   "n": 4,
+   "vi": "- [a] Tội trong lúc sám hối thì vi phạm: Liên quan việc các tỳ khưu phạm tội giống nhau, ví dụ tội pācittiya, như vậy trong lúc sám hối tội pācittiya thì vi phạm tội dukkaṭa, trong lúc vi phạm tội dukkaṭa thì thoát khỏi tội pācittiya, trong lúc thoát khỏi tội pācittiya thì vi phạm tội dukkaṭa (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "dukkaṭa",
+    "dukkaṭa",
+    "pācittiya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 5,
+   "vi": "- [b] Có tội vi phạm do hành sự: ví dụ như việc không chịu từ bỏ tà kiến ác với sự nhắc nhở của hội chúng, thoát tội không do hành sự: như trong lúc sám hối. Có tội vi phạm không do hành sự: như việc làm xuất ra tinh dịch, thoát tội do hành sự như việc thực hành hành phạt parivāsa, v.v... (Sđd.). Phần còn lại nên được giải thích tương tợ.",
+   "italic": [
+    "parivāsa",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 6,
+   "vi": "- [c] Xem điều học pācittiya thứ nhất về việc cố tình nói dối (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 5).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 7,
+   "vi": "- [d] Bốn loại vật dụng: Vật dụng của bản thân là loại thứ nhất, vật dụng của hội chúng là loại thứ nhì, vật dụng dùng ở bảo tháp là loại thứ ba, vật dụng của hàng tại gia là loại thứ tư (VinA. vii, 1329-1330).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 8,
+   "vi": "- [e] Ở đây là với sự hiện diện hoặc với sự vắng mặt của hội chúng. Được giải thích tương tợ phần [b] ở trên (Sđd. 1330).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 9,
+   "vi": "- [f] Được giải thích tương tợ phần [c] của trang 37 về tội vi phạm vô ý thức và có ý thức (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 10,
+   "vi": "- [g] Là sự thay đổi giới tính của vị tỳ khưu hoặc vị tỳ khưu ni. Ngủ chung chỗ trú ngụ là tội được đề cập đến (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 79
+  },
+  {
+   "n": 11,
+   "vi": "- [a] Thoát khỏi tội do sự xuất hiện của phái tính: Khi thay đổi giới tính, những tội thuộc loại quy định riêng đã vi phạm thì được thoát tội (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 12,
+   "vi": "- [b] Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương II, trang 189.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 13,
+   "vi": "- [c] Được ghi lại nghĩa Việt theo Chú Giải: ‘cattāro sāmukkaṃsāti cattāro mahāpadesā’ (VinA. vii, 1330). Xem chi tiết về bốn pháp dung hòa ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 107.",
+   "italic": [
+    "cattāro sāmukkaṃsāti cattāro mahāpadesā",
+    "VinA. vii",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 14,
+   "vi": "- [d] Xem thêm điều học pācittiya 40 về tăm xỉa răng (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 251); và bốn loại vật dơ có tính quan trọng (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 17).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 15,
+   "vi": "- [e] Xem Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương IX, trang 247.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 16,
+   "vi": "- [g] Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 377.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 81
+  },
+  {
+   "n": 17,
+   "vi": "- [a] Các tội do không thực hành phận sự của vị vãng lai là phần thứ nhất, các tội do không thực hành phận sự của vị thường trú là phần thứ nhì, các tội do không thực hành các phận sự khác, các tội được quy định riêng cho một hội chúng thì vị vãng lai luôn cả vị thường trú đều không vi phạm (VinA. vii, 1331). Nhóm bốn kế tiếp được giải thích tương tợ.",
+   "italic": [
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 18,
+   "vi": "- [b] Có sự khác biệt về sự việc không có sự khác biệt về tội vi phạm: Ví dụ như bốn tội pārājika có sự khác biệt về sự việc không có sự khác biệt về tội vi phạm. Có sự khác biệt về tội vi phạm không có sự khác biệt về sự việc: Ví dụ như việc xúc chạm cơ thể, tỳ khưu phạm saṅghādisesa còn tỳ khưu ni phạm pārājika; hoặc việc nhai tỏi, tỳ khưu phạm dukkaṭa, còn tỳ khưu ni phạm pācittiya. Có sự khác biệt về sự việc và có sự khác biệt về tội vi phạm: là khi so sánh các nhóm tội này với nhóm tội khác. Không có sự khác biệt về sự việc và không có sự khác biệt về tội vi phạm: là các tội quy định chung cho các tỳ khưu và các tỳ khưu ni (Sđd.). Nhóm bốn kế tiếp về ‘có sự giống nhau và không có sự giống nhau’ nên được giải thích tương tợ.",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "pārājika",
+    "dukkaṭa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 19,
+   "vi": "- [c] Có tội thầy tế độ vi phạm đệ tử không (vi phạm): là phận sự của thầy tế độ. Có tội đệ tử vi phạm thầy tế độ không (vi phạm) là phận sự của đệ tử. Có tội thầy tế độ luôn cả đệ tử đều vi phạm là các phận sự còn lại. Có tội thầy tế độ và đệ tử đều không vi phạm là các tội được quy định riêng cho một hội chúng, còn hội chúng kia không vi phạm. Nhóm bốn kế tiếp về thầy dạy học và học trò nên được giải thích tương tợ (Sđd. 1331-1332).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 20,
+   "vi": "- [d] Xem chi tiết ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương III, các trang 373-379.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 21,
+   "vi": "- [e] Ngài Buddhaghosa giải thích rằng: “Trong khi tự tay lấy đi (bước đi) một bước hoặc hơn một bước vi phạm tội nặng, trong khi ra lệnh vị khác với lời chỉ thị rằng: ‘Hãy mang đi chưa tới một bước’ vi phạm tội nhẹ. Ba phần còn lại nên được hiểu theo phương thức này” (VinA. vii, 1332).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 22,
+   "vi": "- [f] Về người xứng đáng và không xứng đáng về việc đảnh lễ và việc đứng dậy: Trường hợp vị đang thọ thực trong nhà ăn không thể đứng dậy đối với vị thâm niên hơn là trường hợp thứ nhất, vị mới tu đối với vị thâm niên hơn đang thực hành parivāsa là trường hợp thứ nhì, vị mới tu đối với vị thâm niên hơn là trường hợp thứ ba, và ngược lại là trường hợp thứ tư. Nhóm bốn kế được giải thích tương tợ (Sđd.).",
+   "italic": [
+    "parivāsa",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 83
+  },
+  {
+   "n": 23,
+   "vi": "- [a] Tội vi phạm lúc đúng thời không (vi phạm) lúc sái thời: là sau khi đã ngăn vật thực rồi lại thọ dụng thêm. Tội vi phạm lúc sái thời không (vi phạm) lúc đúng thời: là thọ dụng vật thực sái thời. Tội vi phạm lúc đúng thời luôn cả lúc sái thời: là các tội còn lại. Tội không vi phạm lúc đúng thời luôn cả lúc sái thời: là trường hợp thứ tư liên quan đến các điều đã được quy định riêng cho một hội chúng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 24,
+   "vi": "- [b] Vật thọ lãnh được phép lúc đúng thời không được phép lúc sái thời: như là vật thực thọ lãnh trước bữa ăn. Thức uống là vật được phép thọ lãnh vào lúc sái thời và không được phép lúc đúng thời khi đã để qua ngày hôm sau. Vật thọ lãnh được phép lúc đúng thời luôn cả lúc sái thời như là vật dùng trong bảy ngày hoặc vật dùng đến suốt đời. Vật thọ lãnh không được phép lúc đúng thời luôn cả lúc sái thời ví dụ như loại thịt không được phép (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 25,
+   "vi": "- [c] Tội vi phạm trong các quốc độ ở biên địa không (vi phạm) ở trung tâm: như việc kết ranh giới ở trên biển. Tội vi phạm trong các quốc độ ở trung tâm không (vi phạm) ở biên địa: ví dụ như cho tu lên bậc trên với nhóm năm vị, tắm rửa thường xuyên, đồ trải lót bằng da thú, dép có nhiều lớp, v.v... (Xem Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương V, các trang 513-515). Tội vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm: là các tội còn lại. Tội không vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm là các tội quy định riêng cho một hội chúng, hội chúng kia dầu có thực hiện cũng không vi phạm (VinA. vii, 1332-1333). Nhóm bốn kế tiếp được giải thích tương tợ.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm",
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 26,
+   "vi": "- [d] Tội vi phạm ở làng không (vi phạm) ở rừng: là các điều học sekhiya. Tội vi phạm ở rừng không (vi phạm) ở làng: như vị tỳ khưu ni đang chờ đợi trời sáng. Tội vi phạm ở làng luôn cả ở rừng: như tội nói dối, v.v... Tội không vi phạm ở làng luôn cả ở rừng: là các tội quy định riêng cho một hội chúng, hội chúng kia không phạm (Sđd. 1333).",
+   "italic": [
+    "sekhiya",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 27,
+   "vi": "- [e] Bốn nhiệm vụ đầu tiên là đề cập đến các nhiệm vụ trong ngày Uposatha hoặc Pavāraṇā như quét dọn, đèn, nước, chỗ ngồi; hoặc bốn nhiệm vụ đầu tiên khác là việc đem lại sự tùy thuận và bày tỏ sự trong sạch, tính đếm mùa tiết, tính đếm số lượng tỳ khưu, và việc giáo giới (Sđd.).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 28,
+   "vi": "- [f] Bốn thời điểm thích hợp là: vào ngày lễ Uposatha, các vị tỳ khưu với số lượng cần thiết cho hành sự đã đến, các vị không phạm đồng tội, các nhân vật phạm tội không hiện diện (Sđd.).",
+   "italic": [
+    "Uposatha",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 29,
+   "vi": "- [g] Là các tội pācittiya 16, 42, 77, 78 vì có câu ‘etadeva paccayaṃ karitvā anaññaṃ pācittiyaṃ’ nghĩa là: ‘Sau khi thực hiện chỉ nguyên nhân ấy không điều nào khác thì phạm tội pācittiya ’ (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "etadeva paccayaṃ karitvā anaññaṃ pācittiyaṃ",
+    "pācittiya",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 30,
+   "vi": "- [h] Bốn sự đồng ý của các tỳ khưu: là đề cập đến việc không phạm các tội nissaggiya pācittiya 2, 14, 29 và tội pācittiya 9 do đã có được sự đồng ý của hội chúng tỳ khưu (Sđd.).",
+   "italic": [
+    "nissaggiya pācittiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 85
+  },
+  {
+   "n": 31,
+   "vi": "- Có tội vị bị bệnh vi phạm: là trường hợp vị bị bệnh cần loại dược phẩm này lại yêu cầu loại khác. Có tội vị không bị bệnh vi phạm: là trường hợp vị không bị bệnh yêu cầu dược phẩm. Có tội vị bị bệnh luôn cả vị không bị bệnh đều vi phạm: ví dụ như tội nói dối, v.v... Có tội vị bị bệnh và cả vị không bị bệnh đều không vi phạm: là các tội quy định riêng cho một hội chúng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 87
+  },
+  {
+   "n": 32,
+   "vi": "Xem Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương IX, các trang 437-453.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "source": "footnote",
+   "pdf_page": 87
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

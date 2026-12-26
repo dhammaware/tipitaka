@@ -27,8 +27,14 @@ def lines(path):
         for line in re.findall(r'<line [^>]*>(.*?)</line>', body, re.S):
             words = [(float(a), float(b), float(c), float(d), clean(t)) for a, b, c, d, t in WORD.findall(line)]
             size = max(w[3] - w[1] for w in words)
-            text = ' '.join('⟦%s⟧' % w[4] if size > 9 and w[3] - w[1] < 10.5 else w[4] for w in words)
+            small = lambda w: size > 9 and w[3] - w[1] < 10.5 or size > 18 and w[3] - w[1] < size * .7 and w[4].isdigit()    # số chú thích ở tiêu đề lớn in cỡ 13
+            text = ' '.join('⟦%s⟧' % w[4] if small(w) else w[4] for w in words)
             rows.append((page, words[0][0], words[-1][2], max(w[3] for w in words if w[3] - w[1] > size - 1), size, text))
+        # Số chú thích đứng ngay sau tiêu đề lớn có khi bị tách thành một dòng riêng: nối lại vào tiêu đề (tập 9, trang 43 và 331).
+        for mark in [r for r in rows if r[4] < 8]:
+            title = next((r for r in rows if r[4] > 18 and abs(mark[1] - r[2]) < 4 and 0 < r[3] - mark[3] < 12), None)
+            if title:
+                rows.remove(mark); rows[rows.index(title)] = (page, title[1], mark[2], title[3], title[4], '%s ⟦%s⟧' % (title[5], mark[5].replace(' ', '')))
         yield from sorted(rows, key=lambda r: (round(r[3]), r[1]))
 
 

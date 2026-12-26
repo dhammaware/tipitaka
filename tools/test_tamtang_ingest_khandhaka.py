@@ -62,16 +62,16 @@ for vol, meta in g.VOLUMES.items():
     # Đầu sách: trọn chữ của lời giới thiệu và chữ viết tắt; mục lục chỉ bỏ số trang.
     for part in ('intro', 'abbreviations', 'contents'):
         lines = [r for r in rows if r['part'] == part and r['y'] < 785 and r['size'] > 13]; inside = {r['page'] for r in lines}
-        a = sorted(squeeze(''.join(re.sub(r'(^|\s)(\d+ - )?\d{2,3}$', '', g.plain(r['t'])) if part == 'contents' else NOTE.sub('', r['t']) for r in lines)))
+        a = sorted(squeeze(''.join(re.sub(r'(^|\s)(\d+ - ?)?\d{2,3}$', '', g.plain(r['t'])) if part == 'contents' else NOTE.sub('', r['t']) for r in lines)))
         assert a == sorted(squeeze(''.join(re.sub(r'\[\d+\]', '', u['vi']) for u in front['units'] if u['pdf_page'] in inside))), ('đầu sách khác PDF', part)
 
     # Tập Yếu: số trang ở mục lục (trang Pāli, đứng ngay trước trang Việt) khớp trang mở đầu từng bài, mỗi bài mở bằng tiêu đề và số các cấp chạy liền.
     if 'first_book' in meta:
         lessons = [d for d in docs if 'chapter_no' in d]
-        listed = {int(r['t']) for r in rows if r['part'] == 'contents' and r['x0'] > 410 and r['t'].isdigit()}
+        listed = {int(m[1]) for r in rows if r['part'] == 'contents' and r['y'] < 785 for m in [re.match(r'(\d+)( - ?\d+)?$', r['t'])] if m}
         starts = {d['units'][0]['pdf_page'] - meta['offset'] - 1 for d in lessons}
         inside = {p for d in lessons if d['id'] in g.LISTED_INSIDE for p in range(d['translation']['pdf_pages'][0] - meta['offset'] - 1, d['translation']['pdf_pages'][1] - meta['offset'], 2)}
-        assert starts - listed == meta['unlisted'] and listed - starts <= inside, ('trang ở mục lục khác bài đã nạp', starts - listed, listed - starts - inside)
+        assert starts - listed == meta['unlisted'] and listed - starts - inside == meta.get('listed_only', set()), ('trang ở mục lục khác bài đã nạp', starts - listed, listed - starts - inside)
         places = [tuple(d.get(k) for k in ('chapter_no', 'part_no', 'section_no', 'vagga_no')) for d in lessons]
         for d in lessons: assert plain_title(d['units'][0]['vi']) in (d['chapter_vi'], d.get('part_title_vi'), d.get('section_title_vi'), d.get('vagga_title_vi')), d['id']
         for a, b in zip(places, places[1:]):
