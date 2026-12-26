@@ -1,0 +1,16 @@
+{
+ "text_id": "pv-7-1",
+ "bjt": "data/pali/bjt/vp-pv-5.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
+ "review": {"status": "chờ duyệt", "flags": {
+ }},
+ "rows": {
+  "k1": [[507, 0, 3, "252e8b6dee826f4d"]],
+  "k2": [[508, 0, 1, "e26db506e3584ae7"]],
+  "k3": [[509, 0, 47, "3cdd7dc1575cfa8e"]],
+  "k4": [[510, 0, 26, "6caa51776dedb02c"]],
+  "k5": [[511, 0, 38, "30dc5f9ce44841c6"]],
+  "k6": [[512, 0, 2, "957869fc8d75de20"]]
+ }
+}

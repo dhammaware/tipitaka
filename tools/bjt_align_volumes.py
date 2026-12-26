@@ -30,6 +30,8 @@ VOLUMES = {
     5: ['vp-mv-6', 'vp-mv-7', 'vp-mv-9'],
     6: ['vp-cv', 'vp-cv-3'],
     7: ['vp-cv-5', 'vp-cv-8'],
+    8: ['vp-pv', 'vp-pv-2'],
+    9: ['vp-pv-5', 'vp-pv-14'],
 }
 
 
