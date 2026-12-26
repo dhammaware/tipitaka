@@ -157,9 +157,9 @@ for lang, resized, today in (('vi', 'đã thu nhỏ', 'ngày nay'), ('en', 'resi
 # Bảng ấn bản nói đúng phần đang mở. Mở thêm phần nào thì sửa bảng ở cả hai trang rồi sửa dòng này.
 scope = {e: {p['k']: [b['t'] for b in p['c']] for p in json.loads(read('pali/%s/tree.json' % e))} for e in ('bjt', 'ms')}
 assert set(scope['bjt']) == {'vinaya', 'sutta', 'abhidhamma'} and len(scope['bjt']['sutta']) == 5, scope['bjt']
-ABHIDHAMMA_BOOKS = ['Dhammasaṅgaṇī', 'Vibhaṅga', 'Dhātukathā', 'Puggalapaññatti']
+ABHIDHAMMA_BOOKS = ['Dhammasaṅgaṇī', 'Vibhaṅga', 'Dhātukathā', 'Puggalapaññatti', 'Kathāvatthu', 'Yamaka', 'Paṭṭhāna']
 # Cây thư mục ghi tên sách kèm "pakaraṇa" và có biến âm trước đuôi ấy, nên so phần đầu của tên
-assert [t[:7] for t in scope['bjt']['abhidhamma']] == [b[:7] for b in ABHIDHAMMA_BOOKS], scope['bjt']['abhidhamma']
+assert [t[:6] for t in scope['bjt']['abhidhamma']] == [b[:6] for b in ABHIDHAMMA_BOOKS], scope['bjt']['abhidhamma']
 for lang in ('vi', 'en'):
     row = re.search(r'<tr><th scope="row"><a href="\.\./pali/bjt/index.*?</tr>', read(lang + '/councils.html'), re.S)[0]
     assert ', '.join(ABHIDHAMMA_BOOKS) in text(row), ('bảng ấn bản thiếu sách Thắng Pháp', lang)
