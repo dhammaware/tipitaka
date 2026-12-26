@@ -81,6 +81,28 @@ for lang in ('vi', 'en'):
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
 assert CREDIT in read('vi/councils.html') and 'Bhikkhu Indacanda (tamtangpaliviet.net)' in read('en/councils.html')
 
+# Ảnh: đúng năm tấm đã duyệt (26/12/2026), có tệp, có lời tả, ghi công và địa chỉ giấy phép bằng chữ
+PHOTOS = {'sattapanni-cave': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
+          'thuparama': ('A.Savin', 'Free Art License', 'artlibre.org/licence/lal/en'),
+          'wat-chet-yot': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
+          'kuthodaw-slab': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
+          'mahapasana-cave': ('Kantabon', 'CC BY-SA 4.0', 'creativecommons.org/licenses/by-sa/4.0')}
+files = {'%s-%d.jpg' % (name, width) for name in PHOTOS for width in (640, 1000)}
+assert set(os.listdir(os.path.join(SITE, 'assets', 'councils'))) == files, 'thư mục ảnh khác danh sách đã duyệt'
+for lang, resized, today in (('vi', 'đã thu nhỏ', 'ngày nay'), ('en', 'resized', 'today')):
+    raw = read(lang + '/councils.html')
+    figures = re.findall(r'<figure class="photo.*?</figure>', raw, re.S)
+    assert len(figures) == raw.count('<img src="../assets/councils/') == len(PHOTOS), lang
+    credits = raw.split('id="photo-credits"')[1].split('</table>')[0]
+    rows = re.findall(r'<tr><th scope="row">.*?</tr>', credits, re.S)
+    assert len(rows) == len(PHOTOS), lang
+    for figure, row, (name, (author, licence, address)) in zip(figures, rows, PHOTOS.items()):
+        assert set(re.findall(r'councils/([\w-]+\.jpg)', figure)) == {name + '-640.jpg', name + '-1000.jpg'}, (lang, name)
+        assert re.search(r' alt="[^"]{10,}"', figure), ('ảnh thiếu lời tả', lang, name)
+        assert author + ', ' + licence + ', ' + resized in text(figure), ('chú thích thiếu ghi công', lang, name)
+        assert author in text(row) and licence + ', ' + address in text(row), ('bảng ảnh thiếu ghi công', lang, name)
+    assert today in text(figures[-1]), 'chú thích hang Mahāpāsāṇa phải nói rõ là ảnh ngày nay'
+
 # Bảng ấn bản nói đúng phần đang mở. Mở thêm phần nào thì sửa bảng ở cả hai trang rồi sửa dòng này.
 scope = {e: {p['k']: [b['t'] for b in p['c']] for p in json.loads(read('pali/%s/tree.json' % e))} for e in ('bjt', 'ms')}
 assert set(scope['bjt']) == {'vinaya', 'sutta', 'abhidhamma'} and len(scope['bjt']['sutta']) == 5, scope['bjt']

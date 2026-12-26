@@ -27,3 +27,15 @@
 .ev li q{quotes:none;overflow-wrap:break-word}
 .ev li span{font:400 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
 @media (max-width:600px){.layers div{grid-template-columns:1fr}}
+/* Ảnh tư liệu: giữ đúng tỉ lệ, ảnh đứng thì hẹp lại để không chiếm trọn màn hình */
+.photo{margin:20px 0 24px}
+.photo img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.photo.tall img{width:min(100%,360px);margin:0 auto}
+.photo figcaption{margin-top:8px;font:400 14px/1.55 Inter,system-ui,sans-serif;color:var(--muted)}
+.photo.tall figcaption{max-width:360px;margin-left:auto;margin-right:auto}
+.photo .by{display:block;font-size:13px}
+#photo-credits+p{margin-bottom:12px}
+/* Bảng ghi công có địa chỉ dài: chia cột cố định và cho ngắt chữ, để không khuất mép phải */
+@media (min-width:701px){.credits{table-layout:fixed}.credits th:first-child{width:21%}.credits th:nth-child(2){width:19%}}
+.cn table.credits td{overflow-wrap:anywhere}
+.cn .tw+.ev{margin-top:22px}
