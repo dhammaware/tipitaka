@@ -70,6 +70,9 @@ for i in ids:
 # hộp nổi tên chương: đủ mọi chương, chữ nguyên văn của khối trong Lời giới thiệu, không có hộp rỗng
 used = re.findall(r'data-note="([^"]+)"', toc); texts = dict(re.findall(r'<p id="(lead-[^"]+)" lang="vi">(.*?)</p>', toc))
 assert set(used) == set(texts) and len(used) == 59, (len(used), set(used) ^ set(texts))
+# đoạn dùng cho hai chương thì chương sau có dòng báo lời dẫn gộp, và chỉ những chỗ ấy có
+assert toc.count('data-note-about=') == len(used) - len(texts) == 2
+assert all(re.search(r'data-note="%s" data-note-about=' % k, toc) for k in used if used.count(k) > 1)
 for key, text in texts.items():
     fid, block = key[5:].rsplit('-', 1); source = next(u['vi'] for u in P.load(fid)['units'] if u['n'] == int(block))
     plain = html.unescape(re.sub('<[^>]+>', '', text))

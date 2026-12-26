@@ -122,6 +122,9 @@ LEAD = {**{k: v[:2] for k, v in DESC.items()}, 'bu-vb-1': ('bu-vb-front-v1', 311
         **{'pv-%d' % c: ('pv-front-v8', c + 5) for c in range(1, 5)},
         **{'pv-%d' % c: ('pv-front-v9', c - 1 if c < 8 else c - 2) for c in range(5, 21)}}
 
+# hai chỗ ấy có thêm một dòng ở đầu hộp nổi để người đọc biết là lời dẫn chung
+SHARED_LEAD = {'pv-4-6', 'pv-8'}
+
 def lead_of(first):
     # lời giới thiệu của chương có bài đầu là first: (mã khối, chữ nguyên văn chỉ bỏ dấu đầu dòng hay số thứ tự của danh sách), không có thì None
     key = first if first in LEAD else '-'.join(first.split('-')[:2])
@@ -270,7 +273,7 @@ def build_index(tree, titles, pending):
         found = lead_of(first)
         if not found: return ''
         leads['lead-' + found[0]] = found[1]
-        return ' data-note="lead-%s"' % found[0]
+        return ' data-note="lead-%s"%s' % (found[0], ' data-note-about="Lời dẫn gộp chung với chương đứng trước."' if first in SHARED_LEAD else '')
 
     def fold(name, nodes, told, depth, opening=None, grouped=True, lead=''):
         text, told = note([i for n in nodes for i in node_texts(n)], told)

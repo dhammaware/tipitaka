@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Hộp ghi chú nổi cho mốc chú thích [n] trong bài đọc: máy tính rê chuột là hiện, rời chuột 180 ms thì ẩn,
 // rê vào hộp thì giữ mở. Liên kết vẫn bấm để nhảy tới ghi chú như cũ; cảm ứng không đổi gì; tắt JavaScript vẫn đọc được.
-// Ở mục lục, tên chương mang data-note="mã khối" thì hộp hiện lời giới thiệu của chương; còn chỗ thì đứng bên phải tên, để không che các chương bên dưới.
+// Ở mục lục, tên chương mang data-note="mã khối" thì hộp hiện lời giới thiệu của chương; còn chỗ thì đứng bên phải, không che tên nào; hết chỗ thì là hộp thấp ngay dưới tên.
 // Dùng lại kiểu dáng .info-tip của info-tip.css, không đẩy bố cục.
 (function () {
   'use strict';
@@ -25,15 +25,40 @@
     var id = (a.getAttribute('href') || '').replace(/^#/, ''), n = id && document.getElementById(id);
     return n ? n.querySelector('span') : null;
   }
+  // Mục nằm trong khung đang đóng vẫn có khung chữ nhật (trình duyệt chỉ giấu nội dung), nên phải tự xét
+  function folded(e) {
+    for (var d = e.closest('details:not([open])'); d; d = d.parentElement.closest('details:not([open])')) if (!d.querySelector('summary').contains(e)) return true;
+    return false;
+  }
+  // Đặt hộp bên phải tên chương, dời dần ra ngoài mép các dòng mà hộp chắn ngang; không đủ chỗ thì trả về false
+  function placeBeside(z, r, W, H, rows) {
+    var x = r.right, i, side, top, h, edge;
+    for (i = 0; i < 12; i++) {
+      side = W - x - GAP * 2 - EDGE;
+      if (side < 200) return false;
+      box.style.maxWidth = 'min(34em,' + side + 'px)'; box.style.maxHeight = H - EDGE * 2 + 'px';
+      h = box.offsetHeight; top = Math.max(EDGE, Math.min(r.top - 11, H - EDGE - h));
+      edge = rows.reduce(function (m, q) { return q.bottom > top && q.top < top + h ? Math.max(m, q.right) : m; }, x);
+      if (edge <= x) {
+        box.style.left = x + GAP * 2 + 'px'; box.style.top = top + 'px';
+        return true;
+      }
+      x = edge;
+    }
+    return false;
+  }
+  function rowsOf(z, selector) {
+    return [].filter.call(cur.closest('article').querySelectorAll(selector), function (e) { return !folded(e); }).map(function (e) { return rectOf(e, z); });
+  }
   function place(z) {
     var r = rectOf(cur, z), W = document.documentElement.clientWidth, H = window.innerHeight;
-    box.style.left = box.style.top = '0'; box.style.maxWidth = ''; box.style.maxHeight = 'none';
-    var side = W - r.right - GAP * 2 - EDGE;
-    if (cur.dataset.note && side >= 280) {
-      box.style.maxWidth = side + 'px'; box.style.maxHeight = H - EDGE * 2 + 'px';
-      box.style.left = r.right + GAP * 2 + 'px';
-      box.style.top = Math.max(EDGE, Math.min(r.top - 11, H - EDGE - box.offsetHeight)) + 'px';
-      return;
+    box.style.left = box.style.top = '0'; box.style.maxWidth = ''; box.classList.remove('short'); box.style.maxHeight = 'none';
+    if (cur.dataset.note) {
+      // tránh cả tên lẫn số bài; chật quá thì chỉ tránh tên
+      var names = '.bk-n,.bk-p,.sg a,.sg summary>span:first-child,.sg-p>span';
+      if (placeBeside(z, r, W, H, rowsOf(z, names + ',.sg-c')) || placeBeside(z, r, W, H, rowsOf(z, names))) return;
+      box.classList.add('short');      // không đủ chỗ bên cạnh: hộp thấp ngay dưới tên, đọc tiếp thì cuộn trong hộp
+      box.style.maxWidth = box.style.maxHeight = '';
     }
     var w = box.offsetWidth, h = box.offsetHeight, below = H - r.bottom - GAP - EDGE, above = r.top - GAP - EDGE;
     var down = h <= below || below >= above, room = Math.max(60, down ? below : above);
@@ -50,6 +75,7 @@
     close();
     if (!box) { box = document.createElement('div'); box.id = 'note-tip'; box.className = 'info-tip'; box.setAttribute('role', 'tooltip'); }
     box.textContent = '';
+    if (a.dataset.noteAbout) { var about = document.createElement('p'); about.className = 'about'; about.textContent = a.dataset.noteAbout; box.appendChild(about); }
     for (var n = src.firstChild; n; n = n.nextSibling) box.appendChild(n.cloneNode(true));
     box.lang = src.lang || '';
     document.body.appendChild(box);
