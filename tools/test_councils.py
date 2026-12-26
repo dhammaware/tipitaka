@@ -105,7 +105,7 @@ for lang in ('vi', 'en'):
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
-assert [re.findall(r'<table class="([^"]+)"', read(l + '/councils.html')) for l in ('vi', 'en')] == [['cov timeline aside', 'cov', 'cov', 'cov', 'cov aside', 'cov figures aside', 'cov aside', 'cov aside', 'cov credits aside']] * 2, 'kiểu bảng'
+assert [re.findall(r'<table class="([^"]+)"', read(l + '/councils.html')) for l in ('vi', 'en')] == [['cov timeline aside', 'cov counts', 'cov', 'cov', 'cov aside', 'cov figures aside', 'cov aside', 'cov aside', 'cov credits aside']] * 2, 'kiểu bảng'
 assert outline['vi'][0] == ['introduction', 'timeline', 'traditions', 'origins', 'preservation', 'editions', 'numbers', 'sources'], outline['vi'][0]
 # Cột mốc thời gian (duyệt 26/12/2026): mỗi số đều kèm hệ năm; chỗ nguồn không nêu thì "Chưa ghi"; hai bản cùng số
 MARKS = {'vi': ['Mùa an cư đầu tiên', '100 s.ĐP', '235 s.ĐP', 'Chưa ghi sau năm 236 s.ĐP', '433 hoặc 450 s.ĐP', 'Chưa ghi', '1587 s.ĐP 1708 hoặc 1709 s.ĐP', '1939 s.ĐP khoảng 1396 TL',
