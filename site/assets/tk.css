@@ -53,6 +53,9 @@ table.cov th{background:var(--canvas);font-weight:600}
 .itip{display:none}
 /* Lời giải trong hộp nổi: nghiêng, màu ấm dịu, để khác lời kinh. Đặt ở đây vì info-tip.css dùng chung, không sửa; "body" đứng trước để thắng tệp ấy (nạp sau) */
 body .info-tip{font-style:italic;color:var(--tip)}
+/* Hộp ghi chú nổi của mốc [n] (note-tip.js): nền nhấn nhẹ khác nền trang, viền nhấn, chữ nghiêng màu --tip (đủ tương phản ở mọi nền); chữ Pāli trong ghi chú đứng thẳng để vẫn nổi bật */
+body #note-tip{background:var(--soft);border-color:var(--brand);color:var(--tip);font-style:italic}
+body #note-tip i{font-style:normal}
 .list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .list li{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--surface);font:400 16px/1.45 Inter,system-ui,sans-serif;flex-wrap:wrap}
 .list li:last-child{border-bottom:0}
