@@ -79,14 +79,24 @@ for lang in ('vi', 'en'):
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
+assert outline['vi'][0] == ['introduction', 'first-councils', 'findings', 'timeline', 'traditions', 'preservation', 'editions', 'open-questions', 'sources'], outline['vi'][0]
+# Bảng cách đếm: hai bản cùng số thứ tự ở cột Miến Điện và Thái Lan; mọi nguồn thêm đều có nhãn
+COUNTS = [('1, 2, 3', '1, 2, 3'), ('–', '4'), ('4', '5'), ('–', '6'), ('–', '7'), ('–', '8'), ('–', '9'), ('–', None), ('5', None), ('6', None)]
+for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đối chiếu nguyên văn', 'Nguồn gián tiếp')), ('en', ('Myanmar', 'Thailand'), ('Checked against the source text', 'Secondary source'))):
+    raw = read(lang + '/councils.html')
+    section = raw.split('<section id="traditions">')[1].split('</table>')[0]
+    cells = [re.findall(r'<td data-l="%s">(.*?)</td>' % column, section) for column in columns]
+    assert [(a, b if len(b) < 9 else None) for a, b in zip(*cells)] == COUNTS, ('bảng cách đếm lệch', lang)
+    extra = re.findall(r'<td data-l="(?:Nhãn|Label)">(.*?)</td>', raw)
+    assert len(extra) == 15 and set(extra) == set(labels), ('nguồn thiếu nhãn', lang)
 assert CREDIT in read('vi/councils.html') and 'Bhikkhu Indacanda (tamtangpaliviet.net)' in read('en/councils.html')
 
 # Ảnh: đúng năm tấm đã duyệt (26/12/2026), có tệp, có lời tả, ghi công và địa chỉ giấy phép bằng chữ
 PHOTOS = {'sattapanni-cave': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
           'thuparama': ('A.Savin', 'Free Art License', 'artlibre.org/licence/lal/en'),
-          'wat-chet-yot': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
           'kuthodaw-slab': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0'),
-          'mahapasana-cave': ('Kantabon', 'CC BY-SA 4.0', 'creativecommons.org/licenses/by-sa/4.0')}
+          'mahapasana-cave': ('Kantabon', 'CC BY-SA 4.0', 'creativecommons.org/licenses/by-sa/4.0'),
+          'wat-chet-yot': ('Anandajoti Bhikkhu', 'CC BY-SA 3.0', 'creativecommons.org/licenses/by-sa/3.0')}
 files = {'%s-%d.jpg' % (name, width) for name in PHOTOS for width in (640, 1000)}
 assert set(os.listdir(os.path.join(SITE, 'assets', 'councils'))) == files, 'thư mục ảnh khác danh sách đã duyệt'
 for lang, resized, today in (('vi', 'đã thu nhỏ', 'ngày nay'), ('en', 'resized', 'today')):
@@ -101,7 +111,7 @@ for lang, resized, today in (('vi', 'đã thu nhỏ', 'ngày nay'), ('en', 'resi
         assert re.search(r' alt="[^"]{10,}"', figure), ('ảnh thiếu lời tả', lang, name)
         assert author + ', ' + licence + ', ' + resized in text(figure), ('chú thích thiếu ghi công', lang, name)
         assert author in text(row) and licence + ', ' + address in text(row), ('bảng ảnh thiếu ghi công', lang, name)
-    assert today in text(figures[-1]), 'chú thích hang Mahāpāsāṇa phải nói rõ là ảnh ngày nay'
+    assert today in text(figures[list(PHOTOS).index('mahapasana-cave')]), 'chú thích hang Mahāpāsāṇa phải nói rõ là ảnh ngày nay'
 
 # Bảng ấn bản nói đúng phần đang mở. Mở thêm phần nào thì sửa bảng ở cả hai trang rồi sửa dòng này.
 scope = {e: {p['k']: [b['t'] for b in p['c']] for p in json.loads(read('pali/%s/tree.json' % e))} for e in ('bjt', 'ms')}
