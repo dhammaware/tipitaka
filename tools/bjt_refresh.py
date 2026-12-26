@@ -89,7 +89,7 @@ def write(path, content):
 def main():
     commit = json.loads(read(os.path.join(X.SRC, 'MANIFEST.json')))['source_commit']
     todo, stop = [], []
-    ids = sorted(bjt_page.published(X.ROOT))
+    ids = sorted(t for t in bjt_page.published(X.ROOT) if not bjt_page.is_volume_text(t))      # tập 4 trở đi đọc data/pali/bjt/, làm mới bằng bjt_align_volumes.py refresh
     try:
         ranges = specs(ids)
     except SystemExit as e:

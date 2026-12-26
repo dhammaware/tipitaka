@@ -106,12 +106,14 @@ footer.foot .c{margin:8px 0 0}
 .bi .rw.hd .vn{color:var(--h2);font:600 1.15em/1.4 "Source Serif 4",Georgia,serif}
 .bi .rw.hd .pl{font-weight:600}
 .bi .vn,.bi .pl{overflow-wrap:anywhere}
+/* Hàng còn chờ duyệt: lời ghi lý do nằm trọn bề ngang, trên cả hai cột */
+.bi .pend{grid-column:1/-1;margin:0;padding-left:8px;border-left:2px solid var(--warm);font:400 13px/1.5 Inter,system-ui,sans-serif;color:var(--muted);text-align:left;overflow-wrap:anywhere}
 .bi .srcn{margin-top:26px}
 .bi .srcn p{margin:0 0 8px}
 .bi .srcn p:last-child{margin:0}
 @media (min-width:760px){
 .bi .ch{display:grid;grid-template-columns:1fr 1fr;gap:28px;font:600 12px/1.2 Inter,system-ui,sans-serif;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--line)}
-.bi .rw{grid-template-columns:1fr 1fr;gap:28px}
+.bi .rw{grid-template-columns:1fr 1fr;gap:6px 28px}
 .bi .pl::before,.bi .vn::before{display:none}
 .bi .pl.e{display:block}
 }

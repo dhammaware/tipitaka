@@ -1,4 +1,4 @@
-# Kiểm tệp xếp Pāli BJT của Tạng Luật tập 4 trở đi: không thiếu, không lặp, không đảo chữ nào; bài chưa duyệt không được lên trang.
+# Kiểm tệp xếp Pāli BJT của Tạng Luật tập 4 trở đi: không thiếu, không lặp, không đảo chữ nào; bài chưa duyệt lên trang thì trang phải ghi rõ.
 import copy
 import os
 import sys
@@ -30,7 +30,9 @@ for volume in A.VOLUMES:
         data = A.read_json(A.align_path(text['id']))
         assert A.dump(data) == raw, 'tệp xếp không đúng khuôn: ' + text['id']
         assert data['review']['status'] in ('chờ duyệt', 'đã duyệt'), text['id']
-        assert data['review']['status'] == 'đã duyệt' or text['id'] not in published, 'bài chưa duyệt đã lên trang: ' + text['id']
+        if data['review']['status'] != 'đã duyệt' and text['id'] in published:      # Sư cho lên trang 26/12/2026, với điều kiện trang ghi rõ
+            with open(os.path.join(A.ROOT, 'site/vi/vinaya/%s.html' % text['id']), encoding='utf-8') as f:
+                assert 'phần xếp Pāli còn chờ duyệt' in f.read(), 'bài chờ duyệt lên trang mà không ghi rõ: ' + text['id']
 
 # phép kiểm phải bắt được lỗi: thử làm hỏng một bài rồi chạy lại
 first = A.texts(4)[0]['id']

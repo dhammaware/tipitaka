@@ -118,6 +118,7 @@ def scan(root):
     pali |= {os.path.join('site', 'pali', 'bjt', 'vinaya', p['id'] + '.html') for p in pali_build_pages.load('pages-bjt.json')['pages'] if p['pitaka'] == 'vinaya'}      # trang Tạng Luật /pali/bjt/vinaya/
     pali |= {os.path.join('site', 'pali', 'bjt', 'abhidhamma', p['id'] + '.html') for p in pali_build_pages.load('pages-bjt.json')['pages'] if p['pitaka'] == 'abhidhamma' and pali_build_pages.is_built(p['id'])}      # trang Tạng Thắng Pháp /pali/bjt/abhidhamma/ (chỉ các sách đã dựng)
     pali |= {os.path.normpath(f) for p in search_index.PARTS if search_index.edition_of(p) == 'bjt' for f in search_index.all_files(root, p)}      # chỉ mục tìm của chính các trang ấy, kể cả tệp con của chỉ mục đã chia
+    children = {os.path.normpath(f) for p in search_index.PARTS for f in search_index.part_files(root, p)}      # tệp con của chỉ mục đã chia: soi cùng tệp chính, từng bài một
     out, count = [], 0
     for folder, _, names in os.walk(os.path.join(root, 'site')):
         for name in names:
@@ -125,7 +126,7 @@ def scan(root):
             if name.endswith(BINARY):
                 continue
             count += 1
-            if os.path.relpath(path, root) in pali:
+            if os.path.relpath(path, root) in pali or os.path.relpath(path, root) in children:
                 continue
             text_id = os.path.splitext(name)[0]
             # chỉ đúng trang đọc của bài được phép mới miễn soi
@@ -200,12 +201,21 @@ def build(root, text_id, publish):
     return r.returncode, r.stdout + r.stderr, text
 
 
-opened = sorted(bjt_page.published(ROOT))
+everything = sorted(bjt_page.published(ROOT))
+# Tập 4 đến 9 (285 bài) dựng gộp một lượt; các ca từ chối chỉ thử bài đầu của mỗi sách, vì cùng một đường mã
+volume_texts = [t for t in everything if bjt_page.is_volume_text(t)]
+opened = [t for t in everything if t not in volume_texts] + ['mv-1-1', 'cv-1-1', 'pv-1-1-1']
+assert set(opened) <= set(everything)
 with tempfile.TemporaryDirectory() as td:
     for d in ('tools', 'data', 'site'):
         shutil.copytree(os.path.join(ROOT, d), os.path.join(td, d))
     # bỏ mọi trang được phép có BJT, để phép soi bên dưới chỉ thấy trang vừa dựng
-    for text_id in opened:
+    for text_id in everything:
+        os.remove(page_of(td, text_id))
+    r = subprocess.run([sys.executable, '-I', os.path.join(td, 'tools/tamtang_build_page.py'), 'volumes'], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    for text_id in volume_texts:
+        assert read(page_of(td, text_id)) == read(page_of(ROOT, text_id)), 'trang trong kho khác bản dựng lại: ' + text_id
         os.remove(page_of(td, text_id))
     for text_id in opened:
         code, out, page = build(td, text_id, text_id + '\n')
@@ -250,4 +260,4 @@ except SystemExit as e:
     assert 'PUBLISH.txt' in str(e), e
 else:
     raise AssertionError('bjt_page.load phải từ chối bài ngoài danh sách')
-print('ĐẠT (%d tệp trong site/, %d bài được mở)' % (count, len(opened)))
+print('ĐẠT (%d tệp trong site/, %d bài được mở)' % (count, len(everything)))

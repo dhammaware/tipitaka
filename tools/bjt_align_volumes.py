@@ -3,7 +3,8 @@
 # Chỗ cắt hàng: máy dò theo cách dịch giả đặt trang Pāli đối diện trang Việt trong sách, rồi đọc lại và sửa tay.
 # Bước dò cần tệp PDF nên làm ngoài kho; trong kho giữ kết quả (data/bjt/align/) và phép kiểm đủ chữ.
 # Mỗi đoạn trong rows: [mục, chữ đầu, số chữ, mã băm mục]; mục đếm từ 0 suốt cả tệp BJT, tính cả vạch ngăn.
-# Chỉ là dữ liệu: không dựng trang, không đụng site/ hay data/bjt/PUBLISH.txt.
+# Chỉ là dữ liệu: không dựng trang, không đụng site/ hay data/bjt/PUBLISH.txt. Trang do tamtang_build_page.py dựng, đọc tệp xếp qua bjt_page.py;
+# sau refresh thì chạy: python3 -I tools/tamtang_build_page.py volumes, rồi python3 -I tools/search_index.py
 # Dùng: python3 -I tools/bjt_align_volumes.py check           kiểm mọi tập
 #       python3 -I tools/bjt_align_volumes.py show mv-1-1     in hai cột để rà
 #       python3 -I tools/bjt_align_volumes.py refresh         ghi lại mã băm sau khi nguồn BJT đổi; hàng cần rà tay thì dừng, không đoán
@@ -41,14 +42,20 @@ def read_json(path):
 
 
 @functools.lru_cache(maxsize=None)
-def blocks(name):
-    """Các mục của một tệp BJT: (mã băm, các chữ La-tinh). Vạch ngăn trình bày có danh sách chữ rỗng."""
+def latin_blocks(name):
+    """Các mục của một tệp BJT: (mã băm, chữ La-tinh còn nguyên chỗ xuống dòng của kệ). Vạch ngăn trình bày có chữ rỗng."""
     out = []
     for page in L.rebuild(read_json(os.path.join(ROOT, 'data/pali/bjt/%s.json' % name))['pages']):
         for e in page['entries']:
             native = T.strip_marks(T.split_joiners(e['text'])[0])[0]
-            out.append((X.content_hash(native)[:16], [] if e['text'] in X.RULES else T.transliterate(native).split()))
+            out.append((X.content_hash(native)[:16], '' if e['text'] in X.RULES else T.transliterate(native)))
     return out
+
+
+@functools.lru_cache(maxsize=None)
+def blocks(name):
+    """Như latin_blocks, chữ đã tách rời: (mã băm, các chữ La-tinh)."""
+    return [(short_hash, latin.split()) for short_hash, latin in latin_blocks(name)]
 
 
 def texts(volume):

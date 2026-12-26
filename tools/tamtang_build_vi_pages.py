@@ -1,4 +1,5 @@
-# Dựng trang đọc chỉ có cột Việt cho các bài Tạng Luật chưa ghép Pāli, cùng trang mục lục /vi/vinaya/.
+# Dựng trang đọc chỉ có cột Việt cho các bài Tạng Luật chưa ghép Pāli, cùng trang mục lục /vi/vinaya/ và cây thư mục.
+# Tập 4 đến 9: các bài có Pāli do tamtang_build_page.py dựng; tệp này dựng phần đầu sách và phần phụ chú (tên, tầng mục ở tamtang_volume_outline.py).
 # Giữ nguyên lời dịch và chú thích; không thêm số đoạn hay ký hiệu vào phần dịch (số trong trang là của chính nguồn).
 # Chạy: python3 tools/tamtang_build_vi_pages.py
 import functools, html, json, os, re, sys
@@ -7,12 +8,13 @@ import tamtang_ingest_vinaya as ing
 import tamtang_build_page as B
 import bjt_page
 import search_index
+import tamtang_volume_outline as outline
 ROOT = B.ROOT; E = html.escape
 V = os.path.join(ROOT, 'data/tamtangpaliviet/vinaya'); OUT = os.path.join(ROOT, 'site/vi/vinaya')
 # bài có trang song ngữ riêng (tamtang_build_page.py dựng): bài đã verified và mọi bài trong danh sách trắng BJT
 PALI_PAGE = {'bu-vb-ay2'} | bjt_page.published(ROOT)
 FRONT = {'bu-vb-front-v1': 'Tập 1: mục lục, lời giới thiệu, chữ viết tắt', 'bu-vb-front-v2': 'Tập 2: mục lục, lời giới thiệu, chữ viết tắt',
-         'bi-vb-front': 'Tập 3: mục lục, lời giới thiệu, chữ viết tắt'}
+         'bi-vb-front': 'Tập 3: mục lục, lời giới thiệu, chữ viết tắt', **outline.VIETNAMESE_ONLY}
 
 @functools.lru_cache(maxsize=None)
 def order():
@@ -61,6 +63,7 @@ def neighbours(i):
 def group_heading(d):
     # bài đầu phẩm có hai tiêu đề liền nhau, tên phẩm rồi tên điều học, và số của tên điều học nối tiếp số của phẩm
     # (5. 2. rồi 5. 2. 1.): trả về (tên phẩm, tên điều học); bài khác trả về None
+    if outline.is_volume_text(d['id']): return None      # tập 4 trở đi có tầng mục riêng
     hs = lead_headings(d)
     if len(hs) < 2: return None
     a, b = (re.findall(r'\d+', re.match(r'[\d. ]*', x).group(0)) for x in (hs[0], hs[1]))
@@ -69,6 +72,7 @@ def group_heading(d):
 def label(d):
     f = d['units'][0]
     if d['id'] in FRONT: return FRONT[d['id']]
+    if outline.is_volume_text(d['id']): return outline.outline(d)[1]
     g = group_heading(d)
     if g: return g[1]
     return f['vi'] if f['kind'] == 'heading' else d['title_vi']
@@ -168,7 +172,7 @@ def render_kids(items, phams):
 
 def chapter_extras(i):
     # mô tả chương và danh sách bài của trang mở đầu chương, cho trang có Pāli; bài thường trả về chuỗi rỗng
-    ids = order()
+    ids = [x for x in order() if not outline.is_volume_text(x)]      # tập 4 trở đi không có trang mở đầu chương
     if not any(x.startswith(i + '-') for x in ids): return ''
     docs = {x: load(x) for x in ids}; titles = {x: label(docs[x]) for x in ids}; vols = {x: docs[x]['translation']['volume'] for x in ids}
     groups = {x: group_heading(docs[x])[0] for x in ids if group_heading(docs[x])}
@@ -192,6 +196,7 @@ def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     fns = render_footnotes(d)
     tip = ('Trang này chỉ có bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. Phần chữ Pāli đối chiếu sẽ thêm sau, '
            'khi từng đoạn đã được người đọc xem kỹ.')
+    if d['id'] in outline.VIETNAMESE_ONLY: tip = 'Phần này của sách chỉ có tiếng Việt, giữ nguyên văn.'
     src = source_line()
     pn = render_pager(prev, nxt)
     main = ('<main id="main"><article class="read vo">%s<h1>%s</h1>'
@@ -204,13 +209,22 @@ def source_line():
     """Dòng cuối trang ghi dịch giả (câu chữ Sư chốt 24/12/2026): chữ thuần, không liên kết ra ngoài."""
     return '<p>Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).</p>'
 
-def build_index(ids, titles, vols, groups):
+def build_index(ids, titles, vols, groups, paths, pending):
     parts = []
     for v, work in ((1, 'Phân Tích Giới Tỳ Khưu, tập I'), (2, 'Phân Tích Giới Tỳ Khưu, tập II'), (3, 'Phân Tích Giới Tỳ Khưu Ni')):
         lis = ''.join('<li>%s<a href="%s.html">%s</a>%s</li>' % ('<span class="pg">%s</span>' % E(groups[i]) if i in groups else '', i, E(titles[i]), '<span class="m">có đối chiếu Pāli</span>' if i in PALI_PAGE else '') for i in ids if vols[i] == v)
         parts.append('<h2 class="vgrp">Tập %d</h2><p class="vwork">%s</p><ul class="list vlist">%s</ul>' % (v, E(work), lis))
+    for v, work in outline.WORKS.items():
+        lis, above = '', None
+        for i in ids:
+            if vols[i] != v: continue
+            path = ' › '.join(paths[i])      # tên chương, phần đứng nhỏ trên bài đầu của mỗi nhóm
+            mark = '' if i not in PALI_PAGE else '<span class="m">có đối chiếu Pāli%s</span>' % (', chờ duyệt' if i in pending else '')
+            lis += '<li>%s<a href="%s.html">%s</a>%s</li>' % ('<span class="pg">%s</span>' % E(path) if path and path != above else '', i, E(titles[i]), mark)
+            above = path
+        parts.append('<h2 class="vgrp">Tập %d</h2><p class="vwork">%s</p><ul class="list vlist">%s</ul>' % (v, E(work), lis))
     intro = ('<p class="src ui">Bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. '
-             'Phần chữ Pāli đối chiếu sẽ thêm dần ở từng bài.</p>')
+             'Phần chữ Pāli đối chiếu sẽ thêm dần ở từng bài; ở bài ghi “chờ duyệt”, việc xếp chữ Pāli theo từng đoạn chưa được đọc lại hết.</p>')
     main = '<main id="main"><article class="read vo"><h1>Tạng Luật</h1>%s%s</article></main>' % (intro, ''.join(parts))
     return PAGE.replace('{{TITLE}} · Tạng Luật', 'Mục lục').replace('{{MAIN}}', main)
 
@@ -238,7 +252,7 @@ def short_codes(ids):
         out[i] = '%s%d' % (code, a) if a == b else '%s%d-%d' % (code, a, b)
     return out
 
-def build_tree(ids, titles, vols, groups):
+def build_tree(ids, titles, vols, groups, docs=None):
     codes = short_codes(ids)
     works = {1: 'Phân Tích Giới Tỳ Khưu, tập I', 2: 'Phân Tích Giới Tỳ Khưu, tập II', 3: 'Phân Tích Giới Tỳ Khưu Ni'}
     vol_nodes = []
@@ -253,6 +267,7 @@ def build_tree(ids, titles, vols, groups):
             while stack and not (len(stack[-1][0]) < len(p) and p[:len(stack[-1][0])] == stack[-1][0]): stack.pop()
             (stack[-1][1].setdefault('c', []) if stack else top['c']).append(node); stack.append((p, node))
         vol_nodes.append(top)
+    if docs: vol_nodes += outline.build_tree(ids, docs)
     return [{'t': 'Tạng Luật', 'k': 'vinaya', 'c': vol_nodes}]   # k: khoá Tạng để chọn biểu tượng (vinaya | sutta | abhidhamma)
 
 def main():
@@ -260,12 +275,14 @@ def main():
     PAGE = template(); ids = order(); os.makedirs(OUT, exist_ok=True)
     docs = {i: load(i) for i in ids}; titles = {i: label(docs[i]) for i in ids}; vols = {i: docs[i]['translation']['volume'] for i in ids}
     groups = {i: group_heading(docs[i])[0] for i in ids if group_heading(docs[i])}
-    tree = build_tree(ids, titles, vols, groups); kids = build_kids(tree, docs); phams = toc_phams(docs, 'bu-vb-front-v2'); n = 0
+    paths = {i: outline.outline(docs[i])[0] for i in ids if outline.is_volume_text(i)}
+    pending = {i for i in paths if i in PALI_PAGE and bjt_page.pending_notes(ROOT, i) is not None}
+    tree = build_tree(ids, titles, vols, groups, docs); kids = build_kids(tree, docs); phams = toc_phams(docs, 'bu-vb-front-v2'); n = 0
     for k, i in enumerate(ids):
         if i in PALI_PAGE: continue
         prev = ids[k - 1] if k else None; nxt = ids[k + 1] if k + 1 < len(ids) else None
         open(os.path.join(OUT, i + '.html'), 'w', encoding='utf-8').write(build_page(docs[i], prev, nxt, titles, kids, phams, docs)); n += 1
-    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(build_index(ids, titles, vols, groups))
+    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(build_index(ids, titles, vols, groups, paths, pending))
     import tamtang_build_sutta_pages as sutta      # nhập ở đây vì tệp ấy cũng nhập tệp này
     tree.append(sutta.build_tree(sutta.all_books()))      # cây thư mục chung cho cả hai Tạng
     json.dump(tree, open(os.path.join(ROOT, 'site/assets/tree.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

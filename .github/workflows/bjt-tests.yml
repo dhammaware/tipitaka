@@ -29,7 +29,10 @@ on:
       - 'tools/tamtang_khuddaka_report.py'
       - 'data/tamtangpaliviet/tech-fixes-khuddaka.json'
       - 'tools/tamtang_build_*.py'
+      - 'tools/tamtang_volume_outline.py'
+      - 'data/tamtangpaliviet/vinaya-order.json'
       - 'tools/test_tamtang_build_page.py'
+      - 'tools/test_tamtang_volume_pages.py'
       - 'tools/test_tamtang_build_sutta_pages.py'
       - 'tools/search_index.py'
       - 'tools/test_search_index.py'
@@ -92,6 +95,8 @@ jobs:
         run: python3 -I tools/test_bjt_align_volumes.py
       - name: Kiểm trang song ngữ và trang hai lớp
         run: python3 -I tools/test_tamtang_build_page.py
+      - name: Kiểm trang Tạng Luật tập 4 đến 9 (chữ hai bên đúng dữ liệu, nhãn chờ duyệt, thứ tự bài)
+        run: python3 -I tools/test_tamtang_volume_pages.py
       - name: Kiểm trang và mục lục Tạng Kinh
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare

@@ -3,7 +3,9 @@ import assert from 'node:assert';
 import { readFileSync } from 'node:fs';
 
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
-const code = read('site/assets/search.js'), index = JSON.parse(read('site/vi/vinaya/search.json'));
+const code = read('site/assets/search.js'), main = JSON.parse(read('site/vi/vinaya/search.json'));
+// chỉ mục Tạng Luật từ 26/12/2026 chia thành tệp con: gộp lại theo thứ tự tệp chính liệt kê
+const vinayaParts = main.parts || [], index = { texts: Object.assign({}, ...(main.parts ? vinayaParts.map(n => JSON.parse(read('site/vi/vinaya/' + n))) : [main]).map(d => d.texts)) };
 const calls = [];
 async function load(lang) {
   const window = {}, document = { documentElement: { lang }, currentScript: { src: 'http://x/assets/search.js' } };
@@ -59,13 +61,14 @@ assert.equal(E.T.texts(34), 'Show more texts (34 left)');
 assert.deepEqual(Object.keys(S.T), Object.keys(E.T));
 
 // 7. chỉ tải đúng tệp chỉ mục, không kèm chữ gõ; không dùng cú pháp mà Safari cũ không hiểu
-assert.deepEqual(calls, ['http://x/vi/vinaya/search.json', 'http://x/vi/vinaya/search.json']);
+const vinayaCalls = ['search.json', ...vinayaParts].map(n => 'http://x/vi/vinaya/' + n);
+assert.deepEqual(calls, [...vinayaCalls, ...vinayaCalls]);
 assert(!/sendBeacon|XMLHttpRequest|localStorage/.test(code) && !code.includes('(?<'));
 
 // 7b. mỗi Tạng một chỉ mục: chưa chọn thì không tìm và không tải; chọn rồi thì tải đúng tệp của Tạng ấy, kết quả không lẫn nhau
 assert.equal(S.search('tỳ khưu', '', 'sutta').flat().length, 0);
 await S.load('sutta'); await S.load('sutta');
-assert.deepEqual(calls.slice(2), ['http://x/vi/sutta/search.json']);
+assert.deepEqual(calls.slice(2 * vinayaCalls.length), ['http://x/vi/sutta/search.json']);
 assert(S.search('tỳ khưu', '', 'sutta').flat().every(h => h.r.pk === 'sutta') && hits('tỳ khưu').every(h => h.r.pk === 'vinaya'));
 const kinds = Object.keys(JSON.parse(read('site/assets/search-index.json')).mb);
 assert(kinds.includes('vinaya') && kinds.every(k => /^(?:vinaya|sutta|abhidhamma|(?:bjt|ms)\/[a-z]+)$/.test(k)));

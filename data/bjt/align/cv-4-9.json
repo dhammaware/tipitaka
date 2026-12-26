@@ -5,7 +5,8 @@
  "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
  "review": {"status": "chờ duyệt", "flags": {
   "k1": ["số đoạn: Việt 9, BJT không"],
-  "k2": ["không có phần Pāli"]
+  "k2": ["không có phần Pāli"],
+  "k71": ["BJT viết liền một chữ của hàng sau"]
  }},
  "rows": {
   "k1": [[602, 0, 2, "c551d8f8eaf500a8"]],
