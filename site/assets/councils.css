@@ -40,9 +40,10 @@
 .photo .by{display:block;font-size:13px}
 #photo-credits+p{margin-bottom:12px}
 /* Bảng ghi công có địa chỉ dài: chia cột cố định và cho ngắt chữ, để không khuất mép phải */
-@media (min-width:701px){.credits{table-layout:fixed}.credits th:first-child{width:27%}.credits th:nth-child(2){width:19%}}
+@media (min-width:601px){.credits{table-layout:fixed}.credits th:first-child{width:22%}.credits th:nth-child(2){width:18%}.credits th:nth-child(3){width:30%}
+.cn table.credits th,.cn table.credits td{padding-inline:10px}.cn table.cov.credits tbody td:nth-child(n+3){font-size:13px}}
 .cn table.credits td{overflow-wrap:anywhere}
-@media (min-width:701px){.cn table.credits td{overflow-wrap:break-word}}
+@media (min-width:601px){.cn table.credits td{overflow-wrap:break-word}}
 @media (max-width:700px){.cn table.cov.credits thead th:last-child{white-space:normal}}
 .cn .tw+.ev{margin-top:22px}
 /* Khung tóm tắt của liên kết sang kinh điển (councils.js) */
