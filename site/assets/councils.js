@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Trang Các kỳ Kết tập: khung tóm tắt khi rê chuột (hoặc đi bằng phím Tab) vào liên kết có data-summary="mã khối".
+// Tên nhân vật (span.who) không dẫn đi đâu: rê chuột, Tab, chạm hoặc Enter để mở khung; chạm lại, chạm ra ngoài hoặc Esc thì đóng.
 // Khung đứng phía trên dòng có liên kết để không che các dòng bên dưới. Bấm vẫn mở trang như cũ; cảm ứng không đổi gì;
 // tắt JavaScript thì chỉ còn liên kết. Dùng lại kiểu dáng .info-tip của info-tip.css.
 (function () {
   'use strict';
   var DELAY = 180, EDGE = 8, GAP = 6, box = null, cur = null, timer = 0;
-  function linkOf(t) { return t && t.closest ? t.closest('a[data-summary]') : null; }
+  function linkOf(t) { return t && t.closest ? t.closest('a[data-summary],.who[data-summary]') : null; }
   // Trang phóng cỡ chữ bằng zoom trên main: khung nằm ngoài main nên nhân cỡ chữ theo
   function zoomOf(e) { var z = 1; for (; e && e !== document.body; e = e.parentElement) z *= parseFloat(getComputedStyle(e).zoom) || 1; return z; }
   function place(z) {
@@ -53,8 +54,18 @@
   document.documentElement.addEventListener('pointerleave', leave);
   // Chỉ mở theo tiêu điểm khi đi bằng bàn phím: chạm tay cũng đặt tiêu điểm vào liên kết
   document.addEventListener('focusin', function (e) { var a = linkOf(e.target); if (a && a.matches(':focus-visible')) show(a); else if (!a) close(); });
+  // Tên nhân vật: bấm bằng chuột giữ khung đang mở, chạm tay hoặc phím thì mở rồi đóng
+  function toggle(a) { if (cur === a) close(); else show(a); }
+  document.addEventListener('click', function (e) {
+    var a = linkOf(e.target);
+    if (a && a.matches('.who')) { if (e.pointerType === 'mouse') show(a); else toggle(a); }
+    else if (cur && !a && !box.contains(e.target)) close();
+  });
   document.addEventListener('focusout', function (e) { if (linkOf(e.target)) leave(); });
-  document.addEventListener('keydown', function (e) { if (cur && e.key === 'Escape') close(); }, true);
+  document.addEventListener('keydown', function (e) { 
+    if (cur && e.key === 'Escape') close();
+    else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.who')) { e.preventDefault(); toggle(e.target); }
+  }, true);
   document.addEventListener('scroll', close, true);
   window.addEventListener('resize', close);
   window.addEventListener('pagehide', close);

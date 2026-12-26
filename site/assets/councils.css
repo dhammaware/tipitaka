@@ -42,4 +42,37 @@
 /* Khung tóm tắt của liên kết sang kinh điển (councils.js) */
 #summary-tip{max-width:min(30em,calc(100vw - 16px))}
 #summary-tip b{font-style:normal}
-#summary-tip .from{font-size:12.5px;color:var(--muted)}
+#summary-tip .from{font-size:12.5px;color:color-mix(in srgb,var(--ink) 82%,transparent)}
+/* Tên nhân vật có khung giải thích: gạch chấm mảnh, không đổi màu chữ */
+.who{cursor:help;text-decoration:underline dotted 1px;text-decoration-color:var(--muted);text-underline-offset:3px}
+.who:hover,.who:focus-visible{color:var(--brand);text-decoration-color:currentColor}
+/* Mọi khung nổi của trang này là kính mờ: nền trong mờ theo màu đang chọn, viền mảnh. Chữ dùng màu chính để rõ trên nền trong.
+   Máy không hỗ trợ làm mờ, hoặc người đọc chọn giảm trong suốt, thì giữ nền đặc của info-tip.css. */
+body #summary-tip,body #info-tip{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 16%,transparent);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) and (color:color-mix(in srgb,red 50%,transparent)){
+@media not (prefers-reduced-transparency:reduce){
+body #summary-tip,body #info-tip{background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(6px) saturate(1.5);backdrop-filter:blur(6px) saturate(1.5)}
+}}
+/* Bảng của trang này: đầu bảng một lớp nền nhạt và một vạch nhấn, cột đầu đậm, cột nguồn hoặc ghi chú lùi xuống; chỉ dùng màu sẵn có của nền đang chọn */
+.cn table.cov{font-variant-numeric:tabular-nums lining-nums}
+.cn table.cov thead th{background:color-mix(in srgb,var(--brand) 6%,var(--paper));border-bottom:2px solid color-mix(in srgb,var(--brand) 45%,var(--line));color:var(--muted);font-size:13px;letter-spacing:.01em;vertical-align:bottom}
+.cn table.cov tbody th{background:none}
+.cn table.cov tbody th,.cn table.cov tbody td{border-bottom-color:var(--rule)}
+.cn table.cov tbody tr:last-child>*{border-bottom:0}
+.cn table.cov.aside tbody td:last-child{color:var(--muted);font-size:13.5px}
+.timeline .yr{font-size:15.5px;color:var(--head)}
+.timeline .era{font-weight:500;font-size:12.5px;color:var(--muted)}
+.timeline .alt{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+@media (min-width:601px){
+.timeline,.figures{table-layout:fixed}
+.timeline th:first-child{width:25%}.timeline th:nth-child(2){width:43%}
+.figures th:first-child{width:25%}.figures th:nth-child(2){width:42%}
+.cn table.cov tbody th{border-right:1px solid var(--rule)}
+/* Số ba chữ số và bốn chữ số thẳng hàng đơn vị */
+.timeline .yr:first-child{display:inline-block;min-width:4ch;text-align:right}
+}
+@media (max-width:600px){
+.cn table.cov tbody tr{border-bottom:1px solid var(--line);box-shadow:inset 2px 0 0 color-mix(in srgb,var(--brand) 45%,transparent);padding:8px 0}
+.cn table.cov tbody tr:last-child{border-bottom:0}
+.timeline .alt{display:inline}.timeline .alt::before{content:"· "}
+}
