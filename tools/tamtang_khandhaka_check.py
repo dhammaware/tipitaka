@@ -39,7 +39,16 @@ SUSPECTS = [   # (mã bài, chữ trong PDF, số lần, loại); chỉ ghi ch�
     ('cv-3-9', 'saṅghā-disesa', 1, 'gạch nối giữa chữ'), ('cv-3-11', 'hphạt', 2, 'chữ gõ'),
     ('cv-3-11', 'không được trong sạch thứ nhì', 1, 'câu kết khác tiêu đề'), ('cv-4-2', 'Daba Mallaputta', 1, 'chữ Pāli'),
     ('cv-4-2', 'Malla-putta', 1, 'gạch nối giữa chữ'), ('cv-4-5', 'đúngPháp', 1, 'dính chữ'), ('cv-4-6', 'kếtvới', 1, 'dính chữ'),
-    ('cv-4-9', 'đưa đưa', 1, 'chữ lặp'), ('cv-appendix-v6', 'Luậṭ', 1, 'chữ gõ'), ('cv-appendix-v6', 'Rhydavis', 1, 'tên riêng')]
+    ('cv-4-9', 'đưa đưa', 1, 'chữ lặp'), ('cv-appendix-v6', 'Luậṭ', 1, 'chữ gõ'), ('cv-appendix-v6', 'Rhydavis', 1, 'tên riêng'),
+    # Tập 7
+    ('cv-front-v7', 'đống thời', 1, 'chữ gõ'), ('cv-front-v7', 'đại điện', 1, 'chữ gõ'), ('cv-front-v7', 'phát triến', 1, 'chữ gõ'),
+    ('cv-front-v7', 'TIỂU SỰ :', 1, 'dấu cách thừa'), ('cv-front-v7', 'Upajjahāyavattaṃ', 1, 'chữ Pāli ở mục lục'),
+    ('cv-5-1', 'Pháp thoại thoại', 2, 'chữ lặp'), ('cv-5-2', 'giương soi', 1, 'chữ gõ'), ('cv-5-2', 'đã đã', 1, 'chữ lặp'),
+    ('cv-6-1', '-Này', 3, 'thiếu dấu cách, thiếu dấu mở ngoặc kép'), ('cv-6-2', 'Anātha-piṇḍika', 1, 'gạch nối giữa chữ'), ('cv-6-2', 'Upanananda', 1, 'chữ Pāli'),
+    ('cv-7-1', 'Manānāma', 1, 'chữ Pāli'), ('cv-7-1', 'đức Thế Tôn đức Thế Tôn', 1, 'chữ lặp'), ('cv-7-1', 'Ajātasattuđã', 1, 'dính chữ'),
+    ('cv-7-2', 'Ajātasatthu', 1, 'chữ Pāli'), ('cv-7-3', 'Vesali', 1, 'chữ Pāli'), ('cv-7-3', 'về về', 2, 'chữ lặp'), ('cv-8-14', 'mànatta', 1, 'chữ Pāli'),
+    ('cv-10-1', 'Uppalavanṇṇā', 1, 'chữ Pāli'), ('cv-10-2', 'đã đã', 1, 'chữ lặp'), ('cv-10-2', 'này này', 1, 'chữ lặp'), ('cv-10-2', 'trong trong', 1, 'chữ lặp'),
+    ('cv-11', 'ngheo theo', 1, 'chữ gõ'), ('cv-12-2', 'Sabbakāmi ', 2, 'chữ Pāli')]
 VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách không khớp nhau])
     4: ('mv', 'Đại Phẩm I', 'từ trang 3 đến 517', [
         'Trang tệp 311 (trang in 269): phần phụ chú có mục "Chừa ra khoảng cách giữa các ranh giới", trong câu không có dấu [*] trỏ tới. Mục này chỉ nằm ở `mv-appendix-v4`.',
@@ -56,7 +65,12 @@ VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách
         'Bài `cv-3-11`: tiêu đề in "CHÍN TRƯỜNG HỢP ĐƯỢC TRONG SẠCH THỨ NHÌ", câu kết in "Dứt chín trường hợp không được trong sạch thứ nhì". BJT: "dutiyamūlāyapaṭikassanavisuddhinavakaṃ niṭṭhitaṃ", tức là được trong sạch.',
         'Chương IV, mục 9: mục lục ghi "Cách làm lắng dịu sự tranh tụng", tiêu đề ở chánh văn in "CÁCH GIẢI QUYẾT SỰ TRANH TỤNG".',
         'Trang tệp 478 là trang trắng có in số 437, trang 479 (phần phụ chú) cũng in số 437. Không có chữ nào bị bỏ. Trong chánh văn không có trang in lặp, không có mục phụ chú nào in nhầm số trang.',
-        'Chỗ lược "―nt―" và "―(như trên)―" cùng dùng xen nhau trong tập; giữ nguyên như in.'])}
+        'Chỗ lược "―nt―" và "―(như trên)―" cùng dùng xen nhau trong tập; giữ nguyên như in.']),
+    7: ('cv', 'Tiểu Phẩm II', 'từ trang 3 đến 599', [
+        'Chương VI, VII, IX, X, XII chia theo câu kết tụng phẩm; chương VIII chia theo 14 mục có đánh số; chương XI là một bài. Chương V chỉ in câu kết "Tụng phẩm thứ nhì." và tiêu đề "TỤNG PHẨM THỨ BA", không có câu kết của tụng phẩm thứ nhất, nên `cv-5-1` gồm cả hai tụng phẩm đầu.',
+        'Chương V in tiêu đề "1. CÁC TIỂU SỰ:" mà không có mục 2.',
+        'Chương IX, trang tệp 499 (`cv-9-2`, khối 17) và chương XII, trang tệp 607 (`cv-12-1`, khối 7): lời vẫn đủ, chỉ thiếu số đoạn 17 và 3 so với BJT.',
+        'Chương XII ở BJT đánh số lại từ 1 cho mười sự việc; bản Việt dùng số La Mã nhỏ (ii., iii.) hoặc không đánh số.'])}
 
 
 def load(path):

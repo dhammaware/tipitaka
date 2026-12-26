@@ -1,0 +1,576 @@
+{
+ "schema": 2,
+ "id": "cv-appendix-v7",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "Phần phụ chú",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tiểu Phẩm, tập II (Cullavaggapāḷi)",
+  "volume": 7,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_07_Cv_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   639,
+   640
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "68065bdb376316a49e5c9ecdb8dc2f2c3936aa4333dc45bde084bde10d1945b5",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "VINAYAPIṬAKE",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "vi": "CULLAVAGGAPĀḶI - TIỂU PHẨM",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "center",
+   "vi": "DUTIYO BHĀGO - TẬP HAI",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "heading",
+   "vi": "PHẦN PHỤ CHÚ:",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "center",
+   "vi": "CÁC TỪ CHUYÊN MÔN:",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "Một số từ chuyên môn cùng với các từ dịch nghĩa hoặc dịch âm bởi các dịch giả khác đã được trích lục và ghi lại dưới đây:",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "- Pātimokkha: giới bổn Ba-la-đề-mộc-xoa, biệt biệt giải thoát giới.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "- Pārājika: tội bất cộng trụ, ba-la-di, triệt khai, ba-la-thị-ca, giới khí.",
+   "italic": [
+    "Pārājika"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "- Saṅghādisesa: tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "- Aniyata: tội bất định.",
+   "italic": [
+    "Aniyata"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "- Nissaggiya pācittiya: tội ưng xả đối trị, ni-tát-kỳ-ba-dật-đề, ni-tát-kỳ-ba-dật-để-ca, giới xả đọa.",
+   "italic": [
+    "Nissaggiya pācittiya"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "- Pācittiya: tội ưng đối trị, ba-dật-đề, ba-dật-để-ca, giới đọa.",
+   "italic": [
+    "Pācittiya"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "- Pāṭidesanīya: tội ưng phát lộ, ba-la-đề đề-xá-ni, ba-dạ-đề, ba-la-để-đề-xá-ni, giới hối quá.",
+   "italic": [
+    "Pāṭidesanīya"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "- Sekhiya dhamma: ưng học pháp, chúng-học-pháp, pháp chúng học, giới học.",
+   "italic": [
+    "Sekhiya dhamma"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "- Adhikaraṇa dhamma: pháp diệt tranh, pháp diệt-tránh, pháp điều giải.",
+   "italic": [
+    "Adhikaraṇa dhamma"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "- Thullaccaya: trọng tội, tội thâu lan giá.",
+   "italic": [
+    "Thullaccaya"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "- Dukkaṭa: tội tác ác, đột cát la.",
+   "italic": [
+    "Dukkaṭa"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "- Dubbhāsita: tội ác khẩu.",
+   "italic": [
+    "Dubbhāsita"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "- Parivāsa: phạt biệt trú, phép sống riêng.",
+   "italic": [
+    "Parivāsa"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "- Mānatta: phép hoan hỷ, hành tự hối.",
+   "italic": [
+    "Mānatta"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "- Abbhāna: phục vị.",
+   "italic": [
+    "Abbhāna"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "- Uposatha: lễ Bố Tát.",
+   "italic": [
+    "Uposatha"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "- Pavāraṇā: lễ Tự Tứ.",
+   "italic": [
+    "Pavāraṇā"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "heading",
+   "vi": "TRANG 71:",
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "- Việc đức Thế Tôn không bước lên tấm thảm trải bằng vải đã được ngài Buddhaghosa giải thích như sau: “Vương tử Bodhi đã trải ra tấm thảm bằng vải với ước nguyện rằng: ‘Nếu ta sẽ có được đứa con trai thì đức Thế Tôn sẽ bước lên tấm thảm trải bằng vải của ta.’ Và vì vị ấy không thể có con trai nên đức Thế Tôn đã không bước lên. Nếu đức Thế Tôn bước lên, sau này vị vương tử không có con trai có thể sanh tà kiến rằng: ‘Vị này không phải là Toàn Giác;’ đó là nguyên nhân trong việc đức Thế Tôn không bước lên tấm thảm trải bằng vải. Ngay cả các vị tỳ khưu trong khi không biết rồi bước lên có thể bị hàng tại gia chê bai, do đó đức Thế Tôn đã quy định điều học về việc này để tránh cho các vị tỳ khưu bị chê bai. Đây là nguyên nhân của việc quy định điều học” (VinA. vi, 1209).",
+   "italic": [
+    "VinA. vi"
+   ],
+   "pdf_page": 639,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "heading",
+   "vi": "TRANG 101:",
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "- saka nirutti: Ngài Buddhaghosa giải thích rằng: “Ở đây ‘saka nirutti’ nghĩa là sự giảng giải được nói ra bởi đấng Chánh Đẳng Giác tức là sự phát biểu bằng ngôn ngữ của xứ Magadha” (Sđd. 1214). Các nhà học giả trong thời hiện tại đã nêu ra tranh luận về vấn đề này biện luận rằng từ sakāya còn có liên quan đến từ saka (bản thân) ám chỉ ngôn ngữ địa phương của mỗi cá nhân, thay vì Sakya (dòng dõi Thích Ca) ý nói đến ngôn ngữ cổ thời bấy giờ theo như lời giải thích của ngài Buddhaghosa. Chúng tôi ghi lời Việt theo ý kiến của các học giả thời sau này (ND).",
+   "italic": [
+    "saka nirutti",
+    "saka nirutti",
+    "Sđd",
+    "sakāya",
+    "saka",
+    "Sakya"
+   ],
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "heading",
+   "vi": "TRANG 129:",
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "- Sàng tọa (senāsana): Theo Sumaṅgalavilāsinī - Chú Giải Kinh Trường Bộ, senāsana được phân làm bốn loại: loại thứ nhất vihāra-senāsana gồm có năm loại chỗ trú ngụ là trú xá (vihāraṃ), nhà một mái (aḍḍhayogaṃ), tòa nhà dài (pāsādaṃ), khu nhà lớn (hammiyaṃ), hang động (guhaṃ); loại thứ nhì mañcapīṭha-senāsana là giường, ghế, nệm, gối; loại thứ ba santhata-senāsana là các loại thảm; loại thứ tư okāsa-senāsana được giải thích là nơi mà vị tỳ khưu sẽ trở lại (DA. i, 208-210). Chúng tôi sẽ ghi nghĩa tiếng Việt là ‘chỗ trú ngụ’ cho loại thứ nhất, vihārasenāsana, và sẽ giữ nguyên từ ‘sàng tọa’ cho loại thứ hai, mañcapīṭhasenāsana.",
+   "italic": [
+    "senāsana",
+    "Sumaṅgalavilāsinī",
+    "senāsana",
+    "vihāra-senāsana",
+    "vihāraṃ",
+    "aḍḍhayogaṃ",
+    "pāsādaṃ",
+    "hammiyaṃ",
+    "guhaṃ",
+    "mañcapīṭha-senāsana",
+    "santhata-senāsana",
+    "okāsa-senāsana",
+    "DA. i",
+    "chỗ trú ngụ",
+    "vihārasenāsana",
+    "sàng tọa",
+    "mañcapīṭhasenāsana"
+   ],
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "heading",
+   "vi": "TRANG 173:",
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "- Ngài Buddhaghosa giải thích về việc đi chậm ở phía sau của ngài Sāriputta như sau: “Nghe nói vị trưởng lão trong khi quan tâm các vị bị bệnh, trong khi giúp đỡ các vị già cả yếu đuối nên đi đến sau tất cả. Đây là pháp thực hành của vị ấy” (VinA. vi, 1221).",
+   "italic": [
+    "VinA. vi"
+   ],
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "heading",
+   "vi": "TRANG 477:",
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "- Về vấn đề Thánh Pháp (saddhamma) có thể tồn tại một ngàn năm, ngài Buddhaghosa giải thích như sau: “Nói đến 1000 năm là đề cập đến sự diệt tận các lậu hoặc với sự thành đạt về bốn Tuệ Phân Tích. Từ đó về sau là 1000 năm của sự diệt tận các lậu hoặc do thuần túy Minh Sát, 1000 năm của đạo quả Bất Lai, 1000 năm của đạo quả Nhất Lai, 1000 năm của đạo quả Nhập Lưu. Như vậy, Pháp Thành sẽ tồn tại 5000 năm” (Sđd. 1291).",
+   "italic": [
+    "saddhamma",
+    "Sđd"
+   ],
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 640,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}
