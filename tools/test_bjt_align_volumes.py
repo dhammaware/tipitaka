@@ -12,6 +12,8 @@ EXPECTED = {
     5: (1313, 45475, 0),
     6: (1763, 44655, 30),
     7: (2421, 52439, 1),
+    8: (2581, 35350, 0),
+    9: (1713, 31694, 0),
 }
 assert set(EXPECTED) == set(A.VOLUMES), 'tập mới phải ghi số hàng và số chữ ở đây'
 
