@@ -9,6 +9,8 @@
 .cn p:not(.src) a:hover,.cn p:not(.src) a:focus-visible{color:var(--brand);text-decoration:underline}
 .ctoc{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14.5px}
 .ctoc a{display:inline-flex;align-items:center;min-height:40px}
+/* Phần mở bài không có tiêu đề: vạch ngăn với mục lục giống vạch trên các tiêu đề khác */
+#introduction{margin-top:20px;padding-top:28px;border-top:1px solid var(--line)}
 .layers{margin:0 0 1em;border-top:1px solid var(--rule)}
 .layers div{display:grid;grid-template-columns:11em 1fr;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .layers dt{font-weight:600}

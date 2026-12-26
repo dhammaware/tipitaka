@@ -95,6 +95,13 @@ for lang in ('vi', 'en'):
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
 assert outline['vi'][0] == ['introduction', 'timeline', 'traditions', 'origins', 'preservation', 'editions', 'numbers', 'sources'], outline['vi'][0]
+# Phần mở bài đứng tự nhiên dưới tên bài: không tiêu đề, không có trong mục lục; mọi phần còn lại đều có trong mục lục
+for lang, name in (('vi', 'Dẫn nhập'), ('en', 'Introduction')):
+    raw = read(lang + '/councils.html')
+    opening = raw.split('<section id="introduction" aria-label="%s">' % name)[1].split('</section>')[0]
+    assert '<h2' not in opening and opening.count('<p>') - opening.count('hidden><p>') == 2, ('phần mở bài', lang)
+    contents = raw.split('<nav class="ctoc')[1].split('</nav>')[0]
+    assert re.findall(r'href="#([^"]+)"', contents) == outline['vi'][0][1:], ('mục lục đầu trang', lang)
 # Bảng cách đếm: hai bản cùng số thứ tự ở cột Miến Điện và Thái Lan; mọi nguồn thêm đều có nhãn
 COUNTS = [('1, 2, 3', '1, 2, 3'), ('–', '4'), ('4', '5'), ('–', '6'), ('–', '7'), ('–', '8'), ('–', '9'), ('–', None), ('5', None), ('6', None)]
 for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đối chiếu nguyên văn', 'Nguồn gián tiếp')), ('en', ('Myanmar', 'Thailand'), ('Checked against the source text', 'Secondary source'))):
