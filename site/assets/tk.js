@@ -20,6 +20,9 @@ document.addEventListener("click",function(){document.querySelectorAll(".menu").
 if(CS&&CS.src&&document.querySelector("a.fr,[data-note]")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}
 // Nút (i), kể cả nút do reader.js và tree.js dựng sau: lời giải thích nằm ở phần tử ẩn có id ghi trong aria-controls
 if(CS&&CS.src){var it=document.createElement("script");it.src=CS.src.replace(/tk\.js.*$/,"info-tip.js");window.infoTips=[[".ibtn",function(b){return document.getElementById(b.getAttribute("aria-controls"))}]];document.head.appendChild(it)}
+// Trang chủ, màn hẹp: danh sách chín tập gập lại; màn rộng thì luôn mở vì không có chỗ bấm
+var vol=document.querySelector(".vol"),narrow=window.matchMedia("(max-width:759px)");
+if(vol){vol.open=!narrow.matches;narrow.addEventListener("change",function(){vol.open=!narrow.matches})}
 // Trang chủ và trang mục lục (.toc, các khung .bk), "ngã tư": viền ô, viền hai khung lớn và vạch chia cột hiện quanh con trỏ chuột. Bỏ qua khi chạm; mỗi khung hình tính một lần.
 // Chạy cả khi máy tắt hiệu ứng hoạt hình (prefers-reduced-motion): Tổng Biên tập quyết 23/12/2026, viền mảnh và rất nhẹ máy; khi ấy viền hiện và tắt ngay, không mờ dần.
 document.querySelectorAll(".rv,.toc").forEach(function(g){var c=g.classList.contains("toc")?[].slice.call(g.querySelectorAll(".bk")):[].slice.call(g.children).concat([].slice.call(g.querySelectorAll(".trad+.trad"))),at=null;

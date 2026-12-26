@@ -11,6 +11,7 @@
     exp: 'Xuất cài đặt', imp: 'Nhập cài đặt', rst: 'Khôi phục mặc định', rst2: 'Bấm lần nữa để xác nhận',
     okExp: 'Đã tạo tệp cài đặt.', okImp: 'Đã nhập cài đặt.', badImp: 'Tệp không đúng dạng; không có gì thay đổi.', bigImp: 'Tệp quá lớn (tối đa 256 KB); không có gì thay đổi.', okRst: 'Đã khôi phục mặc định.',
     tabs: ['Pāli', 'Việt'], tabsLab: 'Chọn thứ tiếng để đọc',
+    scope: { vinaya: 'Luật tạng', sutta: 'Kinh tạng', abhidhamma: 'Thắng pháp' }, unscope: 'Bỏ giới hạn, tìm trong mọi tạng',
     ph: 'Tên bài, chương', fLab: 'Tìm trong danh mục bài', fail: 'Chưa tải được danh mục; xin thử lại sau.', exHead: 'Cách gõ', ex: [['parajika', 'có dấu hay không dấu đều được'], ['uong ru', 'nhiều từ, chỉ cần gõ đầu mỗi từ'], ['aniyata 2', 'tên nhóm và số điều học'], ['bu np 11', 'tên tắt; bu là Tỳ khưu, bi là Tỳ khưu ni'], ['5.2.1', 'số mục in trong sách'], ['dhp 21', 'kệ 21 của Pháp Cú; iti 3, ud 1.4 cũng được'], ['dn 16', 'bài số 16 của Trường Bộ, chữ Pāli; mn 10 là bài số 10 của Trung Bộ']], noneTip: 'Quý vị có thể tìm chữ này trong nội dung bài ở bên dưới.', n: ' mục', noTitle: 'Không có tên bài khớp.', inBtn: 'Tìm trong nội dung bài', pitaka: { vinaya: 'Tạng Luật', sutta: 'Tạng Kinh', abhidhamma: 'Tạng Thắng pháp', bjt: 'Pāli Tích Lan (BJT)', ms: 'Pāli Miến Điện (Mahāsaṅgīti)' }, nikaya: { dn: 'Trường Bộ', mn: 'Trung Bộ', sn: 'Tương Ưng Bộ', an: 'Tăng Chi Bộ', kn: 'Tiểu Bộ', vp: 'Tạng Luật', ap: 'Tạng Thắng Pháp' }, pickNk: 'chọn bộ', inPk: function (t) { return 'Tìm trong ' + t; }, inMb: function (n) { return 'khoảng ' + String(n).replace('.', ',') + ' MB'; }, inLoad: 'Đang tải chỉ mục…', inFail: 'Chưa tải được chỉ mục; xin thử lại sau.', hit: 'Chữ khớp từ ô tìm', hitOff: 'Bỏ tô', hitPane: ['Tạm hiện thẻ Pāli', 'Tạm hiện thẻ Việt'], hitI: 'Trang tới đúng đoạn quý vị vừa chọn và tô chữ khớp. Khi đoạn ấy thuộc bản Pāli hoặc thẻ đang ẩn, trang tạm chuyển sang cho lần xem này; lựa chọn đã lưu của quý vị giữ nguyên. Bấm “Bỏ tô” để trở lại như cũ. Chữ khớp đã được xoá khỏi bộ nhớ tạm ngay khi trang mở.',
     sv: 'Lưu bài này', svP: 'Lưu trang này', svd: 'Đã lưu', svl: 'Xem danh sách', saved_h: 'Bài đã lưu', rec_h: 'Đọc gần đây', sv0: 'Chưa có bài nào. Mở một bài rồi bấm “Lưu bài này” hoặc “Lưu trang này”.', rec_on: 'Nhớ bài đọc gần đây', rec0: 'Chưa có bài nào. Từ nay, bài quý vị mở sẽ hiện ở đây.', all: 'Hiện tất cả', less: 'Thu gọn', rmS: 'Bỏ lưu: ', rmR: 'Bỏ khỏi danh sách: ', full: 'Đã đủ 200 bài; xin bỏ bớt một bài trước khi lưu thêm.', noL: 'Trình duyệt không cho lưu nên danh sách chỉ giữ tới khi rời trang này.', rstN: 'Việc này xoá cả bài đã lưu và bài đọc gần đây.',
     i: { saved: 'Danh sách này nằm trong trình duyệt của quý vị, không gửi đi đâu. Bấm dấu nhân để bỏ một bài. Tệp “Xuất cài đặt” có kèm danh sách này.', rec: 'Khi bật, trình duyệt nhớ 20 bài mở gần nhất, không ghi ngày giờ. Danh sách nằm trên thiết bị của quý vị, không gửi đi đâu và không có trong tệp xuất. Tắt thì danh sách được xoá.', sv: 'Đánh dấu bài để tìm lại nhanh: danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang). Bấm lần nữa để bỏ lưu.', svP: 'Nút này lưu cả trang. Danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang), ghi tên đầu trang. Bấm lần nữa để bỏ lưu.', skin: 'Chọn màu nền cho trang. “Tự động” theo chế độ sáng hoặc tối của thiết bị.', text: 'Chỉnh cỡ chữ và kiểu chữ của phần đọc. Có chân hợp với đọc lâu; Không chân gọn hơn; Phông của máy dùng chữ sẵn có trên thiết bị.', lay: 'Cột: Pāli và Việt đặt cạnh nhau (màn hình rộng). Thẻ: xem một thứ tiếng mỗi lần, chuyển bằng hai thẻ. Đơn: một cột, Pāli rồi đến Việt ở từng đoạn.', backup: 'Xuất ghi các lựa chọn trên và bộ chữ Pāli thành một tệp ngay trên máy của quý vị. Nhập đọc lại tệp ấy và thay các lựa chọn hiện có; bài đã lưu thì gộp thêm, không mất bài nào. Không có gì được tải lên. Khôi phục mặc định xoá các lựa chọn đã nhớ, bài đã lưu và bài đọc gần đây.', inside: 'Tìm trong chữ Việt và chữ Pāli của các bài đã đăng. Chưa tìm trong chú thích cuối bài. Với hai bản Pāli, xin bấm tên ấn bản rồi chọn bộ kinh. Mỗi Tạng và mỗi bộ có một tệp chỉ mục riêng, chỉ tải khi quý vị chọn tìm phần ấy; dung lượng ghi trên nút. Trình duyệt tìm ngay trên thiết bị của quý vị. Gõ có dấu thì tìm đúng dấu, gõ không dấu cũng được. Tiếng Việt khớp trọn từng tiếng; chữ Pāli dài khớp cả khi đuôi từ đổi. Gõ nhiều tiếng thì chỉ hiện chỗ có đúng cụm ấy; các chỗ khớp ít hơn nằm sau nút ghi sẵn số lượng, bấm để mở. Chữ gõ không gửi đi.', find: 'Ô này lọc tên bài và chương trong danh mục. Tên tắt của tám nhóm điều học: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Số điều đếm liền trong cả nhóm. Muốn tìm chữ trong bài, xin chọn Tạng hoặc ấn bản Pāli ở mục “Tìm trong nội dung bài” bên dưới. Chữ gõ không gửi đi.' },
@@ -22,6 +23,7 @@
     exp: 'Export settings', imp: 'Import settings', rst: 'Restore defaults', rst2: 'Press again to confirm',
     okExp: 'The settings file was created.', okImp: 'Settings imported.', badImp: 'The file is not in the right form; nothing was changed.', bigImp: 'The file is too large (256 KB at most); nothing was changed.', okRst: 'Defaults restored.',
     tabs: ['Pāli', 'Vietnamese'], tabsLab: 'Choose the language to read',
+    scope: { vinaya: 'Vinaya', sutta: 'Suttas', abhidhamma: 'Abhidhamma' }, unscope: 'Search every Piṭaka again',
     ph: 'Text or chapter', fLab: 'Search the catalogue', fail: 'The catalogue could not be loaded; please try again later.', exHead: 'How to type', ex: [['parajika', 'with or without diacritics'], ['uong ru', 'several words; the first letters of each are enough'], ['aniyata 2', 'the group and the number of the rule'], ['bu np 11', 'short name; bu is for monks, bi is for nuns'], ['5.2.1', 'the section number printed in the book'], ['dhp 21', 'verse 21 of the Dhammapada; iti 3 and ud 1.4 also work'], ['dn 16', 'text 16 of the Dīgha Nikāya, in Pāli; mn 10 is text 10 of the Majjhima']], noneTip: 'You can search for this inside the texts below.', n: ' entries', noTitle: 'No matching title.', inBtn: 'Search inside the texts', pitaka: { vinaya: 'Vinaya Piṭaka', sutta: 'Sutta Piṭaka', abhidhamma: 'Abhidhamma Piṭaka', bjt: 'Pāli of Sri Lanka (BJT)', ms: 'Pāli of Myanmar (Mahāsaṅgīti)' }, nikaya: { dn: 'Dīgha Nikāya', mn: 'Majjhima Nikāya', sn: 'Saṃyutta Nikāya', an: 'Aṅguttara Nikāya', kn: 'Khuddaka Nikāya', vp: 'Vinaya Piṭaka', ap: 'Abhidhamma Piṭaka' }, pickNk: 'books', inPk: function (t) { return 'Search the ' + t; }, inMb: function (n) { return 'about ' + n + ' MB'; }, inLoad: 'Loading the index…', inFail: 'The index could not be loaded; please try again later.', hit: 'Match from the Find box', hitOff: 'Clear', hitPane: ['For now: Pāli tab', 'For now: Vietnamese tab'], hitI: 'The page opens at the passage you chose and highlights the matching words. If the passage is in a Pāli edition or tab that is hidden, the page switches to it for this visit only; your saved choice stays as it was. Press “Clear” to go back. The matching words were removed from temporary storage as soon as the page opened.',
     sv: 'Save this text', svP: 'Save this page', svd: 'Saved', svl: 'View list', saved_h: 'Saved texts', rec_h: 'Recently read', sv0: 'Nothing here yet. Open a text and press “Save this text” or “Save this page”.', rec_on: 'Remember recently read texts', rec0: 'Nothing here yet. From now on, texts you open will appear here.', all: 'Show all', less: 'Show fewer', rmS: 'Remove from saved: ', rmR: 'Remove from the list: ', full: 'The list has 200 texts; please remove one before saving another.', noL: 'Your browser does not allow saving, so the list lasts only until you leave this page.', rstN: 'This also clears your saved and recently read texts.',
     i: { saved: 'This list stays in your browser and is not sent anywhere. Press the cross to remove a text. The “Export settings” file includes this list.', rec: 'When on, your browser remembers the last 20 texts opened, without dates or times. The list stays on your device, is not sent anywhere and is not in the export file. Turning this off clears the list.', sv: 'Mark a text to find it again quickly: the list is in the Find box (the magnifier at the top of the page). Press again to remove it.', svP: 'This saves the whole page. The list is in the Find box (the magnifier at the top of the page), under the name at the top of this page. Press again to remove it.', skin: 'Choose the page colours. “Auto” follows the light or dark mode of your device.', text: 'Adjust the size and typeface of the reading text. Serif suits long reading; Sans is plainer; Device font uses the font already on your device.', lay: 'Columns: Pāli and Vietnamese side by side (wide screens). Tabs: one language at a time, switched with two tabs. Single: one column, Pāli then Vietnamese for each passage.', backup: 'Export writes the choices above and your Pāli script choice to a file on your own device. Import reads that file back and replaces your current choices; saved texts are added to yours, none are lost. Nothing is uploaded. Restore defaults clears the remembered choices, your saved texts and recently read texts.', inside: 'Searches the Vietnamese and Pāli of the texts posted here. The notes at the end of each text are not searched yet. For the two Pāli editions, press the edition and then choose a book. Each Piṭaka and each book has its own index file, downloaded only when you choose to search that part; the size is on the button. Your browser searches it on your device. If you type diacritics, they must match; you may also type without them. Vietnamese is matched by whole words; longer Pāli words also match when their ending changes. For several words, only the exact phrase is shown; looser matches sit behind a button that gives their number. What you type is not sent anywhere.', find: 'This box filters the names of texts and chapters in the catalogue. Short names of the eight groups of rules: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Rules are counted through the whole group. The texts of the Pāli editions are in Pāli; the others are in Vietnamese. To find words inside the texts, choose a Piṭaka or a Pāli edition under “Search inside the texts” below. What you type is not sent anywhere.' },
@@ -340,7 +342,14 @@
       if (a.hit.id === pid) { e.preventDefault(); d.close(); history.replaceState(null, '', a.hash); reveal(a.hit); return; }
       try { sessionStorage.setItem('tk-hit', JSON.stringify(a.hit)); } catch (x) { /* không cho lưu thì trang vẫn mở đúng đoạn, chỉ không tô */ } });
     gr.appendChild(gh); gr.appendChild(gi.b); fx.appendChild(gr); fx.appendChild(gi.t); fx.appendChild(gb); fx.appendChild(gn); fx.appendChild(out); gn.setAttribute('aria-live', 'polite');
-    function show() { if (!on.length || !inp.value.trim()) return; window.tkSearch.draw(out, inp.value, lang, byId, on); if (noT) st.textContent = T.noTitle; }
+    // Giới hạn trong một tạng (Trang chủ, "Tìm trong Luật tạng"): lọc cả tên bài, nút tải và kết quả trong nội dung; '' là mọi tạng
+    var scope = '', PK = { vp: 'vinaya', ap: 'abhidhamma' };
+    function inScope(k) { var p = k.split('/')[1]; return !scope || (p ? PK[p] || 'sutta' : k) === scope; }
+    function scopeButtons() {
+      gb.querySelectorAll('.ft-b').forEach(function (b) { if (b._k) b.hidden = !inScope(b._k); });
+      gb.querySelectorAll('.ft-ed').forEach(function (g) { g.hidden = ![].some.call(g.querySelectorAll('.ft-b'), function (b) { return b._k && !b.hidden; }); });
+    }
+    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT) st.textContent = T.noTitle; }
     function inside() { if (!on.length) return; clearTimeout(timer); timer = setTimeout(show, 120); }
     // Nút của từng phần đã có chỉ mục, phần đang đọc đứng đầu. Ấn bản Pāli có hai bước: bấm ấn bản để hiện các bộ, rồi chọn bộ. Không tự tải phần nào.
     function pitakaButtons() {
@@ -348,9 +357,10 @@
         gn.textContent = ''; var all = Object.keys(m.mb), top = function (k) { return k === here ? 0 : ed && k.split('/')[0] === ed ? 1 : 2; }, eds = {};
         var ks = all.slice().sort(function (x, y) { return top(x) - top(y) || all.indexOf(x) - all.indexOf(y); });
         ks.forEach(function (k) {
-          var p = k.split('/'), b = btn('ft-b'); b.appendChild(svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')); b.appendChild(el('span', null, p[1] ? T.nikaya[p[1]] : T.inPk(T.pitaka[k]))); b.appendChild(el('span', 'ft-mb', T.inMb(m.mb[k])));
+          var p = k.split('/'), b = btn('ft-b'); b._k = k; b.appendChild(svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')); b.appendChild(el('span', null, p[1] ? T.nikaya[p[1]] : T.inPk(T.pitaka[k]))); b.appendChild(el('span', 'ft-mb', T.inMb(m.mb[k])));
           b.addEventListener('click', function () { choose(k, b, ks); }); (p[1] ? eds[p[0]] || (eds[p[0]] = editionGroup(p[0])) : gb).appendChild(b);
         });
+        scopeButtons();
       }).catch(function () { kinds = null; gn.textContent = T.inFail; }));
     }
     function editionGroup(e) {
@@ -366,6 +376,7 @@
         var p = k.split('/'), box = b.parentNode;
         on.push({ k: k, t: p[1] ? T.nikaya[p[1]] + ' · ' + T.pitaka[p[0]] : T.pitaka[k] }); on.sort(function (x, y) { return ks.indexOf(x.k) - ks.indexOf(y.k); });
         b.remove(); if (p[1] && !box.children.length) box.parentNode.remove(); // ấn bản đã chọn hết các bộ thì cất nút
+        scopeButtons();
         gn.textContent = ''; gh.tabIndex = -1; gh.focus({ preventScroll: true }); show();
       }).catch(function () { b.disabled = false; gn.textContent = T.inFail; });
     }
@@ -384,7 +395,7 @@
       var toks = words(q), raw = inp.value.toLowerCase().normalize('NFC').trim(), id = q.replace(/\s+/g, ''), hits = [];
       if (!toks.length) return;
       // cùng hạng thì mục khớp đúng dấu đứng trước, rồi theo thứ tự trong sách
-      cat.forEach(function (c, ord) { var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
+      cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
       hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
       if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {
@@ -414,8 +425,11 @@
       }
       d._open = function () { if (!d.hidden) return; d.hidden = false; inp.setAttribute('aria-expanded', 'true'); fit(true); };
       d.close = function () { d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
-      d._home = function (sec) {
-        if (!sec) { inp.focus(); return; }
+      var chip = btn('hm-sc'), name = el('span'); chip.hidden = true; chip.appendChild(name); chip.appendChild(svg('<path d="M7 7l10 10M17 7 7 17"/>')); f.insertBefore(chip, inp);
+      function setScope(s) { scope = s; chip.hidden = !s; f.classList.toggle('scoped', !!s); name.textContent = s ? T.scope[s] : ''; chip.title = T.unscope; chip.setAttribute('aria-label', s ? T.scope[s] + '. ' + T.unscope : ''); scopeButtons(); out.textContent = ''; if (inp.value.trim()) render(); }
+      chip.addEventListener('click', function () { setScope(''); inp.focus(); });
+      d._home = function (sec, s) {
+        if (!sec) { if (s != null) setScope(s); inp.focus(); return; }
         inp.value = ''; render(); d._open();
         drawLists(sec).then(function () { var h = pv.querySelector('[data-k]'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } });
       };
@@ -437,7 +451,7 @@
     return d;
   }
   var home = document.querySelector('.hm-row'); if (home && home.querySelector('.hm-find')) spd = buildSpot(home); else home = null;
-  function openSpot(sec) { if (home) { spd._home(sec); return; } if (!spd) spd = buildSpot(); document.querySelectorAll('.menu').forEach(function (m) { m.hidden = true; }); if (!spd.open) spd.showModal(); spd._focus(sec); }
+  function openSpot(sec, scope) { if (home) { spd._home(sec, scope); return; } if (!spd) spd = buildSpot(); document.querySelectorAll('.menu').forEach(function (m) { m.hidden = true; }); if (!spd.open) spd.showModal(); spd._focus(sec); }
 
   // ---- nút trên đầu trang: Tìm và Cài đặt; hai nút nền và cỡ chữ cũ đã nằm trong hộp cài đặt ----
   var anchor = document.getElementById('read-btn') || document.getElementById('skin-btn'), bs = btn('btn', T.find); bs.title = T.findBtn; bs.appendChild(svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'));
@@ -446,8 +460,8 @@
   // Trang chủ: hai lối tắt mở danh sách ngay dưới ô tìm; không có JavaScript thì chúng là liên kết tới mục lục
   document.querySelectorAll('a[data-spot]').forEach(function (a) {
     var k = a.getAttribute('data-spot'); a.setAttribute('role', 'button');
-    a.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); e.stopPropagation(); openSpot(k); });
-    a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); openSpot(k); } });
+    a.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); e.stopPropagation(); openSpot(k, a.getAttribute('data-scope')); });
+    a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); openSpot(k, a.getAttribute('data-scope')); } });
   }); bg.addEventListener('click', function (e) { e.stopPropagation(); openSettings(); });
   if (anchor) { wrap.insertBefore(bs, anchor); wrap.insertBefore(bg, anchor); } else { wrap.appendChild(bs); wrap.appendChild(bg); }
   ['read-btn', 'skin-btn', 'read-menu', 'skin-menu'].forEach(function (id) { var e = document.getElementById(id); if (e) { e.hidden = true; e.style.display = 'none'; } });

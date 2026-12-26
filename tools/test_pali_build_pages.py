@@ -481,10 +481,13 @@ for name, page in parsed.items():
     ed = P.EDITIONS[name.split('/')[0]]
     assert re.search(r'<p class="src ui">.*?<span class="nw"><span class="lv">%s</span><span class="le" lang="en">%s</span> <button class="ibtn"' % ed['land'], page.raw), name
 
-# 6. Trang chủ: nút "Kinh" của hai ấn bản mở đúng mục lục; Tạng chưa có dữ liệu thì không có nút
+# 6. Trang chủ: nút "Mở mục lục" của hai ấn bản mở đúng mục lục; Tạng chưa có dữ liệu thì không có nút
 for lang, query in (('vi', ''), ('en', '?lang=en')):
     home = P.read(os.path.join(SITE, lang, 'index.html'))
-    assert re.findall(r'<div class="pk">(.*?)</div>', home) and re.findall(r'href="\.\./pali/([^"]*)"', home) == ['bjt/index.html' + query, 'ms/index.html' + query], lang
+    contents = ['bjt/index.html' + query, 'ms/index.html' + query]
+    assert re.findall(r'href="\.\./pali/([^"]*)"', ''.join(re.findall(r'<div class="pk">(.*?)</div>', home))) == contents, lang
+    # các liên kết Pāli khác (khung "Đọc theo Tạng", bốn ô) cũng chỉ mở hai mục lục ấy; test_home_build.py kiểm chỗ mở
+    assert {x.split('#')[0] for x in re.findall(r'href="\.\./pali/([^"]*)"', home)} == set(contents), lang
     assert not SINHALA.search(home)
     for href in re.findall(r'<a href="([^"#?]+)', home[home.index('<main'):]):
         assert href.startswith('https://') or os.path.isfile(os.path.join(SITE, lang, href)), (lang, href)
