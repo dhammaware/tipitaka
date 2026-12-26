@@ -40,8 +40,10 @@
 .photo .by{display:block;font-size:13px}
 #photo-credits+p{margin-bottom:12px}
 /* Bảng ghi công có địa chỉ dài: chia cột cố định và cho ngắt chữ, để không khuất mép phải */
-@media (min-width:701px){.credits{table-layout:fixed}.credits th:first-child{width:21%}.credits th:nth-child(2){width:19%}}
+@media (min-width:701px){.credits{table-layout:fixed}.credits th:first-child{width:27%}.credits th:nth-child(2){width:19%}}
 .cn table.credits td{overflow-wrap:anywhere}
+@media (min-width:701px){.cn table.credits td{overflow-wrap:break-word}}
+@media (max-width:700px){.cn table.cov.credits thead th:last-child{white-space:normal}}
 .cn .tw+.ev{margin-top:22px}
 /* Khung tóm tắt của liên kết sang kinh điển (councils.js) */
 #summary-tip{max-width:min(30em,calc(100vw - 16px))}
@@ -60,8 +62,10 @@ body #summary-tip,body #info-tip{background:color-mix(in srgb,var(--surface) 78%
 /* Bảng của trang này: đầu bảng một lớp nền nhạt và một vạch nhấn, cột đầu đậm, cột nguồn hoặc ghi chú lùi xuống; chỉ dùng màu sẵn có của nền đang chọn */
 .cn table.cov{font-variant-numeric:tabular-nums lining-nums}
 .cn table.cov thead th{background:color-mix(in srgb,var(--brand) 6%,var(--paper));border-bottom:2px solid color-mix(in srgb,var(--brand) 45%,var(--line));color:var(--muted);font-size:13px;letter-spacing:.01em;text-align:center;vertical-align:middle}
+/* Màn rộng: tên cột nằm trên một dòng; cột truyền thống đủ chỗ cho tên nước */
+@media (min-width:601px){.cn table.cov thead th{white-space:nowrap}.cn table.cov td[data-l="Truyền thống"],.cn table.cov td[data-l="Tradition"]{width:19%}}
 /* Bảng số thứ tự các kỳ: số nằm thẳng dưới tên cột; màn hẹp xếp dọc thì giữ canh trái */
-@media (min-width:601px){.cn table.cov.counts thead th{white-space:nowrap}.cn table.cov.counts tbody>tr>*{vertical-align:middle}.cn table.cov.counts tbody td{text-align:center}}
+@media (min-width:601px){.cn table.cov.counts tbody>tr>*{vertical-align:middle}.cn table.cov.counts tbody td{text-align:center}}
 .cn table.cov tbody th{background:none}
 .cn table.cov tbody th,.cn table.cov tbody td{border-bottom-color:var(--rule)}
 .cn table.cov tbody tr:last-child>*{border-bottom:0}
@@ -71,7 +75,7 @@ body #summary-tip,body #info-tip{background:color-mix(in srgb,var(--surface) 78%
 .timeline .alt{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
 @media (min-width:601px){
 .timeline,.figures{table-layout:fixed}
-.timeline th:first-child{width:25%}.timeline th:nth-child(2){width:43%}
+.timeline th:first-child{width:28%}.timeline th:nth-child(2){width:42%}
 .figures th:first-child{width:25%}.figures th:nth-child(2){width:42%}
 .cn table.cov tbody th{border-right:1px solid var(--rule)}
 /* Số ba chữ số và bốn chữ số thẳng hàng đơn vị */
