@@ -130,6 +130,13 @@ for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đ�
     assert [(a, b if len(b) < 9 else None) for a, b in zip(*cells)] == COUNTS, ('bảng cách đếm lệch', lang)
     extra = re.findall(r'<td data-l="(?:Nhãn|Label)">(.*?)</td>', raw)
     assert len(extra) == 13 and set(extra) == set(labels), ('nguồn thiếu nhãn', lang)
+# Phần mở bài đứng tự nhiên dưới tên bài: không tiêu đề, không có trong mục lục; mọi phần còn lại đều có trong mục lục
+for lang, name in (('vi', 'Dẫn nhập'), ('en', 'Introduction')):
+    raw = read(lang + '/councils.html')
+    opening = raw.split('<section id="introduction" aria-label="%s">' % name)[1].split('</section>')[0]
+    assert '<h2' not in opening and opening.count('<p>') - opening.count('hidden><p>') == 2, ('phần mở bài', lang)
+    contents = raw.split('<nav class="ctoc')[1].split('</nav>')[0]
+    assert re.findall(r'href="#([^"]+)"', contents) == outline['vi'][0][1:], ('mục lục đầu trang', lang)
 assert CREDIT in read('vi/councils.html') and 'Bhikkhu Indacanda (tamtangpaliviet.net)' in read('en/councils.html')
 
 # Ảnh: đúng năm tấm đã duyệt (26/12/2026), có tệp, có lời tả, ghi công và địa chỉ giấy phép bằng chữ
