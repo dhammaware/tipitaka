@@ -18,6 +18,7 @@ def printed(rows, number=re.compile(r'\d+$')):
     return {r['page']: int(r['t']) for r in rows if r['y'] > 785 and number.match(r['t'])}
 
 
+applied = 0    # số chỗ sửa đã áp; phải đủ mọi chỗ trong tech-fixes-khandhaka.json
 expected = {}    # tiền tố -> mã bài của mọi tập cùng tiền tố (tập 4 và 5 cùng là mv)
 for vol, meta in g.VOLUMES.items():
     pdf, sha, rows = g.read_lines(vol)
@@ -28,11 +29,19 @@ for vol, meta in g.VOLUMES.items():
     for d in docs:
         with open(os.path.join(g.OUT, d['id'] + '.json'), encoding='utf-8') as f: assert f.read() == g.text_of(d), 'đĩa khác công cụ nạp: ' + d['id']
         t = d['translation']
-        assert t['fixes'] == [] and d['status'] == 'draft' and (t['source_format'], t['source_file_sha256']) == ('pdf', sha), d['id']
+        assert [(f['unit'], f['find'], f['replace']) for f in t['fixes']] == [(f['unit'], f['find'], f['replace']) for f in g.TECH if f['id'] == d['id']], ('chỗ sửa ngoài danh sách', d['id'])
+        assert d['status'] == 'draft' and (t['source_format'], t['source_file_sha256']) == ('pdf', sha), d['id']
         assert [n for u in d['units'] for n in u.get('footnotes', [])] == [n['n'] for n in d['footnotes']], d['id']
         for u in d['units']:
             assert not re.search('[⟨⟩⟦⟧]', u['vi']) and list(dict.fromkeys(int(n) for n in re.findall(r'\[(\d+)\]', u['vi']))) == u.get('footnotes', []), (d['id'], u['n'])
             for s in u.get('italic', []): assert s in u['vi'], ('chữ nghiêng không có trong khối', d['id'], u['n'], s)
+
+    # Trả các chỗ đã sửa về chữ của PDF rồi mới so từng ký tự với PDF
+    for d in docs:
+        for f in d['translation']['fixes']:
+            u = next(x for x in d['units'] if x['n'] == f['unit'])
+            assert u['vi'].count(f['replace']) == 1, ('chỗ sửa không duy nhất', d['id'], f['unit'])
+            u['vi'] = u['vi'].replace(f['replace'], f['find']); applied += 1
 
     # Không thiếu trang: trang Việt cách nhau hai trang tệp, số trang in khớp số trang tệp.
     body = [r for r in rows if r['part'] == 'body']; pages = sorted({r['page'] for r in body})
@@ -108,3 +117,4 @@ for vol, meta in g.VOLUMES.items():
 for prefix, ids in expected.items():
     on_disk = {f[:-5] for f in os.listdir(g.OUT) if f.startswith(prefix + '-')}
     assert on_disk == ids, ('tệp thừa hoặc thiếu trên đĩa', on_disk ^ ids)
+assert applied == len(g.TECH), 'có chỗ sửa chưa áp'
