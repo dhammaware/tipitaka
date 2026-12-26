@@ -10,7 +10,9 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'ta
 PAGES = {4: {'intro': range(27, 30), 'abbreviations': range(31, 32), 'contents': range(35, 41), 'body': range(45, 560, 2), 'appendix': range(561, 565)},
          5: {'intro': range(27, 30), 'abbreviations': range(31, 32), 'contents': range(35, 40), 'body': range(43, 418, 2), 'appendix': range(419, 421)},
          6: {'intro': range(27, 30), 'abbreviations': range(31, 32), 'contents': range(35, 41), 'body': range(45, 478, 2), 'appendix': range(479, 481)},
-         7: {'intro': range(27, 31), 'abbreviations': range(31, 32), 'contents': range(35, 39), 'body': range(41, 638, 2), 'appendix': range(639, 641)}}
+         7: {'intro': range(27, 31), 'abbreviations': range(31, 32), 'contents': range(35, 39), 'body': range(41, 638, 2), 'appendix': range(639, 641)},
+         8: {'intro': range(27, 31), 'abbreviations': range(31, 32), 'contents': range(35, 42), 'body': range(45, 438, 2), 'appendix': range(439, 441)},
+         9: {'intro': range(27, 31), 'abbreviations': range(31, 32), 'contents': range(35, 39), 'body': range(43, 360, 2), 'appendix': range(361, 388)}}
 WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
 
 

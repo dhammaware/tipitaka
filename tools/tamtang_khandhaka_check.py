@@ -48,7 +48,13 @@ SUSPECTS = [   # (mã bài, chữ trong PDF, số lần, loại); chỉ ghi ch�
     ('cv-7-1', 'Manānāma', 1, 'chữ Pāli'), ('cv-7-1', 'đức Thế Tôn đức Thế Tôn', 1, 'chữ lặp'), ('cv-7-1', 'Ajātasattuđã', 1, 'dính chữ'),
     ('cv-7-2', 'Ajātasatthu', 1, 'chữ Pāli'), ('cv-7-3', 'Vesali', 1, 'chữ Pāli'), ('cv-7-3', 'về về', 2, 'chữ lặp'), ('cv-8-14', 'mànatta', 1, 'chữ Pāli'),
     ('cv-10-1', 'Uppalavanṇṇā', 1, 'chữ Pāli'), ('cv-10-2', 'đã đã', 1, 'chữ lặp'), ('cv-10-2', 'này này', 1, 'chữ lặp'), ('cv-10-2', 'trong trong', 1, 'chữ lặp'),
-    ('cv-11', 'ngheo theo', 1, 'chữ gõ'), ('cv-12-2', 'Sabbakāmi ', 2, 'chữ Pāli')]
+    ('cv-11', 'ngheo theo', 1, 'chữ gõ'), ('cv-12-2', 'Sabbakāmi ', 2, 'chữ Pāli'),
+    # Tập 8
+    ('pv-front-v8', 'đống thời', 1, 'chữ gõ'), ('pv-front-v8', 'phát triến', 1, 'chữ gõ'),
+    ('pv-front-v8', '3. VIPATTIVĀRO - PHÂN TÍCH GIỚI TỲ KHƯU NI', 1, 'tên phần ở mục lục khác chánh văn'),
+    ('pv-1-1-1', 'Buddha-rakkhita', 1, 'gạch nối giữa chữ'), ('pv-1-1-1', 'thêm,.', 1, 'dấu câu'), ('pv-1-1-3', 'với với', 4, 'chữ lặp'),
+    ('pv-1-1-3', 'tambapaṇṇī', 1, 'chữ Pāli'), ('pv-1-2-2', 'thullaccaya;.', 1, 'dấu câu'), ('pv-2-1-2', 'tỳ khưu ni tỳ khưu ni', 1, 'chữ lặp'),
+    ('pv-3-2', '(Gây )', 1, 'dấu cách thừa'), ('pv-4-0', 'saṅghā-disesa', 2, 'gạch nối giữa chữ')]
 VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách không khớp nhau])
     4: ('mv', 'Đại Phẩm I', 'từ trang 3 đến 517', [
         'Trang tệp 311 (trang in 269): phần phụ chú có mục "Chừa ra khoảng cách giữa các ranh giới", trong câu không có dấu [*] trỏ tới. Mục này chỉ nằm ở `mv-appendix-v4`.',
@@ -70,7 +76,14 @@ VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách
         'Chương VI, VII, IX, X, XII chia theo câu kết tụng phẩm; chương VIII chia theo 14 mục có đánh số; chương XI là một bài. Chương V chỉ in câu kết "Tụng phẩm thứ nhì." và tiêu đề "TỤNG PHẨM THỨ BA", không có câu kết của tụng phẩm thứ nhất, nên `cv-5-1` gồm cả hai tụng phẩm đầu.',
         'Chương V in tiêu đề "1. CÁC TIỂU SỰ:" mà không có mục 2.',
         'Chương IX, trang tệp 499 (`cv-9-2`, khối 17) và chương XII, trang tệp 607 (`cv-12-1`, khối 7): lời vẫn đủ, chỉ thiếu số đoạn 17 và 3 so với BJT.',
-        'Chương XII ở BJT đánh số lại từ 1 cho mười sự việc; bản Việt dùng số La Mã nhỏ (ii., iii.) hoặc không đánh số.'])}
+        'Chương XII ở BJT đánh số lại từ 1 cho mười sự việc; bản Việt dùng số La Mã nhỏ (ii., iii.) hoặc không đánh số.']),
+    8: ('pv', 'Tập Yếu I', 'từ trang 3 đến 395', [
+        'Tập Yếu không chia chương I, II… như Đại Phẩm và Tiểu Phẩm, mà chia bộ, phần, chương, phẩm có đánh số. Mã bài ghi đủ các cấp: `pv-1-1-5-3` là bộ 1 (Đại Phân Tích), phần 1, chương 5, phẩm 3. Cột "Chương" ở bảng trên là bộ.',
+        'Phần Phân Tích Cách Dàn Xếp đánh số tiếp (6 đến 21) từ Sự Trùng Lặp Liên Tục nên cùng bộ 4; Phần Câu Hỏi Bao Nhiêu không in số, đứng trước phần 1, là `pv-4-0`.',
+        'Mục lục in trang 80 cho chương Pāṭidesanīya (Đại Phân Tích), chánh văn bắt đầu ở trang 88. Các bài khác khớp mục lục.',
+        'Mục lục in "3. VIPATTIVĀRO - PHÂN TÍCH GIỚI TỲ KHƯU NI" (trang 270), chánh văn in "3. PHẦN SỰ HƯ HỎNG:". Mục lục in "Quy Định Ở Đâu", chánh văn in "Quy Định Tại Đâu".',
+        'Bài kệ về các vị trưởng lão kế thừa Tạng Luật (`pv-1-1-1`, `pv-2-1-1`): bản Việt đánh số La Mã i. đến xiv., BJT đánh số 1 đến 14.',
+        '`pv-4-21` có một chỗ gộp số ("2 - 3."), BJT đánh riêng 2 và 3.'])}
 
 
 def load(path):

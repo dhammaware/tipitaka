@@ -1,0 +1,3628 @@
+{
+ "schema": 2,
+ "id": "pv-front-v8",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "Lời giới thiệu, chữ viết tắt, mục lục",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   27,
+   45
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "LỜI GIỚI THIỆU",
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "***",
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Parivārapāḷi là tập cuối của Vinayapiṭaka (Tạng Luật). Về ý nghĩa của từ parivāra, học giả I. B. Horner phân tích như sau: “... pari là tiếp đầu ngữ có ý nghĩa: đi vòng quanh, bao bọc xung quanh, v.v... và vāra lấy theo từ gốc của Sanskrit là √vṛ có nghĩa là bao phủ...” Tuy nhiên, √vṛ còn có nghĩa thứ hai là chọn lựa; dựa theo đó, chúng tôi tạm lấy tên là “Tập Yếu” có ý nghĩa nôm na là “Tập hợp lại những điều chính yếu.” Những điều chính yếu ấy đã được chọn lọc từ hai bộ Luật Suttavibhaṅga và Khandhaka rồi được sắp xếp và trình bày qua những góc nhìn khác biệt.",
+   "italic": [
+    "Parivārapāḷi",
+    "Vinayapiṭaka",
+    "parivāra",
+    "pari",
+    "vāra",
+    "Sanskrit",
+    "vṛ",
+    "vṛ",
+    "Suttavibhaṅga",
+    "Khandhaka"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Như vậy, phải chăng Parivārapāḷi – Tập Yếu này không đem lại tư liệu gì mới cho người đọc? Suy nghĩ như vậy xét ra cũng có phần đúng. Tuy nhiên, trong số những người đã đọc qua, thậm chí đã học một cách kỹ lưỡng hai bộ Luật trên, người nào có thể khẳng định rằng bản thân có thể hiểu được chính xác và ghi nhớ đầy đủ các điều đức Phật đã dạy, hoặc nghĩ đến việc hệ thống hóa lại kiến thức về Luật? Chúng ta hãy thử trả lời các câu hỏi sau: “Các điều học đã được quy định ở bao nhiêu địa điểm? Mỗi địa điểm như vậy được bao nhiêu điều? Có bao nhiêu điều học đã được quy định chung cho tỳ khưu và tỳ khưu ni? Là các điều học nào? Có bao nhiêu điều học đã được quy định riêng cho tỳ khưu, cho tỳ khưu ni? Là các điều học nào? v.v... Parivārapāḷi đã giải quyết các câu hỏi đó giúp cho người đọc khỏi phải mất thì giờ vận dụng ký ức hoặc phải mở sách ra xem lại.",
+   "italic": [
+    "Parivārapāḷi – Tập Yếu",
+    "Parivārapāḷi"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Parivārapāḷi – Tập Yếu gồm có 19 chương và được in thành hai tập: Parivārapāḷi 1 – Tập Yếu 1 (TTPV 08, Tam Tạng Pāḷi - Việt tập 08) có 4 chương và Parivārapāḷi 2 – Tập Yếu 2 (TTPV 09) gồm 15 chương còn lại. Bốn chương đầu thuộc tập một có nội dung tóm lược như sau:",
+   "italic": [
+    "Parivārapāḷi – Tập Yếu",
+    "Parivārapāḷi 1 – Tập Yếu 1",
+    "Parivārapāḷi 2 – Tập Yếu 2"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "● Chương Đại Phân Tích trình bày những câu hỏi và trả lời liên quan đến bộ Phân Tích Giới Tỳ khưu gồm 16 phần chính tóm lược đầy đủ 227 điều học của tỳ khưu.",
+   "italic": [
+    "Đại Phân Tích"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "● Chương thứ nhì Phân Tích Giới Tỳ khưu Ni là phần tóm lược về giới bổn của tỳ khưu ni gồm các điều học được quy định riêng cho ni giới. Cách trình bày cũng tương tợ như ở chương trên dành cho tỳ khưu.",
+   "italic": [
+    "Phân Tích Giới Tỳ khưu Ni"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "● Chương Tóm Lược về Nguồn Sanh Tội đề cập sáu nguồn sanh tội phát sanh lên do ba cửa thân khẩu ý: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân, v.v... Có tội chỉ có một nguồn sanh tội, có tội có hai, có tội có ba, có tội có bốn, có tội có sáu, và cả thảy có mười ba nhóm có nguồn sanh tội giống nhau.",
+   "italic": [
+    "Tóm Lược về Nguồn Sanh Tội"
+   ],
+   "pdf_page": 27,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "● Chương thứ tư tuy có tên là Sự Trùng Lặp Liên Tục, nhưng lại được phân ra làm hai phần: (a) Sự Trùng Lặp Liên Tục và (b) Phân Tích Cách Dàn Xếp, tuy nhiên phần (b) chỉ là phần tiếp theo của phần (a) chưa được hoàn tất. Sở dĩ nhận ra được hai phần riêng biệt do việc các nhà kết tập vẫn lưu lại câu văn báo hiệu sự kết thúc của phần đầu: “antarapeyyālaṃ niṭṭhitaṃ” có nghĩa là “Sự Trùng Lặp Liên Tục được chấm dứt.” Cả hai phần này được trình bày dưới hình thức là các câu hỏi và đáp mở đầu bằng dạng tiêu đề (mātikā).",
+   "italic": [
+    "Sự Trùng Lặp Liên Tục",
+    "antarapeyyālaṃ niṭṭhitaṃ",
+    "Sự Trùng Lặp Liên Tục được chấm dứt",
+    "mātikā"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "Về phần tác giả, nói đúng hơn là vị đã biên tập tài liệu này, chúng ta chỉ biết được tên vị ấy là Dīpa qua lời tổng kết ở phần cuối của tập sách. Vị ấy được giới thiệu là “bậc trí tuệ đã học hỏi từ các vị thầy và thực hiện Parivāra nhằm làm sáng tỏ Chánh Pháp, giúp cho người học Phật giải quyết những hoài nghi đã sanh khởi.” Có ý kiến cho rằng Dīpa là một vị xuất gia người ở đảo Tích Lan.[1]",
+   "footnotes": [
+    1
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "Về thời điểm, cũng không thể xác định chắc chắn. Dựa vào bài kệ liệt kê tên các vị trưởng lão kế thừa Tạng Luật được đề cập ở trang 6 nêu tên năm vị thuộc Jambudīpa (Ấn Độ), kế tiếp là nhóm năm vị dẫn đầu là ngài Mahinda có trách nhiệm đi hoằng Pháp ở Tambapaṇṇi, và vị trưởng lão cuối cùng trong danh sách ấy có tên là Sīva. Có tài liệu phỏng đoán rằng vị Sīva đã sống vào khoảng thế kỷ thứ nhất sau Tây lịch;[2] như vậy, có thể suy luận rằng tập Parivārapāḷi được thực hiện vào khoảng thời gian đó. Địa điểm đã thực hiện Parivārapāḷi được mặc nhiên chấp nhận là ở trên hòn đảo Tambapaṇṇi ấy (tức là nước Sri Lanka ngày nay).",
+   "italic": [
+    "Parivārapāḷi",
+    "Parivārapāḷi"
+   ],
+   "footnotes": [
+    2
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Về nội dung, có các vấn đề đáng được lưu ý như sau:",
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "- Parivārapāḷi tuy được xếp vào Tipiṭaka (Tam Tạng), nhưng phần lớn của Parivārapāḷi không phải là những điều đã được nghe trực tiếp từ chính kim khẩu của đức Phật và được ghi lại nguyên văn như hai bộ Luật kia hoặc các bộ thuộc tạng Kinh; điều này được dễ dàng xác định qua văn bản. Parivārapāḷi tuy không khẳng định là Phật ngôn nhưng các vấn đề thảo luận không đi ra ngoài những lời dạy của đức Phật.",
+   "italic": [
+    "Parivārapāḷi",
+    "Tipiṭaka",
+    "Parivārapāḷi",
+    "Parivārapāḷi"
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "- Parivārapāḷi hiện đang sử dụng gồm có 19 chương; tuy nhiên theo văn bản của Thái Lan và Pali Text Society thì ở cuối chương XIV có dòng chữ “Parivāraṃ niṭṭhitaṃ” báo hiệu sự kết thúc của Parivārapāḷi. Dịch giả I. B. Horner dẫn chứng rằng các bản Chú Giải về Luật và Kinh Trường Bộ của ngài Buddhaghosa đề cập đến “soḷasaparivāra” nghĩa là Parivārapāḷi gồm có 16 chương và lưu ý chúng ta về chương thứ tư gồm có 2 phần riêng biệt là Anantarapeyyāla (Sự trùng lặp liên tục) và Samathabheda (Phân tích cách dàn xếp) và chương thứ bảy gồm có Uposathādipucchāvissajjanā (Các câu vấn đáp về lễ Uposatha, v.v...) và Atthavasapakaraṇa (Lời giải thích về điều lợi ích) đã được thu gọn lại; theo cách giải thích này chúng ta có được Parivārapāḷi với mười sáu chương theo như các Chú Giải đã đề cập. Như vậy, phải chăng năm chương cuối của cả hai phần Chánh Tạng và Chú Giải đã được thêm vào sau thời kỳ của ngài Buddhaghosa?[3] Điều này cần phải chờ đợi câu trả lời từ các công trình nghiên cứu nghiêm túc hoặc từ sự tìm ra các di tích từ những công cuộc khảo cổ để có được câu trả lời thích đáng.",
+   "italic": [
+    "Parivārapāḷi",
+    "Parivāraṃ niṭṭhitaṃ",
+    "Parivārapāḷi",
+    "soḷasaparivāra",
+    "Parivārapāḷi",
+    "Anantarapeyyāla",
+    "Samathabheda",
+    "Uposathādipucchāvissajjanā",
+    "Uposatha",
+    "Atthavasapakaraṇa",
+    "Parivārapāḷi"
+   ],
+   "footnotes": [
+    3
+   ],
+   "pdf_page": 28,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "- Có điều cần nói thêm rằng: Parivārapāḷi không phải là sách để đọc thông thường mà được xem là tài liệu học tập, là học cụ giúp cho người nghiên cứu Luật hiểu rõ và nắm vững các vấn đề thuộc về Luật. Sự trình bày vấn đề dưới nhiều góc cạnh, theo từng chủ đề có thể giúp cho người đọc xác định lại kiến thức và góp phần vào việc củng cố sự ghi nhớ. Tuy nhiên, người đọc phổ thông cũng có thể học hỏi được những nét đa dạng trong nghệ thuật phân tích vấn đề.",
+   "italic": [
+    "Parivārapāḷi"
+   ],
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Về hình thức, văn bản Pāḷi Roman được trình bày ở đây đã được phiên âm lại từ văn bản Pāḷi - Sinhala, ấn bản Buddha Jayanti Tripitaka Series của nước quốc giáo Sri Lanka. Nhân đây, chúng tôi cũng xin thành tâm tán dương công đức của Ven. Mettāvihārī đã hoan hỷ cho phép chúng tôi sử dụng văn bản đã được phiên âm sẵn đang phổ biến trên mạng internet. Điều này đã tiết kiệm cho chúng tôi nhiều thời gian và công sức trong việc nhận diện mặt chữ và đánh máy; tuy nhiên việc kiểm tra đối chiếu lại với văn bản chánh cũng đã chiếm khá nhiều thời gian.",
+   "italic": [
+    "Pāḷi Roman",
+    "Pāḷi - Sinhala",
+    "Buddha Jayanti Tripitaka Series",
+    "internet"
+   ],
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Về phương diện dịch thuật và trình bày văn bản tiếng Việt, như đã trình bày ở các tập Luật trước, chúng tôi giữ nguyên từ Pāli của một số thuật ngữ không dịch sang tiếng Việt ví dụ như tên các điều học pārājika, saṅghādisesa, hoặc tên của các nghi thức như là lễ Uposatha, lễ Pavāraṇā, v.v... Ngoài ra cũng có một số từ không tìm ra được nghĩa Việt như trường hợp tên các loại thảo mộc. Thêm vào đó, chúng tôi cũng đã sử dụng dạng chữ nghiêng cho một số chữ hoặc câu văn nhằm gợi sự chú ý của người đọc về tầm quan trọng của ý nghĩa, hoặc về tính chất thực dụng của chúng. Riêng về các câu kệ ngôn, chúng tôi đã ghi nghĩa Việt bằng văn xuôi nhằm diễn tả trọn vẹn ý nghĩa của văn bản gốc, và được trình bày bằng dạng chữ nghiêng để làm nổi bật sự khác biệt.",
+   "italic": [
+    "Pāli",
+    "pārājika",
+    "saṅghādisesa",
+    "Uposatha",
+    "Pavāraṇā",
+    "chữ nghiêng",
+    "chữ nghiêng"
+   ],
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Về văn phong của lời dịch, chúng tôi chủ trương ghi lại lời tiếng Việt sát theo văn bản gốc và cố gắng không bỏ sót từ nào không dịch. Lời văn tiếng Việt của chúng tôi có chứa đựng những mấu chốt giúp cho những ai có ý thích nghiên cứu Pāḷi thấy ra được cấu trúc của loại ngôn ngữ này, đống thời tạo sự thuận tiện cho công việc hiệu đính trong tương lai. Việc làm này của chúng tôi không hẳn đã được hoàn hảo, dẫu sao cũng là bước khởi đầu nhằm thúc đẩy phong trào nghiên cứu cổ ngữ Phật Học của người Việt Nam. Tuy nhiên, một số sai sót trong quá trình phiên dịch đương nhiên không thể tránh khỏi, chúng tôi xin chịu hoàn toàn trách nhiệm về trình độ yếu kém.",
+   "italic": [
+    "Pāḷi"
+   ],
+   "pdf_page": 29,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Nhân đây, chúng tôi cũng xin chân thành ghi nhận sự quan tâm chăm sóc trực tiếp hoặc gián tiếp đối với công tác phiên dịch của chúng tôi về phương diện vật thực bồi dưỡng và thuốc men chữa bệnh của các vị hữu ân sau: Ni Sư Kiều Đàm Di, hai vị Sư Cô ở Australia, gia đình Nguyễn văn Hiền & Trần Hường, gia đình Phạm Trọng Độ & Ngô thị Liên, và Phật tử Hựu Huyền. Công việc soạn thảo này được thông suốt, không bị gián đoạn, chính là nhờ có sự hỗ trợ cấp thời và quý báu của quý vị. Thành tâm cầu chúc quý vị luôn giữ vững niềm tin và thành tựu được nhiều kết quả trong công việc tu tập giải thoát và hộ trì Tam Bảo.",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Một điều thiếu sót lớn nếu không đề cập đến sự nhiệt tình giúp đỡ của Phật tử Tung Thiên đã sắp xếp thời gian để đọc qua bản thảo và đã đóng góp nhiều ý kiến sâu sắc giúp cho chúng tôi tránh được một số điểm vụng về trong việc sử dụng từ ngữ tiếng Việt. Chúng tôi cũng xin thành tâm tùy hỷ và tán dương công đức của các thí chủ đã nhiệt tâm đóng góp tài chánh giúp cho Công Trình Ấn Tống Tam Tạng Song Ngữ Pāḷi - Việt được tồn tại và phát triến, mong sao phước báu Pháp thí này luôn dẫn dắt quý vị vào con đường tu tập đúng theo Chánh Pháp, thành tựu Chánh Trí, chứng ngộ Niết Bàn, không còn luân hồi sanh tử nữa.",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "Nhân đây, cũng xin thành kính tri ân công đức của Ven. Wattegama Dhammawasa, Sanghanāyaka ở Australia và cũng là Tu Viện Trưởng tu viện Sri Subodharama Buddhist Centre ở Peradeniya - Sri Lanka, đã cung cấp trú xứ cho chúng tôi ở Khu Ẩn Lâm Subodha, dưới chân núi Ambuluwawa, Gampola, cách thủ đô Colombo khoảng 150 cây số. Điều kiện yên tĩnh và khí hậu mát mẻ trong lành ở đây đã giúp cho chúng tôi rất nhiều trong việc chú tâm và kiên trì thực hiện bản soạn thảo của các tập Luật. Cũng không quên nhắc đến sự phục vụ và chăm sóc về mọi mặt, nhất là vật thực của hai vị cư sĩ người Sri Lanka là Gunavardhana và Dayānanda ở trú xứ này đã giúp cho chúng tôi có thể tập trung toàn thời gian cho công việc phiên dịch này.",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Cuối cùng, ngưỡng mong phước báu phát sanh trong công việc soạn thảo tập Kinh này được thành tựu đến thầy tổ, song thân, và tất cả chúng sanh trong tam giới. Nguyện cho hết thảy đều được an vui, sức khỏe, có trí tuệ, và tinh tấn tu tập ngõ hầu thành đạt cứu cánh giải thoát, chấm dứt khổ đau.",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Kính bút,",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "center",
+   "vi": "Khu Ẩn Lâm Subodha",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "center",
+   "vi": "ngày 15 tháng 04 năm 2009",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "center",
+   "vi": "Tỳ Khưu Indacanda (Trương đình Dũng)",
+   "pdf_page": 30,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "heading",
+   "vi": "CÁC CHỮ VIẾT TẮT:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "heading",
+   "vi": "Văn Bản Pāḷi:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "Sīmu 1 : Sīhalakkharamuddita (purāṇa) parivārapāḷi",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "Sīmu 2 : Sīhalakkharamuddita (hevāvitāraṇa) parivārapāḷi",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "Pu : Pulmaḍulla purāṇavihāra tālapaṇṇapotthaka",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Ma : Marammachaṭṭhasaṅgītipiṭaka - potthakaṃ (Tạng Miến Điện kỳ kết tập lần thứ 6)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Syā : Syāmakkharamudditapotthakaṃ (Tạng Thái Lan)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "PTS : Pali Text Society Edition (Tạng Anh)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "heading",
+   "vi": "Văn Bản Tiếng Việt:",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "VinA. : Vinaya Aṭṭhakathā (Samantapāsādikā) - Chú Giải Tạng Luật (PTS)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "ND : Chú thích của Người Dịch",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "PTS : Nhà Xuất Bản Pali Text Society (Anh Quốc)",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "Sđd. : Sách đã dẫn",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "TTPV : Tam Tạng Pāḷi - Việt",
+   "pdf_page": 31,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "heading",
+   "vi": "PARIVĀRAPĀḶI - PAṬHAMO BHĀGO",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "heading",
+   "vi": "TẬP YẾU - TẬP MỘT",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "heading",
+   "vi": "VISAYASŪCI - MỤC LỤC",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "heading",
+   "vi": "MAHĀVIBHAṄGO - ĐẠI PHÂN TÍCH",
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "1. KATTHAPAÑÑATTIVĀRO - PHẦN QUY ĐỊNH TẠI ĐÂU",
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "1. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "1. 2. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "1. 3. Aniyata kaṇḍo - Chương aniyata",
+   "italic": [
+    "Aniyata kaṇḍo",
+    "aniyata"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "1. 4. Nissaggiya kaṇḍo - Chương nissaggiya",
+   "italic": [
+    "Nissaggiya kaṇḍo",
+    "nissaggiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "1. Kaṭhinavaggo paṭhamo - Phẩm Kaṭhina là thứ nhất",
+   "italic": [
+    "Kaṭhinavaggo paṭhamo",
+    "Kaṭhina"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "body",
+   "vi": "2. Kosiyavaggo dutiyo - Phẩm Tơ Tằm là thứ nhì",
+   "italic": [
+    "Kosiyavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "3. Pattavaggo tatiyo - Phẩm Bình Bát là thứ ba",
+   "italic": [
+    "Pattavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "1. 5. Pācittiya kaṇḍo - Chương pācittiya",
+   "italic": [
+    "Pācittiya kaṇḍo",
+    "pācittiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "1. Musāvādavaggo paṭhamo - Phẩm Nói Dối là thứ nhất",
+   "italic": [
+    "Musāvādavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "2. Bhūtagāmavaggo dutiyo - Phẩm Thảo Mộc là thứ nhì",
+   "italic": [
+    "Bhūtagāmavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "3. Ovādavaggo tatiyo - Phẩm Giáo Giới là thứ ba",
+   "italic": [
+    "Ovādavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "4. Bhojanavaggo catuttho - Phẩm Vật Thực là thứ tư",
+   "italic": [
+    "Bhojanavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "5. Aceḷakavaggo pañcamo - Phẩm Đạo Sĩ Lõa Thể là thứ năm",
+   "italic": [
+    "Aceḷakavaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "6. Surāmerayavaggo chaṭṭho - Phẩm Rượu và Chất Say là thứ sáu",
+   "italic": [
+    "Surāmerayavaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "7. Sappāṇakavaggo sattamo - Phẩm Có Sinh Vật là thứ bảy",
+   "italic": [
+    "Sappāṇakavaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "8. Sahadhammikavaggo aṭṭhamo - Phẩm Theo Pháp là thứ tám",
+   "italic": [
+    "Sahadhammikavaggo aṭṭhamo"
+   ],
+   "para_no": 8,
+   "pdf_page": 35,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "9. Rājavaggo navamo - Phẩm Đức Vua là thứ chín",
+   "italic": [
+    "Rājavaggo navamo"
+   ],
+   "para_no": 9,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "1. 6. Pāṭidesanīya kaṇḍo - Chương pāṭidesanīya",
+   "italic": [
+    "Pāṭidesanīya kaṇḍo",
+    "pāṭidesanīya"
+   ],
+   "para_no": 1,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "1. 7. Sekhiya kaṇḍo - Chương sekhiya",
+   "italic": [
+    "Sekhiya kaṇḍo",
+    "sekhiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "1. Parimaṇḍalavaggo paṭhamo - Phẩm Tròn Đều là thứ nhất",
+   "italic": [
+    "Parimaṇḍalavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "2. Ujjagghikavaggo dutiyo - Phẩm Cười Vang là thứ nhì",
+   "italic": [
+    "Ujjagghikavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "3. Khambhakatavaggo tatiyo - Phẩm Chống Nạnh là thứ ba",
+   "italic": [
+    "Khambhakatavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "4. Piṇḍapātavaggo catuttho - Phẩm Đồ Ăn Khất Thực là thứ tư",
+   "italic": [
+    "Piṇḍapātavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "5. Kabalavaggo pañcamo - Phẩm Vắt Cơm là thứ năm",
+   "italic": [
+    "Kabalavaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "6. Surusuruvaggo chaṭṭho - Phẩm Tiếng Sột Sột là thứ sáu",
+   "italic": [
+    "Surusuruvaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "7. Pādukāvaggo sattamo - Phẩm Giày Dép là thứ bảy",
+   "italic": [
+    "Pādukāvaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "center",
+   "vi": "Mahāvibhaṅge katthapaññattivāro niṭṭhito.",
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "center",
+   "vi": "Dứt phần Quy Định Tại Đâu thuộc bộ Đại Phân Tích.",
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "2. KATĀPATTIVĀRO - PHẦN BAO NHIÊU TỘI",
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "body",
+   "vi": "2. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "2. 2. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "2. 3. Nissaggiya kaṇḍo - Chương nissaggiya",
+   "italic": [
+    "Nissaggiya kaṇḍo",
+    "nissaggiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "1. Kaṭhinavaggo paṭhamo - Phẩm Kaṭhina là thứ nhất",
+   "italic": [
+    "Kaṭhinavaggo paṭhamo",
+    "Kaṭhina"
+   ],
+   "para_no": 1,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "2. Kosiyavaggo dutiyo - Phẩm Tơ Tằm là thứ nhì",
+   "italic": [
+    "Kosiyavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "3. Pattavaggo tatiyo - Phẩm Bình Bát là thứ ba",
+   "italic": [
+    "Pattavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "2. 4. Pācittiya kaṇḍo - Chương pācittiya",
+   "italic": [
+    "Pācittiya kaṇḍo",
+    "pācittiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "1. Musāvādavaggo paṭhamo - Phẩm Nói Dối là thứ nhất",
+   "italic": [
+    "Musāvādavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "body",
+   "vi": "2. Bhūtagāmavaggo dutiyo - Phẩm Thảo Mộc là thứ nhì",
+   "italic": [
+    "Bhūtagāmavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "3. Ovādavaggo tatiyo - Phẩm Giáo Giới là thứ ba",
+   "italic": [
+    "Ovādavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "4. Bhojanavaggo catuttho - Phẩm Vật Thực là thứ tư",
+   "italic": [
+    "Bhojanavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "5. Aceḷakavaggo pañcamo - Phẩm Đạo Sĩ Lõa Thể là thứ năm",
+   "italic": [
+    "Aceḷakavaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "body",
+   "vi": "6. Surāmerayavaggo chaṭṭho - Phẩm Rượu và Chất Say là thứ sáu",
+   "italic": [
+    "Surāmerayavaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "7. Sappāṇakavaggo sattamo - Phẩm Có Sinh Vật là thứ bảy",
+   "italic": [
+    "Sappāṇakavaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 36,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "8. Sahadhammikavaggo aṭṭhamo - Phẩm Theo Pháp là thứ tám",
+   "italic": [
+    "Sahadhammikavaggo aṭṭhamo"
+   ],
+   "para_no": 8,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "9. Rājavaggo navamo - Phẩm Đức Vua là thứ chín",
+   "italic": [
+    "Rājavaggo navamo"
+   ],
+   "para_no": 9,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "2. 5. Pāṭidesanīya kaṇḍo - Chương pāṭidesanīya",
+   "italic": [
+    "Pāṭidesanīya kaṇḍo",
+    "pāṭidesanīya"
+   ],
+   "para_no": 2,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "2. 6. Sekhiya kaṇḍo - Chương sekhiya",
+   "italic": [
+    "Sekhiya kaṇḍo",
+    "sekhiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "1. Parimaṇḍalavaggo paṭhamo - Phẩm Tròn Đều là thứ nhất",
+   "italic": [
+    "Parimaṇḍalavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "2. Ujjagghikavaggo dutiyo - Phẩm Cười Vang là thứ nhì",
+   "italic": [
+    "Ujjagghikavaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "body",
+   "vi": "3. Khambhakatavaggo tatiyo - Phẩm Chống Nạnh là thứ ba",
+   "italic": [
+    "Khambhakatavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "4. Piṇḍapātavaggo catuttho - Phẩm Đồ Ăn Khất Thực là thứ tư",
+   "italic": [
+    "Piṇḍapātavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "5. Kabalavaggo pañcamo - Phẩm Vắt Cơm là thứ năm",
+   "italic": [
+    "Kabalavaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "6. Surusuruvaggo chaṭṭho - Phẩm Tiếng Sột Sột là thứ sáu",
+   "italic": [
+    "Surusuruvaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "7. Pādukāvaggo sattamo - Phẩm Giày Dép là thứ bảy",
+   "italic": [
+    "Pādukāvaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "3. VIPATTIVĀRO - PHẦN SỰ HƯ HỎNG",
+   "para_no": 3,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "4. SAṄGAHĪTAVĀRO - PHẦN ĐƯỢC TỔNG HỢP",
+   "para_no": 4,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "body",
+   "vi": "5. SAMUṬṬHĀNAVĀRO - PHẦN NGUỒN SANH TỘI",
+   "para_no": 5,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "6. ADHIKARAṆAVĀRO - PHẦN SỰ TRANH TỤNG",
+   "para_no": 6,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "7. SAMATHAVĀRO - PHẦN DÀN XẾP",
+   "para_no": 7,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "8. SAMUCCAYAVĀRO - PHẦN SỰ QUY TỤ",
+   "para_no": 8,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "9. KATTHAPAÑÑATTIVĀRO - PHẦN QUY ĐỊNH Ở ĐÂU",
+   "para_no": 9,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "9. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 9,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "9. 2 - 7. Saṅghādisesa kaṇḍādayo - Chương saṅghādisesa, v.v...",
+   "italic": [
+    "Saṅghādisesa kaṇḍādayo",
+    "saṅghādisesa"
+   ],
+   "para_no": 9,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "body",
+   "vi": "10. KATĀPATTIVĀRO - PHẦN BAO NHIÊU TỘI",
+   "para_no": 10,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "10. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 10,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "10. 2 - 7. Saṅghādisesa kaṇḍādayo - Chương saṅghādisesa, v.v...",
+   "italic": [
+    "Saṅghādisesa kaṇḍādayo",
+    "saṅghādisesa"
+   ],
+   "para_no": 10,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "11. VIPATTIVĀRO - PHẦN SỰ HƯ HỎNG",
+   "para_no": 11,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "12. SAṄGAHĪTAVĀRO - PHẦN ĐƯỢC TỔNG HỢP",
+   "para_no": 12,
+   "pdf_page": 37,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "13. SAMUṬṬHĀNAVĀRO - PHẦN NGUỒN SANH TỘI",
+   "para_no": 13,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "14. ADHIKARAṆAVĀRO - PHẦN SỰ TRANH TỤNG",
+   "para_no": 14,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "15. SAMATHAVĀRO - PHẦN DÀN XẾP",
+   "para_no": 15,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "16. SAMUCCAYAVĀRO - PHẦN SỰ QUY TỤ",
+   "para_no": 16,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "center",
+   "vi": "Niṭṭhito ca Mahāvibhaṅgo -",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "center",
+   "vi": "Và Bộ Đại Phân Tích được chấm dứt.",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "heading",
+   "vi": "BHIKKHUNĪVIBHAṄGO -",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "heading",
+   "vi": "PHÂN TÍCH GIỚI TỲ KHƯU NI",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "center",
+   "vi": "1. KATTHAPAÑÑATTIVĀRO - PHẦN QUY ĐỊNH Ở ĐÂU",
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "1. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "1. 2. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "1. 3. Nissaggiya kaṇḍo - Chương nissaggiya",
+   "italic": [
+    "Nissaggiya kaṇḍo",
+    "nissaggiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "body",
+   "vi": "1. 4. Pācittiya kaṇḍo - Chương pācittiya",
+   "italic": [
+    "Pācittiya kaṇḍo",
+    "pācittiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "1. Lasuṇavaggo paṭhamo - Phẩm Tỏi là thứ nhất",
+   "italic": [
+    "Lasuṇavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "2. Rattandhakāravaggo dutiyo - Phẩm Bóng Tối là thứ nhì",
+   "italic": [
+    "Rattandhakāravaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "3. Nahānavaggo tatiyo - Phẩm Tắm là thứ ba",
+   "italic": [
+    "Nahānavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "4. Tuvaṭṭavaggo catuttho - Phẩm Nằm Chung là thứ tư",
+   "italic": [
+    "Tuvaṭṭavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "5. Cittāgāravaggo pañcamo - Phẩm Nhà Triển Lãm Tranh là thứ năm",
+   "italic": [
+    "Cittāgāravaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "6. Ārāmavaggo chaṭṭho - Phẩm Tu Viện là thứ sáu",
+   "italic": [
+    "Ārāmavaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "7. Gabbhinīvaggo sattamo - Phẩm Sản Phụ là thứ bảy",
+   "italic": [
+    "Gabbhinīvaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "8. Kumārībhūtavaggo aṭṭhamo - Phẩm Thiếu Nữ là thứ tám",
+   "italic": [
+    "Kumārībhūtavaggo aṭṭhamo"
+   ],
+   "para_no": 8,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "9. Chattūpāhanavaggo navamo - Phẩm Dù Dép là thứ chín",
+   "italic": [
+    "Chattūpāhanavaggo navamo"
+   ],
+   "para_no": 9,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "1. 5. Pāṭidesanīya kaṇḍo - Chương pāṭidesanīya",
+   "italic": [
+    "Pāṭidesanīya kaṇḍo",
+    "pāṭidesanīya"
+   ],
+   "para_no": 1,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "2. KATĀPATTIVĀRO - PHẦN BAO NHIÊU TỘI",
+   "para_no": 2,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "body",
+   "vi": "2. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 2,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "2. 2. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "2. 3. Nissaggiya kaṇḍo - Chương nissaggiya",
+   "italic": [
+    "Nissaggiya kaṇḍo",
+    "nissaggiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 38,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "body",
+   "vi": "2. 4. Pācittiya kaṇḍo - Chương pācittiya",
+   "italic": [
+    "Pācittiya kaṇḍo",
+    "pācittiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "1. Lasuṇavaggo paṭhamo - Phẩm Tỏi là thứ nhất",
+   "italic": [
+    "Lasuṇavaggo paṭhamo"
+   ],
+   "para_no": 1,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "2. Rattandhakāravaggo dutiyo - Phẩm Bóng Tối là thứ nhì",
+   "italic": [
+    "Rattandhakāravaggo dutiyo"
+   ],
+   "para_no": 2,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "3. Nahānavaggo tatiyo - Phẩm Tắm là thứ ba",
+   "italic": [
+    "Nahānavaggo tatiyo"
+   ],
+   "para_no": 3,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "body",
+   "vi": "4. Tuvaṭṭavaggo catuttho - Phẩm Nằm Chung là thứ tư",
+   "italic": [
+    "Tuvaṭṭavaggo catuttho"
+   ],
+   "para_no": 4,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "5. Cittāgāravaggo pañcamo - Phẩm Nhà Triển Lãm Tranh là thứ năm",
+   "italic": [
+    "Cittāgāravaggo pañcamo"
+   ],
+   "para_no": 5,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "6. Ārāmavaggo chaṭṭho - Phẩm Tu Viện là thứ sáu",
+   "italic": [
+    "Ārāmavaggo chaṭṭho"
+   ],
+   "para_no": 6,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "7. Gabbhinīvaggo sattamo - Phẩm Sản Phụ là thứ bảy",
+   "italic": [
+    "Gabbhinīvaggo sattamo"
+   ],
+   "para_no": 7,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "body",
+   "vi": "8. Kumārībhūtavaggo aṭṭhamo - Phẩm Thiếu Nữ là thứ tám",
+   "italic": [
+    "Kumārībhūtavaggo aṭṭhamo"
+   ],
+   "para_no": 8,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "body",
+   "vi": "9. Chattūpāhanavaggo navamo - Phẩm Dù Dép là thứ chín",
+   "italic": [
+    "Chattūpāhanavaggo navamo"
+   ],
+   "para_no": 9,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "body",
+   "vi": "2. 5. Pāṭidesanīya kaṇḍo - Chương pāṭidesanīya",
+   "italic": [
+    "Pāṭidesanīya kaṇḍo",
+    "pāṭidesanīya"
+   ],
+   "para_no": 2,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "3. VIPATTIVĀRO - PHÂN TÍCH GIỚI TỲ KHƯU NI",
+   "para_no": 3,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "4. SAṄGAHAVĀRO - PHẦN SỰ TỔNG HỢP",
+   "para_no": 4,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "5. SAMUṬṬHĀNAVĀRO - PHẦN NGUỒN SANH TỘI",
+   "para_no": 5,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "6. ADHIKARAṆAVĀRO - PHẦN SỰ TRANH TỤNG",
+   "para_no": 6,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "7. SAMATHAVĀRO - PHẦN DÀN XẾP",
+   "para_no": 7,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "8. SAMUCCAYAVĀRO - PHẦN SỰ QUY TỤ",
+   "para_no": 8,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "body",
+   "vi": "9. KATTHAPAÑÑATTIVĀRO - PHẦN QUY ĐỊNH Ở ĐÂU",
+   "para_no": 9,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "9. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 9,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "9. 2 - 7. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 9,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "10. KATĀPATTIVĀRO - PHẦN BAO NHIÊU TỘI",
+   "para_no": 10,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "10. 1. Pārājika kaṇḍo - Chương pārājika",
+   "italic": [
+    "Pārājika kaṇḍo",
+    "pārājika"
+   ],
+   "para_no": 10,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "body",
+   "vi": "10. 2. Saṅghādisesa kaṇḍo - Chương saṅghādisesa",
+   "italic": [
+    "Saṅghādisesa kaṇḍo",
+    "saṅghādisesa"
+   ],
+   "para_no": 10,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "11. VIPATTIVĀRO - PHẦN SỰ HƯ HỎNG",
+   "para_no": 11,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "12. SAṄGAHAVĀRO - PHẦN SỰ TỔNG HỢP",
+   "para_no": 12,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "13. SAMUṬṬHĀNAVĀRO - PHẦN NGUỒN SANH TỘI",
+   "para_no": 13,
+   "pdf_page": 39,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "14. ADHIKARAṆAVĀRO - PHẦN SỰ TRANH TỤNG",
+   "para_no": 14,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "15. SAMATHAVĀRO - PHẦN DÀN XẾP",
+   "para_no": 15,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "16. SAMUCCAYAVĀRO - PHẦN SỰ QUY TỤ",
+   "para_no": 16,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "center",
+   "vi": "Bhikkhunīvibhaṅgo niṭṭhito -",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "center",
+   "vi": "Phân Tích Giới Tỳ Khưu Ni được chấm dứt.",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "heading",
+   "vi": "SAMUṬṬHĀNASĪSASAṄKHEPO - TÓM TẮT",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "heading",
+   "vi": "CÁC ĐẦU ĐỀ CỦA NGUỒN SANH TỘI",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "Samuṭṭhānassuddānaṃ - Tóm lược về nguồn sanh tội",
+   "italic": [
+    "Samuṭṭhānassuddānaṃ"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "body",
+   "vi": "Terasasamuṭṭhānāni - Mười ba nguồn sanh tội",
+   "italic": [
+    "Terasasamuṭṭhānāni"
+   ],
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "1. Paṭhamapārājika samuṭṭhānaṃ - Nguồn Sanh Tội của điều Pārājika Thứ Nhất",
+   "italic": [
+    "Paṭhamapārājika samuṭṭhānaṃ",
+    "Pārājika"
+   ],
+   "para_no": 1,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "2. Dutiya pārājika samuṭṭhānaṃ - Nguồn Sanh Tội của điều Pārājika Thứ Nhì",
+   "italic": [
+    "pārājika samuṭṭhānaṃ",
+    "Pārājika"
+   ],
+   "para_no": 2,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "3. Sañcaritta samuṭṭhānaṃ - Nguồn Sanh Tội của điều Làm Mai Mối",
+   "italic": [
+    "Sañcaritta samuṭṭhānaṃ"
+   ],
+   "para_no": 3,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "4. Samanubhāsana samuṭṭhānaṃ - Nguồn Sanh Tội của điều Nói Nhắc Nhở",
+   "italic": [
+    "Samanubhāsana samuṭṭhānaṃ"
+   ],
+   "para_no": 4,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "5. Kaṭhina samuṭṭhānaṃ - Nguồn Sanh Tội của điều Kaṭhina",
+   "italic": [
+    "Kaṭhina samuṭṭhānaṃ",
+    "Kaṭhina"
+   ],
+   "para_no": 5,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "6. Eḷakaloma samuṭṭhānaṃ - Nguồn Sanh Tội của điều Lông Cừu",
+   "italic": [
+    "Eḷakaloma samuṭṭhānaṃ"
+   ],
+   "para_no": 6,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "7. Padasodhamma samuṭṭhānaṃ - Nguồn Sanh Tội của điều Pháp Theo Từng Câu",
+   "italic": [
+    "Padasodhamma samuṭṭhānaṃ"
+   ],
+   "para_no": 7,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "8. Addhāna samuṭṭhānaṃ - Nguồn Sanh Tội của điều Đường Xa",
+   "italic": [
+    "Addhāna samuṭṭhānaṃ"
+   ],
+   "para_no": 8,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "body",
+   "vi": "9. Theyyasattha samuṭṭhānaṃ - Nguồn Sanh Tội của điều Đám Người Đạo Tặc",
+   "italic": [
+    "Theyyasattha samuṭṭhānaṃ"
+   ],
+   "para_no": 9,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "body",
+   "vi": "10. Dhammadesana samuṭṭhānaṃ - Nguồn Sanh Tội của điều Thuyết Giảng Pháp",
+   "italic": [
+    "Dhammadesana samuṭṭhānaṃ"
+   ],
+   "para_no": 10,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "11. Bhūtārocana samuṭṭhānaṃ - Nguồn Sanh Tội của điều Tuyên Bố sự Thực Chứng",
+   "italic": [
+    "Bhūtārocana samuṭṭhānaṃ"
+   ],
+   "para_no": 11,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "12. Corivuṭṭhāpana samuṭṭhānaṃ - Nguồn Sanh Tội của điều Tiếp Độ Nữ Đạo Tặc",
+   "italic": [
+    "Corivuṭṭhāpana samuṭṭhānaṃ"
+   ],
+   "para_no": 12,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "13. Ananuññāta samuṭṭhānaṃ - Nguồn Sanh Tội của điều Chưa Được Cho Phép",
+   "italic": [
+    "Ananuññāta samuṭṭhānaṃ"
+   ],
+   "para_no": 13,
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 40,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "heading",
+   "vi": "ANTARAPEYYĀLO -",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "heading",
+   "vi": "SỰ TRÙNG LẶP LIÊN TỤC",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "KATIPUCCHĀVĀRO - PHẦN CÂU HỎI BAO NHIÊU",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "1. Cha āpattisamuṭṭhānavāro - Phần Sáu Nguồn Sanh Tội",
+   "italic": [
+    "Cha āpattisamuṭṭhānavāro"
+   ],
+   "para_no": 1,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "2. Katāpattivāro - Phần Bao Nhiêu Tội",
+   "italic": [
+    "Katāpattivāro"
+   ],
+   "para_no": 2,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "3. Āpattisamuṭṭhānagāthā - Bài Kệ về Nguồn Sanh Tội",
+   "para_no": 3,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "4. Vipattipaccayavāro - Phần Do Duyên Hư Hỏng",
+   "italic": [
+    "Vipattipaccayavāro"
+   ],
+   "para_no": 4,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "5. Adhikaraṇapaccayavāro - Phần Do Duyên Tranh Tụng",
+   "italic": [
+    "Adhikaraṇapaccayavāro"
+   ],
+   "para_no": 5,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "body",
+   "vi": "SAMATHABHEDO - PHÂN TÍCH CÁCH DÀN XẾP",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "6. Pariyāyavāro - Phần Phương Thức Trình Bày",
+   "italic": [
+    "Pariyāyavāro"
+   ],
+   "para_no": 6,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "7. Sādhāraṇavāro - Phần Có Liên Quan",
+   "italic": [
+    "Sādhāraṇavāro"
+   ],
+   "para_no": 7,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "8. Tabbhāgiyavāro - Phần Có Cùng Quan Hệ",
+   "italic": [
+    "Tabbhāgiyavāro"
+   ],
+   "para_no": 8,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "body",
+   "vi": "9. Samathā samathassa sādhāraṇavāro - Phần Các Cách Dàn Xếp Có Liên Quan Đối Với Cách Dàn Xếp",
+   "italic": [
+    "Samathā samathassa sādhāraṇavāro"
+   ],
+   "para_no": 9,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "body",
+   "vi": "10. Samathā samathassa tabbhāgiyavāro - Phần Các Cách Dàn Xếp Có Cùng Quan Hệ Đối Với Cách Dàn Xếp",
+   "italic": [
+    "Samathā samathassa tabbhāgiyavāro"
+   ],
+   "para_no": 10,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 208,
+   "kind": "body",
+   "vi": "11. Samathasammukhāvinayavāro - Phần Các Cách Dàn Xếp và Hành Xử Luật Với Sự Hiện Diện",
+   "italic": [
+    "Samathasammukhāvinayavāro"
+   ],
+   "para_no": 11,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 209,
+   "kind": "body",
+   "vi": "12. Vinayavāro - Phần Cách Hành Xử",
+   "italic": [
+    "Vinayavāro"
+   ],
+   "para_no": 12,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 210,
+   "kind": "body",
+   "vi": "13. Kusalavāro - Phần Tốt Đẹp",
+   "italic": [
+    "Kusalavāro"
+   ],
+   "para_no": 13,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 211,
+   "kind": "body",
+   "vi": "14. Yatthavāro - Phần Nơi Nào",
+   "italic": [
+    "Yatthavāro"
+   ],
+   "para_no": 14,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 212,
+   "kind": "body",
+   "vi": "15. Samathavāro - Phần Cách Dàn Xếp",
+   "italic": [
+    "Samathavāro"
+   ],
+   "para_no": 15,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 213,
+   "kind": "body",
+   "vi": "16. Saṃsaṭṭhavāro - Phần Được Gắn Liền",
+   "italic": [
+    "Saṃsaṭṭhavāro"
+   ],
+   "para_no": 16,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 214,
+   "kind": "body",
+   "vi": "17. Sammativāro - Phần Được Làm Lắng Dịu",
+   "italic": [
+    "Sammativāro"
+   ],
+   "para_no": 17,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 215,
+   "kind": "body",
+   "vi": "18. Sammati na sammati vāro - Phần Được Làm Lắng Dịu & Không Được Làm Lắng Dịu",
+   "italic": [
+    "Sammati na sammati vāro"
+   ],
+   "para_no": 18,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 216,
+   "kind": "body",
+   "vi": "19. Samathādhikaraṇavāro - Phần Cách Dàn Xếp và Sự Tranh Tụng",
+   "italic": [
+    "Samathādhikaraṇavāro"
+   ],
+   "para_no": 19,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 217,
+   "kind": "body",
+   "vi": "20. Samuṭṭhāpanavāro - Phần Làm Sanh Khởi",
+   "italic": [
+    "Samuṭṭhāpanavāro"
+   ],
+   "para_no": 20,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 218,
+   "kind": "body",
+   "vi": "21. Bhajativāro - Phần Liên Hệ Với",
+   "italic": [
+    "Bhajativāro"
+   ],
+   "para_no": 21,
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 219,
+   "kind": "center",
+   "vi": "Samathabhedo niṭṭhito - Dứt Phân Tích cách Dàn Xếp.",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 220,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 41,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 221,
+   "kind": "heading",
+   "vi": "TẠNG LUẬT",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 222,
+   "kind": "heading",
+   "vi": "TẬP YẾU",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 223,
+   "kind": "center",
+   "vi": "TẬP MỘT",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 224,
+   "kind": "center",
+   "vi": "Kính lễ đức Thế Tôn, bậc A-la-hán, đấng Chánh Biến Tri!",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 225,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 45,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Học giả I. B. Horner ghi theo Winternitz, A History of Indian Literature, Vol. ii, p. 33.",
+   "italic": [
+    "A History of Indian Literature"
+   ],
+   "source": "footnote",
+   "pdf_page": 28
+  },
+  {
+   "n": 2,
+   "vi": "Oskar Von Hinüber, A Handbook of Pāli Literature, xem phần giải thích về Parivāra.",
+   "italic": [
+    "A Handbook of Pāli Literature,",
+    "Parivāra"
+   ],
+   "source": "footnote",
+   "pdf_page": 28
+  },
+  {
+   "n": 3,
+   "vi": "Vào khoảng thế kỷ thứ 5 sau Tây Lịch.",
+   "italic": [],
+   "source": "footnote",
+   "pdf_page": 29
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}
