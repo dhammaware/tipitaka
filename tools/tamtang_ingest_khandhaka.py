@@ -1,6 +1,6 @@
 # Nạp Tạng Luật bản Việt từ tập 4 (Đại Phẩm, Tiểu Phẩm, Tập Yếu) thành JSON theo tụng phẩm hoặc mục có đánh số, chỉ cột Việt, chưa ghép Pāli.
 # Khác bộ nạp tập 1-3: chữ lấy thẳng từ PDF, bản chính của ngài Indacanda (source/pdf-lines/, do tamtang_pdf_lines.py rút ra),
-# vì bản HTML từ tập 4 là bản dịch trước, khác PDF ở khoảng 1.500 chỗ. Không sửa chữ nào; chỗ nghi ghi ở KHANDHAKA-CHECK.md.
+# vì bản HTML từ tập 4 là bản dịch trước, khác PDF ở khoảng 1.500 chỗ. Không sửa chữ nào, trừ các chỗ Sư dặn ghi ở tech-fixes-khandhaka.json; chỗ nghi ghi ở KHANDHAKA-CHECK.md.
 # Chạy: python3 -I tools/tamtang_ingest_khandhaka.py [--write]
 import json, os, re, sys
 
@@ -8,6 +8,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 't
 LINES = os.path.join(ROOT, 'source', 'pdf-lines')
 OUT = os.path.join(ROOT, 'vinaya')
 BASE = 'https://www.tamtangpaliviet.net/TTPV/'
+with open(os.path.join(ROOT, 'tech-fixes-khandhaka.json'), encoding='utf-8') as f: TECH = json.load(f)['fixes']
 # tập -> tên sách, tiền tố mã bài (mv: Mahāvagga, cv: Cullavagga, pv: Parivāra), ngày tải PDF, số trang tệp trừ số trang in
 VOLUMES = {4: {'work': 'Đại Phẩm, tập I (Mahāvaggapāḷi)', 'prefix': 'mv', 'retrieved': '2026-12-25', 'offset': 42,
                'unmarked': {311: 1}},    # mục phụ chú có trong sách mà trong câu không có dấu [*] trỏ tới
@@ -301,6 +302,19 @@ def run(vol):
                                      'fixes': []},
                      'pali_source': None, 'units': done, 'footnotes': foot, 'status': 'draft', 'sections': []})
     assert len({d['id'] for d in docs}) == len(docs), [d['id'] for d in docs]
+    return apply_tech(docs)
+
+
+def apply_tech(docs):
+    """Áp các chỗ sửa đã duyệt: đúng một chỗ trong khối, ghi lại ở translation.fixes; mã bài lạ thì bỏ qua (thuộc tập khác)."""
+    by_id = {d['id']: d for d in docs}
+    for t in TECH:
+        if t['id'] not in by_id: continue
+        doc = by_id[t['id']]; u = next(x for x in doc['units'] if x['n'] == t['unit'])
+        assert u['vi'].count(t['find']) == 1 and not any(t['find'] in s for s in u.get('italic', [])), ('chỗ sửa không duy nhất hoặc nằm trong chữ nghiêng', t['id'], t['unit'])
+        u['vi'] = u['vi'].replace(t['find'], t['replace'])
+        doc['translation']['fixes'].append({k: t[k] for k in ('unit', 'kind', 'find', 'replace', 'note', 'date')})
+        doc['translation']['normalised'] = doc['translation']['normalised'].replace('Không sửa chữ hay dấu nào.', 'Không sửa chữ hay dấu nào ngoài chỗ ghi ở fixes.')
     return docs
 
 
