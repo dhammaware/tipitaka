@@ -2,6 +2,15 @@
  "note": "Chỗ sửa ở Tạng Luật từ tập 4, chỉ khi Sư dặn từng chỗ (LICENSE-NOTE.md điều 7). Áp ở lớp nạp (tamtang_ingest_khandhaka.py); dòng chữ rút từ PDF ở source/pdf-lines giữ nguyên. find phải xuất hiện đúng một lần trong khối.",
  "fixes": [
   {
+   "id": "mv-front-v4",
+   "unit": 7,
+   "kind": "typo",
+   "find": "Tổng cọng",
+   "replace": "Tổng cộng",
+   "note": "PDF in \"Tổng cọng\"; sửa theo lời Sư dặn 26/12/2026.",
+   "date": "2026-12-26"
+  },
+  {
    "id": "cv-front-v6",
    "unit": 7,
    "kind": "typo",
