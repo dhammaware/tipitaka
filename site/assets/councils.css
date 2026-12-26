@@ -3,6 +3,8 @@
 .cn h3{margin:26px 0 8px;font:600 1.08em/1.4 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .cn .after{margin-top:14px}
 .cn .ibtn{vertical-align:middle}
+/* Màn hẹp ẩn đầu bảng, nên nút (i) của cột đứng ở câu ngay trên bảng */
+@media (min-width:601px){.cn .ibtn.narrow{display:none}}
 .cn .tag{margin-top:0}
 /* Liên kết trong lời văn: để như chữ thường, rê chuột hoặc chạm phím Tab mới hiện; mục lục, bảng, dòng nguồn giữ màu */
 .cn p:not(.src) a{color:inherit;text-decoration:none}
@@ -57,7 +59,9 @@ body #summary-tip,body #info-tip{background:color-mix(in srgb,var(--surface) 78%
 }}
 /* Bảng của trang này: đầu bảng một lớp nền nhạt và một vạch nhấn, cột đầu đậm, cột nguồn hoặc ghi chú lùi xuống; chỉ dùng màu sẵn có của nền đang chọn */
 .cn table.cov{font-variant-numeric:tabular-nums lining-nums}
-.cn table.cov thead th{background:color-mix(in srgb,var(--brand) 6%,var(--paper));border-bottom:2px solid color-mix(in srgb,var(--brand) 45%,var(--line));color:var(--muted);font-size:13px;letter-spacing:.01em;vertical-align:bottom}
+.cn table.cov thead th{background:color-mix(in srgb,var(--brand) 6%,var(--paper));border-bottom:2px solid color-mix(in srgb,var(--brand) 45%,var(--line));color:var(--muted);font-size:13px;letter-spacing:.01em;text-align:center;vertical-align:middle}
+/* Bảng số thứ tự các kỳ: số nằm thẳng dưới tên cột; màn hẹp xếp dọc thì giữ canh trái */
+@media (min-width:601px){.cn table.cov.counts tbody>tr>*{vertical-align:middle}.cn table.cov.counts tbody td{text-align:center}}
 .cn table.cov tbody th{background:none}
 .cn table.cov tbody th,.cn table.cov tbody td{border-bottom-color:var(--rule)}
 .cn table.cov tbody tr:last-child>*{border-bottom:0}

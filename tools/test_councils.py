@@ -105,7 +105,7 @@ for lang in ('vi', 'en'):
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
-assert [re.findall(r'<table class="([^"]+)"', read(l + '/councils.html')) for l in ('vi', 'en')] == [['cov timeline aside', 'cov', 'cov', 'cov', 'cov aside', 'cov figures aside', 'cov aside', 'cov aside', 'cov credits aside']] * 2, 'kiểu bảng'
+assert [re.findall(r'<table class="([^"]+)"', read(l + '/councils.html')) for l in ('vi', 'en')] == [['cov timeline aside', 'cov counts', 'cov', 'cov', 'cov aside', 'cov figures aside', 'cov aside', 'cov aside', 'cov credits aside']] * 2, 'kiểu bảng'
 assert outline['vi'][0] == ['introduction', 'timeline', 'traditions', 'origins', 'preservation', 'editions', 'numbers', 'sources'], outline['vi'][0]
 # Cột mốc thời gian (duyệt 26/12/2026): mỗi số đều kèm hệ năm; chỗ nguồn không nêu thì "Chưa ghi"; hai bản cùng số
 MARKS = {'vi': ['Mùa an cư đầu tiên', '100 s.ĐP', '235 s.ĐP', 'Chưa ghi sau năm 236 s.ĐP', '433 hoặc 450 s.ĐP', 'Chưa ghi', '1587 s.ĐP 1708 hoặc 1709 s.ĐP', '1939 s.ĐP khoảng 1396 TL',
@@ -130,6 +130,13 @@ for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đ�
     assert [(a, b if len(b) < 9 else None) for a, b in zip(*cells)] == COUNTS, ('bảng cách đếm lệch', lang)
     extra = re.findall(r'<td data-l="(?:Nhãn|Label)">(.*?)</td>', raw)
     assert len(extra) == 13 and set(extra) == set(labels), ('nguồn thiếu nhãn', lang)
+# Bảng của Saddhammasaṅgaha: tên cột ngắn, phần giải thích nằm trong nút (i), ở đầu cột và ở câu trên bảng cho màn hẹp
+for lang, names, term in (('vi', ['Sự kiện', 'Thời điểm', 'Giải thích'], 'sau khi Đức Phật nhập niết bàn'), ('en', ['Event', 'Time', 'Explanation'], 'after the Buddha’s Parinibbāna')):
+    raw = read(lang + '/councils.html')
+    table = raw.split('id="i-when" hidden>')[1].split('</table>')[0]
+    heads = [re.sub(r'<button.*?</button>', '', head).strip() for head in re.findall(r'<th scope="col">(.*?)</th>', table)]
+    assert heads == names and all(table.count('data-l="%s"' % name) == 5 for name in names[1:]), ('tên cột bảng Saddhammasaṅgaha', lang, heads)
+    assert raw.count('aria-controls="i-when"') == 2 and term in table.split('</div>')[0], ('nút (i) cột thời điểm', lang)
 # Phần mở bài đứng tự nhiên dưới tên bài: không tiêu đề, không có trong mục lục; mọi phần còn lại đều có trong mục lục
 for lang, name in (('vi', 'Dẫn nhập'), ('en', 'Introduction')):
     raw = read(lang + '/councils.html')
