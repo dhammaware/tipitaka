@@ -105,13 +105,28 @@ for lang in ('vi', 'en'):
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
+assert [re.findall(r'<table class="([^"]+)"', read(l + '/councils.html')) for l in ('vi', 'en')] == [['cov timeline aside', 'cov', 'cov', 'cov', 'cov aside', 'cov figures aside', 'cov aside', 'cov aside', 'cov credits aside']] * 2, 'kiểu bảng'
 assert outline['vi'][0] == ['introduction', 'timeline', 'traditions', 'origins', 'preservation', 'editions', 'numbers', 'sources'], outline['vi'][0]
+# Cột mốc thời gian (duyệt 26/12/2026): mỗi số đều kèm hệ năm; chỗ nguồn không nêu thì "Chưa ghi"; hai bản cùng số
+MARKS = {'vi': ['Mùa an cư đầu tiên', '100 s.ĐP', '235 s.ĐP', 'Chưa ghi sau năm 236 s.ĐP', '433 hoặc 450 s.ĐP', 'Chưa ghi', '1587 s.ĐP 1708 hoặc 1709 s.ĐP', '1939 s.ĐP khoảng 1396 TL',
+                'Khoảng 1477 TL PL 2020', '1788 TL PL 2331', '1865 TL', '1871 TL PL 2415 theo Miến Điện', '1954–1956 TL PL 2498–2500 theo Miến Điện'],
+         'en': ['The first rains retreat', '100 AN', '235 AN', 'Not recorded after 236 AN', '433 or 450 AN', 'Not recorded', '1587 AN 1708 or 1709 AN', '1939 AN about 1396 CE',
+                'About 1477 CE BE 2020', '1788 CE BE 2331', '1865 CE', '1871 CE BE 2415, Burmese reckoning', '1954–1956 CE BE 2498–2500, Burmese reckoning']}
+for lang, terms in (('vi', ('s.ĐP', 'TL', 'PL', 'Chưa ghi', '2415', '2414')), ('en', ('AN', 'CE', 'BE', 'Not recorded', '2415', '2414'))):
+    raw = read(lang + '/councils.html')
+    table = raw.split('<table class="cov timeline aside">')[1].split('</table>')[0]
+    assert [text(mark) for mark in re.findall(r'<th scope="row">(.*?)</th>', table)] == MARKS[lang], ('cột mốc thời gian', lang)
+    note = text(raw.split('id="i-year" hidden>')[1].split('</div>')[0])
+    assert all(term in note for term in terms), ('nút (i) thiếu lời giải ký hiệu', lang)
+    row = next(r for r in re.findall(r'<tr>.*?</tr>', raw.split('<table class="cov figures aside">')[1]) if '1587' in r)
+    assert '1708' in row and '1709' in row, ('bảng số không khớp thiếu hàng 1587', lang)
 # Bảng cách đếm: hai bản cùng số thứ tự ở cột Miến Điện và Thái Lan; mọi nguồn thêm đều có nhãn
 COUNTS = [('1, 2, 3', '1, 2, 3'), ('–', '4'), ('4', '5'), ('–', '6'), ('–', '7'), ('–', '8'), ('–', '9'), ('–', None), ('5', None), ('6', None)]
 for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đối chiếu nguyên văn', 'Nguồn gián tiếp')), ('en', ('Myanmar', 'Thailand'), ('Checked against the source text', 'Secondary source'))):
     raw = read(lang + '/councils.html')
     section = raw.split('<section id="traditions">')[1].split('</table>')[0]
     cells = [re.findall(r'<td data-l="%s">(.*?)</td>' % column, section) for column in columns]
+    assert '<th scope="col">%s</th>' % ('Sự kiện' if lang == 'vi' else 'Event') in section, ('tên cột đầu của bảng cách đếm', lang)
     assert [(a, b if len(b) < 9 else None) for a, b in zip(*cells)] == COUNTS, ('bảng cách đếm lệch', lang)
     extra = re.findall(r'<td data-l="(?:Nhãn|Label)">(.*?)</td>', raw)
     assert len(extra) == 13 and set(extra) == set(labels), ('nguồn thiếu nhãn', lang)
