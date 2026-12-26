@@ -1,0 +1,658 @@
+{
+ "schema": 2,
+ "id": "pv-1-1-7-7",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "ĐẠI PHÂN TÍCH",
+ "chapter_no": 1,
+ "chapter_vi": "ĐẠI PHÂN TÍCH",
+ "part_no": 1,
+ "part_title_vi": "1. PHẦN QUY ĐỊNH TẠI ĐÂU:",
+ "section_no": 7,
+ "section_title_vi": "1. 7. CÁC ĐIỀU SEKHIYA:",
+ "vagga_no": 7,
+ "vagga_title_vi": "7. 7.",
+ "closing_title_vi": "Phẩm Giày Dép là thứ bảy.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   149,
+   153
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "7. 7.",
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Điều dukkaṭa đến vị thuyết Pháp đến người có mang giày do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 1,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Điều dukkaṭa đến vị thuyết Pháp đến người có mang dép do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Điều dukkaṭa đến vị thuyết Pháp đến người ở trên xe do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 3,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Điều dukkaṭa đến vị thuyết Pháp đến người đang nằm do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 4,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "5. Điều dukkaṭa đến vị thuyết Pháp đến người ngồi ôm đầu gối do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "6. Điều dukkaṭa đến vị thuyết Pháp đến người đội khăn ở đầu do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 6,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "7. Điều dukkaṭa đến vị thuyết Pháp đến người có đầu được trùm lại do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 7,
+   "pdf_page": 149,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "8. Điều dukkaṭa đến vị ngồi ở nền đất rồi thuyết Pháp đến người ngồi trên chỗ ngồi do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân, do khẩu, và do ý.[1]",
+   "footnotes": [
+    1
+   ],
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "9. Điều dukkaṭa đến vị ngồi ở chỗ ngồi thấp rồi thuyết Pháp đến người ngồi trên chỗ ngồi cao do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "10. Điều dukkaṭa đến vị đứng thuyết Pháp đến người đang ngồi do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "11. Điều dukkaṭa đến vị đang đi phía sau thuyết Pháp đến người đang đi ở phía trước do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 11,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "12. Điều dukkaṭa đến vị đang đi bên đường thuyết Pháp đến người đang đi giữa đường do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 12,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "13. Điều dukkaṭa đến vị đứng đại tiện hoặc tiểu tiện do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 13,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "14. Điều dukkaṭa đến vị đại tiện, hoặc tiểu tiện, hoặc khạc nhổ trên cỏ cây xanh do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 14,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "15. Điều dukkaṭa đến vị đại tiện, hoặc tiểu tiện, hoặc khạc nhổ vào trong nước do không có sự tôn trọng đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 15,
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã đại tiện, tiểu tiện, và khạc nhổ vào trong nước.",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có một điều quy định thêm.",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "Phẩm Giày Dép là thứ bảy.",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Dứt bảy mươi lăm điều sekhiya.",
+   "italic": [
+    "sekhiya"
+   ],
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 151,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "1. (Quấn) tròn đều, che kín, và khéo thu thúc, mắt nhìn xuống, được vén lên, tiếng cười vang, giọng nói (nhỏ nhẹ), và luôn cả ba việc đung đưa.",
+   "italic": [
+    "(Quấn) tròn đều, che kín, và khéo thu thúc, mắt nhìn xuống, được vén lên, tiếng cười vang, giọng nói (nhỏ nhẹ), và luôn cả ba việc đung đưa"
+   ],
+   "para_no": 1,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "2. Và luôn cả việc chống nạnh, trùm đầu, nhón gót, và sự ôm đầu gối. Một cách nghiêm trang, và chú tâm ở bình bát, lượng xúp tương xứng, vừa ngang miệng bình bát.",
+   "italic": [
+    "Và luôn cả việc chống nạnh, trùm đầu, nhón gót, và sự ôm đầu gối. Một cách nghiêm trang, và chú tâm ở bình bát, lượng xúp tương xứng, vừa ngang miệng bình bát"
+   ],
+   "para_no": 2,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "3. Một cách nghiêm trang, chú tâm ở bình bát, theo tuần tự, lượng xúp tương xứng, vun lên thành đống, được che lấp, sự yêu cầu, ý định tìm lỗi.",
+   "italic": [
+    "Một cách nghiêm trang, chú tâm ở bình bát, theo tuần tự, lượng xúp tương xứng, vun lên thành đống, được che lấp, sự yêu cầu, ý định tìm lỗi"
+   ],
+   "para_no": 3,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "4. (Nắm cơm) không lớn, tròn đều, cửa miệng, trọn bàn tay, không nói, liên tục đưa cơm, việc cắn (từng chút), làm phồng má, rảy tay, việc làm rơi đổ cơm.",
+   "italic": [
+    "(Nắm cơm) không lớn, tròn đều, cửa miệng, trọn bàn tay, không nói, liên tục đưa cơm, việc cắn (từng chút), làm phồng má, rảy tay, việc làm rơi đổ cơm"
+   ],
+   "para_no": 4,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "5. Và luôn cả việc le lưỡi, tiếng chép chép, tiếng sột sột, (liếm) tay, bình bát, và (liếm) môi, (tay) có dính thức ăn, và (nước) có cơm.",
+   "italic": [
+    "Và luôn cả việc le lưỡi, tiếng chép chép, tiếng sột sột, (liếm) tay, bình bát, và (liếm) môi, (tay) có dính thức ăn, và (nước) có cơm"
+   ],
+   "para_no": 5,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "6. Các đức Như Lai không thuyết giảng Chánh Pháp đến người có dù ở bàn tay, cũng thế tay cầm gậy, tay cầm dao, và vũ khí.",
+   "italic": [
+    "Các đức Như Lai không thuyết giảng Chánh Pháp đến người có dù ở bàn tay, cũng thế tay cầm gậy, tay cầm dao, và vũ khí"
+   ],
+   "para_no": 6,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "7. Và luôn cả người (mang) dép, và giày, ngồi xe, và đang nằm, người ngồi ôm đầu gối, và người đội khăn, trùm đầu.",
+   "italic": [
+    "Và luôn cả người (mang) dép, và giày, ngồi xe, và đang nằm, người ngồi ôm đầu gối, và người đội khăn, trùm đầu"
+   ],
+   "para_no": 7,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "8. Ở nền đất, chỗ ngồi thấp, đứng, (đi) phía sau, và bên lề đường. Vị đứng không nên làm ở trên cỏ và trong nước.",
+   "italic": [
+    "Ở nền đất, chỗ ngồi thấp, đứng, (đi) phía sau, và bên lề đường. Vị đứng không nên làm ở trên cỏ và trong nước"
+   ],
+   "para_no": 8,
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC CÁC PHẨM NÀY:",
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "Tròn đều, cười lớn tiếng, việc chống nạnh, và đồ khất thực là tương tợ như thế ấy, các vắt cơm, luôn cả tiếng sột sột, và với giày dép là thứ bảy.",
+   "italic": [
+    "Tròn đều, cười lớn tiếng, việc chống nạnh, và đồ khất thực là tương tợ như thế ấy, các vắt cơm, luôn cả tiếng sột sột, và với giày dép là thứ bảy"
+   ],
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "center",
+   "vi": "Dứt phần Quy Định Tại Đâu thuộc bộ Đại Phân Tích.[2] --ooOoo--",
+   "footnotes": [
+    2
+   ],
+   "pdf_page": 153,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Tam Tạng Thái Lan ghi rằng: ‘... sanh lên do khẩu và do ý, không do thân.’",
+   "italic": [],
+   "source": "footnote",
+   "pdf_page": 151
+  },
+  {
+   "n": 2,
+   "vi": "Phần phân tích về giới dành cho tỳ khưu có tên là Đại Phân Tích hoặc Phân Tích Giới Tỳ Khưu (ND).",
+   "italic": [
+    "Đại Phân Tích",
+    "Phân Tích Giới Tỳ Khưu"
+   ],
+   "source": "footnote",
+   "pdf_page": 153
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}
