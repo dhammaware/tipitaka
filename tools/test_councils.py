@@ -82,8 +82,10 @@ for lang in ('vi', 'en'):
                       ('vinaya', 's-vietnamese'), ('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali'), ('vp-pv-1-1-1', 's-lineage')], ('liên kết có khung', lang, linked)
     assert set(summaries) == {key for _, key in linked}, ('khung thừa hoặc thiếu', lang)
     assert len(re.findall(r'<a [^>]*?href="[^"#]*(?:vinaya|pali)/', main)) == len(linked), ('liên kết kinh điển chưa có khung', lang)
-    facts = {'vi': {'s-rajagaha': ('Ba tháng', 'năm trăm', 'Dīpavaṃsa'), 's-vesali': ('Một trăm năm', 'bảy trăm', 'mười điều', 'tụng phẩm thứ nhất'), 's-lineage': ('ngài Upāli', 'ngài Mahinda', '1–14')},
+    facts = {'vi': {'s-rajagaha': ('Ba tháng', 'năm trăm', 'Dīpavaṃsa'), 's-vesali': ('Một trăm năm', 'bảy trăm', 'mười điều', 'tụng phẩm thứ nhất'), 's-lineage': ('trưởng lão Upāli', 'trưởng lão Mahinda', '1–14')},
              'en': {'s-rajagaha': ('Three months', 'five hundred', 'Dīpavaṃsa'), 's-vesali': ('A hundred years', 'seven hundred', 'ten points', 'first recitation'), 's-lineage': ('Venerable Upāli', 'Venerable Mahinda', '1–14')}}[lang]
+    # Lời trong khung bản Việt (duyệt 26/12/2026): "trưởng lão" thay "ngài", "nhập niết bàn" viết thường
+    assert lang == 'en' or not re.search(r'\b[Nn]gài\b|nhập diệt|Niết [Bb]àn', ' '.join(summaries.values())), 'cách gọi trong khung tóm tắt'
     for key, words in facts.items():
         assert all(word in text(summaries[key]) for word in words), ('khung tóm tắt thiếu dữ kiện', lang, key)
     assert 'src="../assets/councils.js"' in raw, lang
