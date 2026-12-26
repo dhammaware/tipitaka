@@ -89,6 +89,8 @@ for lang in ('vi', 'en'):
     for key, words in facts.items():
         assert all(word in text(summaries[key]) for word in words), ('khung tóm tắt thiếu dữ kiện', lang, key)
     assert 'src="../assets/councils.js"' in raw, lang
+    # Tài liệu khảo cứu: lời văn không chỉ cách dùng chuột
+    assert not re.search(r'chuột|bấm vào|pointer|hover|click', text(main), re.I), ('lời văn chỉ cách dùng', lang)
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
