@@ -39,3 +39,7 @@
 @media (min-width:701px){.credits{table-layout:fixed}.credits th:first-child{width:21%}.credits th:nth-child(2){width:19%}}
 .cn table.credits td{overflow-wrap:anywhere}
 .cn .tw+.ev{margin-top:22px}
+/* Khung tóm tắt của liên kết sang kinh điển (councils.js) */
+#summary-tip{max-width:min(30em,calc(100vw - 16px))}
+#summary-tip b{font-style:normal}
+#summary-tip .from{font-size:12.5px;color:var(--muted)}

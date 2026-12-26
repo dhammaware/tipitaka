@@ -74,6 +74,23 @@ for lang in ('vi', 'en'):
         assert lang == 'vi' or '/pali/' not in href or 'lang=en' in href, ('trang Anh phải mở trang Pāli bằng tiếng Anh', href)
     for button in re.findall(r'aria-controls="(i-[^"]+)"', main):
         assert button in ids, 'nút (i) thiếu lời giải'
+    # Khung tóm tắt: chín liên kết sang kinh điển trên mỗi trang đều có khung, vẫn mở đúng bài, mỗi khung nói đúng bài của nó
+    summaries = dict(re.findall(r'<div class="itip" id="(s-[^"]+)" hidden>(.*?)</div>', main))
+    linked = [(os.path.basename(href.split('?')[0].split('#')[0])[:-5] if 'index' not in href else href.split('/index')[0].split('/')[-1], key)
+              for href, key in re.findall(r'<a href="([^"]+)" data-summary="([^"]+)"', main)]
+    assert linked == [('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali'), ('vp-pv-1-1-1', 's-lineage'), ('bjt', 's-bjt'), ('ms', 's-mahasangiti'),
+                      ('vinaya', 's-vietnamese'), ('cv-11', 's-rajagaha'), ('cv-12-1', 's-vesali'), ('vp-pv-1-1-1', 's-lineage')], ('liên kết có khung', lang, linked)
+    assert set(summaries) == {key for _, key in linked}, ('khung thừa hoặc thiếu', lang)
+    assert len(re.findall(r'<a [^>]*?href="[^"#]*(?:vinaya|pali)/', main)) == len(linked), ('liên kết kinh điển chưa có khung', lang)
+    facts = {'vi': {'s-rajagaha': ('Ba tháng', 'năm trăm', 'Dīpavaṃsa'), 's-vesali': ('Một trăm năm', 'bảy trăm', 'mười điều', 'tụng phẩm thứ nhất'), 's-lineage': ('trưởng lão Upāli', 'trưởng lão Mahinda', '1–14')},
+             'en': {'s-rajagaha': ('Three months', 'five hundred', 'Dīpavaṃsa'), 's-vesali': ('A hundred years', 'seven hundred', 'ten points', 'first recitation'), 's-lineage': ('Venerable Upāli', 'Venerable Mahinda', '1–14')}}[lang]
+    # Lời trong khung bản Việt (duyệt 26/12/2026): "trưởng lão" thay "ngài", "nhập niết bàn" viết thường
+    assert lang == 'en' or not re.search(r'\b[Nn]gài\b|nhập diệt|Niết [Bb]àn', ' '.join(summaries.values())), 'cách gọi trong khung tóm tắt'
+    for key, words in facts.items():
+        assert all(word in text(summaries[key]) for word in words), ('khung tóm tắt thiếu dữ kiện', lang, key)
+    assert 'src="../assets/councils.js"' in raw, lang
+    # Tài liệu khảo cứu: lời văn không chỉ cách dùng chuột
+    assert not re.search(r'chuột|bấm vào|pointer|hover|click', text(main), re.I), ('lời văn chỉ cách dùng', lang)
     # Hai bản cùng khung: cùng mục, cùng số hàng bảng, cùng số liên kết
     outline[lang] = (re.findall(r'<section id="([^"]+)"', main), main.count('<tr>'), [h.replace('?lang=en', '').replace('../vi/', '') for h in hrefs if h != '../vi/'])
 assert outline['vi'] == outline['en'], 'bản Việt và bản Anh lệch khung'
@@ -121,7 +138,7 @@ for lang in ('vi', 'en'):
     row = re.search(r'<tr><th scope="row"><a href="\.\./pali/bjt/index.*?</tr>', read(lang + '/councils.html'), re.S)[0]
     assert ', '.join(ABHIDHAMMA_BOOKS) in text(row), ('bảng ấn bản thiếu sách Thắng Pháp', lang)
     # Bản dịch Tạng Luật đã đủ 9 tập; hai chương kể kết tập phải có liên kết ngay trong bảng
-    row = re.search(r'<tr><th scope="row"><a href="[^"]*vinaya/index\.html">.*?</tr>', read(lang + '/councils.html'), re.S)[0]
+    row = re.search(r'<tr><th scope="row"><a href="[^"]*vinaya/index\.html"[^>]*>.*?</tr>', read(lang + '/councils.html'), re.S)[0]
     assert '1–9' in text(row) and all('vinaya/%s.html"' % page in row for page in ('cv-11', 'cv-12-1')), ('bảng ấn bản thiếu hai chương kết tập', lang)
 assert scope['ms'] == {'sutta': ['Trường Bộ', 'Trung Bộ']}, scope['ms']
 
