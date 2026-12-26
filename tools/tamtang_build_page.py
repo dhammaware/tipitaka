@@ -41,10 +41,10 @@ def build(path):
     src += '<p>%s</p>' % bjt_note
     main = ('<main id="main"><article class="read bi"><h1>%s</h1>'
             '<p class="src ui">Bản đọc thử · Pāli (BJT) – Việt <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-cols" aria-label="Về hai cột">i</button></p>'
-            '<div class="itip" id="i-cols" hidden>%s</div>'
+            '<div class="itip" id="i-cols" hidden>%s</div>%s'
             '<div class="cols" role="group" aria-label="Pāli và Việt"><div class="ch ui" aria-hidden="true"><span>Pāli</span><span>Việt</span></div>\n%s\n</div>'
             '%s%s<aside class="note srcn">%s</aside>%s</article></main>') % (
-            E(title), tip, V.unique_refs('\n'.join(rows)), V.chapter_extras(d['id']), V.render_footnotes(d), src, V.render_pager(*V.neighbours(d['id'])))
+            E(title), tip, V.pali_link(d['id']), V.unique_refs('\n'.join(rows)), V.chapter_extras(d['id']), V.render_footnotes(d), src, V.render_pager(*V.neighbours(d['id'])))
     page = V.template().replace('{{TITLE}}', E(title)).replace('{{MAIN}}', main)
     outp = os.path.join(ROOT, 'site/vi/vinaya/%s.html' % d['id'])
     os.makedirs(os.path.dirname(outp), exist_ok=True)

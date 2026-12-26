@@ -7,6 +7,7 @@ import tamtang_ingest_vinaya as ing
 import tamtang_build_page as B
 import bjt_page
 import search_index
+import vinaya_links
 ROOT = B.ROOT; E = html.escape
 V = os.path.join(ROOT, 'data/tamtangpaliviet/vinaya'); OUT = os.path.join(ROOT, 'site/vi/vinaya')
 # bài có trang song ngữ riêng (tamtang_build_page.py dựng): bài đã verified và mọi bài trong danh sách trắng BJT
@@ -175,6 +176,13 @@ def chapter_extras(i):
     kids = build_kids(build_tree(ids, titles, vols, groups), docs).get(i)
     return render_desc(i, docs) + render_kids(kids, toc_phams(docs, 'bu-vb-front-v2')) if kids else ''
 
+def pali_link(i):
+    """Lối sang chữ Pāli BJT của đúng bài này ở /pali/bjt/vinaya/ (vinaya_links.py); bài chưa có bên Pāli thì không bày."""
+    hit = vinaya_links.pali_for_vi(i)
+    if not hit: return ''
+    page, unit = hit
+    return ('<div class="xlink ui"><span>Chữ Pāli</span><ul><li><a href="../../pali/bjt/vinaya/%s.html#%s" lang="vi">Ấn bản Buddha Jayanti (BJT)</a></li></ul></div>' % (page, unit))
+
 def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     t = d['translation']; rows = []; units = d['units']
     h1 = label(d); skip = 0
@@ -196,8 +204,8 @@ def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     pn = render_pager(prev, nxt)
     main = ('<main id="main"><article class="read vo">%s<h1>%s</h1>'
             '<p class="src ui">Tập %d · bản đọc thử, chỉ có tiếng Việt <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-vo" aria-label="Về trang này">i</button></p>'
-            '<div class="itip" id="i-vo" hidden>%s</div>\n%s\n%s<aside class="note srcn">%s</aside>%s</article></main>') % (
-            kick, E(h1), t['volume'], E(tip), unique_refs('\n'.join(rows)) + kidlist, fns, src, pn)
+            '<div class="itip" id="i-vo" hidden>%s</div>%s\n%s\n%s<aside class="note srcn">%s</aside>%s</article></main>') % (
+            kick, E(h1), t['volume'], E(tip), pali_link(d['id']), unique_refs('\n'.join(rows)) + kidlist, fns, src, pn)
     return PAGE.replace('{{TITLE}}', E(h1)).replace('{{MAIN}}', main)
 
 def source_line():

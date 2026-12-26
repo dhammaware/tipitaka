@@ -18,6 +18,7 @@ import bjt_page
 import pali_load_bjt
 import search_index
 import tamtang_build_page
+import vinaya_links
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'pali')
@@ -835,6 +836,15 @@ def twin_link(edition, page, text, places, extra=''):
         both(('Ấn bản khác', 'Other editions')), other, places[page['key'], text['number']], both(EDITIONS[other]['land']), extra)
 
 
+def vi_link(edition, unit):
+    """Lối sang bản dịch Việt của đúng bài Tạng Luật này (/vi/vinaya/). Chỉ ấn bản BJT, chỉ bài có bản Việt chắc chắn (vinaya_links.py)."""
+    vi = vinaya_links.vi_for_unit(unit) if edition == 'bjt' else None
+    if not vi:
+        return ''
+    return '<div class="xlink ui"><span>%s</span><ul><li><a href="../../../vi/vinaya/%s.html" lang="vi">%s</a></li></ul></div>' % (
+        both(('Bản dịch Việt', 'Vietnamese translation')), vi, both(('Tỳ khưu Indacanda', 'Bhikkhu Indacanda')))
+
+
 def rows_html(edition, page, places, seen):
     """Lời kinh của trang. Từ bài thứ hai trở đi có tựa, neo và lối sang ấn bản kia của riêng bài ấy; số đoạn đếm liền cả trang.
     Trang của một phẩm gồm các bài rất ngắn (page['heading']) thì tựa của nguồn làm tựa bài, không thêm tựa thứ hai; mỗi bài một khung có neo."""
@@ -842,11 +852,11 @@ def rows_html(edition, page, places, seen):
     for k, text in enumerate(page['texts']):
         short = 'heading' in page
         if k and not short:
-            out.append('<div class="ut" id="%s"><h2 lang="pi-Latn">%s</h2>%s</div>' % (text['unit'], both(part_name(text)), twin_link(edition, page, text, places)))
+            out.append('<div class="ut" id="%s"><h2 lang="pi-Latn">%s</h2>%s%s</div>' % (text['unit'], both(part_name(text)), twin_link(edition, page, text, places), vi_link(edition, text['unit'])))
         rows = [row_html(row, number + i, page['notes'], seen) for i, row in enumerate(text['rows'], 1)]
         number += len(rows)
         body = '<div class="rows">\n%s\n</div>' % '\n'.join(rows)
-        out.append('<section class="ut cp" id="%s">%s</section>' % (text['unit'], body) if short else body)
+        out.append('<section class="ut cp" id="%s">%s%s</section>' % (text['unit'], vi_link(edition, text['unit']), body) if short else body)
     return '\n'.join(out)
 
 
@@ -878,12 +888,13 @@ def page_html(edition, page, before, after, places):
     chip, chip_text = tip('i-ed', ('Về ấn bản khác', 'About other editions'),
                           ('Mở đúng bài này ở ấn bản kia. Hai ấn bản giữ riêng, chữ có chỗ khác nhau; trang không trộn và không sửa bên nào theo bên nào.',
                            'Opens this same text in the other edition. The two editions are kept separate and differ in places; neither is mixed with or corrected by the other.'))
-    twin = twin_link(edition, page, page, places, chip)
+    twin_ed = twin_link(edition, page, page, places, chip)
+    twin = twin_ed + ('' if 'heading' in page else vi_link(edition, page['texts'][0]['unit']))
     names, nikaya = page.get('heading') or part_name(page), NIKAYAS[page['key']]['name']
     main = ('<main id="main"><article class="read pr"%s data-script-code="pi-%s"><p class="kick ui">%s</p><h1 lang="pi-Latn">%s</h1><p class="nt" lang="pi-%s" hidden></p>'
             '%s%s%s%s%s%s%s\n%s\n%s%s<aside class="note srcn"><p>%s</p></aside></article></main>') % (
         '' if 'heading' in page else ' id="%s"' % page['units'][0], ed['script'], both(tuple(' · '.join(dict.fromkeys(filter(None, (PITAKAS[pitaka_of(page['key'])][k], nikaya[k], vagga_of(page))))) for k in (0, 1))), both(names), ed['script'],
-        land_line(ed, button), text, texts_line(page), twin, chip_text if twin else '', script_buttons(edition), stray,
+        land_line(ed, button), text, texts_line(page), twin, chip_text if twin_ed else '', script_buttons(edition), stray,
         rows, notes, pager(before, after, page), both(ed['source']))
     crumb = '<a href="../index.html">%s</a>' % both(ed['land'])
     title = names[0] if 'heading' in page else ' · '.join(part_name(t)[0] for t in page['texts'])
