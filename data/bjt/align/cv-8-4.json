@@ -1,0 +1,21 @@
+{
+ "text_id": "cv-8-4",
+ "bjt": "data/pali/bjt/vp-cv-8.json",
+ "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
+ "review": {"status": "chờ duyệt", "flags": {
+  "k1": ["không có phần Pāli"]
+ }},
+ "rows": {
+  "k2": [[42, 0, 36, "67a4a96bb12a32c1"]],
+  "k3": [[43, 0, 12, "ee1c1e181cd2613a"]],
+  "k4": [[44, 0, 4, "4039a941b7e148a8"]],
+  "k5": [[45, 0, 25, "385b8a1200201ae1"]],
+  "k6": [[46, 0, 6, "fb0793067b6af897"]],
+  "k7": [[47, 0, 62, "132f739a8eed3533"]],
+  "k8": [[48, 0, 12, "ee1c1e181cd2613a"]],
+  "k9": [[49, 0, 8, "7bd2b754597ad774"]],
+  "k10": [[50, 0, 18, "2c7eb60d560ed651"]],
+  "k11": [[51, 0, 8, "1bd279b561f9af1c"]]
+ }
+}

@@ -20,6 +20,7 @@ on:
       - 'data/tamtangpaliviet/vinaya/bu-vb-8*.json'
       - 'data/tamtangpaliviet/vinaya/bu-vb-9.json'
       - 'data/tamtangpaliviet/vinaya/mv-*.json'
+      - 'data/tamtangpaliviet/vinaya/cv-*.json'
       - 'data/tamtangpaliviet/khuddaka/**'
       - 'tools/tamtang_ingest_khuddaka.py'
       - 'tools/test_tamtang_ingest_khuddaka.py'
@@ -86,7 +87,7 @@ jobs:
         run: python3 -I tools/test_bjt_publish.py
       - name: Kiểm xếp hàng các lô BJT
         run: python3 -I tools/test_bjt_align.py
-      - name: Kiểm xếp hàng Đại Phẩm (tập 4 và 5), đủ chữ BJT, đúng thứ tự
+      - name: Kiểm xếp hàng Đại Phẩm, Tiểu Phẩm (tập 4 đến 7), đủ chữ BJT, đúng thứ tự
         run: python3 -I tools/test_bjt_align_volumes.py
       - name: Kiểm trang song ngữ và trang hai lớp
         run: python3 -I tools/test_tamtang_build_page.py
