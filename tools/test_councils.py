@@ -131,11 +131,11 @@ for lang, columns, labels in (('vi', ('Miến Điện', 'Thái Lan'), ('Đã đ�
     extra = re.findall(r'<td data-l="(?:Nhãn|Label)">(.*?)</td>', raw)
     assert len(extra) == 13 and set(extra) == set(labels), ('nguồn thiếu nhãn', lang)
 # Bảng của Saddhammasaṅgaha: tên cột ngắn, phần giải thích nằm trong nút (i), ở đầu cột và ở câu trên bảng cho màn hẹp
-for lang, event, when, term in (('vi', 'Sự kiện', 'Thời điểm', 'sau khi Đức Phật nhập niết bàn'), ('en', 'Event', 'Time', 'after the Buddha’s Parinibbāna')):
+for lang, names, term in (('vi', ['Sự kiện', 'Thời điểm', 'Giải thích'], 'sau khi Đức Phật nhập niết bàn'), ('en', ['Event', 'Time', 'Explanation'], 'after the Buddha’s Parinibbāna')):
     raw = read(lang + '/councils.html')
     table = raw.split('id="i-when" hidden>')[1].split('</table>')[0]
     heads = [re.sub(r'<button.*?</button>', '', head).strip() for head in re.findall(r'<th scope="col">(.*?)</th>', table)]
-    assert heads[:2] == [event, when] and table.count('data-l="%s"' % when) == 5, ('tên cột bảng Saddhammasaṅgaha', lang, heads)
+    assert heads == names and all(table.count('data-l="%s"' % name) == 5 for name in names[1:]), ('tên cột bảng Saddhammasaṅgaha', lang, heads)
     assert raw.count('aria-controls="i-when"') == 2 and term in table.split('</div>')[0], ('nút (i) cột thời điểm', lang)
 # Phần mở bài đứng tự nhiên dưới tên bài: không tiêu đề, không có trong mục lục; mọi phần còn lại đều có trong mục lục
 for lang, name in (('vi', 'Dẫn nhập'), ('en', 'Introduction')):
