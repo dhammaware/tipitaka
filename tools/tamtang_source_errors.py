@@ -146,6 +146,7 @@ def rows():
     import glob
     for f in sorted(glob.glob(os.path.join(D, 'vinaya', '*.json')) + glob.glob(os.path.join(D, 'khuddaka', '*.json'))):
         d = json.load(open(f, encoding='utf-8'))
+        if d['translation'].get('source_format') == 'pdf': continue    # Tạng Luật từ tập 4 có danh sách riêng: tech-fixes-khandhaka.json
         for x in d['translation'].get('fixes', []):
             lab = FIX_LABEL[x['kind']] + (' (chú thích %d)' % x['footnote'] if 'footnote' in x else '')
             out.append((src_of(d), d['id'], x['unit'], lab, x['before'], 'đã sửa: %s → "%s"' % (FIX_ACTION[x['kind']], x['after']), x['date'], fix_mark(x)))
