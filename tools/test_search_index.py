@@ -141,7 +141,9 @@ with tempfile.TemporaryDirectory() as td:
 # 4. chỉ mục thật
 index, allowed = S.load(ROOT), bjt_page.published(ROOT)
 assert {i for i, rows in index.items() if any(r[1] == 'bjt' for r in rows)} <= allowed, 'có chữ BJT của bài chưa mở'
-assert S.read(os.path.join(ROOT, S.INDEX)) == S.dump(index), 'tệp chỉ mục không đúng dạng bộ dựng ghi ra'
+parts = S.part_files(ROOT, 'vinaya')
+assert len(parts) > 1 and all(S.read(os.path.join(ROOT, f)) == S.dump(S.load_file(os.path.join(ROOT, f))) for f in parts), 'tệp chỉ mục không đúng dạng bộ dựng ghi ra'
+assert [i for f in parts for i in S.load_file(os.path.join(ROOT, f))] == list(index), 'một bài nằm ở hai tệp con'
 assert len(index) > 300 and all(r[1] in ('vi', 'bjt') for rows in index.values() for r in rows)
 
 # 5. mọi hàng trên trang đều có trong chỉ mục: đếm lại bằng cách khác, không qua bộ đọc thẻ
@@ -157,7 +159,7 @@ for text_id, row, text in (('bu-vb-6-6-8', 3, 'nhân lý do ấy nhân sự ki�
     assert '\u00ad' in S.read(os.path.join(ROOT, S.PAGES, text_id + '.html')), text_id
     got = [r[2] for r in index[text_id] if r[0] == row and r[1] == 'vi']
     assert len(got) == 1 and text in got[0] if text else got == [], (text_id, got)
-assert '\u00ad' not in S.read(os.path.join(ROOT, S.INDEX))
+assert all('\u00ad' not in S.read(os.path.join(ROOT, f)) for f in parts)
 
 # 6b. hai ấn bản Pāli: mọi đoạn của mọi trang có trong chỉ mục, chỉ chữ La-tinh, không lẫn số chú thích
 for edition in S.EDITIONS:

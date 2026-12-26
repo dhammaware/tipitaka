@@ -13,7 +13,7 @@ import bjt_page
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEW = 'f' * 40
-IDS = sorted(bjt_page.published(ROOT))
+IDS = sorted(t for t in bjt_page.published(ROOT) if not bjt_page.is_volume_text(t))      # tập 4 trở đi không đọc data/bjt/source/
 assert {'bu-vb-ay2', 'bu-vb-5-2-1', 'bu-vb-5-2-4', 'bu-vb-5-2-10'} <= set(IDS), 'bài dùng để thử không còn được mở, xin chọn bài khác'
 
 

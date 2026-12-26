@@ -17,6 +17,58 @@ TIP = (
     'chỉ để đối chiếu, lời dịch giữ nguyên văn.'
 )
 
+# Lời giải thích cho bài mà việc xếp hàng còn chờ duyệt (Tạng Luật tập 4 trở đi)
+TIP_PENDING = (
+    'Bên trái là chữ Pāli của ấn bản Buddha Jayanti (BJT, Tích Lan), chuyển tự từ chữ Sinhala sang La-tinh, không sửa chữ. '
+    'Bên phải là bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. Chữ Pāli được máy xếp theo từng đoạn của bản dịch; '
+    'mới rà lại các hàng có nghi vấn và một số hàng mẫu, chưa đọc lại hết từng hàng, nên việc xếp hàng còn chờ duyệt. '
+    'Hàng cần xem kỹ hơn có dòng “Chờ duyệt” kèm lý do. Chữ Pāli ở đây chỉ để đối chiếu.'
+)
+
+# Tập 4 trở đi (Đại Phẩm, Tiểu Phẩm, Tập Yếu): tệp xếp trỏ thẳng vào data/pali/bjt/, khuôn ở đầu bjt_align_volumes.py.
+VOLUME_ID = re.compile(r'(mv|cv|pv)-\d')
+PENDING = 'chờ duyệt'
+# Cờ trong tệp xếp -> lời ghi tại hàng cho người đọc; cờ lạ thì dừng, không bỏ qua lặng lẽ
+FLAG_NOTES = (
+    ('không có phần Pāli', 'chưa thấy phần Pāli tương ứng trong bản BJT'),
+    ('máy nghi lệch hàng', 'máy ngờ hai bên có thể lệch hàng'),
+    ('chữ hai bên ít khớp', 'máy thấy chữ hai bên ít khớp nhau'),
+    ('độ dài lệch', 'hai bên dài ngắn khác nhau nhiều'),
+    ('số đoạn: ', 'số đoạn in ở hai bản không giống nhau'),
+    ('gộp ', 'đoạn này ứng với nhiều đoạn có số của bản BJT'),
+    ('BJT viết liền', 'bản BJT viết liền một chữ thuộc hàng sau'),
+    ('xếp tay', 'chỗ chia chữ Pāli đã chỉnh lại sau bước máy xếp'),
+)
+
+
+def is_volume_text(text_id):
+    return bool(VOLUME_ID.match(text_id))
+
+
+def flag_note(flags):
+    """Lời ghi tại một hàng còn cờ."""
+    out = []
+    for flag in flags:
+        if not any(flag.startswith(key) for key, _ in FLAG_NOTES):
+            raise SystemExit('BJT: cờ chưa có lời ghi cho người đọc: ' + flag)
+    for key, note in FLAG_NOTES:
+        if any(flag.startswith(key) for flag in flags):
+            out.append(note)
+    return 'Chờ duyệt: %s.' % '; '.join(out)
+
+
+def read_align(root, text_id):
+    with open(os.path.join(root, 'data/bjt/align/%s.json' % text_id), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def pending_notes(root, text_id):
+    """None nếu việc xếp hàng đã duyệt; còn chờ duyệt thì {số hàng: lời ghi} của các hàng có cờ."""
+    review = read_align(root, text_id)['review']
+    if review['status'] == REVIEWED:
+        return None
+    return {int(key[1:]): flag_note(flags) for key, flags in review['flags'].items()}
+
 
 def published(root):
     """Tập mã bài được phép đưa chữ BJT ra site/. Thiếu tệp hoặc dòng lạ thì dừng, không ngầm cho phép."""
@@ -53,12 +105,43 @@ def verse(chunk, ends):
     return ' '.join('<span class="vl">%s</span>' % E(' '.join(chunk[a:b])) for a, b in zip(marks, marks[1:]))
 
 
+def load_volume_text(a, text_id, n_units):
+    """{số hàng: HTML chữ BJT} của một bài tập 4 trở đi. Bài chờ duyệt vẫn dựng được (Sư cho 26/12/2026), trang phải ghi rõ là chờ duyệt."""
+    import bjt_align_volumes as volumes      # nhập ở đây để bài tập 1 đến 3 không phải nạp thêm
+    if a.get('review', {}).get('status') not in (REVIEWED, PENDING):
+        raise SystemExit('BJT: tệp xếp không ghi trạng thái duyệt, không đưa ra trang: ' + text_id)
+    if a['source_commit'] != volumes.read_json(os.path.join(volumes.ROOT, 'data/pali/bjt/MANIFEST.json'))['commit']:
+        raise SystemExit('BJT: mã commit của tệp xếp và nguồn không khớp, chạy bjt_align_volumes.py refresh: ' + text_id)
+    source = volumes.latin_blocks(volumes.file_of(a))
+    cells, last = {}, None
+    for n in range(1, n_units + 1):
+        parts = []
+        for block, start, count, short_hash in a['rows'].get('k%d' % n, []):
+            latin = source[block][1] if 0 <= block < len(source) and source[block][0] == short_hash else None
+            if latin is None or last not in (None, (block, start)) and not (start == 0 and last[0] < block):
+                raise SystemExit('BJT: hàng k%d không khớp mục nguồn %d: %s' % (n, block, text_id))
+            words = latin.split()
+            if last and last[0] != block and (last[1] != len(source[last[0]][1].split()) or any(source[b][1] for b in range(last[0] + 1, block))):
+                raise SystemExit('BJT: còn chữ chưa xếp trước hàng k%d: %s' % (n, text_id))
+            if count < 1 or start + count > len(words):
+                raise SystemExit('BJT: hàng k%d lấy quá số chữ của mục %d: %s' % (n, block, text_id))
+            parts.append('<span class="bjt-part">%s</span>' % verse(words[start:start + count], [x - start for x in line_ends(latin)]))
+            last = (block, start + count)
+        if parts:
+            cells[n] = ' '.join(parts)
+    if set(a['rows']) - {'k%d' % n for n in cells}:
+        raise SystemExit('BJT: tệp xếp có hàng không có trong bản dịch: ' + text_id)
+    return cells
+
+
 def load(root, text_id, n_units):
     """Trả về ({số hàng: HTML chữ BJT}, lời ghi nguồn)."""
     # Kiểm lại ở đây để nơi gọi nào cũng không vượt được danh sách trắng.
     if text_id not in published(root):
         raise SystemExit('BJT: bài không có trong PUBLISH.txt, không đưa ra trang: ' + text_id)
-    a = json.load(open(os.path.join(root, 'data/bjt/align/%s.json' % text_id), encoding='utf-8'))
+    a = read_align(root, text_id)
+    if is_volume_text(text_id):
+        return load_volume_text(a, text_id, n_units), CREDIT[0]
     if a.get('review', {}).get('status') != REVIEWED:
         raise SystemExit('BJT: việc xếp hàng chưa được duyệt, không đưa ra trang: ' + text_id)
     d = json.load(open(os.path.join(root, a['bjt']), encoding='utf-8'))
