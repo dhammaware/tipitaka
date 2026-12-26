@@ -1,11 +1,5 @@
 # Kiểm trang Tạng Kinh: chữ trên trang trùng từng đoạn trong dữ liệu, chú thích đủ, neo đúng và không trùng, liên kết có đích,
 # tên bài chỉ khác nguồn ở chữ hoa, trang trong site/ khớp bộ dựng.
-# Kho công khai không có HTML gốc và pdf-text.json của bản dịch ngài Indacanda: không có nguồn thô thì bỏ qua phép kiểm này.
-import os as _os, sys as _sys
-_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'tamtangpaliviet')
-if not (_os.path.isdir(_os.path.join(_DATA, 'source', 'raw')) and _os.path.exists(_os.path.join(_DATA, 'pdf-text.json'))):
-    print('BỎ QUA: kho này không có nguồn thô của bản dịch ngài Indacanda (HTML gốc, pdf-text.json)')
-    _sys.exit(0)
 import json
 import os
 import re

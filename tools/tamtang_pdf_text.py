@@ -7,8 +7,12 @@ import re
 import tamtang_space_fixes as sf
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'tamtangpaliviet')
-with open(os.path.join(DATA, 'pdf-text.json'), encoding='utf-8') as f:
-    CHANGES = json.load(f)['changes']
+CHANGES_PATH = os.path.join(DATA, 'pdf-text.json')
+# Kho công khai không có pdf-text.json: nạp mô-đun vẫn được để dựng trang, còn nạp lại bản dịch thì apply() dừng.
+CHANGES = None
+if os.path.exists(CHANGES_PATH):
+    with open(CHANGES_PATH, encoding='utf-8') as f:
+        CHANGES = json.load(f)['changes']
 
 
 def renumber(units):
@@ -51,8 +55,12 @@ def insert(text_id, units, footnotes, c):
 
 def apply(text_id, units, footnotes, changes=None):
     """Thay chữ tại chỗ; trả về danh sách trước và sau. Số lần tìm thấy phải đúng như đã ghi."""
+    if changes is None:
+        if CHANGES is None:
+            raise SystemExit('thiếu pdf-text.json: không nạp lại bản dịch ở kho này')
+        changes = CHANGES
     done = []
-    for c in CHANGES if changes is None else changes:
+    for c in changes:
         if c['id'] != text_id:
             continue
         if 'remove' in c or 'insert' in c:

@@ -9,4 +9,4 @@ Kho CÔNG KHAI (`dhammaware/tipitaka`). Không ghi tên người hay thông tin 
 - Báo cáo do công cụ sinh ra ghi ở `TIPITAKA_REPORT_DIR` (mặc định `reports-local/`, không commit).
 - Giấy phép từng phần: xem `NOTICE.md`; mã theo PolyForm Noncommercial 1.0.0 (`LICENSE`).
 - Branch `claude/…` hoặc `tipitaka/<tk>-…`; commit có dòng `Tài-khoản: tkN`; PR gắn `cho-su-duyet`, Sư gộp; không force push.
-- Hạn mức Actions có thể cạn: không bấm chạy lại workflow khi chưa được dặn; kiểm thử ở máy và báo kết quả.
+- GitHub Actions trên kho công khai này được phép tự chạy và chạy lại (Sư cho phép 25/12/2026: kho công khai dùng máy chuẩn miễn phí, không trừ hạn mức 2.000 phút của kho riêng tư). Vẫn kiểm thử ở máy trước khi đẩy. Kho riêng tư khác giữ kỷ luật cũ: không bấm chạy lại khi chưa được dặn.
