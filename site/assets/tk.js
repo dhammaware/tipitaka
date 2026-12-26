@@ -16,8 +16,8 @@ var sb=document.getElementById("skin-btn"),sm=document.getElementById("skin-menu
 mk(sb,sm,function(){sm.textContent="";var h=document.createElement("b");h.textContent=N.skin;sm.appendChild(h);S.forEach(function(s,i){row(sm,N.skins[i],sk===s,function(){sk=s;p("dw-skin",s)},IC[s])})});
 mk(rb,rm,function(){rm.textContent="";var h=document.createElement("b");h.textContent=N.read;rm.appendChild(h);N.sizes.forEach(function(t,i){row(rm,t,zi===i,function(){zi=i;p("dw-zoom",i)})});["serif","sans","system"].forEach(function(f,i){row(rm,N.fonts[i],fo===f,function(){fo=f;p("dw-font",f)})})});
 document.addEventListener("click",function(){document.querySelectorAll(".menu").forEach(function(m){m.hidden=true})});
-// Hộp ghi chú nổi khi rê chuột vào mốc chú thích [n] (note-tip.js); chỉ nạp khi trang có mốc
-if(CS&&CS.src&&document.querySelector("a.fr")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}
+// Hộp ghi chú nổi khi rê chuột vào mốc chú thích [n] hoặc tên chương có lời giới thiệu (data-note) (note-tip.js); chỉ nạp khi trang có những chỗ ấy
+if(CS&&CS.src&&document.querySelector("a.fr,[data-note]")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}
 // Nút (i), kể cả nút do reader.js và tree.js dựng sau: lời giải thích nằm ở phần tử ẩn có id ghi trong aria-controls
 if(CS&&CS.src){var it=document.createElement("script");it.src=CS.src.replace(/tk\.js.*$/,"info-tip.js");window.infoTips=[[".ibtn",function(b){return document.getElementById(b.getAttribute("aria-controls"))}]];document.head.appendChild(it)}
 // Trang chủ và trang mục lục (.toc, các khung .bk), "ngã tư": viền ô, viền hai khung lớn và vạch chia cột hiện quanh con trỏ chuột. Bỏ qua khi chạm; mỗi khung hình tính một lần.

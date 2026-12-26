@@ -1,5 +1,5 @@
 # Kiểm trang cột Việt: chữ trên trang trùng từng khối trong dữ liệu (không thêm gì), chú thích đủ, noindex, liên kết nội bộ có đích.
-import os, re, sys, json
+import html, os, re, sys, json
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tamtang_build_vi_pages as P
@@ -45,6 +45,35 @@ for k, i in enumerate(ids):
     n += 1
 q = Q(); q.feed(open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
 assert len([h for h in q.links if h.endswith('.html')]) >= len(ids), 'mục lục thiếu liên kết'
+# mục lục: mỗi bài đúng một liên kết; mọi khung đóng sẵn; Sekhiya gom đủ bảy phẩm; nhãn đối chiếu không lặp trong khung đã ghi nhãn
+index = open(os.path.join(OUT, 'index.html'), encoding='utf-8').read(); toc = index[index.index('<main'):index.index('</main>')]
+assert sorted(re.findall(r'href="([\w-]+)\.html"', toc)) == sorted(ids), 'mục lục thiếu hoặc lặp bài'
+assert toc.count('<details class="bk">') == 9 and '<details' in toc and not re.search(r'<details[^>]* open', toc)
+assert [len(re.findall('<a ', x)) for x in re.findall(r'<ul class="sg-n">(.*?)</ul>', toc)] == [10, 10, 10, 10, 10, 10, 15]
+assert 'aria-label="8. 7. 15."' in toc and '8. 7. Phẩm Giày Dép' in toc
+class Marks(HTMLParser):      # told: mỗi khung đang mở đã có nhãn hay chưa; seen: các bài nằm dưới một nhãn
+    def __init__(s): super().__init__(); s.told = []; s.href = None; s.seen = {}
+    def handle_starttag(s, tag, a):
+        if tag == 'details': s.told.append(''); s.href = None
+        if tag == 'a': s.href = dict(a)['href'][:-5]; s.seen[s.href] = [x for x in s.told if x]
+    def handle_endtag(s, tag):
+        if tag == 'details': s.told.pop()
+        if tag == 'li' or tag == 'div': s.href = None
+    def handle_data(s, d):
+        m = re.search('có đối chiếu Pāli.*', d)
+        if not m or not s.told: return
+        if s.href: s.seen[s.href].append(m[0])
+        else: s.told[-1] = m[0]
+marks = Marks(); marks.feed(toc[toc.index('<details'):])
+for i in ids:
+    if i not in P.FRONT and i + '-1' not in ids and i + '-1-1' not in ids: assert len(marks.seen[i]) == (i in P.PALI_PAGE), ('nhãn đối chiếu lệch', i, marks.seen[i])
+# hộp nổi tên chương: đủ mọi chương, chữ nguyên văn của khối trong Lời giới thiệu, không có hộp rỗng
+used = re.findall(r'data-note="([^"]+)"', toc); texts = dict(re.findall(r'<p id="(lead-[^"]+)" lang="vi">(.*?)</p>', toc))
+assert set(used) == set(texts) and len(used) == 59, (len(used), set(used) ^ set(texts))
+for key, text in texts.items():
+    fid, block = key[5:].rsplit('-', 1); source = next(u['vi'] for u in P.load(fid)['units'] if u['n'] == int(block))
+    plain = html.unescape(re.sub('<[^>]+>', '', text))
+    assert len(plain) > 10 and source.strip().endswith(plain) and len(source.strip()) - len(plain) <= 4, key
 # mọi trang đọc nạp cùng một bộ tệp, có đủ tk.js và tree.js; trang chủ viết tay nạp cùng tk.css, tk.js
 A = r'(?:src|href|data-tree)="[./]*assets/((?:tk|tree)\.(?:css|js|json)[^"]*)"'
 assert sorted(re.findall(A, P.PAGE)) == ['tk.css', 'tk.js', 'tree.js', 'tree.json']
