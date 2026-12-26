@@ -1,0 +1,6881 @@
+{
+ "schema": 2,
+ "id": "pv-appendix-v9",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "Phần phụ chú",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   361,
+   387
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "PARIVĀRAPĀḶI - TẬP YẾU",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "DUTIYO BHĀGO - TẬP HAI",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "vi": "PHẦN PHỤ CHÚ:",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "CÁC TỪ CHUYÊN MÔN:",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Một số từ chuyên môn cùng với các từ dịch nghĩa hoặc dịch âm bởi các dịch giả khác đã được trích lục và ghi lại dưới đây:",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "- Pātimokkha: giới bổn Ba-la-đề-mộc-xoa, biệt biệt giải thoát giới.",
+   "italic": [
+    "Pātimokkha"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "- Pārājika: tội bất cộng trụ, ba-la-di, triệt khai, ba-la-thị-ca, giới khí.",
+   "italic": [
+    "Pārājika"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "- Saṅghādisesa: tội tăng tàn, tăng tàng, tăng-già-bà-thi-sa, tăng-già-phạt-thi-sa.",
+   "italic": [
+    "Saṅghādisesa"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "- Aniyata: tội bất định.",
+   "italic": [
+    "Aniyata"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "- Nissaggiya pācittiya: tội ưng xả đối trị, ni-tát-kỳ-ba-dật-đề, ni-tát-kỳ-ba-dật-để-ca, giới xả đọa.",
+   "italic": [
+    "Nissaggiya pācittiya"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "- Pācittiya: tội ưng đối trị, ba-dật-đề, ba-dật-để-ca, giới đọa.",
+   "italic": [
+    "Pācittiya"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "- Pāṭidesanīya: tội ưng phát lộ, ba-la-đề đề-xá-ni, ba-dạ-đề, ba-la-để-đề-xá-ni, giới hối quá.",
+   "italic": [
+    "Pāṭidesanīya"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "- Sekhiya dhamma: ưng học pháp, chúng-học-pháp, pháp chúng học, giới học.",
+   "italic": [
+    "Sekhiya dhamma"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "- Adhikaraṇa dhamma: pháp diệt tranh, pháp diệt-tránh, pháp điều giải.",
+   "italic": [
+    "Adhikaraṇa dhamma"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "- Thullaccaya: trọng tội, tội thâu lan giá.",
+   "italic": [
+    "Thullaccaya"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "- Dukkaṭa: tội tác ác, đột cát la.",
+   "italic": [
+    "Dukkaṭa"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "- Dubbhāsita: tội ác khẩu.",
+   "italic": [
+    "Dubbhāsita"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "- Parivāsa: phạt biệt trú, phép sống riêng.",
+   "italic": [
+    "Parivāsa"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "- Mānatta: phép hoan hỷ, hành tự hối.",
+   "italic": [
+    "Mānatta"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "- Abbhāna: phục vị.",
+   "italic": [
+    "Abbhāna"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "- Uposatha: lễ Bố Tát.",
+   "italic": [
+    "Uposatha"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "- Pavāraṇā: lễ Tự Tứ.",
+   "italic": [
+    "Pavāraṇā"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "heading",
+   "vi": "TRANG 3:",
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "- [a] Khandakapucchā: có ý nghĩa là ‘các câu hỏi về bộ Khandhaka,’ tức là các câu hỏi về bộ Hợp Phần gồm có Đại Phẩm và Tiểu Phẩm (ND).",
+   "italic": [
+    "Khandakapucchā",
+    "Khandhaka",
+    "Hợp Phần",
+    "Đại Phẩm",
+    "Tiểu Phẩm"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "- [b] Hai loại tội: Ngài Buddhaghosa giải thích là tội pācittiya 65 về việc cho tu lên bậc trên người chưa đủ 20 tuổi, thầy tế độ phạm tội pācittiya, các vị còn lại phạm tội dukkaṭa (VinA. vii, 1318).",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "- [c] Ba loại tội: là tội thullaccaya cho các vị có dự tính chia rẽ rồi tiến hành lễ Uposatha, tội pācittiya trong việc thực hiện lễ Uposatha với vị bị án treo, và tội dukkaṭa trong nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "Uposatha",
+    "pācittiya",
+    "Uposatha",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 361,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "- [d] Tức là tội dukkaṭa (Sđd.).",
+   "italic": [
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "- [e] Ba loại tội: là tội thullaccaya đến các vị có dự tính chia rẽ rồi tiến hành lễ Pavāraṇā, tội pācittiya trong việc thực hiện lễ Pavāraṇā với vị bị án treo, và tội dukkaṭa trong nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "Pavāraṇā",
+    "pācittiya",
+    "Pavāraṇā",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "- [f] Ba loại tội: là tội thullaccaya về việc sờ mó bộ phận sinh dục bò cái tơ do tâm khởi dục, tội pācittiya 61 trong việc dìm nước các con bò cái tơ và giết chết, và tội dukkaṭa trong nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "- [g] Ba loại tội: là tội thullaccaya về việc mổ xẻ ở xung quanh chỗ kín hai lóng tay, tội pācittiya 33 về việc thọ dụng cháo đặc của người khác khi đã được thỉnh mời của một nơi khác, và tội dukkaṭa trong nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "- [h] Tội thullaccaya về việc mặc biểu tượng của ngoại đạo là (che thân bằng) da linh dương, tội nissaggiya pācittiya thứ nhất trong việc sử dụng y phụ trội, và tội dukkaṭa trong nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "nissaggiya pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "heading",
+   "vi": "TRANG 5:",
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "- [a] Một loại tội là tội dukkaṭa (Sđd.).",
+   "italic": [
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "- [b] Hai loại tội: là tội pācittiya 79 về vị đã trao sự thỏa thuận rồi lại phê phán hành sự đúng pháp, và tội dukkaṭa ở những chỗ khác (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "- [c] Ba loại tội: là tội thullaccaya đối với vị cắt đi dương vật của bản thân, tội pācittiya 37 về việc nhai lại, và tội dukkaṭa ở nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "- [d] Ba loại tội: là tội thullaccaya về việc phân tán các trọng vật của hội chúng, tội pācittiya 17 về việc lôi kéo ra khỏi trú xá của hội chúng, và tội dukkaṭa ở nhiều trường hợp khác (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "- [e] Hai loại tội: là tội thullaccaya đối với các vị xu hướng theo kẻ chia rẽ hội chúng, và tội pācittiya 32 về vật thực dâng chung nhóm (Sđd.).",
+   "italic": [
+    "thullaccaya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "- [f] Tức là Vattakkhandhakaṃ - chương Phận Sự, số VIII của Cullavagga - Tiểu Phẩm tập 2, TTPV 06 (ND).",
+   "italic": [
+    "Vattakkhandhakaṃ",
+    "Cullavagga - Tiểu Phẩm"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "heading",
+   "vi": "TRANG 9:",
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "- [a] Các pháp tạo nên tội: là sáu nguồn sanh tội theo ba cửa thân, khẩu, và ý (VinA. vii, 1319).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "- [b] Các Pháp không tạo nên tội: là bảy pháp dàn xếp sự tranh tụng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "- [c] Tội nặng: Nếu không tính đến tội pārājika thì tội saṅghādisesa là tội nặng, và năm tội còn lại là tội nhẹ (Sđd.).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "- [d] Tội không còn dư sót: là nhóm tội pārājika. Tội còn dư sót: là sáu nhóm tội còn lại (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "- [e] Tội xấu xa: là nhóm tội pārājika và saṅghādisesa. Tội không xấu xa: là năm nhóm tội còn lại (Sđd.).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "- [f] Vi phạm bất cứ tội nào với sự cố ý là chướng ngại cho cõi trời và là chướng ngại cho sự giải thoát. Còn vi phạm tội vì không biết cũng đáng chê trách nhưng không là chướng ngại cho cõi trời và sự giải thoát (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "- [g] Điều quy định do sự chê trách: Từ sāvajjapaññatti được ngài Buddhaghosa giải thích là lokavajja, tức là sự chê trách của thế gian (Sđd.); vì thế từ sāvajjapaññatti được ghi nghĩa Việt như thế.",
+   "italic": [
+    "sāvajjapaññatti",
+    "lokavajja",
+    "Sđd",
+    "sāvajjapaññatti"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "- [h] Tội được sanh lên do làm: nghĩa là trong khi làm thì phạm tội, ví dụ tội pārājika. Tội được sanh lên do không làm: ví dụ như tội không chú nguyện y mới. Tội được sanh lên do làm và không làm: ví dụ như tội bảo xây dựng cốc liêu (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 362,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "- [i] Ngài Buddhaghosa trích dẫn lời giải thích của bộ chú giải Kurundī rằng: Tội vi phạm đầu tiên (pubbāpatti) là tội phạm trước hết. Tội vi phạm đến sau (aparāpatti) là tội phạm thêm trong thời kỳ xứng đáng hình phạt mānatta. Tội kế tiếp của các tội vi phạm đầu tiên (pubbātīnaṃ antarāpatti) là tội phạm thêm trong thời kỳ đang thực hành hình phạt parivāsa. Tội kế tiếp của các tội vi phạm đến sau (aparāpattīnaṃ antarāpatti) là tội phạm thêm trong thời kỳ đang thực hành hình phạt mānatta (Sđd. 1319-1320).",
+   "italic": [
+    "pubbāpatti",
+    "aparāpatti",
+    "mānatta",
+    "pubbātīnaṃ antarāpatti",
+    "parivāsa",
+    "aparāpattīnaṃ antarāpatti",
+    "mānatta",
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "- [j] Tội đã sám hối được tính đến: nghĩa là tội nào đã được sám hối với ý định: ‘Sau khi buông bỏ gánh nặng, ta sẽ không vi phạm nữa,’ (Sđd. 1320).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "- [k] Tội đã sám hối không được tính đến: nghĩa là tội nào đã được sám hối vẫn không buông bỏ gánh nặng bởi vì tâm không trong sạch, vẫn còn có sự gắng sức. Chính tội này dầu đã được sám hối nhưng không được tính là đã sám hối. Là tội pārājika của tỳ khưu ni ở vào sự việc thứ tám (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "body",
+   "vi": "- [l] Tội là lỗi trầm trọng và tội là lỗi không trầm trọng được ngài Buddhaghosa giải thích là tội nặng và tội nhẹ như phần ở trên (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "heading",
+   "vi": "TRANG 13:",
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "body",
+   "vi": "- [a] Tội vi phạm của vị đã đạt sự thành tựu và tội vi phạm của vị chưa đạt sự thành tựu: Ví dụ như hai tội về việc tuyên bố pháp thượng nhân của vị có thực chứng và của vị không có thực chứng (Sđd. 1321).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "body",
+   "vi": "- [b] Tội vi phạm liên quan đến Chánh Pháp: Như tội dạy đọc Pháp theo từng câu, v.v... (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "- [c] Tội vi phạm liên quan đến vật dụng của người khác: Ví dụ như tội vi phạm do việc trải ra giường ghế của hội chúng ở ngoài trời đến khi ra đi không thu dọn, v.v... (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "- [d] Nói lời dâm dật với người nữ dầu là sự thật bị vi phạm tội nặng, nói về pháp thượng nhân có chứng đắc đến người chưa tu lên bậc trên là nói sự thật vi phạm tội nhẹ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "- [e] Khoác lác về pháp thượng nhân không chứng đắc là nói láo vi phạm tội nặng, nói dối cố tình là nói láo vi phạm tội nhẹ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "- [f] Liên quan đến phận sự của vị tỳ khưu xuất hành và vãng lai lúc ra đi hoặc lúc đi đến tu viện (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "- [g] Tội vi phạm trong khi áp dụng: Ví dụ như vị tỳ khưu ni áp dụng việc làm sạch sẽ bằng nước sâu quá hai lóng tay. Tội vi phạm trong khi không áp dụng: Ví dụ như vị tỳ khưu không áp dụng cách làm dấu y mới (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "- [h] Tội vi phạm trong khi thọ trì: Ví dụ như thọ trì pháp câm nín của ngoại đạo. Còn tội vi phạm trong khi không thọ trì: Ví dụ như vị bị hình phạt lại không thực hành các phận sự (Sđd. 1322).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "heading",
+   "vi": "TRANG 15:",
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "- [a] Tội vi phạm trong khi cắt đứt: Ví dụ như việc vị tỳ khưu cắt đứt dương vật. Còn tội vi phạm trong khi không cắt đứt: Ví dụ như không cắt tóc và móng tay chân (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "- [b] Tội vi phạm trong khi che đậy: Ví dụ như che đậy tội lỗi. Còn tội vi phạm trong khi không che đậy: Ví dụ như vị tỳ khưu bị mất y không dùng cỏ hoặc lá cây che lại rồi đi (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 363,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "body",
+   "vi": "- [c] Xem Mahāvagga - Đại Phẩm tập 2, TTPV 05, chương X, trang 335.",
+   "italic": [
+    "Mahāvagga - Đại Phẩm"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "body",
+   "vi": "- [d] Người không thành tựu về thân thể: như là người vô căn, người lưỡng căn, loài thú. Còn người đã làm sai trái trong hành động: như là kẻ trộm tướng mạo sa-môn, kẻ giết cha, kẻ giết mẹ, v.v... (Sđd. 1323).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "heading",
+   "vi": "TRANG 25:",
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "body",
+   "vi": "- [a] Ví dụ như trường hợp vị tỳ khưu ngu dốt thiếu kinh nghiệm (nghĩ rằng): ‘Ta được mười năm’ hoặc ‘Ta hơn mười năm,’ rồi bảo tập thể phục vụ, vị được mười năm (thâm niên) phạm tội, vị kém mười năm (thâm niên) không phạm; đây là loại thứ nhất. Trường hợp vị tỳ khưu mới tu hoặc trung niên (nghĩ rằng): ‘Ta là thông thái có kinh nghiệm’ rồi bảo tập thể phục vụ, vị kém mười năm (thâm niên) phạm tội, vị mười năm (thâm niên) không phạm; đây là loại thứ nhì. Còn các tội khác thì vị mười năm (thâm niên) hoặc kém mười năm (thâm niên) đều phạm, là loại thứ ba (VinA. vii, 1325).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 69,
+   "kind": "body",
+   "vi": "- [b] Giải nghĩa tương tợ như trên với trường hợp sống nương nhờ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 70,
+   "kind": "body",
+   "vi": "- [c] Trường hợp có tâm thiện ví dụ như vị tỳ khưu dạy người chưa tu lên bậc trên đọc Pháp theo từng câu hoặc thuyết Pháp đến người nữ quá năm sáu câu. Trường hợp có tâm bất thiện như là tội cố gắng làm xuất ra tinh dịch, tội xúc chạm với người nữ. Trường hợp có tâm vô ký là nói về việc phạm tội của các bậc Thánh A-la-hán, ví dụ như việc ngài Anuruddha ngụ chung nhà với người nữ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 71,
+   "kind": "body",
+   "vi": "- [d] Có thọ lạc như là trường hợp vị tỳ khưu thực hiện việc đôi lứa. Có thọ khổ như trường hợp vị tỳ khưu sân hận bất bình rồi bôi nhọ vị tỳ khưu khác với tội pārājika. Có thọ không khổ không lạc là khi phạm tội với tâm quân bình (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 72,
+   "kind": "body",
+   "vi": "- [e] Ba cách phân phát thẻ: Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, các trang 413-415.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 73,
+   "kind": "body",
+   "vi": "- [f] Chỉ có tám Trọng Pháp của tỳ khưu ni là sự quy định khi (sự việc) chưa xảy ra (VinA. vii, 1302).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 74,
+   "kind": "body",
+   "vi": "- [g] Tội vi phạm vào hạ huyền không vi phạm vào thượng huyền: Ví dụ như không vào mùa (an cư) mưa, thì phạm tội vào ngày 16 thuộc hạ huyền. Tội vi phạm vào thượng huyền không vi phạm vào hạ huyền: Như là không thực hiện lễ Pavāraṇā vào ngày cuối của mùa (an cư) thời kỳ đầu là phạm tội vào ngày 15, thuộc thượng huyền. Tội vi phạm vào hạ huyền luôn cả vào thượng huyền: là đề cập đến các tội khác. Phần được phép và không được phép kế tiếp được giải thích tương tợ (Sđd. 1325).",
+   "italic": [
+    "Pavāraṇā",
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 75,
+   "kind": "body",
+   "vi": "- [h] Việc không chú nguyện để dùng chung y tắm mưa sau bốn tháng mùa mưa là loại tội vi phạm trong mùa lạnh. Tìm kiếm y tắm mưa trong mùa nắng lúc chưa đến thời kỳ là tội vi phạm trong mùa nóng. Có y tắm mưa vẫn tắm lõa thể là loại tội vi phạm trong mùa mưa (Sđd. 1325-1326).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 76,
+   "kind": "body",
+   "vi": "- [i] Vấn đề này và vấn đề kế tiếp được ngài Buddhaghosa giải thích có liên quan đến việc hành lễ Uposatha và Pavāraṇā của hội chúng, của nhóm, và của cá nhân (Sđd. 1326).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "Sđd"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 77,
+   "kind": "heading",
+   "vi": "TRANG 27:",
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 78,
+   "kind": "body",
+   "vi": "- [a] Ba thời điểm phân phối chỗ trú ngụ: Ngày kế ngày rằm của tháng Āsāḷhā (tương đương ngày 16 tháng sáu âm lịch, tức là ngày đầu tiên của mùa an cư mùa mưa đợt đầu) là thời điểm trước nên phân phối, một tháng kế sau ngày rằm của tháng Āsāḷhā là thời điểm sau nên phân phối, một ngày sau lễ Pavāraṇā cho đến lần an cư mùa mưa kế là thời điểm trung gian nên phân phối (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VI, trang 195).",
+   "italic": [
+    "Āsāḷhā",
+    "Āsāḷhā",
+    "Pavāraṇā",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 364,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 79,
+   "kind": "body",
+   "vi": "- [b] Loại tội vị bị bệnh vi phạm vị không bệnh không vi phạm: Ví dụ như trường hợp vị tỳ khưu bị bệnh cần loại dược phẩm này lại yêu cầu loại khác. Loại tội vị không bệnh vi phạm vị bị bệnh không vi phạm: là trường hợp vị không bị bệnh yêu cầu dược phẩm. Loại tội vị bị bệnh luôn cả vị không bệnh vi phạm: là các tội còn lại (VinA. vii, 1326).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 80,
+   "kind": "body",
+   "vi": "- [c] Xem Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương IX, các trang 437-453.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 81,
+   "kind": "body",
+   "vi": "- [d] Ba hình phạt parivāsa và ba hình phạt mānatta xem ở Sđd., chương III. Hình phạt mānatta nửa tháng là dành riêng cho tỳ khưu ni. Xem Bhikkhunīvibhaṅga - Phân Tích Giới Tỳ Khưu Ni, TTPV 03, chương II, trang 91.",
+   "italic": [
+    "parivāsa",
+    "mānatta",
+    "Sđd",
+    "mānatta",
+    "Bhikkhunīvibhaṅga - Phân Tích Giới Tỳ Khưu Ni"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 82,
+   "kind": "body",
+   "vi": "- [e] Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương II, trang 167.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 83,
+   "kind": "body",
+   "vi": "- [f] Tội vi phạm ở bên trong không (vi phạm) ở bên ngoài: Ví dụ như tội chen vào chỗ ngụ có vị tỳ khưu khác đã đến trước rồi nằm xuống. Tội vi phạm ở bên ngoài không (vi phạm) ở bên trong: ví dụ như việc trải ra giường ghế của hội chúng ở ngoài trời rồi ra đi không thu dọn. Tội vi phạm ở bên trong luôn cả ở bên ngoài là các tội còn lại (VinA. vii, 1326).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 84,
+   "kind": "body",
+   "vi": "- [g] Ngài Buddhaghosa giải thích ba vấn đề này có liên quan đến các phận sự của vị vãng lai là loại thứ nhất, vị xuất hành là loại thứ nhì, và các phận sự còn lại là loại thứ ba (Sđd. 1326-1327). Xem các phận sự ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VIII.",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 85,
+   "kind": "heading",
+   "vi": "TRANG 37:",
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 86,
+   "kind": "body",
+   "vi": "- [a] Có tội vi phạm do lời nói của bản thân là phạm tội do khẩu, thoát tội do lời nói của bản thân là do việc sám hối, có tội vi phạm do lời nói của người khác là tội có tuyên ngôn nhắc nhở, thoát tội do lời nói của người khác là thoát tội do tuyên ngôn hành sự trong việc giải tội saṅghādisesa (VinA. vii, 1328-1329).",
+   "italic": [
+    "saṅghādisesa",
+    "VinA. vii"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 87,
+   "kind": "body",
+   "vi": "- [b] Thoát khỏi tội do thân là cách dùng cỏ che lấp của pháp dàn xếp tranh tụng (Sđd. 1329).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 88,
+   "kind": "body",
+   "vi": "- [c] Có tội vi phạm vô ý thức là vị vi phạm tội không có sự liên quan của tâm, thoát tội có ý thức là vị thoát khỏi tội có sự liên quan của tâm, có tội vi phạm có ý thức là vị vi phạm tội có sự liên quan của tâm, thoát tội vô ý thức là cách dùng cỏ che lấp (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 89,
+   "kind": "heading",
+   "vi": "TRANG 39:",
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 90,
+   "kind": "body",
+   "vi": "- [a] Tội trong lúc sám hối thì vi phạm: Liên quan việc các tỳ khưu phạm tội giống nhau, ví dụ tội pācittiya, như vậy trong lúc sám hối tội pācittiya thì vi phạm tội dukkaṭa, trong lúc vi phạm tội dukkaṭa thì thoát khỏi tội pācittiya, trong lúc thoát khỏi tội pācittiya thì vi phạm tội dukkaṭa (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "dukkaṭa",
+    "dukkaṭa",
+    "pācittiya",
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 91,
+   "kind": "body",
+   "vi": "- [b] Có tội vi phạm do hành sự: ví dụ như việc không chịu từ bỏ tà kiến ác với sự nhắc nhở của hội chúng, thoát tội không do hành sự: như trong lúc sám hối. Có tội vi phạm không do hành sự: như việc làm xuất ra tinh dịch, thoát tội do hành sự như việc thực hành hành phạt parivāsa, v.v... (Sđd.). Phần còn lại nên được giải thích tương tợ.",
+   "italic": [
+    "parivāsa",
+    "Sđd"
+   ],
+   "pdf_page": 365,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 92,
+   "kind": "body",
+   "vi": "- [c] Xem điều học pācittiya thứ nhất về việc cố tình nói dối (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 5).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 93,
+   "kind": "body",
+   "vi": "- [d] Bốn loại vật dụng: Vật dụng của bản thân là loại thứ nhất, vật dụng của hội chúng là loại thứ nhì, vật dụng dùng ở bảo tháp là loại thứ ba, vật dụng của hàng tại gia là loại thứ tư (VinA. vii, 1329-1330).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 94,
+   "kind": "body",
+   "vi": "- [e] Ở đây là với sự hiện diện hoặc với sự vắng mặt của hội chúng. Được giải thích tương tợ phần [b] ở trên (Sđd. 1330).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 95,
+   "kind": "body",
+   "vi": "- [f] Được giải thích tương tợ phần [c] của trang 37 về tội vi phạm vô ý thức và có ý thức (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 96,
+   "kind": "body",
+   "vi": "- [g] Là sự thay đổi giới tính của vị tỳ khưu hoặc vị tỳ khưu ni. Ngủ chung chỗ trú ngụ là tội được đề cập đến (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 97,
+   "kind": "heading",
+   "vi": "TRANG 41:",
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 98,
+   "kind": "body",
+   "vi": "- [a] Thoát khỏi tội do sự xuất hiện của phái tính: Khi thay đổi giới tính, những tội thuộc loại quy định riêng đã vi phạm thì được thoát tội (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 99,
+   "kind": "body",
+   "vi": "- [b] Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương II, trang 189.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 100,
+   "kind": "body",
+   "vi": "- [c] Được ghi lại nghĩa Việt theo Chú Giải: ‘cattāro sāmukkaṃsāti cattāro mahāpadesā’ (VinA. vii, 1330). Xem chi tiết về bốn pháp dung hòa ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 107.",
+   "italic": [
+    "cattāro sāmukkaṃsāti cattāro mahāpadesā",
+    "VinA. vii",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 101,
+   "kind": "body",
+   "vi": "- [d] Xem thêm điều học pācittiya 40 về tăm xỉa răng (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 251); và bốn loại vật dơ có tính quan trọng (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 17).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 102,
+   "kind": "body",
+   "vi": "- [e] Xem Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương IX, trang 247.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 103,
+   "kind": "body",
+   "vi": "- [g] Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 377.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 104,
+   "kind": "heading",
+   "vi": "TRANG 43:",
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 105,
+   "kind": "body",
+   "vi": "- [a] Các tội do không thực hành phận sự của vị vãng lai là phần thứ nhất, các tội do không thực hành phận sự của vị thường trú là phần thứ nhì, các tội do không thực hành các phận sự khác, các tội được quy định riêng cho một hội chúng thì vị vãng lai luôn cả vị thường trú đều không vi phạm (VinA. vii, 1331). Nhóm bốn kế tiếp được giải thích tương tợ.",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 106,
+   "kind": "body",
+   "vi": "- [b] Có sự khác biệt về sự việc không có sự khác biệt về tội vi phạm: Ví dụ như bốn tội pārājika có sự khác biệt về sự việc không có sự khác biệt về tội vi phạm. Có sự khác biệt về tội vi phạm không có sự khác biệt về sự việc: Ví dụ như việc xúc chạm cơ thể, tỳ khưu phạm saṅghādisesa còn tỳ khưu ni phạm pārājika; hoặc việc nhai tỏi, tỳ khưu phạm dukkaṭa, còn tỳ khưu ni phạm pācittiya. Có sự khác biệt về sự việc và có sự khác biệt về tội vi phạm: là khi so sánh các nhóm tội này với nhóm tội khác. Không có sự khác biệt về sự việc và không có sự khác biệt về tội vi phạm: là các tội quy định chung cho các tỳ khưu và các tỳ khưu ni (Sđd.). Nhóm bốn kế tiếp về ‘có sự giống nhau và không có sự giống nhau’ nên được giải thích tương tợ.",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "pārājika",
+    "dukkaṭa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 107,
+   "kind": "body",
+   "vi": "- [c] Có tội thầy tế độ vi phạm đệ tử không (vi phạm): là phận sự của thầy tế độ. Có tội đệ tử vi phạm thầy tế độ không (vi phạm) là phận sự của đệ tử. Có tội thầy tế độ luôn cả đệ tử đều vi phạm là các phận sự còn lại. Có tội thầy tế độ và đệ tử đều không vi phạm là các tội được quy định riêng cho một hội chúng, còn hội chúng kia không vi phạm. Nhóm bốn kế tiếp về thầy dạy học và học trò nên được giải thích tương tợ (Sđd. 1331-1332).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 366,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 108,
+   "kind": "body",
+   "vi": "- [d] Xem chi tiết ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương III, các trang 373-379.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 109,
+   "kind": "body",
+   "vi": "- [e] Ngài Buddhaghosa giải thích rằng: “Trong khi tự tay lấy đi (bước đi) một bước hoặc hơn một bước vi phạm tội nặng, trong khi ra lệnh vị khác với lời chỉ thị rằng: ‘Hãy mang đi chưa tới một bước’ vi phạm tội nhẹ. Ba phần còn lại nên được hiểu theo phương thức này” (VinA. vii, 1332).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 110,
+   "kind": "body",
+   "vi": "- [f] Về người xứng đáng và không xứng đáng về việc đảnh lễ và việc đứng dậy: Trường hợp vị đang thọ thực trong nhà ăn không thể đứng dậy đối với vị thâm niên hơn là trường hợp thứ nhất, vị mới tu đối với vị thâm niên hơn đang thực hành parivāsa là trường hợp thứ nhì, vị mới tu đối với vị thâm niên hơn là trường hợp thứ ba, và ngược lại là trường hợp thứ tư. Nhóm bốn kế được giải thích tương tợ (Sđd.).",
+   "italic": [
+    "parivāsa",
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 111,
+   "kind": "heading",
+   "vi": "TRANG 45:",
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 112,
+   "kind": "body",
+   "vi": "- [a] Tội vi phạm lúc đúng thời không (vi phạm) lúc sái thời: là sau khi đã ngăn vật thực rồi lại thọ dụng thêm. Tội vi phạm lúc sái thời không (vi phạm) lúc đúng thời: là thọ dụng vật thực sái thời. Tội vi phạm lúc đúng thời luôn cả lúc sái thời: là các tội còn lại. Tội không vi phạm lúc đúng thời luôn cả lúc sái thời: là trường hợp thứ tư liên quan đến các điều đã được quy định riêng cho một hội chúng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 113,
+   "kind": "body",
+   "vi": "- [b] Vật thọ lãnh được phép lúc đúng thời không được phép lúc sái thời: như là vật thực thọ lãnh trước bữa ăn. Thức uống là vật được phép thọ lãnh vào lúc sái thời và không được phép lúc đúng thời khi đã để qua ngày hôm sau. Vật thọ lãnh được phép lúc đúng thời luôn cả lúc sái thời như là vật dùng trong bảy ngày hoặc vật dùng đến suốt đời. Vật thọ lãnh không được phép lúc đúng thời luôn cả lúc sái thời ví dụ như loại thịt không được phép (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 114,
+   "kind": "body",
+   "vi": "- [c] Tội vi phạm trong các quốc độ ở biên địa không (vi phạm) ở trung tâm: như việc kết ranh giới ở trên biển. Tội vi phạm trong các quốc độ ở trung tâm không (vi phạm) ở biên địa: ví dụ như cho tu lên bậc trên với nhóm năm vị, tắm rửa thường xuyên, đồ trải lót bằng da thú, dép có nhiều lớp, v.v... (Xem Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương V, các trang 513-515). Tội vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm: là các tội còn lại. Tội không vi phạm trong các quốc độ ở biên địa luôn cả ở trung tâm là các tội quy định riêng cho một hội chúng, hội chúng kia dầu có thực hiện cũng không vi phạm (VinA. vii, 1332-1333). Nhóm bốn kế tiếp được giải thích tương tợ.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 115,
+   "kind": "body",
+   "vi": "- [d] Tội vi phạm ở làng không (vi phạm) ở rừng: là các điều học sekhiya. Tội vi phạm ở rừng không (vi phạm) ở làng: như vị tỳ khưu ni đang chờ đợi trời sáng. Tội vi phạm ở làng luôn cả ở rừng: như tội nói dối, v.v... Tội không vi phạm ở làng luôn cả ở rừng: là các tội quy định riêng cho một hội chúng, hội chúng kia không phạm (Sđd. 1333).",
+   "italic": [
+    "sekhiya",
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 116,
+   "kind": "body",
+   "vi": "- [e] Bốn nhiệm vụ đầu tiên là đề cập đến các nhiệm vụ trong ngày Uposatha hoặc Pavāraṇā như quét dọn, đèn, nước, chỗ ngồi; hoặc bốn nhiệm vụ đầu tiên khác là việc đem lại sự tùy thuận và bày tỏ sự trong sạch, tính đếm mùa tiết, tính đếm số lượng tỳ khưu, và việc giáo giới (Sđd.).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 117,
+   "kind": "body",
+   "vi": "- [f] Bốn thời điểm thích hợp là: vào ngày lễ Uposatha, các vị tỳ khưu với số lượng cần thiết cho hành sự đã đến, các vị không phạm đồng tội, các nhân vật phạm tội không hiện diện (Sđd.).",
+   "italic": [
+    "Uposatha",
+    "Sđd"
+   ],
+   "pdf_page": 367,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 118,
+   "kind": "body",
+   "vi": "- [g] Là các tội pācittiya 16, 42, 77, 78 vì có câu ‘etadeva paccayaṃ karitvā anaññaṃ pācittiyaṃ’ nghĩa là: ‘Sau khi thực hiện chỉ nguyên nhân ấy không điều nào khác thì phạm tội pācittiya ’ (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "etadeva paccayaṃ karitvā anaññaṃ pācittiyaṃ",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 119,
+   "kind": "body",
+   "vi": "- [h] Bốn sự đồng ý của các tỳ khưu: là đề cập đến việc không phạm các tội nissaggiya pācittiya 2, 14, 29 và tội pācittiya 9 do đã có được sự đồng ý của hội chúng tỳ khưu (Sđd.).",
+   "italic": [
+    "nissaggiya pācittiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 120,
+   "kind": "heading",
+   "vi": "TRANG 47:",
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 121,
+   "kind": "body",
+   "vi": "- Có tội vị bị bệnh vi phạm: là trường hợp vị bị bệnh cần loại dược phẩm này lại yêu cầu loại khác. Có tội vị không bị bệnh vi phạm: là trường hợp vị không bị bệnh yêu cầu dược phẩm. Có tội vị bị bệnh luôn cả vị không bị bệnh đều vi phạm: ví dụ như tội nói dối, v.v... Có tội vị bị bệnh và cả vị không bị bệnh đều không vi phạm: là các tội quy định riêng cho một hội chúng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 122,
+   "kind": "heading",
+   "vi": "TRANG 49:",
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 123,
+   "kind": "body",
+   "vi": "- [a] Năm nghiệp vô gián: là giết cha, giết mẹ, giết vị A-la-hán, làm (đức Phật) chảy máu, và chia rẽ hội chúng (ND).",
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 124,
+   "kind": "body",
+   "vi": "- [b] Năm hạng người được xác định: là năm hạng người đã thực hiện năm nghiệp vô gián ở trên (Sđd. 1334).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 125,
+   "kind": "body",
+   "vi": "- [c] Năm tội vi phạm liên quan đến sự cắt bớt: là năm tội pācittiya 87, 89, 90, 91, 92 liên quan đến việc cắt bớt vật làm quá kích thước là chân giường, tọa cụ, y đắp ghẻ, y tắm mưa, và y có kích thước y của đức Thiện Thệ (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 126,
+   "kind": "body",
+   "vi": "- [d] Vị vi phạm tội với năm biểu hiện: là vị vô liêm sỉ, không có trí tuệ, bản chất xấu xa, lầm tưởng là được phép trong điều không được phép, lầm tưởng là không được phép trong điều được phép (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 127,
+   "kind": "body",
+   "vi": "- [e] Năm loại tội vi phạm do duyên nói dối: là tội pārājika, thullaccaya, dukkaṭa, saṅghādisesa, và pācittiya (Sđd.).",
+   "italic": [
+    "pārājika, thullaccaya, dukkaṭa, saṅghādisesa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 128,
+   "kind": "body",
+   "vi": "- [g] Năm việc được phép đối với vị tỳ khưu hành pháp (đầu đà) khất thực: ‘Đi không phải xin phép’ là không phải báo cho vị tỳ khưu hiện diện khi đi đến các gia đình trước hay sau bữa ăn, hai điều ‘vật thực dâng chung nhóm’ và ‘vật thực thỉnh sau’ là không phải phạm tội đối với hai điều học pācittiya 32 và 33 của tỳ khưu, về ‘không phải xác định’ là không phải bận tâm xác định trường hợp được phép trong trường hợp vật thực dâng chung nhóm, ‘không phải chuyển nhượng bữa ăn’ là không phải thực hiện việc ấy khi nhận phần vật thực thỉnh sau (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 129,
+   "kind": "heading",
+   "vi": "TRANG 51:",
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 130,
+   "kind": "body",
+   "vi": "- [a] Năm loại dầu ăn được thấy ở điều học pācittiya 39 (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 247).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 131,
+   "kind": "body",
+   "vi": "- [b] Năm loại mỡ thú: Xem Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 7.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 132,
+   "kind": "body",
+   "vi": "- [c] Năm trường hợp đình chỉ nương nhờ ở thầy tế độ: Xem Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 157.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 133,
+   "kind": "body",
+   "vi": "- [d] Câu chuyện lấy trộm theo lối tráo thăm được thấy ở điều pārājika thứ nhì ở phần các câu chuyện dẫn giải (Pārājikapāḷi - Phân Tích Giới Tỳ Khưu tập 1, TTPV 01, trang 131).",
+   "italic": [
+    "pārājika",
+    "Pārājikapāḷi - Phân Tích Giới Tỳ Khưu"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 134,
+   "kind": "body",
+   "vi": "- [e] Năm hạng cướp lớn: Xem điều pārājika thứ tư về khoe khoang pháp thượng nhân (Sđd. 197-199).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 368,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 135,
+   "kind": "body",
+   "vi": "- [f] Năm vật không được phân tán: Xem Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VI, các trang 203-205.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 136,
+   "kind": "body",
+   "vi": "- [g] Năm vật không được phân chia: (Sđd. 207-209).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 137,
+   "kind": "body",
+   "vi": "- [h] Năm loại hội chúng: Hội chúng tỳ khưu với nhóm bốn vị, hội chúng tỳ khưu với nhóm năm vị, hội chúng tỳ khưu với nhóm mười vị, hội chúng tỳ khưu với nhóm hai mươi vị, hội chúng tỳ khưu với nhóm trên hai mươi vị (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương IX, trang 255).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 138,
+   "kind": "body",
+   "vi": "- [i] Năm cách đọc tụng giới bổn Pātimokkha: Gồm bốn cách đọc tóm tắt và cách đọc tụng chi tiết là cách thứ năm (Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương II, trang 271).",
+   "italic": [
+    "Pātimokkha",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 139,
+   "kind": "body",
+   "vi": "- [j] Việc tu lên bậc trên ở các xứ vùng biên giới: (Sđd., chương V, trang 513).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 140,
+   "kind": "body",
+   "vi": "- [k] Năm sự thuận lợi trong việc thành tựu Kaṭhina: Xem Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VII, trang 111.",
+   "italic": [
+    "Kaṭhina",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 141,
+   "kind": "heading",
+   "vi": "TRANG 55:",
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 142,
+   "kind": "body",
+   "vi": "- [a] Nhóm năm về sự tranh tụng: Sự tranh tụng tức là bốn sự tranh tụng. Nguồn sanh khởi của sự tranh tụng có 33: sự tranh tụng liên quan đến tranh cãi có 12, sự tranh tụng liên quan đến khiển trách có 14, sự tranh tụng liên quan đến tội có 6, và sự tranh tụng liên quan đến nhiệm vụ có 1. Nhân sanh sự tranh tụng là nguồn sanh khởi sự tranh tụng: sự tranh tụng liên quan đến tranh cãi sanh lên nương vào 18 sự việc làm chia rẽ hội chúng, sự tranh tụng liên quan đến khiển trách sanh lên do bốn điều hư hỏng, sự tranh tụng liên quan đến tội sanh lên do bảy nhóm tội, và sự tranh tụng liên quan đến nhiệm vụ sanh lên với bốn hành sự của hội chúng. Không biết sự đoạn diệt của sự tranh tụng: là không xác định được quan điểm theo Pháp, theo Luật, theo lời dạy của bậc Đạo Sư. Không biết sự thực hành đưa đến sự đoạn diệt của sự tranh tụng là không biết các sự tranh tụng được giải quyết bằng các cách dàn xếp nào (VinA. vii, 1338).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 143,
+   "kind": "body",
+   "vi": "- [b] Không biết về sự việc: là không biết về sự việc của tội pārājika, của tội saṅghādisesa, ... của bảy nhóm tội. Không biết về duyên khởi: là không biết các tội đã được quy định ở đâu. Không biết về sự quy định: là không biết sự quy định ban đầu của mỗi điều học. Không biết về sự quy định thêm: là không biết sự quy định thêm về sau. Không biết về phương thức của lối trình bày mạch lạc: là không biết sự việc theo phương thức liên hệ đến lời nói và liên hệ đến sự xác định (Sđd.).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 144,
+   "kind": "heading",
+   "vi": "TRANG 61:",
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 145,
+   "kind": "body",
+   "vi": "- [a] Năm loại mầm giống: Đã được thấy ở điều học pācittiya 11 của tỳ khưu (Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu tập 2, TTPV 02, trang 109).",
+   "italic": [
+    "pācittiya",
+    "Pācittiyapāḷi Bhikkhuvibhaṅga - Phân Tích Giới Tỳ Khưu"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 146,
+   "kind": "body",
+   "vi": "- [b] Năm cách làm thành được phép đối với Sa-môn: Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương V, trang 15.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 147,
+   "kind": "body",
+   "vi": "- [c] Năm cách làm cho trong sạch: tương tợ với năm cách đọc tụng giới bổn Pātimokkha (Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương II, trang 271).",
+   "italic": [
+    "Pātimokkha",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 148,
+   "kind": "heading",
+   "vi": "TRANG 65:",
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 149,
+   "kind": "body",
+   "vi": "- [a] Ba nhóm sáu này đã được trình bày chi tiết ở Parivāra - Tập Yếu tập 1, TTPV 08, trang 317.",
+   "italic": [
+    "Parivāra - Tập Yếu"
+   ],
+   "pdf_page": 369,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 150,
+   "kind": "body",
+   "vi": "- [b] Sáu sự thực hành đúng đắn: Ngài Buddhaghosa đề cập đến sáu điều học có câu ‘ayaṃ tattha sāmīci’ với ý nghĩa là: ‘Đây là điều đúng đắn trong trường hợp ấy,’ tức là nói đến các điều học saṅghādisesa 13, nissaggiya pācittiya 10, 22, pācittiya 34, 71, 84 (VinA. vii, 1339).",
+   "italic": [
+    "ayaṃ tattha sāmīci",
+    "saṅghādisesa",
+    "nissaggiya pācittiya",
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 151,
+   "kind": "body",
+   "vi": "- [c] Gồm năm điều học pācittiya của tỳ khưu đã được trình bày ở phần Nhóm Năm liên quan đến việc cắt bớt vật làm quá kích thước là chân giường, tọa cụ, y đắp ghẻ, y tắm mưa, y có kích thước y của đức Thiện Thệ, thêm vào điều học pācittiya của tỳ khưu ni về việc may y choàng tắm quá kích thước là sáu (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 152,
+   "kind": "body",
+   "vi": "- [d] Sáu biểu hiện là: vô liêm sỉ, không có trí tuệ, bản chất xấu xa, lầm tưởng là được phép trong điều không được phép, lầm tưởng là không được phép trong điều được phép, lầm lẫn về sự ghi nhớ (Sđd. 1339-1340).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 153,
+   "kind": "body",
+   "vi": "- [e] Sáu điều lợi ích cho vị rành rẽ về Luật: gồm năm điều đã được giải thích trước đây ở trang 63 thêm vào điều thứ sáu là ‘Lễ Uposatha là phần trách nhiệm của vị ấy’ (Sđd. 1340).",
+   "italic": [
+    "Uposatha",
+    "Sđd"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 154,
+   "kind": "body",
+   "vi": "- [f] Sáu điều tối đa: Ngài Buddhaghosa nói về các điều học có từ ‘paramaṃ’ (tối đa) như là dasāhaparamaṃ, māsaparamaṃ, santaruttaraparamaṃ, v.v... và nêu rõ trong hai bộ giới bổn có tất cả là 14 giới. Sáu giới đầu lập thành một nhóm sáu, sáu giới kế tiếp là nhóm sáu thứ nhì, còn hai điều học thì sau khi bớt đi một điều học của mỗi một nhóm rồi thêm vào một điều học để lập thành hai nhóm sáu khác nữa (Sđd.).",
+   "italic": [
+    "paramaṃ",
+    "dasāhaparamaṃ, māsaparamaṃ, santaruttaraparamaṃ",
+    "Sđd"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 155,
+   "kind": "body",
+   "vi": "- [g] Có thể xa lìa (một trong) ba y sáu đêm: Câu này được trích dẫn từ điều nissaggiya pācittiya 29 về vị tỳ khưu có thể để y ở trong làng tối đa là sáu đêm khi ngụ ở trong khu rừng được xác định là có sự nguy hiểm, có sự kinh hoàng (ND).",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 156,
+   "kind": "body",
+   "vi": "- [h] Sáu loại y được đức Phật cho phép: loại bằng sợi lanh, loại bằng bông vải, loại bằng tơ lụa, loại bằng sợi len, loại bằng gai thô, loại bằng chỉ bố (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, trang 181).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 157,
+   "kind": "body",
+   "vi": "- [i] Sáu loại thuốc nhuộm được đức Phật cho phép: thuốc nhuộm làm từ rễ cây, thuốc nhuộm từ thân cây, thuốc nhuộm từ vỏ cây, thuốc nhuộm từ lá cây, thuốc nhuộm từ bông hoa, thuốc nhuộm từ trái cây (Sđd. 189).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 158,
+   "kind": "body",
+   "vi": "- [j] Sáu loại hành sự: gồm có hành sự khiển trách, hành sự chỉ dạy, hành sự xua đuổi, hành sự hòa giải, thứ năm là hành sự án treo vì không nhìn nhận tội và hành sự án treo trong việc không sửa chữa lỗi được gom thành một, và thứ sáu là hành sự án treo vì không chịu từ bỏ tà kiến ác (VinA. vii, 1340).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 159,
+   "kind": "body",
+   "vi": "- [k] Sáu nguyên nhân tranh cãi: đã được trình bày chi tiết ở Parivāra - Tập Yếu tập 1, TTPV 08, trang 319.",
+   "italic": [
+    "Parivāra - Tập Yếu"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 160,
+   "kind": "body",
+   "vi": "- [l] Sáu nguyên nhân khiển trách: đã được trình bày chi tiết ở Parivāra - Tập Yếu tập 1, TTPV 08, trang 321.",
+   "italic": [
+    "Parivāra - Tập Yếu"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 161,
+   "kind": "body",
+   "vi": "- [m] Chiều dài sáu gang tay theo gang tay của đức Thiện Thệ: đã được trích dẫn từ điều học pācittiya 91 về chiều dài y tắm mưa của các tỳ khưu (ND).",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 162,
+   "kind": "body",
+   "vi": "- [n] Chiều rộng sáu gang tay: đã được trích dẫn từ điều học pācittiya 92 về chiều rộng của y đức Thiện Thệ (ND).",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 163,
+   "kind": "body",
+   "vi": "- [o] Sáu trường hợp đình chỉ nương nhờ ở thầy dạy học: Xem Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 157.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 164,
+   "kind": "body",
+   "vi": "- [p] Sáu điều quy định thêm trong việc tắm được ghi lại ở điều học pācittiya 57 của tỳ khưu: “‘Một tháng rưỡi còn lại của mùa nóng’ và tháng đầu tiên của mùa mưa như vậy là hai tháng rưỡi là lúc trời nóng nực, là lúc trời oi bức, trường hợp bị bệnh, trường hợp có công việc, trường hợp đi đường xa, trường hợp mưa gió” (VinA. vii, 1340).",
+   "italic": [
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 370,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 165,
+   "kind": "body",
+   "vi": "- [q] Sáu trường hợp cầm lấy và sáu trường hợp mang theo: Hai nhóm sáu này được đề cập chi tiết ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VII, các trang 119 và 121.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 166,
+   "kind": "heading",
+   "vi": "TRANG 69:",
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 167,
+   "kind": "body",
+   "vi": "- [a] Bảy sự thực hành đúng đắn: gồm nhóm sáu đã được trình bày ở trên và thêm vào câu ‘ayaṃ tattha sāmīci’ thứ bảy được thấy ở phần tổng kết giới saṅghādisesa của tỳ khưu ni (VinA. vii, 1340).",
+   "italic": [
+    "ayaṃ tattha sāmīci",
+    "saṅghādisesa",
+    "VinA. vii"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 168,
+   "kind": "body",
+   "vi": "- [b] Bảy việc phán xử theo tội đã được thừa nhận không đúng Pháp và đúng Pháp: Xem Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, các trang 359-361.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 169,
+   "kind": "body",
+   "vi": "- [c] Không phạm tội để đi với việc cần phải làm trong bảy ngày liên quan đến bảy hạng người: là tỳ khưu, tỳ khưu ni, cô ni tu tập sự, sa di, sa di ni, mẹ, và cha. Xem Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương III, trang 369.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 170,
+   "kind": "body",
+   "vi": "- [d] Bảy điều lợi ích cho vị rành rẽ về Luật: gồm năm điều đã được giải thích trước đây ở trang 63 thêm vào hai chi tiết: ‘lễ Uposatha và lễ Pavāraṇā là phần trách nhiệm của vị ấy’ (VinA. vii, 1341).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "VinA. vii"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 171,
+   "kind": "body",
+   "vi": "- [e] Xem điều học nissaggiya pācittiya 29 (ND).",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 172,
+   "kind": "body",
+   "vi": "- [f] Bảy loại hành sự: là hành sự khiển trách, hành sự chỉ dạy, hành sự xua đuổi, hành sự hòa giải, hành sự án treo vì không nhìn nhận tội, hành sự án treo trong việc không sửa chữa lỗi, và thứ bảy là hành sự án treo vì không chịu từ bỏ tà kiến ác (ND).",
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 173,
+   "kind": "body",
+   "vi": "- [g] Bảy loại hạt chưa xay: là lúa gạo sāli, lúa gạo, lúa mạch, lúa mì, kê, đậu, hạt kudrūsaka (bắp?) được đề cập ở điều pācittiya 7 của tỳ khưu ni (ND).",
+   "italic": [
+    "sāli",
+    "kudrūsaka",
+    "pācittiya"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 174,
+   "kind": "body",
+   "vi": "- [h] Chiều rộng là bảy (gang) ở bên trong: Được trích dẫn từ điều học saṅghādisesa 6 về việc xây dựng cốc liêu của tỳ khưu (ND).",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 175,
+   "kind": "body",
+   "vi": "- [i] Bảy điều quy định thêm về bữa ăn dâng theo nhóm: Xem điều học pācittiya 32 của tỳ khưu (ND).",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 176,
+   "kind": "body",
+   "vi": "- [j] Sau khi thọ lãnh các loại dược phẩm, nên được thọ dụng với sự cất giữ tối đa là bảy ngày: Xem điều nissaggiya pācittiya 23 của tỳ khưu.",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 177,
+   "kind": "body",
+   "vi": "- [k] Bảy trường hợp cầm lấy và bảy trường hợp mang theo: Hai nhóm bảy này được đề cập chi tiết ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VII, các trang 115-119.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 178,
+   "kind": "body",
+   "vi": "- [l] Tội của vị tỳ khưu không cần phải được nhìn nhận: Nhóm bảy này và hai nhóm bảy kế được đề cập chi tiết ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương IX, các trang 267-271.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 179,
+   "kind": "heading",
+   "vi": "TRANG 75:",
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 180,
+   "kind": "body",
+   "vi": "- [a] Vị nhận thức được tám điều lợi ích không nên phạt án treo vị tỳ khưu ấy trong việc không nhìn nhận tội: được đề cập ở Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương X, các trang 329-331.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 181,
+   "kind": "body",
+   "vi": "- [b] Vị nhận thức được tám điều lợi ích nên sám hối tội ấy vì niềm tin của các vị khác: Xem Sđd. các trang 331-333.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 182,
+   "kind": "body",
+   "vi": "- [c] Tám tội vi phạm khi được nhắc nhở cho đến lần thứ ba: là các tội saṅghādisesa 10, 11, 12, 13 của tỳ khưu và 7, 8, 9, 10 của tỳ khưu ni (VinA. vii, 1341).",
+   "italic": [
+    "saṅghādisesa",
+    "VinA. vii"
+   ],
+   "pdf_page": 371,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 183,
+   "kind": "body",
+   "vi": "- [d] Vị làm hư hỏng các gia đình với tám biểu hiện: là với bông hoa, hoặc với trái cây, hoặc với bột tắm, hoặc với đất sét, hoặc với gỗ chà răng, hoặc với tre, hoặc bằng cách thức chữa bệnh, hoặc bằng cách đi bộ đưa tin (Sđd.). Xem điều học saṅghādisesa 13 của tỳ khưu.",
+   "italic": [
+    "Sđd",
+    "saṅghādisesa"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 184,
+   "kind": "body",
+   "vi": "- [e] Tám tiêu đề về việc phát sanh y: (Thí chủ) dâng trong ranh giới, dâng theo sự thỏa thuận, dâng theo sự thông báo về vật thực, dâng đến hội chúng, dâng đến cả hai hội chúng (tỳ khưu và tỳ khưu ni), dâng đến hội chúng đã sống qua mùa (an cư) mưa, dâng sau khi đã thông báo, dâng đến cá nhân (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, trang 233).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 185,
+   "kind": "body",
+   "vi": "- [f] Tám tiêu đề về việc hết hiệu lực của Kaṭhina: Do sự ra đi, do y được hoàn tất, do tự mình dứt khoát, do bị mất, do nghe được tin, do sự tan vỡ của niềm mong mỏi, do sự vượt qua ranh giới, do sự hết hiệu lực cùng một lúc (Sđd., chương VII, trang 115).",
+   "italic": [
+    "Kaṭhina",
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 186,
+   "kind": "body",
+   "vi": "- [g] Tám loại thức uống: nước xoài, nước mận, nước chuối hột, nước chuối không hột, nước mật ong, nước nho, nước ngó sen, nước dâu (Sđd., chương VI, trang 97)",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 187,
+   "kind": "body",
+   "vi": "- [h] Devadatta bị ám ảnh bởi tám điều không đúng Chánh Pháp: là lợi lộc, không lợi lộc, danh vọng, không danh vọng, sự trọng vọng, sự không trọng vọng, ước muốn xấu xa, bạn bè xấu xa (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VII, trang 315).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 188,
+   "kind": "body",
+   "vi": "- [i] Tám Trọng Pháp của tỳ khưu ni: Xem chi tiết ở Sđd., chương X, các trang 473-475.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 189,
+   "kind": "body",
+   "vi": "- [j] Lời nói dối có tám chi phần: Xem chi tiết ở điều học pācittiya thứ nhất của tỳ khưu.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 190,
+   "kind": "body",
+   "vi": "- [k] Tám chi phần của người sứ giả: là người lắng nghe, là người làm cho (kẻ khác) lắng nghe, là người hướng dẫn, là người hiểu rộng, là người có sự nhận thức, là người làm cho (kẻ khác) có sự nhận thức, là người rành rẽ về việc có lợi ích hoặc không có lợi ích, không phải là người gây nên các sự tranh cãi (Sđd., chương VII, trang 313).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 191,
+   "kind": "body",
+   "vi": "- [l] Tám pháp kỳ diệu phi thường về biển cả: Xem chi tiết ở Sđd., chương IX, các trang 427-431.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 192,
+   "kind": "body",
+   "vi": "- [m] Tám pháp kỳ diệu phi thường trong Pháp và Luật này: Xem chi tiết ở Sđd., chương IX, các trang 431-435.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 193,
+   "kind": "body",
+   "vi": "- [n] Tám vật không phải là đồ thừa và tám vật là đồ thừa: được đề cập ở điều học pācittiya 35 của tỳ khưu, phần định nghĩa từ.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 194,
+   "kind": "body",
+   "vi": "- [o] Khi rạng đông vào ngày thứ tám thì phạm vào nissaggiya: liên quan đến điều học nissaggiya pācittiya 23 về năm loại dược phẩm.",
+   "italic": [
+    "nissaggiya",
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 195,
+   "kind": "body",
+   "vi": "- [p] Điều học pārājika thứ tám của tỳ khưu ni đề cập đến tám hành động của vị tỳ khưu ni nhiễm dục vọng đối với người nam là sự nắm lấy cánh tay (của người nam), sự nắm lại lấy chéo áo choàng, đứng chung, trò chuyện, đi đến nơi hẹn hò, thích thú sự viếng thăm của người nam, đi vào nơi che khuất, kề sát cơ thể nhằm mục đích xúc chạm cơ thể. Vị tỳ khưu ni làm đủ tám hành động này phạm pārājika, nên bị trục xuất.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 196,
+   "kind": "body",
+   "vi": "- [q] Sự tu lên bậc trên có tám lời thông báo: Đề cập đến sự tu lên bậc trên của tỳ khưu ni ở cả hai hội chúng tỳ khưu ni và tỳ khưu.",
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 197,
+   "kind": "body",
+   "vi": "- [r] Chỗ ngồi nên dành cho tám (vị ni thâm niên): Được đề cập ở Sđd., chương X, trang 521.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 372,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 198,
+   "kind": "body",
+   "vi": "- [s] Vị nữ cư sĩ thỉnh cầu tám điều ước muốn: Vị này là nữ cư sĩ Visākhā (VinA. vii, 1342). Bà đã thỉnh cầu đức Phật để dâng vải choàng (tắm) mưa đến hội chúng, dâng thức ăn dành cho vị đi đến, dâng thức ăn dành cho vị ra đi, dâng thức ăn dành cho vị bị bệnh, dâng thức ăn dành cho vị chăm sóc bệnh, dâng dược phẩm dành cho vị bị bệnh, dâng cháo hàng ngày, dâng vải choàng tắm đến hội chúng tỳ khưu ni đến trọn đời (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, các trang 199-201).",
+   "italic": [
+    "VinA. vii",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 199,
+   "kind": "body",
+   "vi": "- [t] Tám yếu tố của vị tỳ khưu nên được chỉ định là vị giáo giới tỳ khưu ni: được đề cập chi tiết ở điều học pācittiya 21 của tỳ khưu.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 200,
+   "kind": "body",
+   "vi": "- [u] Tám điều lợi ích cho vị rành rẽ về Luật: gồm năm điều đã được giải thích trước đây ở trang 63 thêm vào ba chi tiết là: ‘lễ Uposatha, lễ Pavāraṇā, và hành sự của hội chúng là phần trách nhiệm của vị ấy” (VinA. vii, 1342).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "VinA. vii"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 201,
+   "kind": "body",
+   "vi": "- [v] Vị tỳ khưu đã được thực hiện hành sự theo tội của vị ấy nên thực hành nghiêm chỉnh trong tám pháp: không nên đình chỉ lễ Uposatha, (hoặc) không nên đình chỉ lễ Pavāraṇā của vị tỳ khưu trong sạch, không nên sai bảo, không nên cáo tội, không nên bảo tránh lối đi, không nên quở trách, không nên nhắc nhở (vị tỳ khưu trong sạch), không nên tạo bè phái với các tỳ khưu (Sđd.).",
+   "italic": [
+    "Uposatha",
+    "Pavāraṇā",
+    "Sđd"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 202,
+   "kind": "heading",
+   "vi": "TRANG 77:",
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 203,
+   "kind": "body",
+   "vi": "- [a] Chín sự việc gây nóng giận và chín cách đối trị sự nóng giận được đề cập đến ở Dīghanikāya - Kinh Trường Bộ III, Saṅgītisuttaṃ - Kinh Phúng Tụng; và ở Aṅguttaranikāya - Kinh Tăng Chi III, Pháp 9 chi.",
+   "italic": [
+    "Dīghanikāya",
+    "Kinh Trường Bộ",
+    "Saṅgītisuttaṃ -",
+    "Aṅguttaranikāya",
+    "Kinh Tăng Chi"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 204,
+   "kind": "body",
+   "vi": "- [b] Chín sự việc đã được rèn luyện: sự hạn chế, kềm chế, tự chế, chặt đứt sự tiếp nối với chín sự việc gây nóng giận (VinA. vii, 1342).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 205,
+   "kind": "body",
+   "vi": "- [c] Chín trường hợp bị phạm tội ngay lúc vừa mới vi phạm: là chín tội saṅghādisesa từ 1 đến 9 của tỳ khưu.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 206,
+   "kind": "body",
+   "vi": "- [d] Hội chúng bị chia rẽ với chín (vị tỳ khưu): là câu trả lời của đức Phật cho đại đức Upāli về việc chia rẽ hội chúng (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VII, trang 321)",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 207,
+   "kind": "body",
+   "vi": "- [e] Chín vật thực hảo hạng: đã được đề cập đến ở điều học pācittiya 39 của tỳ khưu là bơ lỏng, bơ đặc, dầu ăn, mật ong, đường mía, cá, thịt, sữa tươi, và sữa đông.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 208,
+   "kind": "body",
+   "vi": "- [f] Chín cách đọc tụng giới bổn: tức là năm cách áp dụng cho tỳ khưu và bốn cách áp dụng cho tỳ khưu ni (ND).",
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 209,
+   "kind": "body",
+   "vi": "- [g] Chín pháp là gốc của tham ái: Ngài Buddhaghosa giải thích như sau: ‘Tầm cầu do duyên tham ái, đạt được do duyên tìm cầu, quyết định do duyên đạt được, tham dục do duyên quyết định, vướng mắc do duyên tham dục, nắm giữ do duyên vướng mắc, bỏn xẻn do duyên nắm giữ, bảo vệ do duyên bỏn xẻn, do duyên bảo vệ có các sự tranh chấp bằng cách cầm gậy, cầm kiếm, cãi cọ, tranh luận, tranh cãi, nói ác độc, nói dối (VinA. vii, 1342-1343). Xem Dīghanikāya - Kinh Trường Bộ II; Mahānidānasuttaṃ - Kinh Đại Duyên.",
+   "italic": [
+    "VinA. vii",
+    "Dīghanikāya - Kinh Trường Bộ",
+    "; Mahānidānasuttaṃ -"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 210,
+   "kind": "body",
+   "vi": "- [h] Chín cách ngã mạn: là so sánh hơn, bằng, và thua theo chín cách.",
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 211,
+   "kind": "body",
+   "vi": "- [i] Chín loại y được chú nguyện để dùng riêng: là ba y, và sáu loại y khác nữa là vải choàng tắm mưa, vật lót ngồi, tấm trải nằm, y đắp ghẻ, khăn lau mặt, miếng vải phụ tùng (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, trang 209).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 373,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 212,
+   "kind": "body",
+   "vi": "- [j] Chín loại y không được chú nguyện để dùng chung: Do đã được chú nguyện để dùng riêng vào thời kỳ thích hợp thì không nên chú nguyện để dùng chung (VinA. vii, 1343).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 213,
+   "kind": "body",
+   "vi": "- [k] Chiều dài chín gang tay theo gang tay của đức Thiện Thệ: Câu này được trích dẫn từ điều học pācittiya 92 về chiều dài y của đức Thiện Thệ (ND).",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 214,
+   "kind": "body",
+   "vi": "- [l] Chín sự bố thí sai pháp: Ngài Buddhaghosa giải thích là: ‘Vật đã được khẳng định là dâng cho hội chúng, lại thuyết phục dâng cho hội chúng khác hoặc bảo tháp, hoặc cá nhân; vật đã được khẳng định là dâng đến bảo tháp, lại thuyết phục dâng đến bảo tháp khác, hoặc hội chúng, hoặc cá nhân; vật đã được khẳng định là dâng cho cá nhân, lại thuyết phục dâng cho cá nhân khác, hoặc hội chúng, hoặc bảo tháp’ (Sđd.). Vấn đề này được đề cập ở điều học pācittiya 82 của tỳ khưu. Chín sự thọ lãnh sai pháp và chín sự thọ dụng sai pháp là có liên quan đến chín sự bố thí sai pháp này. - Ba sự bố thí đúng pháp: là dâng đến hội chúng vật được dành cho hội chúng, dâng đến bảo tháp vật được dành cho bảo tháp, dâng đến cá nhân vật được dành cho cá nhân. Về sự thọ lãnh và thọ dụng đúng pháp là sự thọ lãnh và sự thọ dụng của các vật này (Sđd.).",
+   "italic": [
+    "Sđd",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 215,
+   "kind": "body",
+   "vi": "- [m] Chín nhận thức sai pháp và chín nhận thức đúng pháp: được đề cập ở Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, các trang 333-337.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 216,
+   "kind": "body",
+   "vi": "- [n] Hai nhóm chín về hành sự sai pháp và hai nhóm chín về hành sự đúng pháp: được đề cập ở điều pācittiya 21 của tỳ khưu (VinA. vii, 1343).",
+   "italic": [
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 217,
+   "kind": "body",
+   "vi": "- [o] Mười tà kiến căn bản: là không có bố thí, không có lễ hy sinh, không có tế tự, không có quả dị thục các nghiệp thiện ác, không có đời này, không có đời khác, không có mẹ, không có cha, không có loại hóa sanh, ở đời không có những vị Sa-môn, những vị Bà-la-môn chánh hướng, chánh hạnh, đã tự mình chứng tri giác ngộ đời này đời khác và truyền dạy lại (Dīghanikāya - Kinh Trường Bộ I, Sāmaññaphalasuttaṃ - Kinh Sa-môn Quả, lời dịch của H.T. Minh Châu).",
+   "italic": [
+    "Dīghanikāya - Kinh Trường Bộ",
+    ", Sāmaññaphalasuttaṃ - Kinh Sa-môn Quả"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 218,
+   "kind": "body",
+   "vi": "- [p] Mười chánh kiến căn bản: được hiểu đối nghịch lại (VinA. vii, 1343).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 219,
+   "kind": "body",
+   "vi": "- [q] Mười hữu biên kiến: (Có phải) thế giới là vĩnh viễn? (Có phải) thế giới là không vĩnh viễn? (Có phải) thế giới là hữu biên? (Có phải) thế giới là vô biên? (Có phải) mạng sống và thân thể là chung? (Có phải) mạng sống và thân thể là khác biệt? Như Lai còn tồn tại sau khi chết? Như Lai không còn tồn tại sau khi chết? Như Lai còn và không còn tồn tại sau chết? Như Lai không phải còn tồn tại và cũng không phải không tồn tại sau khi chết? (Aṅguttaranikāya - Kinh Tăng Chi, pháp 10 chi, phẩm Upāli).",
+   "italic": [
+    "Aṅguttaranikāya - Kinh Tăng Chi"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 220,
+   "kind": "body",
+   "vi": "- [r] Mười sự sai trái: là tà kiến, tà tư duy, tà ngữ, ... tà trí, tà giải thoát. Mười sự chân chánh có ý nghĩa đối nghịch lại (VinA. vii, 1343).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 221,
+   "kind": "body",
+   "vi": "- [s] Mười đường lối của nghiệp bất thiện: Thân có ba nghiệp: sát sanh, trộm cắp, tà dâm, khẩu có bốn, ý có ba. Mười đường lối của nghiệp thiện có ý nghĩa đối nghịch lại.",
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 222,
+   "kind": "body",
+   "vi": "- [t] Mười cách phân phát thẻ sai pháp và mười cách phân phát thẻ đúng pháp được đề cập ở Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 363.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 223,
+   "kind": "body",
+   "vi": "- [u] Mười điều học của các sa di: được đề cập ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 209.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 224,
+   "kind": "body",
+   "vi": "- [v] Vị sa di có mười yếu tố nên bị trục xuất: được đề cập ở Sđd., trang 213.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 374,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 225,
+   "kind": "heading",
+   "vi": "TRANG 81:",
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 226,
+   "kind": "body",
+   "vi": "- [a] Mười điều lợi ích về việc quy định điều học: Xem ở điều học Pārājika thứ nhất, Pārājikapāḷi - Phân Tích Giới Tỳ Khưu, TTPV 01, trang 49.",
+   "italic": [
+    "Pārājika",
+    "Pārājikapāḷi - Phân Tích Giới Tỳ Khưu"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 227,
+   "kind": "body",
+   "vi": "- [b] Mười điều nguy hiểm trong việc đi vào hậu cung của đức vua: Xem ở điều học pācittiya 83 của tỳ khưu.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 228,
+   "kind": "body",
+   "vi": "- [c] Mười vật bố thí: cơm, nước, vải, xe cộ, tràng hoa, vật thơm, vật thoa, chỗ nằm, chỗ trú ngụ, đèn (VinA. vii, 1344).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 229,
+   "kind": "body",
+   "vi": "- [d] Mười loại báu vật: là ngọc trai, ngọc ma-ni, ngọc bích, vỏ sò, đá quý, san hô, bạc, vàng, ngọc ru-by, ngọc mắt mèo (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương IX, trang 431).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 230,
+   "kind": "body",
+   "vi": "- [e] Mười loại vải paṃsukūla: loại ở bãi tha ma, bỏ ở ngoài cửa tiệm, bị chuột gặm, bị mối nhấm, bị lửa cháy, loại bị bò nhai, bị dê nhai, y nơi bảo tháp, loại thuộc về lễ đăng quang (của đức vua), vải dành cho tôi tớ (VinA. vii, 1344). Mười loại vải paṃsukūla này đã được trình bày cũng trong tập này ở trang 51.",
+   "italic": [
+    "paṃsukūla",
+    "VinA. vii",
+    "paṃsukūla"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 231,
+   "kind": "body",
+   "vi": "- [f] Mười loại y: gồm có chín loại y đã được kể ở phần nhóm chín thêm vào vải choàng tắm hay áo lót của tỳ khưu ni là mười (VinA. vii, 1344).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 232,
+   "kind": "body",
+   "vi": "- [g] Y phụ trội được cất giữ tối đa mười ngày: Xem điều học nissaggiya pācittiya thứ nhất của tỳ khưu.",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 233,
+   "kind": "body",
+   "vi": "- [h] Mười loại tinh dịch: Xem điều học saṅghādisesa thứ nhất của tỳ khưu.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 234,
+   "kind": "body",
+   "vi": "- [i] Mười hạng người nữ và mười hạng vợ: Xem điều học saṅghādisesa 5 của tỳ khưu.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 235,
+   "kind": "body",
+   "vi": "- [j] Mười sự việc được công bố ở thành Vesālī: Được phép cất giữ muối trong ống sừng, được phép ăn khi bóng mặt trời đã hai ngón tay, được phép đi vào làng rồi ăn thêm lần nữa, được phép hành Uposatha riêng rẽ, được phép hành sự không đủ tỳ khưu, được phép thực hành theo tập quán, được phép uống sữa chua lúc quá ngọ, được phép uống nước trái cây lên men, được phép sử dụng tọa cụ không có viền quanh, được phép tích trữ vàng bạc (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương XII).",
+   "italic": [
+    "Uposatha",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 236,
+   "kind": "body",
+   "vi": "- [k] Mười hạng người không nên đảnh lễ: Được đề cập ở Sđd., chương VI, trang 179.",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 237,
+   "kind": "body",
+   "vi": "- [l] Mười sự việc của sự mắng nhiếc: Được đề cập ở điều học pācittiya 2 của tỳ khưu.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 238,
+   "kind": "body",
+   "vi": "- [m] Vị tạo ra sự đâm thọc theo mười biểu hiện: Được đề cập ở điều học pācittiya 3 của tỳ khưu.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 239,
+   "kind": "body",
+   "vi": "- [n] Mười loại sàng tọa: giường ghế, gối, nệm, tấm lót nền, vải phủ giường ghế, thảm trải nền, tấm da thú, tấm lót ngồi, thảm cỏ, thảm lá (VinA. vii, 1344).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 240,
+   "kind": "body",
+   "vi": "- [o] Họ đã yêu cầu mười điều ước muốn: là tám điều ước muốn do bà Visākhā thỉnh cầu, một điều do đức vua Suddhodana yêu cầu về việc xuất gia phải có phép của cha mẹ, và một do thầy thuốc Jīvaka xin đức Phật cho phép các tỳ khưu được phép nhận y của gia chủ cúng dường (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 241,
+   "kind": "body",
+   "vi": "- [p] Mười điều lợi ích của cháo: Xem Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 45.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 242,
+   "kind": "body",
+   "vi": "- [q] Mười loại thịt không được phép: là thịt người, thịt voi, thịt ngựa, thịt chó, thịt rắn, thịt sư tử, thịt hổ, thịt beo, thịt gấu, thịt chó sói (Sđd., các trang 39-43).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 375,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 243,
+   "kind": "body",
+   "vi": "- [r] Ở điều này và điều kế, có sự lầm lẫn vì tỳ khưu ni phải là ‘mười hai năm’ thâm niên mới có thể tiếp độ đệ tử, còn trường hợp ‘mười năm’ là dành cho tỳ khưu (ND).",
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 244,
+   "kind": "heading",
+   "vi": "TRANG 83:",
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 245,
+   "kind": "body",
+   "vi": "- [a] Mười một hạng người trên là: kẻ vô căn, kẻ trộm tướng mạo (tỳ khưu), kẻ bỏ theo ngoại đạo, loài thú, kẻ giết mẹ, kẻ giết cha, kẻ giết A-la-hán, kẻ làm nhơ tỳ khưu ni, kẻ chia rẽ hội chúng, kẻ làm (đức Phật) chảy máu, kẻ lưỡng căn, xem ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, các trang 213-221.",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 246,
+   "kind": "body",
+   "vi": "- [b] Mười một loại giày không được phép: là mười loại giày làm bằng vật quý giá: làm bằng vàng, bằng bạc, bằng ngọc ma-ni, bằng đá quý, bằng pha-lê, bằng đồng đỏ, bằng thủy tinh, bằng thiếc, bằng chì, bằng đồng thau, và loại giày làm bằng gỗ là mười một (VinA. vii, 1344).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 247,
+   "kind": "body",
+   "vi": "- [c] Mười một loại bình bát không được phép: là loại bình bát bằng đồng đỏ hay bằng gỗ và mười loại bình bát làm bằng vật quý giá (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 248,
+   "kind": "body",
+   "vi": "- [d] Mười một loại y không được phép: y toàn màu xanh, y toàn màu vàng, y toàn màu đỏ (máu), y toàn màu tím, y toàn màu đen, y toàn màu đỏ tía, y toàn màu hồng, y không cắt đường viền, y có đường viền rộng, y có đường viền vẽ bông hoa, y có đường viền vẽ hình rắn hổ mang (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, trang 225).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 249,
+   "kind": "body",
+   "vi": "- [e] Mười một tội vi phạm (khi được nhắc nhở) cho đến lần thứ ba: là tội pārājika 3 của tỳ khưu ni, 8 tội saṅghādisesa, tội pācittiya 68 về tỳ khưu Ariṭṭha, và tội pācittiya 36 của tỳ khưu ni Caṇḍakāḷī (VinA. vii, 1344).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "pācittiya",
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 250,
+   "kind": "body",
+   "vi": "- [f] Mười một pháp chướng ngại của tỳ khưu ni cần được hỏi: “Cô không phải là người không có hiện tướng (người nữ)? Cô không phải là người khiếm khuyết hiện tướng (người nữ)? Cô không phải là người không có kinh nguyệt? Cô không phải là người bị băng huyết? Cô không phải là người thường xuyên mang vải lót? Cô không phải là người bị rong kinh? Cô không phải là người bị dị căn? Cô không phải là người nữ vô căn? Cô không phải là người lại đực? Cô không phải là người tiêu tiểu chung một khiếu? Cô không phải là người nữ lưỡng căn?’ (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương X, trang 513).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 251,
+   "kind": "body",
+   "vi": "- [g] Mười một loại y được chú nguyện để dùng riêng là: ba y, y tắm mưa, tọa cụ, ngọa cụ, y đắp ghẻ, khăn lau mặt, y phụ thuộc, vải choàng tắm và áo lót của tỳ khưu ni (VinA. vii, 1345).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 252,
+   "kind": "body",
+   "vi": "- [h] Mười một loại y không được chú nguyện để dùng chung: Do đã được chú nguyện để dùng riêng trong thời kỳ thích hợp thì không nên chú nguyện để dùng chung (Sđd.).",
+   "italic": [
+    "Sđd."
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 253,
+   "kind": "body",
+   "vi": "- [i] Mười một loại hột nút được phép: là các hột nút được làm bằng xương, làm bằng ngà răng, làm bằng sừng, làm bằng sậy, làm bằng tre, làm bằng gỗ, làm bằng nhựa cây, làm bằng trái cây, làm bằng đồng, làm bằng vỏ sò, làm bằng chỉ sợi (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương V, trang 95).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 254,
+   "kind": "body",
+   "vi": "- [j] Mười một loại đất không được phép và mười một loại đất được phép: Ngài Buddhaghosa giải thích là được đề cập ở điều học pācittiya 10 (VinA. vii, 1345); tuy nhiên ở đây chỉ có hai loại đất được nêu ra là: đất màu mỡ và đất không màu mỡ.",
+   "italic": [
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 376,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 255,
+   "kind": "body",
+   "vi": "- [k] Mười một trường hợp đình chỉ việc nương nhờ: là năm đối với thầy tế độ, sáu đối với thầy dạy học (Sđd.).",
+   "italic": [
+    "Sđd."
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 256,
+   "kind": "body",
+   "vi": "- [l] Mười một hạng người không nên đảnh lễ: Thêm vị lõa thể là mười một. Mười hạng đã được trình bày ở nhóm mười (Sđd.).",
+   "italic": [
+    "Sđd."
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 257,
+   "kind": "body",
+   "vi": "- [m] Họ đã yêu cầu mười một điều ước muốn: Ngài Buddhaghosa giảng rằng điều ước muốn thứ mười một là của bà Mahāpajāpati Gotamī yêu cầu việc các tỳ khưu và tỳ khưu ni thực hành phận sự thích hợp là sự đảnh lễ, sự đứng dậy, sự chắp tay, (và) hành động thích hợp tính theo thâm niên (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương X, trang 479); nhưng điều này đã bị đức Phật từ chối (VinA. vii, 1345).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 258,
+   "kind": "body",
+   "vi": "- [n] Mười một sự sai trái của ranh giới: Được trình bày không liên tục ở phần thực hiện ranh giới bắt đầu với việc ấn định ranh giới quá nhỏ, v.v... (Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương II, trang 263).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 259,
+   "kind": "heading",
+   "vi": "TRANG 181:",
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 260,
+   "kind": "body",
+   "vi": "- Hư hỏng về sự vật: là y chưa được làm thành được phép (tức là chưa làm dấu y); hư hỏng về thời gian: là các thí chủ dâng y ngày hôm nay và hội chúng để đến ngày hôm sau mới giao cho vị tỳ khưu để làm thành tựu Kaṭhina; hư hỏng về việc làm: là đã được cắt vào ngày hôm ấy nhưng chưa được làm xong (VinA. vii, 1370).",
+   "italic": [
+    "Kaṭhina",
+    "VinA. vii"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 261,
+   "kind": "heading",
+   "vi": "TRANG 193:",
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 262,
+   "kind": "body",
+   "vi": "- [a] Theo lời giải thích của ngài Buddhaghosa: Hướng dẫn về Thắng Pháp là có khả năng hướng dẫn về sự phân biệt Danh Sắc, và hướng dẫn về Thắng Luật là hướng dẫn về toàn bộ Tạng Luật (VinA. v, 990).",
+   "italic": [
+    "VinA. v"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 263,
+   "kind": "body",
+   "vi": "- [b] Các điều học thuộc về phận sự căn bản tức là nói đến các phận sự trong bộ Luật Khandhaka – Hợp Phần gồm có Đại Phẩm và Tiểu Phẩm, còn các điều học thuộc về phần đầu của Phạm hạnh là các điều học đã được quy định ở hai giới bổn (Sđd.).",
+   "italic": [
+    "Khandhaka – Hợp Phần",
+    "Đại Phẩm",
+    "Tiểu Phẩm",
+    "Sđd."
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 264,
+   "kind": "body",
+   "vi": "- [c] Adhisīla: Tăng thượng giới là giới bổn Pātimokkha. Adhicitta: Tăng thượng tâm là sự tu tập các loại định hợp thế. Adhipaññā: Tăng thượng tuệ là sự tu tập (các tâm) Đạo Siêu Thế (Sđd.).",
+   "italic": [
+    "Adhisīla",
+    "Pātimokkha",
+    "Adhicitta",
+    "Adhipaññā",
+    "Sđd."
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 265,
+   "kind": "heading",
+   "vi": "TRANG 209:",
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 266,
+   "kind": "body",
+   "vi": "- Trình bày quan điểm bởi bốn năm vị: catūhi pañcahi diṭṭhī ti yathā catūhi pañcahi diṭṭhi āvikatā hoti, evaṃ āvikaroti. cattāro pañca janā ekato āpattiṃ desentī ti attho (VinA. vii, 1375) = ‘quan điểm bởi bốn năm vị’: quan điểm đã được trình bày bởi bốn năm vị như thế nào thì vị ấy trình bày như vậy; nghĩa là bốn năm vị sám hối tội chung một lượt.",
+   "italic": [
+    "catūhi pañcahi diṭṭhī",
+    "VinA. vii",
+    "quan điểm bởi bốn năm vị"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 267,
+   "kind": "heading",
+   "vi": "TRANG 267:",
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 268,
+   "kind": "body",
+   "vi": "- [a] Vi phạm không có ý thức, thoát tội có ý thức: Vi phạm không có sự cố ý gọi là vi phạm không có ý thức, còn trong khi sám hối là thoát tội có ý thức (VinA. vii, 1380).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 269,
+   "kind": "body",
+   "vi": "- [b] Vi phạm có ý thức, thoát tội không có ý thức: Vi phạm có ý thức là có sự cố ý trong khi vi phạm, còn thoát tội không có ý thức là thoát tội do cách dùng cỏ che lấp (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 377,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 270,
+   "kind": "body",
+   "vi": "- [c] Vi phạm với tâm thiện, thoát tội với tâm thiện: Vị nghĩ rằng: ‘Ta sẽ bố thí Pháp’ rồi dạy người chưa tu lên bậc trên đọc Pháp theo từng câu là vi phạm tội với tâm thiện. Rồi trong lúc sám hối có tâm hướng thượng nghĩ rằng: ‘Ta đang hành theo lời đức Phật dạy’ là thoát tội với tâm thiện (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 271,
+   "kind": "body",
+   "vi": "- [d] Thoát tội với tâm bất thiện: là có trạng thái bực bội khi sám hối (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 272,
+   "kind": "body",
+   "vi": "- [e] Thoát tội với tâm vô ký: Trường hợp sám hối trong khi bị ngái ngủ là thoát tội với tâm vô ký (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 273,
+   "kind": "body",
+   "vi": "- [f] Vi phạm với tâm vô ký: ví dụ như trường hợp bị ngái ngủ rồi vi phạm việc nằm chung chỗ ngụ với người nữ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 274,
+   "kind": "heading",
+   "vi": "TRANG 275:",
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 275,
+   "kind": "body",
+   "vi": "- [a] Tội vi phạm do thân: là tội sanh lên với nguồn sanh tội thứ tư là do thân và do ý, không do khẩu. Tội vi phạm do khẩu: là tội sanh lên với nguồn sanh tội thứ năm là sanh lên do khẩu và do ý, không do thân (Sđd.). Xem chi tiết ở Parivāra - Tập Yếu tập 1, TTPV 08, trang 331.",
+   "italic": [
+    "Sđd",
+    "Parivāra - Tập Yếu"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 276,
+   "kind": "body",
+   "vi": "- [b] Ba loại tội của vị đang che giấu: là tội pārājika thứ nhì đến vị tỳ khưu ni che giấu tội lỗi (của tỳ khưu ni khác), tội pācittiya 64 đến vị tỳ khưu che giấu tội xấu xa (của tỳ khưu khác), và tội dukkaṭa đến vị che giấu tội xấu xa của bản thân (VinA. vii, 1380).",
+   "italic": [
+    "pārājika",
+    "pācittiya",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 277,
+   "kind": "body",
+   "vi": "- [c] Năm tội do duyên xúc chạm: là tội pārājika thứ nhất của tỳ khưu ni, về phần của tỳ khưu là tội saṅghādisesa thứ nhì do việc xúc chạm thân thể, tội thullaccaya do việc thân chạm vào vật được gắn liền với thân, tội dukkaṭa do vật được ném ra chạm vào vật được gắn liền với thân, và tội pācittiya 52 do việc thọt lét bằng ngón tay (VinA. vii, 1380-1382).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "dukkaṭa",
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 278,
+   "kind": "body",
+   "vi": "- [d] Rạng đông ba loại tội: là các tội nissaggiya pācittiya do cất giữ các loại vật dụng vượt quá 1 đêm, 6 đêm, 7 ngày, 10 ngày, 1 tháng, tội saṅghādisesa 3 cho tỳ khưu ni cư ngụ riêng rẽ qua đêm, và tội dukkaṭa do che giấu tội (VinA. vii, 1381).",
+   "italic": [
+    "nissaggiya pācittiya",
+    "saṅghādisesa",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 279,
+   "kind": "body",
+   "vi": "- [e] Hai tội đến lần thứ ba: là loại tội vi phạm do việc không dứt bỏ khi được nhắc nhở đến lần thứ ba áp dụng cho hai hạng tỳ khưu và tỳ khưu ni nên được tính là hai (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 280,
+   "kind": "body",
+   "vi": "- [f] Một loại liên quan đến tám việc: là tội pārājika thứ tư đến vị tỳ khưu ni làm đầy đủ tám sự việc (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 281,
+   "kind": "body",
+   "vi": "- [g] Sự tổng hợp về tất cả là với một điều: Phần mở đầu của việc đọc tụng giới bổn Pātimokkha có đoạn: ‘yassa siyā āpatti, so āvikareyya’ nghĩa là ‘nếu vị nào có phạm tội, vị ấy nên bày tỏ’ (Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương II, trang 251). Với một lời đọc tụng này là sự tổng hợp về tất cả các điều học và toàn bộ giới bổn Pātimokkha (VinA. vii, 1381).",
+   "italic": [
+    "Pātimokkha",
+    "yassa siyā āpatti, so āvikareyya",
+    "Mahāvagga – Đại Phẩm",
+    "Pātimokkha",
+    "VinA. vii"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 282,
+   "kind": "body",
+   "vi": "- [h] Đối với Luật, có hai căn nguyên: là thân và khẩu (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 283,
+   "kind": "body",
+   "vi": "- [i] Hai loại tội nghiêm trọng: là tội pārājika và tội saṅghādisesa (Sđd.).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 284,
+   "kind": "body",
+   "vi": "- [j] Tội phạm xấu xa có hai sự che giấu: Vị tỳ khưu ni che giấu tội pārājika của vị tỳ khưu ni khác thì phạm tội pārājika thứ nhì, vị tỳ khưu che giấu tội saṅghādisesa của vị tỳ khưu khác thì phạm tội pācittiya 64 (Sđd.).",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "saṅghādisesa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 285,
+   "kind": "body",
+   "vi": "- [k] Bốn loại tội trong làng: Tỳ khưu hẹn với tỳ khưu ni hoặc với người nữ đi đường xa phạm dukkaṭa, khi bước vào vùng phụ cận của ngôi làng khác thì phạm tội pācittiya (xem điều học pācittiya 27, 67), vị tỳ khưu ni đi vào làng một mình có liên quan đến hai tội là tội thullaccaya và tội saṅghādisesa (xem điều học saṅghādisesa 3 của tỳ khưu ni).",
+   "italic": [
+    "dukkaṭa",
+    "pācittiya",
+    "pācittiya",
+    "thullaccaya",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "pdf_page": 378,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 286,
+   "kind": "body",
+   "vi": "- [l] Bốn loại tội do duyên vượt sông: Tỳ khưu hẹn với tỳ khưu ni đi chung thuyền phạm dukkaṭa (điều pācittiya 28), rồi lên chung thuyền thì phạm tội pācittiya, vị tỳ khưu ni vượt sang sông một mình có liên quan đến hai tội là thullaccaya và tội saṅghādisesa (điều saṅghādisesa 3 của tỳ khưu ni).",
+   "italic": [
+    "dukkaṭa",
+    "pācittiya",
+    "pācittiya",
+    "thullaccaya",
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 287,
+   "kind": "body",
+   "vi": "- [m] Tội liên quan đến mười loại thịt: Tội thullaccaya đến vị thọ dụng thịt người, tội dukkaṭa đối với vị thọ dụng chín loại thịt không được phép còn lại (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 39-43).",
+   "italic": [
+    "thullaccaya",
+    "dukkaṭa",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 288,
+   "kind": "body",
+   "vi": "- [n] Ban đêm, có hai tội liên quan đến khẩu: Vị tỳ khưu ni đứng chuyện trò với người nam trong bóng tối không đèn trong khoảng cách của tầm tay thì phạm tội pācittiya 11, trường hợp ở ngoài tầm tay thì phạm tội dukkaṭa (VinA. vii, 1381-1382).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 289,
+   "kind": "body",
+   "vi": "- [o] Ban ngày có hai tội liên quan đến khẩu: Vào ban ngày vị tỳ khưu ni đứng chuyện trò với người nam ở chỗ được che khuất trong khoảng cách của tầm tay thì phạm tội pācittiya 12, ngoài tầm tay phạm tội dukkaṭa (Sđd. 1382).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 290,
+   "kind": "body",
+   "vi": "- [p] Trong khi cho có ba tội: Vị tỳ khưu cho thuốc độc và đã hại chết người thì phạm tội pārājika, hại chết dạ-xoa và phi nhân thì phạm tội thullaccaya, hại chết thú vật thì phạm tội pācittiya (xem điều học pārājika thứ ba của tỳ khưu), hoặc cho y đến tỳ khưu ni thì phạm tội pācittiya 25 (Sđd.).",
+   "italic": [
+    "pārājika",
+    "thullaccaya",
+    "pācittiya",
+    "pārājika",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 291,
+   "kind": "body",
+   "vi": "- [q] Bốn tội về việc thọ nhận: Vị tỳ khưu chạm vào tay và tóc của người nữ phạm tội saṅghādisesa thứ nhì, đưa dương vật vào miệng có sự đụng chạm phạm tội pārājika thứ nhất, thọ lãnh y từ tay của vị tỳ khưu ni không phải là thân quyến phạm tội nissaggiya pācittiya 5, vị tỳ khưu ni nhiễm dục vọng thọ nhận vật thực từ tay của người nam nhiễm dục vọng (nhưng chưa thọ dụng) phạm tội thullaccaya (xem tội saṅghādisesa 5 của tỳ khưu ni).",
+   "italic": [
+    "saṅghādisesa",
+    "pārājika",
+    "nissaggiya pācittiya",
+    "thullaccaya",
+    "saṅghādisesa"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 292,
+   "kind": "body",
+   "vi": "- [r] Năm loại tội đưa đến việc sám hối: là các loại tội nhẹ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 293,
+   "kind": "body",
+   "vi": "- [s] Sáu loại tội có sự sửa chữa: là các tội còn lại sau khi trừ ra tội pārājika là loại tội không có sự sửa chữa (Sđd.).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 294,
+   "kind": "body",
+   "vi": "- [t] Một tội lúc sái thời có vị của lúa gạo: Là cháo chua có bỏ muối vào lúc sái thời (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 25).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 295,
+   "kind": "body",
+   "vi": "- [u] Một sự thỏa thuận với hành sự có lời đề nghị đến lần thứ tư: là hành sự chỉ định vị tỳ khưu làm vị giáo giới tỳ khưu ni (xem điều học pācittiya 21 của tỳ khưu).",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 296,
+   "kind": "heading",
+   "vi": "TRANG 277:",
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 297,
+   "kind": "body",
+   "vi": "- [a] Tội pārājika liên quan đến thân có hai: là tội pārājika về việc đôi lứa của tỳ khưu và tội pārājika về việc xúc chạm thân thể của tỳ khưu ni (VinA. vii, 1382).",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "pārājika",
+    "VinA. vii"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 298,
+   "kind": "body",
+   "vi": "- [b] Hai nền tảng của việc đồng cộng trú: Tự bản thân thực hiện việc không đồng cộng trú cho bản thân, hoặc là hội chúng hợp nhất phạt án treo vị ấy (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương X, trang 335).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 299,
+   "kind": "body",
+   "vi": "- [c] Sự đứt đêm là của hai hạng: là vị thực hành hành phạt parivāsa và vị thực hành hành phạt mānatta (VinA. vii, 1382).",
+   "italic": [
+    "parivāsa",
+    "mānatta",
+    "VinA. vii"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 300,
+   "kind": "body",
+   "vi": "- [d] Về việc hai lóng tay có hai điều: là tội pācittiya 5 về việc tỳ khưu ni làm sạch sẽ bằng nước sâu quá hai lóng tay và tội dukkaṭa về việc tỳ khưu để tóc dài (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 301,
+   "kind": "body",
+   "vi": "- [e] Sau khi đánh chính mình hai tội: Vị tỳ khưu ni tự đánh đấm chính mình rồi khóc lóc phạm tội pācittiya 20, tự đánh đấm chính mình mà không khóc phạm tội dukkaṭa (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 379,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 302,
+   "kind": "body",
+   "vi": "- [f] Hội chúng bị chia rẽ bởi hai cách: là chia rẽ bằng cách thực hiện hành sự hoặc là bằng cách phân phát thẻ biểu quyết (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 303,
+   "kind": "body",
+   "vi": "- [g] Hai loại tội vi phạm ngay tức thời: là được phân theo tỳ khưu và tỳ khưu ni (Sđd. 1383).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 304,
+   "kind": "body",
+   "vi": "- [h] Vì lời nói vi phạm ba tội pārājika: nói đến tội pārājika 2, 3, 4 của tỳ khưu ni là: che giấu tội, xu hướng theo vị bị phạt án treo, và liên quan tám sự việc. Tuy nhiên, Chú Giải Kurundī nói đến việc trộm cắp có sự bàn bạc, giết người, và khoe pháp thượng nhân (Sđd.).",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 305,
+   "kind": "body",
+   "vi": "- [i] Do lời nói ba tội được đề cập: Do việc nói lời thô tục, vị tỳ khưu có thể vi phạm ba tội là tội saṅghādisesa, thullaccaya, và tội dukkaṭa; xem điều học saṅghādisesa 3 của tỳ khưu. Cũng với ba tội trên ở điều học saṅghādisesa 5 của tỳ khưu về việc làm mai mối (Sđd.).",
+   "italic": [
+    "saṅghādisesa",
+    "thullaccaya",
+    "dukkaṭa",
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 306,
+   "kind": "body",
+   "vi": "- [j] Các hành sự có ba phần gộp chung lại: là việc tiến hành tuyên ngôn hành sự gồm ba phần: phần đầu với lời đề nghị, phần giữa với phần thông báo, và phần cuối là câu kết luận (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 307,
+   "kind": "body",
+   "vi": "- [k] Ba kẻ bị trục xuất được nói đến: là tỳ khưu ni Mettiyā (xem phần duyên khởi ở điều học saṅghādisesa 8 của tỳ khưu), kẻ vô căn được xuất gia ở nơi các tỳ khưu rồi đã làm điều nhơ nhớp (Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 213), và sa di Kantaka được nói đến ở điều học pācittiya 70 của tỳ khưu (VinA. vii, 1384).",
+   "italic": [
+    "saṅghādisesa",
+    "Mahāvagga – Đại Phẩm",
+    "pācittiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 308,
+   "kind": "body",
+   "vi": "- [l] Một tuyên ngôn cho ba người: là có thể tiến hành tuyên ngôn tu lên bậc trên cho hai hoặc ba vị một lượt (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 309,
+   "kind": "body",
+   "vi": "- [m] Năm do duyên đã quăng bỏ: Do việc đổ bỏ thuốc độc và đã hại chết người, hoặc dạ-xoa, hoặc loài thú phạm tội pārājika, hoặc tội thullaccaya, hoặc tội pācittiya (xem điều pārājika thứ ba của tỳ khưu), làm xuất ra tinh dịch liên quan tội saṅghādisesa thứ nhất, và việc đổ bỏ chất thải do tiêu tiểu lên cỏ xanh phạm tội dukkaṭa ở phần sekhiya (Sđd.).",
+   "italic": [
+    "pārājika",
+    "thullaccaya",
+    "pācittiya",
+    "pārājika",
+    "saṅghādisesa",
+    "dukkaṭa",
+    "sekhiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 310,
+   "kind": "body",
+   "vi": "- [n] Bốn nhóm chín được nói đến: là hai nhóm chín về hành sự sai pháp và đúng pháp ở điều học pācittiya 21 của tỳ khưu (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 311,
+   "kind": "body",
+   "vi": "- [o] Các vị thọ thực thóc lúa chưa xay đã vi phạm hai loại tội dukkaṭa và pācittiya được đề cập đến ở điều học pācittiya 7 của tỳ khưu ni (Sđd.).",
+   "italic": [
+    "dukkaṭa",
+    "pācittiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 312,
+   "kind": "heading",
+   "vi": "TRANG 279:",
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 313,
+   "kind": "body",
+   "vi": "- [a] Vi phạm năm tội pācittiya đồng một lượt: Vị tỳ khưu sau khi thọ lãnh năm loại dược phẩm rồi trộn chung vào trong vật chứa khác nhau hoặc trong cùng một vật chứa rồi để quá bảy ngày. Vị ấy phạm năm tội nissaggiya pācittiya khác sự vật đồng một lúc, không thể phân biệt tội nào trước tội nào sau (Sđd. 1385).",
+   "italic": [
+    "pācittiya",
+    "nissaggiya pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 314,
+   "kind": "body",
+   "vi": "- [b] Vi phạm chín tội pācittiya đồng một lượt: Vị tỳ khưu không bị bệnh sau khi yêu cầu chín loại vật thực hảo hạng trộn chung lại với nhau rồi thọ thực phạm chín tội pācittiya 39 (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 315,
+   "kind": "heading",
+   "vi": "TRANG 281:",
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 316,
+   "kind": "body",
+   "vi": "- [a] Ba loại tội vi phạm cho đến lần thứ ba: là ba loại tội được thành lập khi đã được hội chúng nhắc nhở đến lần thứ ba gồm có: tội pārājika 3 cho vị tỳ khưu ni xu hướng theo tỳ khưu tà kiến, tội saṅghādisesa 11 đến vị tỳ khưu ủng hộ việc chia rẽ hội chúng, tội pācittiya 68 đến vị tỳ khưu không dứt bỏ tà kiến (Sđd.).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 380,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 317,
+   "kind": "body",
+   "vi": "- [b] Sáu loại tội vi phạm do duyên phát biểu: nói về sáu trường hợp hư hỏng vì nguyên nhân nuôi mạng đã được đề cập trước đây ở trang 97: Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị có ước muốn xấu xa, bị thúc giục bởi ước muốn, rồi khoác lác về pháp thượng nhân không có không thực chứng, tội pārājika. Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị thực hành việc mai mối, tội saṅghādisesa. Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị nói rằng: ‘Vị (tỳ khưu) nào sống trong trú xá của đạo hữu, vị tỳ khưu ấy là bậc A-la-hán,’ tội thullaccaya. Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị tỳ khưu yêu cầu vật thực hảo hạng vì lợi ích của bản thân rồi thọ thực, tội pācittiya. Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị tỳ khưu ni yêu cầu vật thực hảo hạng vì lợi ích của bản thân rồi thọ thực, tội pāṭidesanīya. Vì lý do nuôi mạng, vì nguyên nhân nuôi mạng, vị không bị bệnh yêu cầu xúp hoặc cơm vì lợi ích của bản thân rồi thọ thực, tội dukkaṭa (Sđd. 1385-1386).",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "pācittiya",
+    "pāṭidesanīya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 318,
+   "kind": "body",
+   "vi": "- [c] Ba loại tội trong khi nhai: trong trường hợp nhai thịt người thì phạm tội thullaccaya, nhai chín loại thịt không được phép còn lại phạm tội dukkaṭa, tỳ khưu ni nhai tỏi phạm tội pācittiya (Sđd. 1386).",
+   "italic": [
+    "thullaccaya",
+    "dukkaṭa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 319,
+   "kind": "body",
+   "vi": "- [d] Năm tội do duyên vật thực: ba loại tội trên thêm vào tội saṅghādisesa đến vị tỳ khưu ni nhiễm dục vọng tự tay thọ nhận vật thực từ tay của người nam nhiễm dục vọng rồi thọ thực, và tội pāṭidesanīya đến vị tỳ khưu ni yêu cầu vật thực hảo hạng rồi thọ dụng; tổng cộng là năm loại tội (Sđd.).",
+   "italic": [
+    "saṅghādisesa",
+    "pāṭidesanīya",
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 320,
+   "kind": "body",
+   "vi": "- [e] Các điều học cho đến lần thứ ba đưa đến năm trưởng hợp tội: là tội dukkaṭa, tội thullaccaya, tội pārājika được nói đến ở điều pārājika 3 của tỳ khưu ni về việc xu hướng theo vị tỳ khưu bị án treo, thêm vào tội saṅghādisesa 10 về chia rẽ hội chúng và tội pācittiya 68 về việc không chịu dứt bỏ tà kiến ác của tỳ khưu (Sđd.).",
+   "italic": [
+    "dukkaṭa",
+    "thullaccaya",
+    "pārājika",
+    "pārājika",
+    "saṅghādisesa",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 321,
+   "kind": "body",
+   "vi": "- [f] Tội của chính năm hạng người: tức là năm hạng người đồng đạo gồm có tỳ khưu, tỳ khưu ni, cô ni tu tập sự, sa di, và sa di ni (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 322,
+   "kind": "body",
+   "vi": "- [g] Vị chói sáng với ba trường hợp: là nói đến ba nơi là ở giữa hội chúng, ở nhóm, và trong sự hiện diện của cá nhân (Sđd. 1387).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 323,
+   "kind": "body",
+   "vi": "- [h] Hai loại tội về ban đêm có liên quan đến thân và hai loại về ban ngày có liên quan đến thân: xem cước chú [n] và [o] của trang 275.",
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 324,
+   "kind": "body",
+   "vi": "- [i] Đối với vị đang nhìn chăm chú có một tội: vị tỳ khưu ni nhìn chăm chú vào vật biểu tượng nam tánh phạm tội dukkaṭa (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương X, trang 509).",
+   "italic": [
+    "dukkaṭa",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 325,
+   "kind": "body",
+   "vi": "- [j] Một tội do duyên đồ ăn khất thực: là nhìn vào mặt nữ thí chủ trong khi thọ lãnh vật thực phạm tội dukkaṭa (Sđd., chương VIII, trang 357).",
+   "italic": [
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 326,
+   "kind": "body",
+   "vi": "- [k] Trong khi thấy được tám điều lợi ích rồi sám hối vì niềm tin kẻ khác: Về điều này, ngài Buddhaghosa giải thích là ở Kosambakakkhandhakaṃ (VinA. vii, 1387). Tuy nhiên, ở chương Kosambī có đề cập đến tám điều nhưng không xác định rõ là tám điều lợi ích (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương X, các trang 331-333).",
+   "italic": [
+    "Kosambakakkhandhakaṃ",
+    "VinA. vii",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 327,
+   "kind": "body",
+   "vi": "- [l] Các vị bị phạt án treo đã được nói đến ba loại: là ba loại hành phạt án treo trong việc không nhìn nhận tội, trong việc không sửa chữa lỗi, và trong việc không chịu từ bỏ tà kiến ác (Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương I, các trang 87, 109, 129).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 328,
+   "kind": "body",
+   "vi": "- [m] Bốn mươi ba sự thực hành đúng đắn: là bốn mươi ba phận sự của vị tỳ khưu thực thi hành sự án treo (Sđd., chương I, trang 99).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 381,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 329,
+   "kind": "body",
+   "vi": "- [n] Nói dối trong năm trường hợp: là nói dối có thể đưa đến việc vi phạm năm tội là pārājika, saṅghādisesa, thullaccaya, pācittiya và dukkaṭa (VinA. vii, 1387).",
+   "italic": [
+    "pārājika, saṅghādisesa, thullaccaya, pācittiya",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 330,
+   "kind": "body",
+   "vi": "- [o] Mười bốn được gọi là ‘tối đa’: là các điều học có từ ‘paramaṃ’ như là dasāhaparamaṃ, māsaparamaṃ, santaruttaraparamaṃ, v.v... tổng cộng trong hai bộ giới bổn có tất cả là 14 điều học (Sđd.).",
+   "italic": [
+    "paramaṃ",
+    "dasāhaparamaṃ, māsaparamaṃ, santaruttaraparamaṃ",
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 331,
+   "kind": "body",
+   "vi": "- [p] Mười hai tội pāṭidesanīya: nghĩa là thuộc về tỳ khưu có bốn điều học pāṭidesanīya, còn tỳ khưu ni có tám (Sđd.).",
+   "italic": [
+    "pāṭidesanīya",
+    "pāṭidesanīya",
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 332,
+   "kind": "body",
+   "vi": "- [q] Sự thú tội là của bốn hạng: là sự sám hối của những người do Devadatta sai đi đến giết đức Thế Tôn (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VII, trang 281), của người đàn bà đã quyến rũ ngài Anuruddha ở phần duyên khởi của điều pācittiya 7, của Vaḍḍha Licchavi bị hành phạt úp ngược bình bát (Sđd., chương V, trang 63), và việc sám hối của các vị tỳ khưu đến đại đức Kassapagotta ở làng Vāsabha (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương IX, trang 245).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm",
+    "pācittiya",
+    "Sđd",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 333,
+   "kind": "body",
+   "vi": "- [r] Tám yếu tố của vị sứ giả: xem chú thích [k] của trang 75.",
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 334,
+   "kind": "body",
+   "vi": "- [s] Tám lối hành xử của ngoại đạo: Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 175).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 335,
+   "kind": "heading",
+   "vi": "TRANG 283:",
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 336,
+   "kind": "body",
+   "vi": "- [a] Việc tu lên bậc trên có tám lời đọc: là việc tu lên bậc trên của tỳ khưu ni ở hai hội chúng (VinA. vii, 1388).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 337,
+   "kind": "body",
+   "vi": "- [b] Nên đứng dậy đối với tám hạng người, nên nhường chỗ ngồi cho tám hạng người: Hai điều này áp dụng cho tỳ khưu ni ở trong nhà ăn (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 338,
+   "kind": "body",
+   "vi": "- [c] Vị giáo giới tỳ khưu ni với tám yếu tố: là nên chỉ định vị tỳ khưu có tám chi phần làm vị giáo giới tỳ khưu ni (Sđd.). Xem chi tiết ở điều học pācittiya 21 của tỳ khưu.",
+   "italic": [
+    "Sđd",
+    "pācittiya"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 339,
+   "kind": "body",
+   "vi": "- [d] Câu kệ này có liên quan đến việc chia rẽ hội chúng: là nói đến trường hợp chia rẽ hội chúng có liên quan đến chín vị: Một vị là vị phân phát thẻ như trường hợp của Devadatta, bốn vị phạm trọng tội là các vị xu hướng theo như là vị Kokālika, v.v..., bốn vị nói đúng Pháp thì vô tội, việc chia rẽ hội chúng là một sự việc có liên quan đến tất cả (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 340,
+   "kind": "body",
+   "vi": "- [e] Mười hạng người không nên được đảnh lễ: được đề cập ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VI, trang 179.",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 341,
+   "kind": "body",
+   "vi": "- [f] Tội dukkaṭa đối với mười hạng người: là tội dukkaṭa đối với vị thực hiện các hành động chắp tay, đảnh lễ, v.v... đối với mười hạng người trên (VinA. vii, 1388).",
+   "italic": [
+    "dukkaṭa",
+    "dukkaṭa",
+    "VinA. vii"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 342,
+   "kind": "body",
+   "vi": "- [g] Ở đây y nên dâng đến năm vị đã trải qua mùa mưa: là nên dâng trong sự hiện diện của năm vị đã trải qua mùa (an cư) mưa là tỳ khưu, tỳ khưu ni, cô ni tu tập sự, sa di, và sa di ni (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 343,
+   "kind": "body",
+   "vi": "- [h] Nên dâng trong sự hiện diện đối với bảy vị: là nên dâng đến vị nhận giùm thích hợp đối với trường hợp bảy vị là vị đi xa, vị bị điên, vị có tâm bị rối loạn, vị bị thọ khổ hành hạ, và ba vị bị ba loại án treo (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 344,
+   "kind": "body",
+   "vi": "- [i] Không nên dâng đến mười sáu vị: là mười sáu vị được đề cập ở Chương Y Phục (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VIII, trang 227) bắt đầu là kẻ vô căn, v.v... (VinA. vii, 1388).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 345,
+   "kind": "body",
+   "vi": "- [j] Sau khi che giấu một ngàn tội trong thời gian một trăm đêm, vị hành parivāsa có thể được tự do sau khi ngụ được mười đêm: Trong trường hợp vị tỳ khưu phạm nhiều tội saṅghādisesa nhưng mỗi một tội chỉ che giấu mười ngày nên chỉ chịu hành phạt parivāsa là mười ngày đêm (Sđd. 1389).",
+   "italic": [
+    "parivāsa",
+    "saṅghādisesa",
+    "parivāsa",
+    "Sđd"
+   ],
+   "pdf_page": 382,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 346,
+   "kind": "body",
+   "vi": "- [k] Mười hai sự hư hỏng của hành sự: Bốn loại hành sự (hành sự với lời công bố, hành sự với lời đề nghị, hành sự có lời đề nghị đến lần thứ hai, hành sự có lời đề nghị đến lần thứ tư) được thực hành sai trái theo ba cách (sai Pháp theo phe nhóm, sai Pháp có sự hợp nhất, đúng Pháp theo phe nhóm), tổng cộng lại là mười hai (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 347,
+   "kind": "heading",
+   "vi": "TRANG 285:",
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 348,
+   "kind": "body",
+   "vi": "- [a] Bốn sự thành tựu của hành sự: là bốn loại hành sự trên được thực hành đúng Pháp có sự hợp nhất (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 349,
+   "kind": "body",
+   "vi": "- [b] Sáu loại hành sự là: Hành sự phe nhóm sai Pháp, hành sự hợp nhất sai Pháp, hành sự phe nhóm có vẻ ngoài đúng Pháp, hành sự hợp nhất có vẻ ngoài đúng Pháp, hành sự phe nhóm đúng Pháp, hành sự hợp nhất đúng Pháp (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 350,
+   "kind": "body",
+   "vi": "- [c] Ở đây một tội được lắng dịu không có các sự dàn xếp: là nhóm tội pārājika (Sđd. 1390).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 351,
+   "kind": "body",
+   "vi": "- [d] Một trăm bốn mươi bốn kẻ chịu khổ địa ngục: là những trường hợp của vị tỳ khưu với mười tám cách tuyên bố sai trái phân theo tám tình huống (Sđd. 1390). Xem tám tình huống ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VII, các trang 325-331.",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 352,
+   "kind": "heading",
+   "vi": "TRANG 291:",
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 353,
+   "kind": "body",
+   "vi": "- [a] Câu kệ 1: có liên quan đến đứa bé trai được người mẹ là tỳ khưu ni mang thai rồi sanh ra và nuôi dưỡng ở ni viện (Sđd., chương X, trang 533). ‘Không đồng cộng trú’ là không có sự cộng trú chung về các việc như là lễ Uposatha, lễ Pavāraṇā, v.v... ‘Không đạt được một việc thọ hưởng chung nào đó ở nơi vị ấy’ nghĩa là không đạt được sự thọ hưởng chung không được phép (với các tỳ khưu ni), tuy nhiên lại được phép làm với chính người mẹ ruột, và ‘không bị phạm tội do việc không xa rời’ nghĩa là không phạm tội trong việc ngụ chung nhà (VinA. vii, 1391).",
+   "italic": [
+    "Sđd",
+    "Uposatha",
+    "Pavāraṇā",
+    "VinA. vii"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 354,
+   "kind": "body",
+   "vi": "- [b] Câu kệ 2: Năm trọng vật thuộc về hội chúng không được phân tán và không được phân chia (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VI, các trang 203-209). Trường hợp không phạm tội đề cập đến vị tỳ khưu ni là người mẹ của đứa bé trai do việc cô ta phải nuôi dưỡng đứa bé trai cho đến khi đứa bé trai ấy đạt được sự hiểu biết (VinA. vii, 1391).",
+   "italic": [
+    "Cullavagga – Tiểu Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 355,
+   "kind": "body",
+   "vi": "- [c] Câu kệ 3: Đề cập đến mười hạng người không nên đảnh lễ: vị tu lên bực trên sau, vị chưa tu lên bậc trên, vị thâm niên hơn thuộc nhóm khác nói sai Pháp, phụ nữ, người vô căn, vị bị hành phạt parivāsa, vị xứng đáng việc đưa về lại (hình phạt) ban đầu, vị xứng đáng hành phạt mānatta, vị thực hành hành phạt mānatta, vị chưa được giải tội (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương VI, trang 179). Hạng thứ mười một là vị tỳ khưu lõa thể (VinA. vii, 1391).",
+   "italic": [
+    "parivāsa",
+    "mānatta",
+    "mānatta",
+    "Cullavagga – Tiểu Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 356,
+   "kind": "body",
+   "vi": "- [d] Tại sao lại phạm tội khi đảnh lễ vị lớn?: Ngài Buddhaghosa không giải thích câu này. Có thể là nói đến vị thâm niên nói sai pháp ở mười hạng người không nên đảnh lễ (ND).",
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 357,
+   "kind": "body",
+   "vi": "- [e] Câu kệ 4: Nói đến vị tỳ khưu trước đây làm nghề thợ cạo (Mahāvagga – Đại Phẩm tập 2, TTPV 05, chương VI, trang 103). Do vị này không được phép thực hành việc cạo tóc, còn các vị khác vẫn được; vì thế có sự riêng biệt về việc học tập (VinA. vii, 1391).",
+   "italic": [
+    "Mahāvagga – Đại Phẩm",
+    "VinA. vii"
+   ],
+   "pdf_page": 383,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 358,
+   "kind": "body",
+   "vi": "- [f] Câu kệ 5: Câu hỏi này nói đến hình tượng đức Phật (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 359,
+   "kind": "body",
+   "vi": "- [g] Câu kệ 6: là thực hiện việc đôi lứa qua đường miệng với hạng phi nhân không có đầu, các con mắt và miệng thì ở trên ngực (Sđd.). Hạng này thấy được đề cập ở câu chuyện dẫn giải 51 của điều pārājika thứ tư.",
+   "italic": [
+    "Sđd",
+    "pārājika"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 360,
+   "kind": "body",
+   "vi": "- [h] Câu kệ 7: Vị tỳ khưu tự yêu cầu rồi thực hiện cốc liêu lợp bằng cỏ thì không phạm tội (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 361,
+   "kind": "body",
+   "vi": "- [i] Câu kệ 8: Vị làm cốc liêu toàn bằng đất sét (Sđd.); việc này đức Phật không cho phép. Xem câu chuyện của đại đức Dhaniya con trai người thợ gốm ở phần duyên khởi của điều pārājika 2.",
+   "italic": [
+    "Sđd",
+    "pārājika"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 362,
+   "kind": "heading",
+   "vi": "TRANG 293:",
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 363,
+   "kind": "body",
+   "vi": "- [a] Câu kệ 9: Vị tỳ khưu ni che giấu tội pārājika của vị tỳ khưu ni khác phạm tội pārājika (Sđd.).",
+   "italic": [
+    "pārājika",
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 364,
+   "kind": "body",
+   "vi": "- [b] Câu kệ 10: Đề cập đến mười một hạng người không thể tu lên bậc trên như người vô căn, kẻ trộm tướng mạo (tỳ khưu), v.v... (Sđd.). Xem chi tiết ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, các trang 213-221.",
+   "italic": [
+    "Sđd",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 365,
+   "kind": "body",
+   "vi": "- [c] Câu kệ 11: Liên quan đến phần mở đầu của giới bổn Pātimokkha có đoạn: ‘... vị tỳ khưu nào nhớ ra mà không bày tỏ tội đã có thì vị ấy cố tình nói dối...’ (VinA. vii, 1391). Xem chi tiết ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương II, trang 251.",
+   "italic": [
+    "Pātimokkha",
+    "VinA. vii",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 366,
+   "kind": "body",
+   "vi": "- [d] Câu kệ 12: Liên quan đến bốn việc làm của vị tỳ khưu ni ở điều saṅghādisesa 3: Vào rạng sáng, vị tỳ khưu ni rời khỏi nhóm sang sông đi vào làng, khi đã sang ngày mới vị ni ấy phạm bốn tội saṅghādisesa là đi vào làng một mình, đi sang bờ sông bên kia một mình, trong đêm trú ngụ riêng một mình, một mình tách rời ra khỏi nhóm (VinA. vii, 1392).",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "VinA. vii"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 367,
+   "kind": "body",
+   "vi": "- [e] Câu kệ 13: Vị tỳ khưu ni thọ nhận y từ tay vị tỳ khưu ni chỉ được tu ở hội chúng tỳ khưu phạm pācittiya (các vị tỳ khưu ni này gồm có 500 vị tỳ khưu ni dòng Sakya được tu lên bậc trên sau bà Mahāpajāpati Gotamī), từ tay vị tỳ khưu ni chỉ được tu ở hội chúng tỳ khưu ni phạm dukkaṭa (Sđd.).",
+   "italic": [
+    "pācittiya",
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 368,
+   "kind": "body",
+   "vi": "- [f] Câu kệ 14: Vị thầy dạy học và ba học trò đã trộm vật giá trị sáu māsaka. Vị thầy tự tay lấy trộm 3 māsaka, còn 3 māsaka kia là do sự ra lệnh, nên tội vi phạm là thullaccaya; còn mỗi người học trò trộm một māsaka, nhưng liên quan đến việc ra lệnh là 5 māsaka nên đã phạm tội pārājika. Chi tiết được đề cập ở điều pārājika thứ nhì về trộm cắp (Sđd.).",
+   "italic": [
+    "māsaka",
+    "māsaka,",
+    "māsaka",
+    "thullaccaya",
+    "māsaka",
+    "māsaka",
+    "pārājika",
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 369,
+   "kind": "body",
+   "vi": "- [g] Câu kệ 15: Đây là câu hỏi về vật bao bọc được làm bằng vải, được đề cập có liên quan đến việc đã được che phủ lại (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 370,
+   "kind": "body",
+   "vi": "- [h] Câu kệ 16: Câu kệ này được đề cập có liên quan đến việc biến đổi hiện tướng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 371,
+   "kind": "body",
+   "vi": "- [i] Câu kệ 17: Đối với vật đã được khằng định là dâng cho hội chúng, vị thuyết phục dâng cho bản thân mình và dâng cho vị khác nữa nên phạm luôn cả hai tội là tội nissaggiya và tội pācittiya thuần túy (Sđd.).",
+   "italic": [
+    "nissaggiya",
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 372,
+   "kind": "heading",
+   "vi": "TRANG 295:",
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 373,
+   "kind": "body",
+   "vi": "- [a] Câu kệ 18: Liên quan đến gāmasīmā ở các thành phố rộng 12 do-tuần như thành Bārāṇasī, v.v... (Sđd.).",
+   "italic": [
+    "gāmasīmā",
+    "Sđd"
+   ],
+   "pdf_page": 384,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 374,
+   "kind": "body",
+   "vi": "- [b] Câu kệ 19: Liên quan đến việc làm mai mối. Bởi vì lời nói của vị ấy đem lại sự trả lời của sáu mươi bốn người nữ (VinA. iii, 558-559).",
+   "italic": [
+    "VinA. iii"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 375,
+   "kind": "body",
+   "vi": "- [c] Câu kệ 20: Liên quan đến việc bảo vị tỳ khưu ni không phải là thân quyến giặt y cũ. Trường hợp vị tỳ khưu đang mặc ba y và bị phân chim quạ hoặc bị lấm bùn nên bảo vị tỳ khưu ni không phải là thân quyến dùng nước rửa sạch. Các y ấy bị phạm vào nissaggiya vì đã được mặc ở trên thân của vị tỳ khưu (VinA. vii, 1392).",
+   "italic": [
+    "nissaggiya",
+    "VinA. vii"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 376,
+   "kind": "body",
+   "vi": "- [d] Câu kệ 21: Nói đến sự tu lên bậc trên của bà Mahāpajāpati Gotamī (Sđd. 1392-1393). Bà đã trở thành tỳ khưu ni do chấp nhận tám Trọng Pháp (Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương X, trang 473).",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 377,
+   "kind": "body",
+   "vi": "- [e] Câu kệ 22: Có liên quan đến việc biến đổi hiện tướng: Người cha biến đổi thành đàn bà (giết người nữ không phải là mẹ) và người mẹ biến đổi thành đàn ông (giết người nam không phải là cha); giết người không phải là vị Thánh (người nữ hay người nam ấy không phải là bậc Thánh), nên giết chết một trong hai người thì phạm vào tội vô gián (VinA. vii, 1393).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 378,
+   "kind": "body",
+   "vi": "- [f] Câu kệ 23: Trường hợp cha và mẹ là loài thú nên sau khi giết họ cũng không phạm vào tội vô gián (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 379,
+   "kind": "body",
+   "vi": "- [g] Câu kệ 24: Nói đến việc vị ni tu lên bậc trên thông qua người đại diện (Sđd.) Xem câu chuyện của kỹ nữ Aḍḍhakāsī ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương X, các trang 527-531.",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 380,
+   "kind": "body",
+   "vi": "- [h] Câu kệ 25: Nói đến việc tu lên bậc trên của các hạng người: vô căn, v.v... (VinA. vii, 1393)",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 381,
+   "kind": "body",
+   "vi": "- [i] Câu kệ 26: Vị chặt đứt cây gỗ theo lối trộm cắp phạm tội pārājika, vị chặt đứt dây leo, cỏ phạm tội pācittiya, vị cắt đứt dương vật phạm tội thullaccaya. Vị cắt tóc và móng tay không phạm tội. Vị che đậy tội vị khác phạm tội, vị che đậy mái nhà không phạm tội (Sđd.).",
+   "italic": [
+    "pārājika",
+    "pācittiya",
+    "thullaccaya",
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 382,
+   "kind": "body",
+   "vi": "- [j] Câu kệ 27: Nói sự thật đề cập đến các bộ phận kín của người nữ vi phạm tội nặng, nói dối cố tình vi phạm tội nhẹ. Nói dối về pháp thượng nhân không thực chứng vi phạm tội nặng, nói sự thật về pháp thượng nhân có thực chứng vi phạm tội nhẹ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 383,
+   "kind": "body",
+   "vi": "- [k] Câu kệ 28: Liên quan đến việc sử dụng y đã bị phạm vào nissaggiya mà chưa được sám hối (Sđd.).",
+   "italic": [
+    "nissaggiya",
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 384,
+   "kind": "heading",
+   "vi": "TRANG 297:",
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 385,
+   "kind": "body",
+   "vi": "- [a] Câu kệ 29: Vị có tật nhai lại như trâu bò (Sđd.). Xem câu chuyện về vị tỳ khưu nọ có tật nhai lại thức ăn ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương V, trang 83).",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 386,
+   "kind": "body",
+   "vi": "- [b] Câu kệ 30: Vị tỳ khưu xu hướng theo kẻ chia rẽ hội chúng và nhận lấy thẻ thì phạm vào tội thullaccaya (VinA. vii, 1393).",
+   "italic": [
+    "thullaccaya",
+    "VinA. vii"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 387,
+   "kind": "body",
+   "vi": "- [c] Câu kệ 31: đề cập đến chỗ trú ngụ là cội cây của một gia đình tương tợ như loại cây đa to lớn có thể đến một hoặc hai do tuần (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 388,
+   "kind": "body",
+   "vi": "- [d] Câu kệ 32: Liên quan đến việc nắm ngón tay hoặc tóc của nhiều người nữ cùng một lúc (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 389,
+   "kind": "body",
+   "vi": "- [e] Câu kệ 33: Liên quan đến việc nói lời thô tục đến nhiều người nữ, ví dụ: ‘Tất cả các cô đều là người bị dị căn ...’",
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 390,
+   "kind": "body",
+   "vi": "- [f] Câu kệ 34: Liên quan đến điều pārājika của tỳ khưu ni có liên quan đến tám sự việc (Sđd. 1394).",
+   "italic": [
+    "pārājika",
+    "Sđd"
+   ],
+   "pdf_page": 385,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 391,
+   "kind": "body",
+   "vi": "- [g] Câu kệ 35: Liên quan đến vị xin y choàng tắm mưa ngoài thời hạn cho phép (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 392,
+   "kind": "body",
+   "vi": "- [h] Câu kệ 36 & 37: Hai câu kệ này liên quan đến ba sự thực hành của du sĩ ngoại đạo (Xem thêm chi tiết ở Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 393,
+   "kind": "body",
+   "vi": "- [i] Câu kệ 38: Vị tỳ khưu ni nhiễm dục vọng sau khi tự tay thọ lãnh vật thực từ tay người nam nhiễm dục vọng, trộn lẫn với thịt người, tỏi, thức ăn hảo hạng, và các loại thịt không được phép rồi nuốt vào thì phạm chung một lượt năm tội đã được đề cập (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 394,
+   "kind": "heading",
+   "vi": "TRANG 299:",
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 395,
+   "kind": "body",
+   "vi": "- [a] Câu kệ 39: Nói đến vị sa di không được thành tựu việc tu lên bậc trên là vị có thần thông ngồi hổng lên khỏi mặt đất dầu chỉ là khoảng cách của sợi tóc (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 396,
+   "kind": "body",
+   "vi": "- [b] Câu kệ 40: Liên quan đến vị tỳ khưu có y bị cướp đoạt (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 397,
+   "kind": "body",
+   "vi": "- [c] Câu kệ 41: Liên quan đến điều saṅghādisesa 6 về vị tỳ khưu ni xúi giục vị tỳ khưu ni khác thọ nhận vật thực từ tay người đàn ông nhiễm dục vọng. Bản thân vị ni xúi giục ‘không cho, không thọ nhận,’ và ‘việc thọ nhận vì thế không được biết đến’ vì vị thọ nhận là vị tỳ khưu ni khác. Khi vị này thọ dụng thì vị ni xúi giục phạm tội saṅghādisesa (Sđd. 1394-1395).",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 398,
+   "kind": "body",
+   "vi": "- [d] Câu kệ 42: Liên quan đến việc phạm tội dukkaṭa của vị tỳ khưu ni trên trong việc xúi giục vị tỳ khưu ni khác thọ nhận nước và tăm xỉa răng từ tay người nam nhiễm dục vọng (Sđd. 1395).",
+   "italic": [
+    "dukkaṭa",
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 399,
+   "kind": "body",
+   "vi": "- [e] Câu kệ 43: Vị tỳ khưu ni vi phạm saṅghādisesa dầu có che giấu hay không che giấu không phạm thêm tội mới và chỉ phải chịu hành phạt mānatta nửa tháng (Sđd.).",
+   "italic": [
+    "saṅghādisesa",
+    "mānatta",
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 400,
+   "kind": "heading",
+   "vi": "TRANG 307:",
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 401,
+   "kind": "body",
+   "vi": "- [a] Sự đuổi đi: Ngài Buddhaghosa đề cập đến trường hợp ‘đuổi đi’ sa di Kantaka trong phần câu chuyện ở điều pācittiya 70. Hiện nay, việc đuổi đi được áp dụng cho vị sa di chê bai đức Phật, chê bai Giáo Pháp, chê bai Hội Chúng, tuyên bố về điều không được phép là được phép, v.v... (Sđd. 1402- 1403)",
+   "italic": [
+    "pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 402,
+   "kind": "body",
+   "vi": "- [b] Hành sự có sự khác biệt về tướng trạng: Ngài Buddhaghosa giải thích rằng hành sự của các tỳ khưu ni đối với vị tỳ khưu có những hành động khiếm nhã như rảy nước, cởi ra cho thấy thân thể, cho thấy đùi, v.v... là loại hành sự này (Sđd. 1404-1409).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 403,
+   "kind": "body",
+   "vi": "- [c] Hành sự với lời đề nghị - sự nhận vào: là trường hợp vị tỳ khưu ācāriya sau khi giảng giải về các pháp chướng ngại trong hành sự tu lên bậc trên cho giới tử rồi gọi người ấy đi vào trong hội chúng để cầu xin hội chúng sự tu lên bậc trên: ‘Suṇātu me bhante saṅgho, itthannāmo itthannāmassa āyasmato upasampadāpekkho, anusiṭṭho so mayā. yadi saṅghassa pattakallaṃ, itthannāmo āgaccheyyāti, ‘āgacchāhīti’ vattabbo’ (Sđd. 1409). Xem chi tiết ở Mahāvagga – Đại Phẩm tập 1, TTPV 04, chương I, trang 235.",
+   "italic": [
+    "ācāriya",
+    "Suṇātu me bhante saṅgho, itthannāmo itthannāmassa āyasmato upasampadāpekkho, anusiṭṭho so mayā. yadi saṅghassa pattakallaṃ, itthannāmo āgaccheyyāti, ‘āgacchāhīti’ vattabbo",
+    "Sđd",
+    "Mahāvagga – Đại Phẩm"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 404,
+   "kind": "body",
+   "vi": "- [d] Hành sự với lời đề nghị - sự mời ra: là trong khi đang phán xét sự tranh tụng bằng lối đại biểu, các vị tỳ khưu dùng lời thông báo để mời ra vị tỳ khưu là Pháp sư nhưng kiến thức của chính vị ấy không được truyền thừa, không biết sự phân tích về giới bổn, v.v... (VinA. vii, 1410). Xem chi tiết ở Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 407.",
+   "italic": [
+    "VinA. vii",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 386,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 405,
+   "kind": "body",
+   "vi": "- [e] Hành sự với lời đề nghị - lễ Uposatha: nói đến tuyên ngôn đọc ở lễ Uposatha: ‘Suṇātu me bhante saṅgho, ajj’uposatho paṇṇaraso. Yadi saṅghassa pattakallaṃ, saṇgho uposathaṃ kareyyā ti.’ Tương tợ cho trường hợp lễ Pavāraṇā (VinA. vii, 1410).",
+   "italic": [
+    "Uposatha",
+    "Uposatha",
+    "Suṇātu me bhante saṅgho, ajj’uposatho paṇṇaraso. Yadi saṅghassa pattakallaṃ, saṇgho uposathaṃ kareyyā ti.",
+    "Pavāraṇā",
+    "VinA. vii"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 406,
+   "kind": "body",
+   "vi": "- [f] Hành sự với lời đề nghị - sự đồng ý: là trường hợp thỉnh cầu sự đồng ý của hội chúng để hỏi và đáp về Luật trong ngày lễ Uposatha, v.v... (Sđd.)",
+   "italic": [
+    "Uposatha",
+    "Sđd"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 407,
+   "kind": "body",
+   "vi": "- [g] Hành sự với lời đề nghị - sự ban cho: là hành sự với tuyên ngôn cho lại y trong trường hợp sám hối tội nissaggiya pācittiya (Sđd.).",
+   "italic": [
+    "nissaggiya pācittiya",
+    "Sđd"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 408,
+   "kind": "body",
+   "vi": "- [h] Hành sự với lời đề nghị - sự ghi nhận tội: là trường hợp vị tỳ khưu đại diện hội chúng để ghi nhận tội cho vị tỳ khưu đã phạm tội sám hối trước hội chúng (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 409,
+   "kind": "body",
+   "vi": "- [i] Hành sự với lời đề nghị - ở hành sự có sự khác biệt về tướng trạng: Ngài Buddhaghosa đề cập đến trường hợp sám hối tội bằng cách dùng cỏ che lấp, có tuyên ngôn của hành sự như sau: ‘... ngoại trừ trường hợp có lỗi nghiêm trọng, ngoại trừ trường hợp có liên quan đến cư sĩ’ (Sđd. 1411) Xem chi tiết ở Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 373.",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 410,
+   "kind": "body",
+   "vi": "- [j] Hành sự có lời đề nghị đến lần thứ nhì - sự nhận vào và sự mời ra: đề cập đến trường hợp úp ngược và mở ra bình bát đối với Vaḍḍha Licchavi (VinA. vii, 1411) Xem chi tiết ở Cullavagga – Tiểu Phẩm tập 2, TTPV 07, chương V, các trang 59-67.",
+   "italic": [
+    "VinA. vii",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 411,
+   "kind": "body",
+   "vi": "- [k] Hành sự có lời đề nghị đến lần thứ nhì - sự đồng ý: nói về các trường hợp như sau: sự đồng ý về ranh giới không phạm tội vì xa lìa ba y, sự đồng ý về ngọa cụ, sự đồng ý về vị phân phối chỗ trú ngụ, v.v... (VinA. vii, 1411).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 412,
+   "kind": "body",
+   "vi": "- [l] Hành sự có lời đề nghị đến lần thứ nhì - sự ban cho: nói đến trường hợp hành sự giao y Kaṭhina hoặc trao quyền thừa kế y của vị đã chết (Sđd.).",
+   "italic": [
+    "Kaṭhina",
+    "Sđd"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 413,
+   "kind": "body",
+   "vi": "- [m] Hành sự có lời đề nghị đến lần thứ nhì - sự xác định (nền đất): Liên quan đến điều saṅghādisesa 6 và 7 của tỳ khưu về việc xây dựng cốc liêu và trú xá lớn (Sđd.).",
+   "italic": [
+    "saṅghādisesa",
+    "Sđd"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 414,
+   "kind": "body",
+   "vi": "- [n] Hành sự có lời đề nghị đến lần thứ nhì - ở hành sự có sự khác biệt về tướng trạng: Ngài Buddhaghosa nói về sự dàn xếp bằng cách dùng cỏ che lấp có tuyên ngôn hành sự chung cho hội chúng sau khi hai vị tỳ khưu đại diện cho hai phe đã sám hối tội của phe mình (Sđd. 1412). Xem chi tiết ở Cullavagga – Tiểu Phẩm tập 1, TTPV 06, chương IV, trang 375.",
+   "italic": [
+    "Sđd",
+    "Cullavagga – Tiểu Phẩm"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 415,
+   "kind": "body",
+   "vi": "- [o] Ngài Buddhaghosa đề cập đến bảy loại hành sự bắt đầu là sự mời ra ở các loại hành sự như là hành sự khiển trách, v.v..., sự nhận vào ở trường hợp thâu hồi hành sự của các loại hành sự trên, sự đồng ý là sự đồng ý về việc giáo giới tỳ khưu ni, sự ban cho là ban cho hành phạt parivāsa và hành phạt mānatta, sự kềm chế là việc đưa về lại (hình phạt) ban đầu, sự nhắc nhở là các trường hợp nhắc nhở đến lần thứ ba được đề cập trong một số điều học, và hành sự có sự khác biệt về tướng trạng là nói về hành sự tu lên bậc trên và hành sự giải tội (VinA. vii, 1412).",
+   "italic": [
+    "sự mời ra",
+    "sự nhận vào",
+    "sự đồng ý",
+    "sự ban cho",
+    "parivāsa",
+    "mānatta",
+    "sự kềm chế",
+    "sự nhắc nhở",
+    "hành sự có sự khác biệt về tướng trạng",
+    "VinA. vii"
+   ],
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 416,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 387,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

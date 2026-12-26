@@ -1,0 +1,741 @@
+{
+ "schema": 2,
+ "id": "pv-17",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "NGUỒN SANH KHỞI:",
+ "chapter_no": 17,
+ "chapter_vi": "NGUỒN SANH KHỞI:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   307,
+   313
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "NGUỒN SANH KHỞI:",
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "Có loại tội vị vi phạm không có ý thức, thoát tội có ý thức.[1] Có loại tội vị vi phạm có ý thức, thoát tội không có ý thức.[2] Có loại tội vị vi phạm không có ý thức, thoát tội không có ý thức. Có loại tội vị vi phạm có ý thức, thoát tội có ý thức. Có loại tội vị vi phạm với tâm thiện, thoát tội với tâm thiện.[3] Có loại tội vị vi phạm với tâm thiện, thoát tội với tâm bất thiện.[4] Có loại tội vị vi phạm với tâm thiện, thoát tội với tâm vô ký.[5] Có loại tội vị vi phạm với tâm bất thiện, thoát tội với tâm thiện. Có loại tội vị vi phạm với tâm bất thiện, thoát tội với tâm bất thiện. Có loại tội vị vi phạm với tâm bất thiện, thoát tội với tâm vô ký. Có loại tội vị vi phạm với tâm vô ký,[6] thoát tội với tâm thiện. Có loại tội vị vi phạm với tâm vô ký, thoát tội với tâm bất thiện. Có loại tội vị vi phạm với tâm vô ký, thoát tội với tâm vô ký.",
+   "footnotes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Tội pārājika thứ nhất sanh lên với bao nhiêu nguồn sanh tội? − Tội pārājika thứ nhất sanh lên với một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Tội pārājika thứ nhì sanh lên với bao nhiêu nguồn sanh tội? − Tội pārājika thứ nhì sanh lên với ba nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "Tội pārājika thứ ba sanh lên với bao nhiêu nguồn sanh tội? − Tội pārājika thứ ba sanh lên với ba nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "Tội pārājika thứ tư sanh lên với bao nhiêu nguồn sanh tội? − Tội pārājika thứ tư sanh lên với ba nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "center",
+   "vi": "Dứt bốn tội pārājika.",
+   "italic": [
+    "pārājika"
+   ],
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "1. Tội saṅghādisesa đến vị gắng sức và làm xuất ra tinh dịch sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị gắng sức và làm xuất ra tinh dịch sanh lên với một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 1,
+   "pdf_page": 307,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "2. Tội saṅghādisesa đến vị thực hiện việc xúc chạm thân thể với người nữ sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị thực hiện việc xúc chạm thân thể với người nữ sanh lên với một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "3. Tội saṅghādisesa đến vị nói với người nữ bằng những lời dâm dật sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị nói với người nữ bằng những lời dâm dật sanh lên với ba nguồn sanh tội: Có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 3,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "4. Tội saṅghādisesa đến vị ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người nữ sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị ca ngợi sự hầu hạ tình dục cho bản thân trong sự hiện diện của người người nữ sanh lên với ba nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 4,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "5. Tội saṅghādisesa đến vị tiến hành việc mai mối sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị tiến hành việc mai mối sanh lên với sáu nguồn sanh tội: Có thể sanh lên do thân, không do khẩu không do ý; có thể sanh lên do khẩu, không do thân không do ý; có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 5,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "6. Tội saṅghādisesa đến vị bảo xây dựng cốc liêu do tự mình xin (vật liệu) sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị bảo xây dựng cốc liêu do tự mình xin (vật liệu) sanh lên với sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 6,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "7. Tội saṅghādisesa đến vị bảo xây dựng trú xá lớn sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị bảo xây dựng trú xá lớn sanh lên với sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 7,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "8. Tội saṅghādisesa đến vị bôi nhọ vị tỳ khưu về tội pārājika không có nguyên cớ sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị bôi nhọ vị tỳ khưu về tội pārājika không có nguyên cớ sanh lên với ba nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "saṅghādisesa",
+    "pārājika",
+    "saṅghādisesa",
+    "pārājika"
+   ],
+   "para_no": 8,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "9. Tội saṅghādisesa đến vị nắm lấy sự kiện nào đó chỉ là nhỏ nhặt thuộc về cuộc tranh tụng có quan hệ khác biệt rồi bôi nhọ vị tỳ khưu về tội pārājika sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị nắm lấy sự kiện nào đó chỉ là nhỏ nhặt thuộc về cuộc tranh tụng có quan hệ khác biệt rồi bôi nhọ vị tỳ khưu về tội pārājika sanh lên với ba nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "saṅghādisesa",
+    "pārājika",
+    "saṅghādisesa",
+    "pārājika"
+   ],
+   "para_no": 9,
+   "pdf_page": 309,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "10. Tội saṅghādisesa đến vị tỳ khưu là người chia rẽ hội chúng không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị tỳ khưu là người chia rẽ hội chúng không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với một nguồn sanh tội là sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 10,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "11. Tội saṅghādisesa đến các vị tỳ khưu là những kẻ xu hướng theo việc chia rẽ (hội chúng) không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến các vị tỳ khưu là những kẻ xu hướng theo việc chia rẽ (hội chúng) không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với một nguồn sanh tội là sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 11,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "12. Tội saṅghādisesa đến vị tỳ khưu khó dạy không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị tỳ khưu khó dạy không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với một nguồn sanh tội là sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 12,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "13. Tội saṅghādisesa đến vị tỳ khưu là người làm hư hỏng các gia đình không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với bao nhiêu nguồn sanh tội? − Tội saṅghādisesa đến vị tỳ khưu là người làm hư hỏng các gia đình không chịu dứt bỏ với sự nhắc nhở đến lần thứ ba sanh lên với một nguồn sanh tội là sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 13,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "center",
+   "vi": "Dứt mười ba tội saṅghādisesa.",
+   "italic": [
+    "saṅghādisesa"
+   ],
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "―(như trên)―",
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "Tội dukkaṭa đến vị đại tiện, hoặc tiểu tiện, hoặc khạc nhổ vào trong nước do không có sự tôn trọng sanh lên với bao nhiêu nguồn sanh tội? − Tội dukkaṭa đến vị đại tiện, hoặc tiểu tiện, hoặc khạc nhổ vào trong nước do không có sự tôn trọng sanh lên với một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu.",
+   "italic": [
+    "dukkaṭa",
+    "dukkaṭa"
+   ],
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "center",
+   "vi": "Dứt các tội sekhiya.",
+   "italic": [
+    "sekhiya"
+   ],
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "1. Bốn tội pārājika sanh lên với bao nhiêu nguồn sanh tội? − Bốn tội pārājika sanh lên với ba nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pārājika",
+    "pārājika"
+   ],
+   "para_no": 1,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "2. Mười ba tội saṅghādisesa sanh lên với bao nhiêu nguồn sanh tội? − Mười ba tội saṅghādisesa sanh lên với sáu nguồn sanh tội: Có thể sanh lên do thân, không do khẩu không do ý; có thể sanh lên do khẩu, không do thân không do ý; có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "saṅghādisesa",
+    "saṅghādisesa"
+   ],
+   "para_no": 2,
+   "pdf_page": 311,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "3. Hai tội aniyata sanh lên với bao nhiêu nguồn sanh tội? − Hai tội aniyata sanh lên với ba nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "aniyata",
+    "aniyata"
+   ],
+   "para_no": 3,
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "4. Ba mươi tội nissaggiya pācittiya sanh lên với bao nhiêu nguồn sanh tội? − Ba mươi tội nissaggiya pācittiya sanh lên với sáu nguồn sanh tội: Có thể sanh lên do thân, không do khẩu không do ý; có thể sanh lên do khẩu, không do thân không do ý; có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "nissaggiya pācittiya",
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 4,
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "5. Chín mươi hai tội pācittiya sanh lên với bao nhiêu nguồn sanh tội? − Chín mươi hai tội pācittiya sanh lên với sáu nguồn sanh tội: Có thể sanh lên do thân, không do khẩu không do ý; có thể sanh lên do khẩu, không do thân không do ý; có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pācittiya",
+    "pācittiya"
+   ],
+   "para_no": 5,
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "6. Bốn tội pāṭidesanīya sanh lên với bao nhiêu nguồn sanh tội? − Bốn tội pāṭidesanīya sanh lên với bốn nguồn sanh tội: Có thể sanh lên do thân, không do khẩu không do ý; có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "pāṭidesanīya",
+    "pāṭidesanīya"
+   ],
+   "para_no": 6,
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "7. Bảy mươi lăm tội sekhiya sanh lên với bao nhiêu nguồn sanh tội? − Bảy mươi lăm tội sekhiya sanh lên với ba nguồn sanh tội: Có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do khẩu và do ý, không do thân; có thể sanh lên do thân, do khẩu, và do ý.",
+   "italic": [
+    "sekhiya",
+    "sekhiya"
+   ],
+   "para_no": 7,
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "center",
+   "vi": "Dứt Chương Nguồn Sanh Khởi.",
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Vô ý thức, và luôn cả (tâm) thiện, và nguồn sanh khởi trong mọi trường hợp, hãy biết rõ về nguồn sanh khởi theo đúng Pháp có phương thức.",
+   "italic": [
+    "Vô ý thức, và luôn cả (tâm) thiện, và nguồn sanh khởi trong mọi trường hợp, hãy biết rõ về nguồn sanh khởi theo đúng Pháp có phương thức"
+   ],
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 313,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "- [a] Vi phạm không có ý thức, thoát tội có ý thức: Vi phạm không có sự cố ý gọi là vi phạm không có ý thức, còn trong khi sám hối là thoát tội có ý thức (VinA. vii, 1380).",
+   "italic": [
+    "VinA. vii"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  },
+  {
+   "n": 2,
+   "vi": "- [b] Vi phạm có ý thức, thoát tội không có ý thức: Vi phạm có ý thức là có sự cố ý trong khi vi phạm, còn thoát tội không có ý thức là thoát tội do cách dùng cỏ che lấp (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  },
+  {
+   "n": 3,
+   "vi": "- [c] Vi phạm với tâm thiện, thoát tội với tâm thiện: Vị nghĩ rằng: ‘Ta sẽ bố thí Pháp’ rồi dạy người chưa tu lên bậc trên đọc Pháp theo từng câu là vi phạm tội với tâm thiện. Rồi trong lúc sám hối có tâm hướng thượng nghĩ rằng: ‘Ta đang hành theo lời đức Phật dạy’ là thoát tội với tâm thiện (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  },
+  {
+   "n": 4,
+   "vi": "- [d] Thoát tội với tâm bất thiện: là có trạng thái bực bội khi sám hối (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  },
+  {
+   "n": 5,
+   "vi": "- [e] Thoát tội với tâm vô ký: Trường hợp sám hối trong khi bị ngái ngủ là thoát tội với tâm vô ký (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  },
+  {
+   "n": 6,
+   "vi": "- [f] Vi phạm với tâm vô ký: ví dụ như trường hợp bị ngái ngủ rồi vi phạm việc nằm chung chỗ ngụ với người nữ (Sđd.).",
+   "italic": [
+    "Sđd"
+   ],
+   "source": "appendix",
+   "pdf_page": 307
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

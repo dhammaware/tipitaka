@@ -16,7 +16,9 @@ VOLUMES = {4: {'work': 'Đại Phẩm, tập I (Mahāvaggapāḷi)', 'prefix': '
            6: {'work': 'Tiểu Phẩm, tập I (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 42, 'unmarked': {}},
            7: {'work': 'Tiểu Phẩm, tập II (Cullavaggapāḷi)', 'prefix': 'cv', 'retrieved': '2026-12-25', 'offset': 38, 'unmarked': {}},
            8: {'work': 'Tập Yếu, tập I (Parivārapāḷi)', 'prefix': 'pv', 'retrieved': '2026-12-25', 'offset': 42, 'unmarked': {}, 'first_book': 1,
-               'unlisted': {88}}}    # trang mở bài mà mục lục in khác: chương Pāṭidesanīya in 80, chánh văn ở 88
+               'unlisted': {88}},    # trang mở bài mà mục lục in khác: chương Pāṭidesanīya in 80, chánh văn ở 88
+           9: {'work': 'Tập Yếu, tập II (Parivārapāḷi)', 'prefix': 'pv', 'retrieved': '2026-12-25', 'offset': 40, 'unmarked': {}, 'first_book': 5, 'unlisted': {164}, 'listed_only': {162, 316},
+               'mislabelled': {(347, 'm', 'n')}}}    # trang in 307 in hai dấu [m], dấu sau trỏ tới mục [n] của phần phụ chú; mục lục in trang 162 cho bài mở ở 164, và ghi riêng bài kệ tóm lược ở trang 316 (nằm trong bài cuối)
 STARS = {'*****', '--ooOoo--'}
 CHAPTER = re.compile(r'^([IVX]+)\. CHƯƠNG ')
 CLOSING = re.compile(r'^(Dứt )?tụng phẩm ', re.I)
@@ -24,15 +26,17 @@ RECITATION = re.compile(r'^TỤNG PHẨM THỨ ')    # tiêu đề tụng phẩm
 SECTION = re.compile(r'^(\d+)\. ')    # tiêu đề mục có đánh số ở Tiểu Phẩm: "1. HÀNH SỰ KHIỂN TRÁCH:"
 PARA = re.compile(r'^(\d+)\.(?=\s|[^\d\s])')
 NOTE = re.compile(r'⟦[^⟧]*⟧')
-MARK = re.compile(r'\s*⟦(\[\*\])?(\d*)⟧')
+MARK = re.compile(r'\s*⟦(?:\[([*a-z])\])?(\d*)⟧')    # [*] ở tập 4 đến 8; tập 9 nhiều dấu một trang nên in [a], [b]…
+ANNEX_ITEM = re.compile(r'- \[([a-z])\] ')
 # Tập Yếu không chia chương I, II… mà chia bộ, phần, chương, phẩm; nhận theo cỡ chữ của tiêu đề và số in ở đầu tiêu đề.
 BOOK_SIZE, HEADING_SIZE = (19, 24), 15.5
 BOOK_CONTINUED = {'PHÂN TÍCH CÁCH DÀN XẾP:'}    # số phần chạy tiếp từ bộ trước (6 đến 21) nên vẫn thuộc bộ ấy, BJT cũng gộp như vậy
-PART_NUMBER = re.compile(r'^(\d+)\. (?!\d+\. )')
+PART_NUMBER = re.compile(r'^(\d+)\.? (?!\d+\. )')    # tập 9 có chỗ in "1 PHẨM" thiếu dấu chấm
 SECTION_NUMBER = re.compile(r'^(\d+)\. (\d+)\. ')
 VAGGA_NUMBER = re.compile(r'^(\d+)\. (\d+)\.$')
 VAGGA_CLOSING = re.compile(r'^Phẩm .* là thứ ')
-LISTED_INSIDE = {'pv-3-2'}    # bài có mục con ghi số trang ở mục lục mà không tách thành bài riêng (mười ba nguồn sanh tội, chừng sáu trang)
+LISTED_INSIDE = {'pv-3-2', 'pv-17'}    # bài có mục con ghi số trang ở mục lục mà không tách thành bài riêng (mỗi bài chừng sáu trang)
+BOOK_TITLES = {'LỜI GIẢI THÍCH VỀ ĐIỀU LỢI ÍCH:'}    # mục lục xếp ngang các bộ khác, chánh văn in cỡ chữ của phần
 CONTENTS_MARGINS, PARIVARA_MARGINS = (115, 133, 151), (115, 121, 142, 154, 187)
 ROMAN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12}
 
@@ -82,7 +86,7 @@ def appendix(rows, offset, misprinted):
         t, m = re.sub(r' ⟦(\d)⟧', lambda x: '⁰¹²³⁴⁵⁶⁷⁸⁹'[int(x[1])], r['t']), re.match(r'TRANG (\d+):$', plain(r['t']))
         if m: page = int(m[1]) + offset; page = misprinted.get(page, page); out[page] = []; last = None; continue
         if page is None or plain(t) in STARS: continue
-        new = last is None or (r['page'] == last['page'] and r['y'] - last['y'] > 20) or (r['page'] != last['page'] and plain(t).startswith('- '))
+        new = last is None or ANNEX_ITEM.match(plain(t)) or (r['page'] == last['page'] and r['y'] - last['y'] > 20) or (r['page'] != last['page'] and plain(t).startswith('- '))
         if new: out[page].append(t)
         else: out[page][-1] = join(out[page][-1], t)
         last = r
@@ -92,28 +96,28 @@ def appendix(rows, offset, misprinted):
 def is_caps(t): t = plain(t); return t == t.upper() and t != t.lower()
 
 
-def paragraphs(rows, left, indent):
+def paragraphs(rows, left, indent, heading=16):
     """Ghép dòng thành khối theo lề: thụt vào là đoạn mới, sát lề là dòng nối, còn lại là dòng giữa trang (hoặc lời ký tên ở lề phải)."""
     units = []
     for r in rows:
         t, big = r['t'], r['size'] > 16
-        if abs(r['x0'] - left) <= 1 and units and units[-1]['kind'] == 'body': units[-1]['t'] = join(units[-1]['t'], t); continue
+        if -2 <= r['x0'] - left <= 1 and units and units[-1]['kind'] == 'body': units[-1]['t'] = join(units[-1]['t'], t); continue
         centred = abs(r['x0'] + r['x1'] - 595.2) < 5 and (is_caps(t) or plain(t).startswith('Dứt '))    # dòng giữa trang dài vừa đúng bằng lề thụt vào
         if abs(r['x0'] - indent) <= 2.5 and not centred: kind = 'body'    # tập 5 có bốn đoạn thụt vào thêm 2 điểm
         else:
-            assert abs(r['x0'] + r['x1'] - 595.2) < 5 or r['part'] == 'intro' and r['x0'] > 250, ('dòng lạ', r)
+            assert abs(r['x0'] + r['x1'] - 595.2) < 5 or r['part'] == 'intro' and r['x0'] > 250 or plain(t) == '―(như trên)―', ('dòng lạ', r)
             kind = 'heading' if big or plain(t).startswith('TÓM LƯỢC') else 'center'
             last = units[-1] if units else None
-            if big and last and last['kind'] == 'heading' and (CHAPTER.match(plain(last['t'])) or r['part'] == 'body' and last['size'] == r['size']) and not NOTE.sub('', plain(last['t'])).rstrip().endswith(':') and last['page'] == r['page']:    # tên chương, tên phần dài hai dòng
+            if last and (big and last['kind'] == 'heading' and CHAPTER.match(plain(last['t'])) or r['part'] == 'body' and r['size'] > heading and last['size'] == r['size']) and not NOTE.sub('', plain(last['t'])).rstrip().endswith(':') and last['page'] == r['page']:    # tên chương, tên phần dài hai dòng
                 last['t'] = join(last['t'], t); continue
             if last and last['kind'] == kind == 'center' and last['page'] == r['page'] and abs(r['x0'] + r['x1'] - 595.2) < 5 and plain(last['t']) not in STARS | {plain(last['t']).upper()} \
-                    and not re.search(r'[.!:”’\]]$', plain(last['t'])):
+                    and not re.search(r'[.!:”’\]]$|^Tập \w+$', plain(last['t'])):    # tập 9: dòng "Tập Hai" ở trang mở đầu đứng riêng
                 last['t'] = join(last['t'], t); continue
         units.append({'kind': kind, 't': t, 'page': r['page'], 'size': r['size']})
     return units
 
 
-def keyed_lines(rows, extra, unmarked):
+def keyed_lines(rows, extra, unmarked, mislabelled=()):
     """(các dòng chữ lớn, {khoá: chú thích}); số chú thích trong câu đổi thành ⟦trang:khoá⟧ rồi đánh số lại theo từng bài."""
     notes, kept, used = {}, [], {}
     for page in sorted({r['page'] for r in rows}):
@@ -125,7 +129,7 @@ def keyed_lines(rows, extra, unmarked):
             name = '%d:%s%s' % (page, '*%d' % star if m[1] else '', m[2])
             text, source = '', []
             if m[2]: text = small[int(m[2])]; seen.append(int(m[2])); source.append('footnote')
-            if m[1]: item = extra[page][star]; star += 1; text = join(text, item) if text else item; source.append('appendix')
+            if m[1]: item = extra[page][star]; star += 1; label = ANNEX_ITEM.match(plain(item)); assert m[1] == (label[1] if label else '*') or (page, m[1], label[1]) in mislabelled, (page, m[0], item[:20]); text = join(text, item) if text else item; source.append('appendix')
             notes[name] = {'vi': text, 'source': '+'.join(source)}
             return '⟦%s⟧' % name
         for r in here:
@@ -189,7 +193,7 @@ def parivara_parts(units, book):
     out, names, place, run = [], {}, [book - 1, None, None, None], False
     for u in units:
         t = NOTE.sub('', plain(u['t'])).strip(); level = None
-        if BOOK_SIZE[0] < u['size'] < BOOK_SIZE[1]:
+        if BOOK_SIZE[0] < u['size'] < BOOK_SIZE[1] or t in BOOK_TITLES:
             level = 0; place = [place[0] + (t not in BOOK_CONTINUED), None, None, None]
         elif u['size'] > HEADING_SIZE and SECTION_NUMBER.match(t): level = 2; place[2:] = [int(SECTION_NUMBER.match(t)[2]), None]
         elif u['size'] > HEADING_SIZE: level = 1; m = PART_NUMBER.match(t); place[1:] = [int(m[1]) if m else (place[1] or 0) + 1, None, None]
@@ -200,9 +204,9 @@ def parivara_parts(units, book):
             out[-1][:2] = tuple(place), dict(names)
         run = level is not None
         out[-1][2].append(u)
-    # Phần không in số mà đứng trước phần "1." cùng bộ là phần 0 (PHẦN CÂU HỎI BAO NHIÊU).
+    # Phần không in số mà đứng trước phần "1." cùng bộ (PHẦN CÂU HỎI BAO NHIÊU), hoặc lời của bộ đứng trước tiêu đề phần đầu tiên, là phần 0.
     for k, (place, names, _) in enumerate(out[:-1]):
-        if 1 in names and not PART_NUMBER.match(names[1]) and out[k + 1][0][:2] == (place[0], 1): out[k][0] = (place[0], 0) + place[2:]
+        if (1 not in names or PART_NUMBER.match(out[k + 1][1].get(1, '')) and not PART_NUMBER.match(names[1])) and out[k + 1][0][:2] == (place[0], 1): out[k][0] = (place[0], 0) + place[2:]
     return out
 
 
@@ -231,7 +235,7 @@ def front_units(rows, margins=CONTENTS_MARGINS):
     entry = None
     for r in pick('contents'):
         t = r['t']
-        if r['x0'] > 410 and re.match(r'(\d+ - )?\d+$', plain(t)): entry = None; continue    # số trang đứng riêng ("24" hoặc "24 - 39")
+        if (r['x0'] > 410 or margins == PARIVARA_MARGINS) and re.match(r'(\d+ - ?)?\d+$', plain(t)): entry = None; continue    # số trang đứng riêng ("24" hoặc "24 - 39", ở tập 9 nằm giữa trang)
         if t.startswith('- ') and out[-1]['kind'] == 'heading': out[-1]['t'] = join(out[-1]['t'], t); continue
         if min(abs(r['x0'] - x) for x in margins) > 1.5 or r['size'] > 14 or re.match(r'^[IVX]+\. ', plain(t)):    # 133, 151: mục con ở tập 6; tên chương có khi nằm sát lề mục lục
             out.append({'kind': 'heading' if r['size'] > 14 or re.match(r'^[IVX]+\. ', plain(t)) else 'center', 't': t, 'page': r['page']}); entry = None; continue
@@ -252,7 +256,7 @@ def appendix_units(rows):
         t = re.sub(r' ⟦(\d)⟧', lambda m: '⁰¹²³⁴⁵⁶⁷⁸⁹'[int(m[1])], r['t']); p = plain(t)
         centred = r['x0'] > 113
         near = last and r['page'] == last['page'] and r['y'] - last['y'] < 20
-        if centred or p.startswith('TRANG ') or p.startswith('- ') and (abs(r['x0'] - 112) <= 1 or not near) or (last and last['x0'] > 113) or not (near or last and r['page'] != last['page']) or re.match(r'TRANG \d+:$', plain(out[-1]['t'])):
+        if centred or p.startswith('TRANG ') or p.startswith('- ') and (abs(r['x0'] - 112) <= 1 or not near or ANNEX_ITEM.match(p)) or (last and last['x0'] > 113) or not (near or last and r['page'] != last['page']) or re.match(r'TRANG \d+:$', plain(out[-1]['t'])):
             out.append({'kind': 'heading' if r['size'] > 16 or p.startswith('TRANG ') else 'center' if centred else 'body', 't': t, 'page': r['page']})
         else: out[-1]['t'] = join(out[-1]['t'], t)
         last = r
@@ -262,8 +266,8 @@ def appendix_units(rows):
 def run(vol):
     meta = VOLUMES[vol]; prefix = meta['prefix']
     pdf, sha, rows = read_lines(vol)
-    kept, notes = keyed_lines([r for r in rows if r['part'] == 'body'], appendix([r for r in rows if r['part'] == 'appendix'], meta['offset'], meta.get('misprinted', {})), meta['unmarked'])
-    units = paragraphs(kept, 94, 112)
+    kept, notes = keyed_lines([r for r in rows if r['part'] == 'body'], appendix([r for r in rows if r['part'] == 'appendix'], meta['offset'], meta.get('misprinted', {})), meta['unmarked'], meta.get('mislabelled', ()))
+    units = paragraphs(kept, 94, 112, HEADING_SIZE if 'first_book' in meta else 16)
     front, front_notes = front_units(rows, PARIVARA_MARGINS if 'first_book' in meta else CONTENTS_MARGINS); notes.update(front_notes)
     parivara = 'first_book' in meta
     first = next(k for k, u in enumerate(units) if (BOOK_SIZE[0] < u['size'] < BOOK_SIZE[1] if parivara else CHAPTER.match(plain(u['t']))))
@@ -296,7 +300,7 @@ def run(vol):
                                      'normalised': 'Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.',
                                      'fixes': []},
                      'pali_source': None, 'units': done, 'footnotes': foot, 'status': 'draft', 'sections': []})
-    assert len({d['id'] for d in docs}) == len(docs)
+    assert len({d['id'] for d in docs}) == len(docs), [d['id'] for d in docs]
     return docs
 
 
