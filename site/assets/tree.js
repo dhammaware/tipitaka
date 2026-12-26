@@ -95,8 +95,8 @@
       var path = []; for (var q = here_r; q; q = q.parent) path.unshift(q.t);
       var bar = document.createElement('nav'); bar.className = 'rbar'; bar.setAttribute('aria-label', T.pos);
       var tag = document.createElement('span'); tag.className = 'rtag'; tag.textContent = T.two && document.querySelector('.read.bi') ? T.two : (shell.getAttribute('data-tag') || T.lang); bar.appendChild(tag);
-      // Tương Ưng có tới bảy tầng: chỉ giữ Tạng, tầng ngay trên và trang đang đọc; các tầng giữa gộp thành "…", rê chuột thì hiện tên
-      var mid = own && path.length > 4 ? path.splice(1, path.length - 3, '…') : [];
+      // Tương Ưng có tới bảy tầng, Tập Yếu có sáu: chỉ giữ Tạng, tầng ngay trên và trang đang đọc; các tầng giữa gộp thành "…", rê chuột thì hiện tên
+      var mid = path.length > 4 ? path.splice(1, path.length - 3, '…') : [];
       path.forEach(function (t, k) {
         var last = k === path.length - 1;
         if (k) { var sp = document.createElement('span'); sp.className = 'rsep'; sp.setAttribute('aria-hidden', 'true'); sp.textContent = '›'; if (!last && k < path.length - 2) sp.className += ' rx'; bar.appendChild(sp); }
