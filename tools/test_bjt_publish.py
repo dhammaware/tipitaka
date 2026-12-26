@@ -109,6 +109,9 @@ def index_leaks(root, allowed, pitaka='vinaya'):
     return out
 
 
+COUNCILS = [os.path.join('site', lang, 'councils.html') for lang in ('vi', 'en')]
+
+
 def scan(root):
     allowed = bjt_page.published(root)
     pali = {os.path.join('site', 'pali', 'bjt', 'sutta', unit + '.html') for unit in pali_build_pages.bjt_units()}
@@ -132,7 +135,10 @@ def scan(root):
             if pitaka:
                 found = index_leaks(root, allowed, pitaka)
             else:
-                found = leaks(read(path), text_id, name.endswith('.html'), os.path.relpath(folder, root) == MS_PAGES)
+                raw = read(path)
+                if os.path.relpath(path, root) in COUNCILS:      # câu trích ngắn đã duyệt; test_councils.py buộc đúng danh sách, phần còn lại của trang vẫn soi
+                    raw = re.sub(r'<q lang="pi">[^<]{1,200}</q>', '', raw)
+                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) == MS_PAGES)
             if found:
                 out.append((os.path.relpath(path, root), found))
     return out, count

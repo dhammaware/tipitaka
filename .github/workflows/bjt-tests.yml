@@ -34,6 +34,7 @@ on:
       - 'tools/test_stray_font.mjs'
       - 'tools/test_asset_cache.py'
       - 'tools/test_external_links.py'
+      - 'tools/test_councils.py'
       - 'site/**'
       - '.github/workflows/bjt-*.yml'
   workflow_dispatch:
@@ -90,6 +91,8 @@ jobs:
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare
         run: python3 -I tools/test_external_links.py
+      - name: Kiểm trang Các kỳ Kết tập (câu Pāli đúng bản duyệt, liên kết trúng đoạn, noindex)
+        run: python3 -I tools/test_councils.py
       - name: Kiểm tệp mã và kiểu không mang số bản, có quy tắc hỏi lại
         run: python3 -I tools/test_asset_cache.py
       - name: Kiểm chỉ mục tìm trong nội dung bài
