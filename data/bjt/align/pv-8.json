@@ -4,6 +4,7 @@
  "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
  "note": "Máy dò theo trang Pāli đối diện trong sách, đọc đầu và cuối các hàng máy nghi lệch, sửa tay (26/12/2026); chờ duyệt. Mỗi đoạn: [mục, chữ đầu, số chữ, mã băm mục].",
  "review": {"status": "chờ duyệt", "flags": {
+  "k14": ["xếp tay", "không có phần Pāli"]
  }},
  "rows": {
   "k1": [[525, 0, 1, "69a0dfd35c44924a"]],
@@ -17,7 +18,6 @@
   "k9": [[533, 0, 2, "d88f1c144c6aa7fe"], [534, 0, 2, "59614cff8d49000a"]],
   "k11": [[535, 0, 1, "3c9461182ad8147d"]],
   "k12": [[536, 0, 12, "b25d397ffbb98ae4"]],
-  "k13": [[537, 0, 6, "f0a0ffac38c9beeb"]],
-  "k14": [[537, 6, 3, "f0a0ffac38c9beeb"]]
+  "k13": [[537, 0, 9, "f0a0ffac38c9beeb"]]
  }
 }
