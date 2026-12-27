@@ -73,8 +73,12 @@ def own_grams(text_id):
 SOURCE = source_grams()
 
 
-# Bài Mahāsaṅgīti đã nạp, mọi bộ: {'dn16': tệp dữ liệu, 'mn1': …}
-MS_FILES = {os.path.basename(p)[:-len('.json')]: p for p in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True)}
+# Bài Mahāsaṅgīti đã nạp, mọi bộ: {'dn16': chữ của bài, 'sn35.33': …}. Một tệp của Tương Ưng, Tăng Chi mang nhiều bài nên gom theo mã câu.
+MS_UNITS = {}
+for path in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True):
+    with open(path, encoding='utf-8') as f:
+        for key, segment in json.load(f).items():
+            MS_UNITS.setdefault(key.split(':')[0], []).append(segment)
 MS_PAGES = os.path.join('site', 'pali', 'ms', 'sutta')
 
 
@@ -82,8 +86,8 @@ def ms_grams(unit):
     # Trang Mahāsaṅgīti có nhiều câu trùng lời với BJT: chữ có sẵn trong dữ liệu Mahāsaṅgīti của chính bài thì không phải BJT lọt sang.
     # Chỉ gọi cho trang nằm dưới site/pali/ms/sutta/ và chỉ mục tìm của chính các trang ấy.
     # Mã bài đứng sau trong trang nhiều bài có dạng <trang>#<bài>: chỉ miễn chữ của đúng bài ấy.
-    path = MS_FILES.get(re.split('[/#]', unit)[-1].split('--')[0])
-    return grams(' '.join(json.loads(read(path)).values())) if path else set()
+    segments = MS_UNITS.get(re.split('[/#]', unit)[-1].split('--')[0])
+    return grams(' '.join(segments)) if segments else set()
 
 
 def leaks(text, text_id, is_page, ms=False):
@@ -93,9 +97,13 @@ def leaks(text, text_id, is_page, ms=False):
     hit = grams(re.sub(r'<[^>]+>', ' ', html.unescape(text))) & SOURCE
     if hit:
         hit -= own_grams(text_id) | (ms_grams(text_id) if ms else set())
-        # trang nhiều bài (Trung Bộ): kể cả chữ Mahāsaṅgīti của các bài đứng sau, theo đúng mã bài ghi trong trang
-        for unit in re.findall(r'<div class="ut" id="(mn\d+)">', text) if ms and is_page else ():
-            hit -= ms_grams(unit)
+        # trang nhiều bài: kể cả chữ Mahāsaṅgīti của các bài có trong trang, theo đúng mã bài ghi trong trang,
+        # và chỗ giáp giữa hai bài liền nhau (bỏ thẻ đi thì câu cuối bài này nối vào câu đầu bài sau)
+        units = re.findall(r'<(?:div|section) class="ut(?: cp)?" id="((?:mn|sn|an)\d[\d.\-]*)">', text) if ms and is_page else []
+        if units:
+            page = list(dict.fromkeys([text_id.split('--')[0]] + units))
+            hit -= set().union(*(ms_grams(u) for u in page))
+            hit -= grams(' '.join(x for u in page for x in MS_UNITS.get(u, ())))
     return found + [' '.join(g) for g in sorted(hit)[:3]]
 
 
@@ -163,13 +171,13 @@ assert leaks(plain + line['native'], 'bu-vb-4-1', True)
 assert leaks(plain + '<p>' + line['latin'] + '</p>', 'bu-vb-4-1', True)
 assert leaks(json.dumps([line['latin']], ensure_ascii=False), 'tree', False)
 # lời Mahāsaṅgīti trùng BJT chỉ được miễn ở đúng trang của bài ấy; nơi khác, dù tệp mang cùng tên, vẫn bị bắt
-assert {'dn16', 'mn1'} <= set(MS_FILES) and len(MS_FILES) == len(glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True))
+assert {'dn16', 'mn1', 'sn1.1', 'an1.1'} <= set(MS_UNITS) and len(MS_UNITS) == 34 + 152 + 1937 + 2033, len(MS_UNITS)
 for unit in ('dn16', 'mn1'):
-    segments = ' '.join(json.loads(read(MS_FILES[unit])).values())
+    segments = ' '.join(MS_UNITS[unit])
     assert leaks(segments, unit, True) and not leaks(segments, unit, True, ms=True), unit
     assert leaks(segments, 'dn1', True, ms=True), 'miễn nhầm sang bài khác: ' + unit
 # trang nhiều bài: miễn thêm đúng bài có ghi trong trang, không miễn cho bài khác
-second = '<div class="ut" id="mn111">' + ' '.join(json.loads(read(MS_FILES['mn111'])).values())
+second = '<div class="ut" id="mn111">' + ' '.join(MS_UNITS['mn111'])
 assert not leaks(second, 'mn110', True, ms=True) and leaks(second.replace('mn111', 'mn112'), 'mn110', True, ms=True) and leaks(second, 'mn110', True)
 
 
