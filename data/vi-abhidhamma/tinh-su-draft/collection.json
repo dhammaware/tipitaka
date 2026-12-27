@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "edition": "tinh-su-draft",
+  "edition_name_vi": "Cảo bản",
+  "language": "vi",
+  "pitaka": "abhidhamma",
+  "translator": "Đại Trưởng lão Hòa thượng Tịnh Sự (Mahāthero Saṅtakicco)",
+  "translated_from": "bản Pāli - Thái",
+  "provided_by": "Chùa Bửu Quang, Thư viện Phật Giáo Nguyên Thuỷ, 171/10 Quốc Lộ 1A, P. Bình Chiểu, Q. Thủ Đức, TP.HCM",
+  "books": [
+    {"code": "dhs", "title_vi": "Bộ Pháp Tụ", "title_pali": "Dhammasaṅgaṇī", "parts": ["dhs"],
+     "translated_year": 1975, "presenter": null, "publisher": null, "publishing_partner": null},
+    {"code": "vbh", "title_vi": "Bộ Phân Tích", "title_pali": "Vibhaṅga", "parts": ["vbh"],
+     "translated_year": 1975, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"},
+    {"code": "dhk", "title_vi": "Bộ Nguyên Chất Ngữ", "title_pali": "Dhātukathā", "parts": ["dhk"],
+     "translated_year": 1974, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"},
+    {"code": "pug", "title_vi": "Bộ Nhân Chế Định", "title_pali": "Puggalapaññatti", "parts": ["pug"],
+     "translated_year": 1975, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"},
+    {"code": "kvu", "title_vi": "Bộ Ngữ Tông", "title_pali": "Kathāvatthu", "parts": ["kvu"],
+     "translated_year": 1976, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"},
+    {"code": "yam", "title_vi": "Bộ Song Đối", "title_pali": "Yamaka", "parts": ["yam"],
+     "translated_year": 1975, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"},
+    {"code": "pat", "title_vi": "Bộ Vị Trí", "title_pali": "Paṭṭhāna", "parts": ["pat-1-2", "pat-3-4", "pat-5-6"],
+     "translated_year": 1976, "presenter": "Tỳ khưu Siêu Thiện", "publisher": "Nhà xuất bản Tôn Giáo", "publishing_partner": "Thư viện Phật Giáo Nguyên Thuỷ"}
+  ]
+}
