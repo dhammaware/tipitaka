@@ -2,15 +2,16 @@
   // Đăng site/ lên Cloudflare Workers (lệnh đăng: npx wrangler deploy). Tên phải trùng tên Worker trên Cloudflare.
   "name": "tipitaka",
   "compatibility_date": "2026-12-01",
-  // Bản xem trước cho từng PR (lệnh dựng nhánh: npx wrangler preview).
-  "preview_urls": true,
+  // Chỉ phục vụ ở tipitaka.dhammaware.org. Cần xem thử PR thì bật tạm "preview_urls", xong tắt lại.
+  "workers_dev": false,
+  "preview_urls": false,
   // Tìm theo ý nghĩa (làm thử): Worker chỉ chạy ở /api/*, trang tĩnh vẫn phục vụ thẳng. Không bật ghi log.
   "main": "worker/index.js",
   "observability": { "enabled": false },
   "ai": { "binding": "AI" },
   "vectorize": [{ "binding": "VECTORS", "index_name": "tipitaka-dhp-trial" }],
   "ratelimits": [{ "name": "SEARCH_LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
-  // Bản xem trước không tự lấy cấu hình của bản chính nên phải khai lại
+  // Bản xem trước không tự lấy cấu hình của bản chính nên phải khai lại (chỉ có tác dụng khi bật preview_urls)
   "previews": {
     "observability": { "enabled": false },
     "ai": { "binding": "AI" },
