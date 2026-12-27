@@ -6,12 +6,15 @@
 # Mỗi địa chỉ một trang, nhãn Việt và Anh nằm cùng trang; bản Anh mở bằng ?lang=en, không lưu lựa chọn này.
 # Chạy: python3 -I tools/pali_build_pages.py
 import collections
+import difflib
+import glob
 import functools
 import html
 import json
 import os
 import re
 import sys
+import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bjt_page
@@ -59,8 +62,8 @@ NIKAYAS = {
         'verse': ('mn92:19.1', 'mn92:19.2', 'mn92:19.3', 'mn92:23.1', 'mn92:23.2', 'mn92:23.3', 'mn92:23.4', 'mn92:23.5',
                   'mn98:8.1', 'mn98:8.2', 'mn98:8.3', 'mn110:26.1', 'mn110:26.2', 'mn110:26.3', 'mn110:26.4', 'mn130:31.5'),
     },
-    'sn': {'name': ('Tương Ưng Bộ', 'Saṃyutta Nikāya'), 'pali': 'Saṃyuttanikāya', 'last': 2190, 'only': 'bjt', 'fold': 1},
-    'an': {'name': ('Tăng Chi Bộ', 'Aṅguttara Nikāya'), 'pali': 'Aṅguttaranikāya', 'last': 1849, 'only': 'bjt', 'fold': 0},
+    'sn': {'name': ('Tương Ưng Bộ', 'Saṃyutta Nikāya'), 'pali': 'Saṃyuttanikāya', 'last': 2190, 'last_ms': 1937, 'fold': 1, 'prose': (), 'verse': ()},
+    'an': {'name': ('Tăng Chi Bộ', 'Aṅguttara Nikāya'), 'pali': 'Aṅguttaranikāya', 'last': 1849, 'last_ms': 2033, 'fold': 0, 'prose': (), 'verse': ()},
     'kn': {'name': ('Tiểu Bộ', 'Khuddaka Nikāya'), 'pali': 'Khuddakanikāya', 'last': 2573, 'only': 'bjt', 'fold': 0,
            'books': ('khp', 'dhp', 'ud', 'iti', 'snp', 'vv', 'pv', 'thag', 'thig', 'jat', 'ap', 'bv', 'cp', 'mn', 'nc', 'ps', 'nett', 'petk'), 'plain': ('bv',),
            'own': ('mn', 'nc', 'ps', 'nett', 'petk')},      # plain: sách không chia phẩm, tựa cấp 2 là tên bài
@@ -604,8 +607,22 @@ def verse_keys(segments):
     return {keys[k] for k in found} | set(keys) & set(NIKAYAS[key_of(keys[0])]['verse'])
 
 
+MS_TIERED = ('sn', 'an')      # bộ mà một tệp nguồn có thể mang nhiều bài, mã bài dạng 35.33 hay dải 12.72-81
+
+
+@functools.lru_cache(maxsize=None)
+def ms_units(key):
+    """{mã bài: {mã câu: chữ}} của cả bộ; mã bài là phần đứng trước dấu hai chấm của mã câu."""
+    out = {}
+    for path in glob.glob(os.path.join(DATA, 'ms', 'sutta', key, '**', '*.json'), recursive=True):
+        for segment, text in load(os.path.relpath(path, DATA)).items():
+            out.setdefault(segment.split(':')[0], {})[segment] = text
+    return out
+
+
 def load_ms(ident):
-    return load('ms/sutta/%s/%s.json' % (key_of(ident), ident))
+    key = key_of(ident)
+    return ms_units(key)[ident] if key in MS_TIERED else load('ms/sutta/%s/%s.json' % (key, ident))
 
 
 def ms_rows(page, ident):
@@ -644,13 +661,99 @@ def parts_of(page, ident):
     return page['from'], cuts[k + 1] if k + 1 < len(cuts) else None
 
 
+# Tựa các tầng của Tương Ưng, Tăng Chi lấy thẳng từ chữ của nguồn: tên tương ưng, tên sách, tên chương pháp số ở câu khép,
+# tên phẩm, tên bài ở các câu đầu bài (mã :0.x). Bài lược không có câu đầu thì ở cùng phẩm với bài liền trước.
+BOOK_END = re.compile(r'(\w+vagga)saṃyuttapāḷi niṭṭhitā')
+SAMYUTTA_END = re.compile(r'(\w+saṃyutta)ṃ (?:samatt|\w*(?:maṃ|yaṃ|tthaṃ|ṭṭhaṃ)\.)')
+NIPATA_END = re.compile(r'(\w+nipāta)pāḷi niṭṭhitā')
+
+
+def ms_order(key):
+    """Mã bài của bộ theo thứ tự sách (thứ tự của tệp kê trang)."""
+    return list(dict.fromkeys(u for p in load('pages-ms.json')['pages'] if key_of(p['id']) == key for u in p['units']))
+
+
+@functools.lru_cache(maxsize=None)
+def ms_names(key):
+    """{mã bài: (các tầng tựa, số bài như nguồn ghi, tên bài)}."""
+    groups = {}
+    for ident in ms_order(key):
+        groups.setdefault(int(ident[len(key):].split('.')[0]), []).append(ident)
+
+    def closing(idents, pattern):
+        found = [m for i in idents for t in load_ms(i).values() for m in pattern.findall(t)]
+        if not found:
+            raise SystemExit('không thấy câu khép %s ở %s…%s' % (pattern.pattern, idents[0], idents[-1]))
+        return found[-1]
+
+    books, pending = {}, []
+    if key == 'sn':
+        for number, idents in groups.items():
+            pending.append(number)
+            if any(BOOK_END.search(t) for i in idents for t in load_ms(i).values()):
+                books.update(dict.fromkeys(pending, closing(idents, BOOK_END)))
+                pending = []
+    out = {}
+    for number, idents in groups.items():
+        top = (books[number], '%d. %s' % (number, closing(idents, SAMYUTTA_END))) if key == 'sn' else ('%d. %s' % (number, closing(idents, NIPATA_END)),)
+        half = vagga = ''
+        for ident in idents:
+            doc = load_ms(ident)
+            heads = [t.strip() for k, t in doc.items() if re.search(r':0\.\d+$', k)]
+            title = ''
+            if heads and 'Nikāya' in heads[0]:
+                rest = heads[1:]
+                if rest and rest[0].endswith('paṇṇāsaka'):
+                    half = rest.pop(0)
+                if rest:
+                    vagga = rest[0]
+                    title = rest[1] if len(rest) > 1 and rest[1] != '~' else ''
+            label = ident[len(key):].replace('-', '–')
+            out[ident] = (tuple(filter(None, top + (half, vagga))), label, title)
+    return out
+
+
+# ---- Lối nối Tương Ưng, Tăng Chi giữa hai ấn bản ----
+# Hai ấn bản đánh số bài khác nhau nên không nối theo số. Chỉ nối khi trong cùng một tương ưng (một chương pháp số)
+# hai bài trùng tên và phần lớn chữ giống nhau; không chắc thì không nối.
+
+def latin_words(text):
+    return re.findall(r'\w+', unicodedata.normalize('NFC', text.lower()).replace('ṁ', 'ṃ'))
+
+
+def same_text(a, b):
+    a, b = a[:120], b[:120]
+    return bool(a and b) and difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.6
+
+
+def crosswalk(every):
+    """[(khoá bộ, mã bài bjt, mã bài ms)] đã đối được bằng tên và chữ."""
+    out = []
+    for key in MS_TIERED:
+        sides = {}
+        for edition, items in every.items():
+            for page in items:
+                if page['key'] != key or page['part'] != 1:
+                    continue
+                group = int(re.search(r'\d+', page['tiers'][1 if key == 'sn' else 0]).group())
+                for text in page['texts']:
+                    body = latin_words(' '.join(plain(line) for row in text['rows'] if row.kind in ('p', 'vs') for line in row.lines))
+                    sides.setdefault(group, {}).setdefault(edition, []).append((text['unit'], ''.join(latin_words(text['title'])), body))
+        for group in sides.values():
+            bjt, ms = group.get('bjt', []), group.get('ms', [])
+            match = difflib.SequenceMatcher(None, [t[1] or 'bjt:%d' % n for n, t in enumerate(bjt)], [t[1] or 'ms:%d' % n for n, t in enumerate(ms)], autojunk=False)
+            for i, j, size in match.get_matching_blocks():
+                out += [(key, bjt[i + n][0], ms[j + n][0]) for n in range(size) if same_text(bjt[i + n][2], ms[j + n][2])]
+    return out
+
+
 # ---- Danh sách trang ----
 
 def number_of(edition, unit):
     """Số bài trong bộ: dn16 là 16; ở BJT dn-2-3 là bài 3 của phẩm thứ hai."""
     key = key_of(unit)
     if edition == 'ms':
-        return int(unit[len(key):])
+        return unit[len(key):] if key in MS_TIERED else int(unit[len(key):])
     prefix, k = unit.rsplit('-', 1)
     return next(first for _, first, code in NIKAYAS[key]['vaggas'] if code == prefix) + int(k) - 1
 
@@ -693,6 +796,7 @@ def pages(edition):
     listed = [p for p in load('pages-%s.json' % edition)['pages'] if key_of(p['id']) in keys_of(edition) and p['pitaka'] == pitaka_of(key_of(p['id'])) and (edition == 'ms' or is_built(p['id']))]
     for page in sorted(listed, key=lambda p: book_order(p['id'])) if units else listed:
         part, notes, texts = int(page['id'].split('--')[1]) if '--' in page['id'] else 1, {}, []
+        key = key_of(page['id'])
         for ident in page['units']:
             rows = bjt_rows(units, page, ident, notes) if edition == 'bjt' else ms_rows(page, ident)
             if key_of(ident) in tiers:
@@ -702,6 +806,12 @@ def pages(edition):
                 else:
                     label, printed, title = named[ident] = (khuddaka_name(rows, ident) if key_of(ident) == 'kn' else vinaya_name(rows, ident) if key_of(ident) == 'vp' else abhidhamma_name(rows, ident) if key_of(ident) == 'ap' else bjt_name(rows, above[key_of(ident)]))
                 texts.append({'unit': ident, 'number': int(ident.rsplit('-', 1)[1]), 'label': label, 'printed': printed, 'title': title, 'part': part, 'rows': rows})
+                if key in MS_TIERED:
+                    texts[-1]['place'] = ident
+                continue
+            if edition == 'ms' and key in MS_TIERED:
+                above[key], label, title = ms_names(key)[ident]
+                texts.append({'unit': ident, 'place': ident, 'number': number_of(edition, ident), 'label': label, 'printed': label, 'title': title, 'part': part, 'rows': rows})
                 continue
             if edition == 'bjt':
                 # tên bài: dòng tựa ngay sau số bài, bỏ đuôi biến cách ṃ và viết hoa đầu chữ
@@ -709,9 +819,11 @@ def pages(edition):
             else:
                 title = load_ms(ident)[ident + ':0.2'].strip()
             texts.append({'unit': ident, 'number': number_of(edition, ident), 'title': title, 'part': part, 'rows': rows})
-        out.append(dict(page, key=key_of(page['id']), number=texts[0]['number'], title=texts[0]['title'], part=part, texts=texts,
+        out.append(dict(page, script_edition=edition, key=key_of(page['id']), number=texts[0]['number'], title=texts[0]['title'], part=part, texts=texts,
                         rows=[r for t in texts for r in t['rows']], notes=notes, unmarked=unmarked_notes(units, page['units']) if edition == 'bjt' else {}))
-        if out[-1]['key'] in tiers:
+        if 'place' in texts[0]:
+            out[-1]['place'] = texts[0]['place']
+        if 'label' in texts[0]:
             out[-1].update(tiers=above[out[-1]['key']], label=texts[0]['label'], printed=texts[0]['printed'])
     # trang nhiều bài của Tương Ưng, Tăng Chi mang tên phẩm; phẩm chia nhiều trang thì kèm khoảng số bài. Bài đứng một mình trong phẩm mà không tên, hay trùng tên phẩm, cũng mang tên phẩm
     shared = collections.Counter(p['tiers'] for p in out if 'tiers' in p)
@@ -729,7 +841,7 @@ def text_places(items):
     out = {}
     for page in items:
         for k, text in enumerate(page['texts']):
-            out.setdefault((page['key'], text['number']), page['id'] + '.html' + ('#' + text['unit'] if k else ''))
+            out.setdefault((page['key'], text.get('place', text['number'])), page['id'] + '.html' + ('#' + text['unit'] if k else ''))
     return out
 
 
@@ -830,17 +942,19 @@ def pager(before, after, here=None):
 
 def twin_link(edition, page, text, places, extra=''):
     """Lối sang đúng bài này ở ấn bản kia; hai ấn bản gộp bài vào trang khác nhau nên nối theo số bài."""
-    if (page['key'], text['number']) not in places:
+    place = (page['key'], text.get('place', text['number']))
+    if place not in places:
         return ''      # ấn bản kia chưa có bộ này thì không bày nút
     other = EDITIONS[edition]['other']
     return '<div class="same ui"><span>%s</span><ul><li><a href="../../%s/sutta/%s">%s</a></li></ul>%s</div>' % (
-        both(('Ấn bản khác', 'Other editions')), other, places[page['key'], text['number']], both(EDITIONS[other]['land']), extra)
+        both(('Ấn bản khác', 'Other editions')), other, places[place], both(EDITIONS[other]['land']), extra)
 
 
-def rows_html(edition, page, places, seen):
+def rows_html(edition, page, places, seen, chip=('', '')):
     """Lời kinh của trang. Từ bài thứ hai trở đi có tựa, neo và lối sang ấn bản kia của riêng bài ấy; số đoạn đếm liền cả trang.
-    Trang của một phẩm gồm các bài rất ngắn (page['heading']) thì tựa của nguồn làm tựa bài, không thêm tựa thứ hai; mỗi bài một khung có neo."""
-    out, number = [], 0
+    Trang của một phẩm gồm các bài rất ngắn (page['heading']) thì tựa của nguồn làm tựa bài, không thêm tựa thứ hai; mỗi bài một khung có neo,
+    lối sang ấn bản kia đặt trong khung của bài. chip: nút (i) và lời giải về lối ấy, đặt một lần ở lối đầu tiên của trang."""
+    out, number, (button, explain) = [], 0, chip
     for k, text in enumerate(page['texts']):
         short = 'heading' in page
         if k and not short:
@@ -848,6 +962,10 @@ def rows_html(edition, page, places, seen):
         rows = [row_html(row, number + i, page['notes'], seen) for i, row in enumerate(text['rows'], 1)]
         number += len(rows)
         body = '<div class="rows">\n%s\n</div>' % '\n'.join(rows)
+        if short:
+            twin = twin_link(edition, page, text, places, button)
+            if twin:
+                body, button, explain = twin + explain + '\n' + body, '', ''
         out.append('<section class="ut cp" id="%s">%s</section>' % (text['unit'], body) if short else body)
     return '\n'.join(out)
 
@@ -873,14 +991,14 @@ def page_html(edition, page, before, after, places):
     """places: chỗ của từng bài ở ấn bản kia (text_places)."""
     ed = EDITIONS[edition]
     seen = set()
-    rows = rows_html(edition, page, places, seen)
-    notes = notes_html(page['notes'], seen, page.get('unmarked'))
-    stray = STRAY_TIP[1] if STRAY_TIP[0] in rows + notes else ''
     button, text = tip('i-src', ('Về nguồn chữ Pāli', 'About the source of the Pāli text'), ed['about'])
     chip, chip_text = tip('i-ed', ('Về ấn bản khác', 'About other editions'),
                           ('Mở đúng bài này ở ấn bản kia. Hai ấn bản giữ riêng, chữ có chỗ khác nhau; trang không trộn và không sửa bên nào theo bên nào.',
                            'Opens this same text in the other edition. The two editions are kept separate and differ in places; neither is mixed with or corrected by the other.'))
-    twin = twin_link(edition, page, page, places, chip)
+    rows = rows_html(edition, page, places, seen, (chip, chip_text) if 'heading' in page else ('', ''))
+    notes = notes_html(page['notes'], seen, page.get('unmarked'))
+    stray = STRAY_TIP[1] if STRAY_TIP[0] in rows + notes else ''
+    twin = '' if 'heading' in page else twin_link(edition, page, page, places, chip)
     names, nikaya = page.get('heading') or part_name(page), NIKAYAS[page['key']]['name']
     main = ('<main id="main"><article class="read pr"%s data-script-code="pi-%s"><p class="kick ui">%s</p><h1 lang="pi-Latn">%s</h1><p class="nt" lang="pi-%s" hidden></p>'
             '%s%s%s%s%s%s%s\n%s\n%s%s<aside class="note srcn"><p>%s</p></aside></article></main>') % (
@@ -939,6 +1057,7 @@ def tier_toc(items, key):
 def nikaya_toc(key, items, places):
     """Khối mục lục của một bộ: từng phẩm và các bài của phẩm. Bộ đầu mở sẵn, các bộ sau bấm để mở."""
     nikaya, parts = NIKAYAS[key], []
+    total = nikaya.get('last_ms', nikaya['last']) if items and items[0]['script_edition'] == 'ms' else nikaya['last']
     if 'vaggas' not in nikaya:
         parts = [tier_toc(items, key)]
     for name, _, _ in nikaya.get('vaggas', ()):
@@ -948,7 +1067,7 @@ def nikaya_toc(key, items, places):
                 ' <a class="m" href="sutta/%s.html">%s</a>' % (q['id'], both(('phần %d' % q['part'], 'part %d' % q['part']))) for q in rows if q['number'] == t['number'] and q['part'] > 1))
             for p in rows if p['part'] == 1 for t in p['texts'])))
     return '<details class="bk"%s><summary><span class="bk-n">%s</span> <span class="bk-p" lang="pi">%s</span> <span class="bk-c">%s</span></summary><div class="bk-b">%s</div></details>' % (
-        ' open' if key == next(iter(NIKAYAS)) else '', both(nikaya['name']), nikaya['pali'], both(('{:,} bài'.format(nikaya['last']).replace(',', '.'), '{:,} texts'.format(nikaya['last']))), ''.join(parts))
+        ' open' if key == next(iter(NIKAYAS)) else '', both(nikaya['name']), nikaya['pali'], both(('{:,} bài'.format(total).replace(',', '.'), '{:,} texts'.format(total))), ''.join(parts))
 
 
 def index_html(edition, items):
@@ -1011,6 +1130,14 @@ def build():
     """Mọi tệp cần có trong site/pali/: {đường dẫn: chữ}."""
     out, every = {}, {edition: pages(edition) for edition in EDITIONS}
     places = {edition: text_places(items) for edition, items in every.items()}
+    # twin_link tra theo mã bài của trang đang dựng, nên ghi thêm chỗ của bài bên kia dưới mã bài bên này
+    pairs = crosswalk(every)
+    own = {edition: dict(places[edition]) for edition in places}
+    for edition in places:
+        places[edition] = {k: v for k, v in places[edition].items() if k[0] not in MS_TIERED}
+    for key, bjt, ms in pairs:
+        places['bjt'][key, ms] = own['bjt'][key, bjt]
+        places['ms'][key, bjt] = own['ms'][key, ms]
     for edition, items in every.items():
         for before, page, after in zip([None] + items, items, items[1:] + [None]):
             # bài trước, bài sau chỉ nối trong một bộ
