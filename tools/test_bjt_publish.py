@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bjt_page
 import bjt_translit as T
 import pali_build_pages
+import meaning_corpus
 import search_index
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -135,6 +136,9 @@ def scan(root):
                 continue
             count += 1
             if os.path.relpath(path, root) in pali or os.path.relpath(path, root) in children:
+                continue
+            # kho kệ Pháp Cú của "Tìm theo ý nghĩa": chỉ miễn soi khi trùng từng byte với bản dựng từ chỉ mục các trang đã đăng
+            if os.path.relpath(path, root) == meaning_corpus.OUT and read(path) == meaning_corpus.build(root):
                 continue
             text_id = os.path.splitext(name)[0]
             # chỉ đúng trang đọc của bài được phép mới miễn soi

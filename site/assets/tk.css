@@ -583,3 +583,16 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .pol h2{margin:32px 0 12px;padding-top:28px;border-top:1px solid var(--line);font:600 1.24em/1.35 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .pol p{margin:0 0 1em}.pol p:last-child{margin-bottom:0}
 @media (max-width:700px){.read.pol{margin:10px 8px 4px;padding:22px 16px 24px}.pol h2{margin-top:26px;padding-top:22px}}
+/* Tìm theo ý nghĩa (thử) */
+.hm-mean{margin:14px 0 0;text-align:center}
+.hm-mean a,.mean-go{display:inline-block;padding:9px 18px;border:1px solid var(--line);border-radius:22px;background:var(--soft);color:var(--ink);font:500 14px/1.4 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.mean{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.mean label{flex:1 0 100%;font:500 14px/1.4 Inter,system-ui,sans-serif}
+.mean input{flex:1;min-width:200px;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:0 12px}
+.mean-list{list-style:none;margin:0;padding:0}
+.mean-list li{padding:12px 0;border-top:1px solid var(--line)}
+.mean-list h2{font-size:15px;margin:0 0 6px}
+.mean-list p{margin:6px 0}
+.mean-list a{color:inherit;text-decoration:none}
+.mean-list a:hover,.mean-list a:focus-visible{text-decoration:underline}
+.read .mean-list h2{border:0;margin:0 0 6px;padding:0}

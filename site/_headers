@@ -25,6 +25,10 @@
   Cache-Control: no-cache
 /assets/reader.js
   Cache-Control: no-cache
+/assets/meaning.js
+  Cache-Control: no-cache
+/assets/dhp-meaning.json
+  Cache-Control: no-cache
 /assets/search-index.json
   Cache-Control: no-cache
 /assets/search.js

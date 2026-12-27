@@ -4,9 +4,23 @@
   "compatibility_date": "2026-12-01",
   // Bản xem trước cho từng PR (lệnh dựng nhánh: npx wrangler preview).
   "preview_urls": true,
-  "previews": {},
+  // Tìm theo ý nghĩa (làm thử): Worker chỉ chạy ở /api/*, trang tĩnh vẫn phục vụ thẳng. Không bật ghi log.
+  "main": "worker/index.js",
+  "observability": { "enabled": false },
+  "ai": { "binding": "AI" },
+  "vectorize": [{ "binding": "VECTORS", "index_name": "tipitaka-dhp-trial" }],
+  "ratelimits": [{ "name": "SEARCH_LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
+  // Bản xem trước không tự lấy cấu hình của bản chính nên phải khai lại
+  "previews": {
+    "observability": { "enabled": false },
+    "ai": { "binding": "AI" },
+    "vectorize": [{ "binding": "VECTORS", "index_name": "tipitaka-dhp-trial" }],
+    "ratelimits": [{ "name": "SEARCH_LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }]
+  },
   "assets": {
     "directory": "./site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     // Workers không tự tìm 404.html như Pages: thiếu dòng này thì địa chỉ sai hiện trang trắng.
     "not_found_handling": "404-page"
   }
