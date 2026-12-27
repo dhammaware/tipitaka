@@ -213,9 +213,9 @@ def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     if kidlist: kidlist = desc + kidlist                  # chương có danh sách bài: mô tả đứng dưới câu mở đầu, trên danh sách
     else: rows.insert(0, desc) if desc else None          # chương không có danh sách: mô tả đứng đầu trang
     fns = render_footnotes(d)
-    tip = ('Trang này chỉ có bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. Phần chữ Pāli đối chiếu sẽ thêm sau, '
+    tip = ('Trang này chỉ có bản dịch tiếng Việt của Tỳ khưu Indacanda. Phần chữ Pāli đối chiếu sẽ thêm sau, '
            'khi từng đoạn đã được người đọc xem kỹ.')
-    if d['id'] in outline.VIETNAMESE_ONLY: tip = 'Phần này của sách chỉ có tiếng Việt, giữ nguyên văn.'
+    if d['id'] in outline.VIETNAMESE_ONLY: tip = 'Phần này của sách hiện có tiếng Việt.'
     src = source_line()
     pn = render_pager(prev, nxt)
     main = ('<main id="main"><article class="read vo">%s<h1>%s</h1>'
@@ -306,7 +306,7 @@ def build_index(tree, titles, pending):
                 lead = lead_attr(n.get('i') or first_text(n))
                 body += fold(n['t'], n['c'], told, 0, n.get('i'), lead=lead) if n.get('c') else '<div class="sg sg-1">%s</div>' % link(n, told, lead)
         cards.append('<details class="bk"><summary><span class="bk-n">Tập %d</span> <span class="bk-p">%s</span> <span class="bk-c">%s</span></summary><div class="bk-b">%s</div></details>' % (v, E(vol['t']), text, body))
-    intro = ('<p class="src ui">Bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. '
+    intro = ('<p class="src ui">Bản dịch tiếng Việt của Tỳ khưu Indacanda. '
              'Phần chữ Pāli đối chiếu sẽ thêm dần ở từng bài; ở chỗ ghi “chờ duyệt”, việc xếp chữ Pāli theo từng đoạn chưa được đọc lại hết. '
              '<button class="ibtn" type="button" aria-expanded="false" aria-controls="i-toc" aria-label="Về mục lục này">i</button></p>'
              '<div class="itip" id="i-toc" hidden>Bấm tên tập, tên chương hoặc tên phẩm để mở hay gập danh sách bài. Ở chương Sekhiya, mỗi ô số là một điều học. '

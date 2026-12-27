@@ -7,22 +7,22 @@ E = html.escape
 REVIEWED = 'đã duyệt'      # giá trị review.status của tệp xếp khi người đọc đã rà xong từng hàng
 # Dòng ghi nguồn cuối trang, bản Việt và bản Anh (câu chữ Sư chốt 24/12/2026): chữ thuần, không liên kết ra ngoài.
 # Tên kho, mã commit, ngày lấy nằm ở data/bjt/LICENSE-NOTE.md và MANIFEST.json.
-CREDIT = ('Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Chuyển tự từ chữ Sinhala, không sửa lời kinh.',
-          'Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Transliterated from Sinhala script, text unchanged.')
+CREDIT = ('Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Chuyển tự từ chữ Sinhala.',
+          'Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Transliterated from Sinhala script.')
 
 # Lời giải thích ở đầu bài
 TIP = (
-    'Bên trái là chữ Pāli của ấn bản Buddha Jayanti (BJT, Tích Lan), chuyển tự từ chữ Sinhala sang La-tinh, không sửa chữ. '
-    'Bên phải là bản dịch tiếng Việt của Tỳ khưu Indacanda. Chữ Pāli được máy xếp theo từng đoạn của bản dịch rồi rà lại từng hàng; '
-    'chỉ để đối chiếu, lời dịch giữ nguyên văn.'
+    'Bên trái là chữ Pāli của ấn bản Buddha Jayanti (BJT, Tích Lan), chuyển tự từ chữ Sinhala sang La-tinh. '
+    'Bên phải là bản dịch tiếng Việt của Tỳ khưu Indacanda. Chữ Pāli được máy xếp theo từng đoạn của bản dịch rồi rà lại từng hàng, '
+    'để đối chiếu.'
 )
 
 # Lời giải thích cho bài mà việc xếp hàng còn chờ duyệt (Tạng Luật tập 4 trở đi)
 TIP_PENDING = (
-    'Bên trái là chữ Pāli của ấn bản Buddha Jayanti (BJT, Tích Lan), chuyển tự từ chữ Sinhala sang La-tinh, không sửa chữ. '
-    'Bên phải là bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. Chữ Pāli được máy xếp theo từng đoạn của bản dịch; '
+    'Bên trái là chữ Pāli của ấn bản Buddha Jayanti (BJT, Tích Lan), chuyển tự từ chữ Sinhala sang La-tinh. '
+    'Bên phải là bản dịch tiếng Việt của Tỳ khưu Indacanda. Chữ Pāli được máy xếp theo từng đoạn của bản dịch; '
     'mới rà lại các hàng có nghi vấn và một số hàng mẫu, chưa đọc lại hết từng hàng, nên việc xếp hàng còn chờ duyệt. '
-    'Hàng cần xem kỹ hơn có dòng “Chờ duyệt” kèm lý do. Chữ Pāli ở đây chỉ để đối chiếu.'
+    'Hàng cần xem kỹ hơn có dòng “Chờ duyệt” kèm lý do. Chữ Pāli ở đây để đối chiếu.'
 )
 
 # Tập 4 trở đi (Đại Phẩm, Tiểu Phẩm, Tập Yếu): tệp xếp trỏ thẳng vào data/pali/bjt/, khuôn ở đầu bjt_align_volumes.py.
