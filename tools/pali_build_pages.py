@@ -958,9 +958,11 @@ def index_html(edition, items):
     button, text = tip('i-toc', ('Về ấn bản này', 'About this edition'), ed['about'])
     main = ('<main id="main"><article class="read pr kn toc"><h1>%s</h1>%s%s'
             '<div class="same ui"><span>%s</span><ul><li><a href="../%s/index.html">%s</a></li></ul></div>'
+            '<div class="same ui"><span>%s</span><ul><li><a href="../../vi/councils.html" data-en-href="../../en/councils.html">%s</a></li></ul></div>'
             '%s'
             '<aside class="note srcn"><p>%s</p></aside></article></main>') % (
         both(ed['name']), land_line(ed, button), text, both(('Ấn bản khác', 'Other editions')), ed['other'], both(other['land']),
+        both(('Khảo cứu', 'Study')), both(('Các kỳ Kết tập kinh điển', 'The Buddhist Councils')),
         ''.join('<h2 class="vgrp" id="%s"><svg class="h1i" viewBox="0 0 24 24" aria-hidden="true">%s</svg>%s</h2>%s' % (
             pitaka, SEAL, both(names), ''.join(nikaya_toc(key, items, places) for key in keys_of(edition) if pitaka_of(key) == pitaka))
             for pitaka, names in PITAKAS.items() if any(pitaka_of(key) == pitaka for key in keys_of(edition))), both(ed['source']))
