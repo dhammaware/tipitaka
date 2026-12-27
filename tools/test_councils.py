@@ -182,10 +182,15 @@ for lang in ('vi', 'en'):
     assert '1–9' in text(row) and all('vinaya/%s.html"' % page in row for page in ('cv-11', 'cv-12-1')), ('bảng ấn bản thiếu hai chương kết tập', lang)
 assert scope['ms'] == {'sutta': ['Trường Bộ', 'Trung Bộ']}, scope['ms']
 
-# Trang còn chờ duyệt: chưa trang nào khác dẫn tới
+# Lối vào đã mở theo lời duyệt 27/12/2026: đúng Trang chủ, mục lục hai ấn bản Pāli và trang Chính sách; không trang nào khác
+ENTRIES = {os.path.join(*p.split('/')) for p in ('vi/index.html', 'en/index.html', 'pali/bjt/index.html', 'pali/ms/index.html', 'vi/privacy.html', 'en/privacy.html')}
+linked = set()
 for folder, _, names in os.walk(SITE):
     for name in names:
         if name.endswith(('.html', '.js', '.json')) and name != 'councils.html':
-            with open(os.path.join(folder, name), encoding='utf-8') as f:
-                assert 'councils.html' not in f.read(), ('đã có lối vào', name)
+            path = os.path.join(folder, name)
+            with open(path, encoding='utf-8') as f:
+                if 'councils.html' in f.read():
+                    linked.add(os.path.relpath(path, SITE))
+assert linked == ENTRIES, ('lối vào khác danh sách đã duyệt', linked ^ ENTRIES)
 print('ĐẠT')
