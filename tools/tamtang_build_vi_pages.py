@@ -84,7 +84,7 @@ def template():
     # tệp mã và kiểu không mang số bản ?v=: site/_headers bắt trình duyệt hỏi lại ETag mỗi lần mở (tools/test_asset_cache.py giữ quy tắc này)
     h, a = re.subn(r'<script src="../../assets/tk\.js"></script>', '<script src="../../assets/tk.js"></script>\n<script src="../../assets/tree.js"></script>', h)
     if a != 1 or h.count('../../assets/tk.css"') != 1: raise SystemExit('Mẫu trang đã đổi, không đặt được CSS và JS')
-    h = h.replace('<title>Chính sách & Điều khoản · Tipiṭaka</title>', '<title>{{TITLE}} · Tạng Luật · Tipiṭaka</title>')
+    h = h.replace('<title>Bảo mật & Bản quyền · Tipiṭaka</title>', '<title>{{TITLE}} · Tạng Luật · Tipiṭaka</title>')
     # đường dẫn đầu trang: › Tạng Luật, đứng ngay sau chữ Tipiṭaka của logo nên không ghi lại chữ ấy (mẫu gốc ghi tên trang Chính sách)
     h = re.sub(r'<span class="crumb hide-s">.*?</span>\n', '<span class="crumb hide-s"><span aria-hidden="true">› </span><a href="index.html">Tạng Luật</a></span>\n', h, count=1, flags=re.S)
     # nút mở cây thư mục (chỉ hiện khi tree.js chạy, trên màn hẹp)

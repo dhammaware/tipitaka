@@ -758,7 +758,7 @@ def shell(depth, title, crumb):
     for vi, en in (('Trang chủ', 'Home'), ('Cỡ chữ và phông', 'Text size and font'), ('Giao diện', 'Appearance')):
         swap('aria-label="%s" title="%s"' % (vi, vi), 'aria-label="%s" title="%s" data-en-aria-label="%s" data-en-title="%s"' % (vi, vi, en, en))
     swap('<a class="skip" href="#main">Đến nội dung</a>', '<a class="skip" href="#main">%s</a>' % both(('Đến nội dung', 'Skip to content')))
-    swap('<a href="privacy.html">Chính sách & Điều khoản</a>', '<a href="%svi/privacy.html" data-en-href="%sen/privacy.html">%s</a>' % (up, up, both(('Chính sách & Điều khoản', 'Policy & Terms'))))
+    swap('<a href="privacy.html">Bảo mật & Bản quyền</a>', '<a href="%svi/privacy.html" data-en-href="%sen/privacy.html">%s</a>' % (up, up, both(('Bảo mật & Bản quyền', 'Privacy & Copyright'))))
     # pali.js đổi nhãn trước khi tk.js, tree.js đọc trang
     swap('<script src="%sassets/tk.js"></script>' % up, ''.join('<script src="%sassets/%s.js"></script>\n' % (up, x) for x in ('pali-script', 'pali', 'tk', 'tree')).rstrip('\n'))
     i, j = h.index('<main'), h.index('</main>') + len('</main>')
