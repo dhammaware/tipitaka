@@ -32,7 +32,7 @@ for folder in ('vinaya', 'sutta'):
         ok(bool(box) and box.group(1) == 'Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).', 'dòng ghi dịch giả %s/%s' % (folder, f))
 # đường dẫn đầu trang phải là Tạng Luật
 c = re.search(r'<span class="crumb hide-s">.*?</span>\n', page, flags=re.S)
-ok(bool(c) and 'Tạng Luật' in c.group(0) and 'Chính sách' not in c.group(0), 'đường dẫn đầu trang sai')
+ok(bool(c) and 'Tạng Luật' in c.group(0) and 'Bảo mật' not in c.group(0), 'đường dẫn đầu trang sai')
 # logo đã có chữ Tipiṭaka: đường dẫn đứng sau không lặp lại chữ ấy, ở mọi trang Luật, Kinh
 bars = 0
 for folder, name in (('vinaya', 'Tạng Luật'), ('sutta', 'Tạng Kinh')):
