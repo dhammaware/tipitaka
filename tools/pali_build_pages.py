@@ -79,16 +79,16 @@ EDITIONS = {
         'land': ('Tích Lan', 'Sri Lanka'), 'tag': 'BJT', 'script': 'Sinh', 'letters': ('Sinhala', 'Sinhala'), 'other': 'ms',
         'name': ('Tam tạng Pāli của Tích Lan', 'The Pāli Canon of Sri Lanka'),
         'label': ('Buddha Jayanti Tripitaka (BJT) · Tích Lan', 'Buddha Jayanti Tripitaka (BJT) · Sri Lanka'),
-        'about': ('Chữ Pāli theo ấn bản Buddha Jayanti (BJT) của Tích Lan, lấy từ tipitaka.lk do Path Nirvana Foundation gìn giữ. Nguyên bản là chữ Sinhala. Bản La-tinh do máy chuyển tự theo một bảng cố định, không sửa, không đoán; chữ Sinhala không có chữ hoa nên bản La-tinh cũng không viết hoa.',
-                  'The Pāli text follows the Buddha Jayanti edition (BJT) of Sri Lanka, from tipitaka.lk, kept by the Path Nirvana Foundation. The original is in Sinhala script. The Roman text is transliterated by machine with one fixed table, without correcting or guessing; Sinhala has no capital letters, so the Roman text has none either.'),
+        'about': ('Chữ Pāli theo ấn bản Buddha Jayanti (BJT) của Tích Lan, lấy từ tipitaka.lk do Path Nirvana Foundation gìn giữ. Nguyên bản là chữ Sinhala. Bản La-tinh được máy chuyển tự theo một bảng cố định. Chữ Sinhala không có chữ hoa, nên bản La-tinh cũng viết chữ thường.',
+                  'The Pāli text follows the Buddha Jayanti edition (BJT) of Sri Lanka, from tipitaka.lk, kept by the Path Nirvana Foundation. The original is in Sinhala script. The Roman text is transliterated by machine with one fixed table. Sinhala has no capital letters, so the Roman text has none either.'),
         'source': bjt_page.CREDIT,
     },
     'ms': {
         'land': ('Miến Điện', 'Myanmar'), 'tag': 'Mahāsaṅgīti', 'script': 'Mymr', 'letters': ('Myanmar', 'Burmese'), 'other': 'bjt',
         'name': ('Tam tạng Pāli của Miến Điện', 'The Pāli Canon of Myanmar'),
         'label': ('Mahāsaṅgīti · theo Kết tập lần thứ sáu, Miến Điện', 'Mahāsaṅgīti · following the Sixth Council, Myanmar'),
-        'about': ('Chữ Pāli theo ấn bản Mahāsaṅgīti, lấy từ SuttaCentral. Ấn bản này theo văn bản Kết tập lần thứ sáu (Chaṭṭha Saṅgāyana) ở Miến Điện và được công bố bằng chữ La-tinh. Chữ Myanmar ở đây do máy chuyển tự từ bản La-tinh theo một bảng cố định, không chép từ bản in Miến Điện.',
-                  'The Pāli text follows the Mahāsaṅgīti edition, from SuttaCentral. This edition follows the Sixth Council text (Chaṭṭha Saṅgāyana) of Myanmar and was published in Roman script. The Burmese script here is transliterated from the Roman text by machine with one fixed table; it is not copied from a Burmese printed edition.'),
+        'about': ('Chữ Pāli theo ấn bản Mahāsaṅgīti, lấy từ SuttaCentral. Ấn bản này theo văn bản Kết tập lần thứ sáu (Chaṭṭha Saṅgāyana) ở Miến Điện và được công bố bằng chữ La-tinh. Chữ Myanmar ở đây do máy chuyển tự từ bản La-tinh theo một bảng cố định.',
+                  'The Pāli text follows the Mahāsaṅgīti edition, from SuttaCentral. This edition follows the Sixth Council text (Chaṭṭha Saṅgāyana) of Myanmar and was published in Roman script. The Burmese script here is transliterated from the Roman text by machine with one fixed table.'),
         'source': ('Pāli: Mahāsaṅgīti · theo Kết tập lần thứ sáu, Miến Điện (SuttaCentral · phạm vi công cộng).',
                    'Pāli: Mahāsaṅgīti · Sixth Council, Myanmar (SuttaCentral · public domain).'),
     },
@@ -192,7 +192,7 @@ def note_id(page, mark):
 
 STRAY = re.compile('([\u0d80-\u0dff])(\\S*)')
 STRAY_TIP = tip('i-stray', ('Về dấu Sinhala ở đây', 'About the Sinhala sign here'),
-                ('Dấu Sinhala lạc chỗ trong bản nguồn; trang giữ nguyên lời kinh.', 'A misplaced Sinhala sign in the source text; kept unchanged.'))
+                ('Dấu Sinhala này có sẵn trong bản nguồn.', 'This Sinhala sign is present in the source text.'))
 
 
 def letters(text):
@@ -890,8 +890,8 @@ def script_buttons(edition):
             ('natv', ('Chỉ chữ ' + vi, en + ' only'), (vi, en)),
             ('both', ('Song song', 'Side by side'), ('Cả hai', 'Both')))
     button, text = tip('i-seg', ('Về ba cách hiện chữ', 'About the three views'),
-                       ('Đọc chữ La-tinh, đọc chữ %s, hoặc xem cả hai: màn hình rộng đặt hai cột cạnh nhau, màn hình hẹp xếp chữ %s ngay dưới từng đoạn La-tinh. Phông chữ %s chỉ tải khi quý vị bật. Lựa chọn được nhớ trong trình duyệt của quý vị, không gửi đi đâu.' % (vi, vi, vi),
-                        'Read in Roman script, in %s script, or see both: a wide screen places them in two columns, a narrow screen puts %s just below each Roman passage. The %s font is downloaded only when you turn it on. Your choice is remembered in your browser and is not sent anywhere.' % (en, en, en)))
+                       ('Đọc chữ La-tinh, đọc chữ %s, hoặc xem cả hai: màn hình rộng đặt hai cột cạnh nhau, màn hình hẹp xếp chữ %s ngay dưới từng đoạn La-tinh. Phông chữ %s chỉ tải khi quý vị bật. Lựa chọn được nhớ trong trình duyệt này.' % (vi, vi, vi),
+                        'Read in Roman script, in %s script, or see both: a wide screen places them in two columns, a narrow screen puts %s just below each Roman passage. The %s font is downloaded only when you turn it on. Your choice is remembered in this browser.' % (en, en, en)))
     return ('<div class="segr ui" hidden><div class="seg" role="group" aria-label="Chọn chữ hiện trên trang" data-en-aria-label="Choose the script shown">%s</div>%s</div>%s' % (
         ''.join('<button type="button" data-v="%s" aria-pressed="%s"><span class="w">%s</span><span class="n">%s</span></button>' % (v, 'true' if v == 'latn' else 'false', both(wide), both(narrow)) for v, wide, narrow in rows), button, text))
 
@@ -993,8 +993,8 @@ def page_html(edition, page, before, after, places):
     seen = set()
     button, text = tip('i-src', ('Về nguồn chữ Pāli', 'About the source of the Pāli text'), ed['about'])
     chip, chip_text = tip('i-ed', ('Về ấn bản khác', 'About other editions'),
-                          ('Mở đúng bài này ở ấn bản kia. Hai ấn bản giữ riêng, chữ có chỗ khác nhau; trang không trộn và không sửa bên nào theo bên nào.',
-                           'Opens this same text in the other edition. The two editions are kept separate and differ in places; neither is mixed with or corrected by the other.'))
+                          ('Mở đúng bài này ở ấn bản kia. Mỗi ấn bản được giữ riêng, chữ có chỗ khác nhau.',
+                           'Opens this same text in the other edition. Each edition is kept on its own, and the wording differs in places.'))
     rows = rows_html(edition, page, places, seen, (chip, chip_text) if 'heading' in page else ('', ''))
     notes = notes_html(page['notes'], seen, page.get('unmarked'))
     stray = STRAY_TIP[1] if STRAY_TIP[0] in rows + notes else ''
