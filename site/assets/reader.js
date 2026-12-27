@@ -244,10 +244,10 @@
   var GR = { pj: 'parajika', ss: 'sanghadisesa', ay: 'aniyata', np: 'nissaggiya', pc: 'pacittiya', pd: 'patidesaniya', sk: 'sekhiya', as: 'adhikaranasamatha', khp: 'khuddakapatha', dhp: 'dhammapada', ud: 'udana', iti: 'itivuttaka', vv: 'vimanavatthu', pv: 'petavatthu', thag: 'theragatha', thig: 'therigatha', dn: 'dighanikaya', mn: 'majjhimanikaya' }, SIDE = { bu: 'bhikkhu', bi: 'bhikkhuni' };
   // ---- tìm bằng giọng nói: chỉ có nút ở trình duyệt nhận dạng được giọng nói; tự dừng sau 8 giây ----
   var Speech = window.SpeechRecognition || window.webkitSpeechRecognition, VOICE_LIMIT = 8000;
-  var VT = vi ? { start: 'Tìm bằng giọng nói', stop: 'Dừng nghe', wait: 'Đang nghe…', none: 'Chưa nghe rõ. Xin bấm nút micro và đọc lại.', deny: 'Trình duyệt chưa được phép dùng micro. Xin mở quyền micro rồi bấm lại.', fail: 'Chưa nhận được giọng nói. Xin thử lại sau, hoặc gõ vào ô.',
-      tip: ' Nút micro: bấm rồi đọc tên bài, máy tự dừng sau 8 giây, hoặc bấm lần nữa để dừng. Tùy trình duyệt, giọng nói có thể được chuyển thành chữ qua máy chủ của Google, Microsoft hoặc Apple. Tên Pāli có khi nghe chưa đúng; xin sửa lại trong ô.' }
-    : { start: 'Search by voice', stop: 'Stop listening', wait: 'Listening…', none: 'Nothing was heard clearly. Please press the microphone and say it again.', deny: 'The browser is not yet allowed to use the microphone. Please allow it and press again.', fail: 'Speech could not be recognised. Please try again later, or type in the box.',
-      tip: ' Microphone: press it and say the name of a text; it stops after 8 seconds, or press again to stop. Depending on the browser, speech may be turned into text on servers of Google, Microsoft or Apple. Pāli names may be misheard; you can correct them in the box.' };
+  var VT = vi ? { start: 'Tìm bằng giọng nói', stop: 'Dừng nghe', prep: 'Đang chuẩn bị. Lần đầu, có trình duyệt cần tải bộ nhận giọng nói; xin đợi đến khi hiện “Đang nghe”.', nopack: 'Trình duyệt chưa sẵn bộ nhận giọng nói. Xin thử lại, hoặc gõ vào ô.', wait: 'Đang nghe…', none: 'Chưa nghe rõ. Xin bấm nút micro và đọc lại.', deny: 'Trình duyệt chưa được phép dùng micro. Xin mở quyền micro rồi bấm lại.', fail: 'Chưa nhận được giọng nói. Xin thử lại sau, hoặc gõ vào ô.',
+      tip: ' Nút micro: bấm rồi đọc tên bài, máy tự dừng sau 8 giây, hoặc bấm lần nữa để dừng. Tùy trình duyệt, giọng nói được chuyển thành chữ ngay trên máy (Firefox, lần đầu cần tải vài trăm MB) hoặc qua máy chủ của Google, Microsoft hoặc Apple. Tên Pāli có khi nghe chưa đúng; xin sửa lại trong ô.' }
+    : { start: 'Search by voice', stop: 'Stop listening', prep: 'Getting ready. The first time, some browsers need to download a speech recogniser; please wait for “Listening”.', nopack: 'The browser’s speech recogniser is not ready. Please try again, or type in the box.', wait: 'Listening…', none: 'Nothing was heard clearly. Please press the microphone and say it again.', deny: 'The browser is not yet allowed to use the microphone. Please allow it and press again.', fail: 'Speech could not be recognised. Please try again later, or type in the box.',
+      tip: ' Microphone: press it and say the name of a text; it stops after 8 seconds, or press again to stop. Depending on the browser, speech is turned into text on your device (Firefox downloads a few hundred MB the first time) or on servers of Google, Microsoft or Apple. Pāli names may be misheard; you can correct them in the box.' };
   // say(chữ): báo trạng thái; heard(chữ): đưa chữ nghe được vào ô tìm
   function voiceButton(say, heard) {
     var b = btn('tk-mic', VT.start), rec = null, timer = 0;
@@ -257,15 +257,16 @@
     b.cancel = function () { if (rec) { var r = rec; end(); r.abort(); say(''); } };
     mark(false);
     b.addEventListener('click', function () {
-      if (rec) { rec.stop(); return; }
+      if (rec) { if (timer) rec.stop(); else b.cancel(); return; }
       var r = new Speech(), got = false, bad = '';
       r.lang = vi ? 'vi-VN' : 'en-US'; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
       r.onresult = function (e) { if (rec !== r) return; var t = [].map.call(e.results, function (x) { return x[0].transcript; }).join(' ').replace(/[.,!?…]+\s*$/, '').trim(); if (t) { got = true; heard(t); } };
-      r.onerror = function (e) { if (rec !== r) return; bad = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? VT.deny : e.error === 'no-speech' ? VT.none : VT.fail; };
+      // 8 giây tính từ lúc máy thật sự nghe: Firefox còn hỏi và tải bộ nhận giọng trước đó
+      r.onstart = function () { if (rec !== r || timer) return; say(VT.wait); timer = setTimeout(function () { if (rec === r) r.stop(); }, VOICE_LIMIT); };
+      r.onerror = function (e) { if (rec !== r) return; bad = e.error === 'not-allowed' ? VT.deny : e.error === 'service-not-allowed' || e.error === 'language-not-supported' ? VT.nopack : e.error === 'no-speech' ? VT.none : VT.fail; };
       r.onend = function () { if (rec !== r) return; end(); say(got ? '' : bad || VT.none); };
-      rec = r; mark(true); say(VT.wait);
+      rec = r; timer = 0; mark(true); say(VT.prep);
       try { r.start(); } catch (x) { end(); say(VT.fail); return; }
-      timer = setTimeout(function () { if (rec === r) r.stop(); }, VOICE_LIMIT);
     });
     return b;
   }
