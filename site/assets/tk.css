@@ -583,3 +583,12 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .pol h2{margin:32px 0 12px;padding-top:28px;border-top:1px solid var(--line);font:600 1.24em/1.35 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .pol p{margin:0 0 1em}.pol p:last-child{margin-bottom:0}
 @media (max-width:700px){.read.pol{margin:10px 8px 4px;padding:22px 16px 24px}.pol h2{margin-top:26px;padding-top:22px}}
+/* nút micro của ô tìm */
+.tk-mic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
+.tk-mic svg,.hm-find .tk-mic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;color:inherit}
+.tk-mic:hover,.tk-mic:focus-visible{color:var(--brand)}
+.tk-mic.on{color:var(--brand);background:var(--soft)}
+.sd-top input{padding-right:44px}
+.sd-top input:has(~.tk-mic){margin-right:-48px}
+.sd-top .tk-mic{position:relative;margin-right:4px}
+.tk-vs:empty{display:none}

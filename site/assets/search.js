@@ -45,6 +45,14 @@
       if (!hit.length && inside && (pali || long)) { hit = spans(inside, r.flat); tier = 3; }
       if (hit.length) tiers[tier].push({ r: r, hit: hit });
     });
+    // Pāli viết liền mà người tìm (hay máy nghe giọng) tách rời: không có cụm nào khớp thì coi khoảng trắng là thừa
+    if (!tiers[0].length && !tiers[1].length && lang !== 'vi' && flat.length > 1 && flat.join('').length > 5 && !/\d/.test(flat.join(''))) {
+      var joined = new RegExp(START + flat.map(esc).join('[^\\p{L}\\p{N}\\p{M}]*') + '[\\p{L}\\p{M}]*', 'gu');
+      (loaded[pitaka] || []).forEach(function (r) {
+        if (r.layer === 'vi' || flat.some(function (w) { return r.flat.indexOf(w) < 0; })) return;
+        var hit = spans(joined, r.flat); if (hit.length) tiers[0].push({ r: r, hit: hit });
+      });
+    }
     if (tiers[0].length) tiers[2] = [];     // đã có cụm liền nhau thì không kéo thêm đoạn rời rạc
     return tiers;
   }

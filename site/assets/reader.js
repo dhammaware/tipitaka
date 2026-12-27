@@ -242,6 +242,33 @@
   // ---- ô tìm Spotlight: lọc tên bài và chương trong danh mục ----
   var cat = null, byId = {}, catLoading = null, spd = null;
   var GR = { pj: 'parajika', ss: 'sanghadisesa', ay: 'aniyata', np: 'nissaggiya', pc: 'pacittiya', pd: 'patidesaniya', sk: 'sekhiya', as: 'adhikaranasamatha', khp: 'khuddakapatha', dhp: 'dhammapada', ud: 'udana', iti: 'itivuttaka', vv: 'vimanavatthu', pv: 'petavatthu', thag: 'theragatha', thig: 'therigatha', dn: 'dighanikaya', mn: 'majjhimanikaya' }, SIDE = { bu: 'bhikkhu', bi: 'bhikkhuni' };
+  // ---- tìm bằng giọng nói: chỉ có nút ở trình duyệt nhận dạng được giọng nói; tự dừng sau 8 giây ----
+  var Speech = window.SpeechRecognition || window.webkitSpeechRecognition, VOICE_LIMIT = 8000;
+  var VT = vi ? { start: 'Tìm bằng giọng nói', stop: 'Dừng nghe', wait: 'Đang nghe…', none: 'Chưa nghe rõ. Xin bấm nút micro và đọc lại.', deny: 'Trình duyệt chưa được phép dùng micro. Xin mở quyền micro rồi bấm lại.', fail: 'Chưa nhận được giọng nói. Xin thử lại sau, hoặc gõ vào ô.',
+      tip: ' Nút micro: bấm rồi đọc tên bài, máy tự dừng sau 8 giây, hoặc bấm lần nữa để dừng. Tùy trình duyệt, giọng nói có thể được chuyển thành chữ qua máy chủ của Google, Microsoft hoặc Apple. Tên Pāli có khi nghe chưa đúng; xin sửa lại trong ô.' }
+    : { start: 'Search by voice', stop: 'Stop listening', wait: 'Listening…', none: 'Nothing was heard clearly. Please press the microphone and say it again.', deny: 'The browser is not yet allowed to use the microphone. Please allow it and press again.', fail: 'Speech could not be recognised. Please try again later, or type in the box.',
+      tip: ' Microphone: press it and say the name of a text; it stops after 8 seconds, or press again to stop. Depending on the browser, speech may be turned into text on servers of Google, Microsoft or Apple. Pāli names may be misheard; you can correct them in the box.' };
+  // say(chữ): báo trạng thái; heard(chữ): đưa chữ nghe được vào ô tìm
+  function voiceButton(say, heard) {
+    var b = btn('tk-mic', VT.start), rec = null, timer = 0;
+    b.title = VT.start; b.appendChild(svg('<rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>'));
+    function mark(on) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? VT.stop : VT.start); b.title = on ? VT.stop : VT.start; }
+    function end() { clearTimeout(timer); rec = null; mark(false); }
+    b.cancel = function () { if (rec) { var r = rec; end(); r.abort(); say(''); } };
+    mark(false);
+    b.addEventListener('click', function () {
+      if (rec) { rec.stop(); return; }
+      var r = new Speech(), got = false, bad = '';
+      r.lang = vi ? 'vi-VN' : 'en-US'; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+      r.onresult = function (e) { if (rec !== r) return; var t = [].map.call(e.results, function (x) { return x[0].transcript; }).join(' ').replace(/[.,!?…]+\s*$/, '').trim(); if (t) { got = true; heard(t); } };
+      r.onerror = function (e) { if (rec !== r) return; bad = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? VT.deny : e.error === 'no-speech' ? VT.none : VT.fail; };
+      r.onend = function () { if (rec !== r) return; end(); say(got ? '' : bad || VT.none); };
+      rec = r; mark(true); say(VT.wait);
+      try { r.start(); } catch (x) { end(); say(VT.fail); return; }
+      timer = setTimeout(function () { if (rec === r) r.stop(); }, VOICE_LIMIT);
+    });
+    return b;
+  }
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u00ad\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   // tách thành từ: bỏ dấu câu, tách chữ và số dính nhau (ay2 thành ay 2)
   function words(x) { return fold(x).replace(/[^a-z0-9]+/g, ' ').replace(/([a-z])(?=\d)/g, '$1 ').replace(/(\d)(?=[a-z])/g, '$1 ').trim().split(' ').filter(Boolean); }
@@ -301,9 +328,17 @@
     var ii = info(T.i.find, T.find), x = btn('btn', T.close); x.appendChild(svg('<path d="M6 6l12 12M18 6 6 18"/>')); x.addEventListener('click', function () { d.close(); });
     top.appendChild(inp); top.appendChild(ii.b); top.appendChild(x); d.appendChild(top); var tw = el('div', 'sd-tip'); tw.appendChild(ii.t); d.appendChild(tw);
     }
+    var mic = null;
+    if (Speech) {
+      // lời báo nằm ngay dưới ô, để trên điện thoại vẫn thấy khi danh sách dài
+      var vs = el('p', 'rd-note tk-vs'); vs.setAttribute('aria-live', 'polite');
+      mic = voiceButton(function (msg) { vs.textContent = msg; if (row) { if (msg) d._open(); else if (!inp.value.trim()) d.close(); } }, function (t) { inp.value = t; render(); });
+      if (row) { inp.parentNode.appendChild(mic); var hmTip = document.getElementById('hm-i0'); if (hmTip) hmTip.appendChild(document.createTextNode(VT.tip)); }
+      else { top.insertBefore(mic, ii.b); ii.t.appendChild(document.createTextNode(VT.tip)); }
+    }
     var ex = el('div', 'sd-ex'), list = el('ul', 'sd-list'); list.id = 'sd-list'; list.setAttribute('role', 'listbox'); var st = el('p', 'rd-note'); st.setAttribute('aria-live', 'polite');
     ex.appendChild(el('p', 'rd-lab', T.exHead)); T.ex.forEach(function (e) { var p = el('p', 'sd-exr'); p.appendChild(el('code', null, e[0])); p.appendChild(document.createTextNode(' — ' + e[1])); ex.appendChild(p); });
-    var body = el('div', 'sd-body'); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
+    var body = el('div', 'sd-body'); if (vs) body.appendChild(vs); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
     var pv = el('div', 'sd-pv'); body.insertBefore(pv, ex);
     // khi chưa gõ gì: hiện bài đã lưu và bài đọc gần đây
     function listSec(k, title, tip, empty) {
@@ -396,6 +431,11 @@
       if (!toks.length) return;
       // cùng hạng thì mục khớp đúng dấu đứng trước, rồi theo thứ tự trong sách
       cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
+      // không khớp gì: thử coi khoảng trắng là thừa ("sati patthana" là satipatthana), vì máy nghe hay tách từ Pāli
+      if (!hits.length && toks.length > 1 && id.length > 5 && !/\d/.test(id)) {
+        var joined = new RegExp('(^| )' + toks.join(' ?'));
+        cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if (joined.test(c.w.join(' '))) hits.push({ c: c, sc: 10, o: ord }); });
+      }
       hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
       if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {
@@ -424,7 +464,7 @@
         d.style.maxHeight = Math.max(120, end - low) / z + 'px';
       }
       d._open = function () { if (!d.hidden) return; d.hidden = false; inp.setAttribute('aria-expanded', 'true'); fit(true); };
-      d.close = function () { d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
+      d.close = function () { if (mic && !inp.value.trim()) mic.cancel(); d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
       var chip = btn('hm-sc'), name = el('span'); chip.hidden = true; chip.appendChild(name); chip.appendChild(svg('<path d="M7 7l10 10M17 7 7 17"/>')); f.insertBefore(chip, inp);
       function setScope(s) { scope = s; chip.hidden = !s; f.classList.toggle('scoped', !!s); name.textContent = s ? T.scope[s] : ''; chip.title = T.unscope; chip.setAttribute('aria-label', s ? T.scope[s] + '. ' + T.unscope : ''); scopeButtons(); out.textContent = ''; if (inp.value.trim()) render(); }
       chip.addEventListener('click', function () { setScope(''); inp.focus(); });
@@ -442,7 +482,7 @@
       document.addEventListener('pointerdown', function (e) { inside = !!e.target.closest('.hm-row,.info-tip'); }, true);
       document.addEventListener('pointerup', function (e) { if (!d.hidden && !inside && !e.target.closest('.hm-row,.info-tip')) d.close(); }, true);
     }
-    if (!row) d.addEventListener('close', function () { inp.value = ''; render(); });
+    if (!row) d.addEventListener('close', function () { if (mic) mic.cancel(); inp.value = ''; render(); });
     // sec: 'saved' hoặc 'recent' thì đưa danh sách ấy lên đầu tầm nhìn và không bật bàn phím của điện thoại
     d._focus = function (sec) {
       if (!sec) inp.focus();
