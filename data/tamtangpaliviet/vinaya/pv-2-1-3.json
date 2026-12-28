@@ -1,0 +1,344 @@
+{
+ "schema": 2,
+ "id": "pv-2-1-3",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "PHÂN TÍCH GIỚI TỲ KHƯU NI:",
+ "chapter_no": 2,
+ "chapter_vi": "PHÂN TÍCH GIỚI TỲ KHƯU NI:",
+ "part_no": 1,
+ "part_title_vi": "1. PHẦN QUY ĐỊNH TẠI ĐÂU:",
+ "section_no": 3,
+ "section_title_vi": "1. 3. CHƯƠNG NISSAGGIYA:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   243,
+   247
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "1. 3. CHƯƠNG NISSAGGIYA:",
+   "italic": [
+    "NISSAGGIYA"
+   ],
+   "pdf_page": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Do đức Thế Tôn bậc A-la-hán Chánh Đẳng Giác ấy trong khi biết trong khi thấy, điều nissaggiya pācittiya đến vị ni thực hiện việc tích trữ bình bát đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến các tỳ khưu ni nhóm Lục Sư. Về sự việc gì? – Trong sự việc ấy, các tỳ khưu ni nhóm Lục Sư đã thực hiện việc tích trữ bình bát. – Có một điều quy định. – Điều ấy sanh lên do hai nguồn sanh tội: (như) ở phần Kaṭhina.[1] ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya",
+    "Kaṭhina"
+   ],
+   "para_no": 1,
+   "footnotes": [
+    1
+   ],
+   "pdf_page": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "2. Điều nissaggiya pācittiya đến vị ni sau khi xác định y ngoài hạn kỳ là: ‘Y trong thời hạn’ rồi bảo phân chia đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā sau khi xác định y ngoài hạn kỳ là: ‘Y trong thời hạn’ rồi đã bảo phân chia. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do ba nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "3. Điều nissaggiya pācittiya đến vị ni sau khi trao đổi y với vị tỳ khưu ni rồi giật lại đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā sau khi trao đổi y với vị tỳ khưu ni rồi đã giật lại. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do ba nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 3,
+   "pdf_page": 243,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "4. Điều nissaggiya pācittiya đến vị ni sau khi yêu cầu vật này lại yêu cầu vật khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā sau khi yêu cầu vật này đã yêu cầu vật khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 4,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "5. Điều nissaggiya pācittiya đến vị ni sau khi bảo sắm vật này lại bảo sắm vật khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā sau khi bảo sắm vật này đã bảo sắm vật khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 5,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "6. Điều nissaggiya pācittiya đến vị ni bảo sắm vật khác nữa bằng phần tài vật thuộc về hội chúng đã được chỉ định về việc khác cho nhu cầu của việc khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến nhiều vị tỳ khưu ni. Về sự việc gì? – Trong sự việc ấy, nhiều vị tỳ khưu ni đã bảo sắm vật khác nữa bằng phần tài vật thuộc về hội chúng đã được chỉ định về việc khác cho nhu cầu của việc khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 6,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "7. Điều nissaggiya pācittiya đến vị ni bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về hội chúng đã được chỉ định về việc khác cho nhu cầu của việc khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến nhiều vị tỳ khưu ni. Về sự việc gì? – Trong sự việc ấy, nhiều vị tỳ khưu ni đã bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về hội chúng đã được chỉ định về việc khác cho nhu cầu của việc khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 7,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "8. Điều nissaggiya pācittiya đến vị ni bảo sắm vật khác nữa bằng phần tài vật thuộc về nhóm đã được chỉ định về việc khác cho nhu cầu của việc khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến nhiều vị tỳ khưu ni. Về sự việc gì? – Trong sự việc ấy, nhiều vị tỳ khưu ni đã bảo sắm vật khác nữa bằng phần tài vật thuộc về nhóm đã được chỉ định về việc khác cho nhu cầu của việc khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 8,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "9. Điều nissaggiya pācittiya đến vị ni bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về nhóm đã được chỉ định về việc khác cho nhu cầu của việc khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến nhiều vị tỳ khưu ni. Về sự việc gì? – Trong sự việc ấy, nhiều vị tỳ khưu ni đã bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về nhóm đã được chỉ định về việc khác cho nhu cầu của việc khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 9,
+   "pdf_page": 245,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "10. Điều nissaggiya pācittiya đến vị ni bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về cá nhân đã được chỉ định về việc khác cho nhu cầu của việc khác đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā đã bảo sắm vật khác nữa do tự mình yêu cầu bằng phần tài vật thuộc về cá nhân đã được chỉ định về việc khác cho nhu cầu của việc khác. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "para_no": 10,
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "11. Điều nissaggiya pācittiya đến vị ni bảo sắm tấm choàng loại dày vượt quá bốn kaṃsa đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā đã yêu cầu đức vua tấm choàng len. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya",
+    "kaṃsa"
+   ],
+   "para_no": 11,
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "12. Điều nissaggiya pācittiya đến vị ni bảo sắm tấm choàng loại nhẹ vượt quá hai kaṃsa rưỡi đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi. Liên quan đến ai? – Liên quan đến tỳ khưu ni Thullanandā. Về sự việc gì? – Trong sự việc ấy, tỳ khưu ni Thullanandā đã yêu cầu đức vua tấm choàng sợi lanh. – Có một điều quy định. – Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "italic": [
+    "nissaggiya pācittiya",
+    "kaṃsa"
+   ],
+   "para_no": 12,
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "center",
+   "vi": "Dứt mười hai điều nissaggiya pācittiya.",
+   "italic": [
+    "nissaggiya pācittiya"
+   ],
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "Bình bát (tích trữ), ngoại thời và trong thời, khi đã được trao đổi, và vị yêu cầu, sau khi bảo sắm, lợi ích khác, và thuộc hội chúng, thuộc nhóm, tự mình xin, thuộc cá nhân, (áo choàng) bốn kaṃsa, và hai kaṃsa rưỡi.",
+   "italic": [
+    "Bình bát (tích trữ), ngoại thời và trong thời, khi đã được trao đổi, và vị yêu cầu, sau khi bảo sắm, lợi ích khác, và thuộc hội chúng, thuộc nhóm, tự mình xin, thuộc cá nhân, (áo choàng) bốn kaṃsa, và hai kaṃsa rưỡi"
+   ],
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 247,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [
+  {
+   "n": 1,
+   "vi": "Có thể sanh lên do thân và do khẩu, không do ý; có thể sanh lên do thân, do khẩu, và do ý (ND).",
+   "italic": [],
+   "source": "footnote",
+   "pdf_page": 243
+  }
+ ],
+ "status": "draft",
+ "sections": []
+}

@@ -1,0 +1,345 @@
+{
+ "schema": 2,
+ "id": "pv-12-1",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "CHƯƠNG CÁO TỘI:",
+ "chapter_no": 12,
+ "chapter_vi": "CHƯƠNG CÁO TỘI:",
+ "part_no": 1,
+ "part_title_vi": "SỰ THẨM VẤN CỦA VỊ XÉT XỬ:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập II (Parivārapāḷi)",
+  "volume": 9,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_09_Par_II.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   175,
+   177
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "17ffeb4e560781f1899533fe8185a10b48ccb360e59cceada15814c0d938d70b",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "CHƯƠNG CÁO TỘI:",
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "center",
+   "vi": "SỰ THẨM VẤN CỦA VỊ XÉT XỬ:",
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "1. Vị xét xử nên hỏi vị cáo tội rằng: ‘Này đại đức, việc mà ngài cáo tội vị tỳ khưu này, ngài cáo tội vị này về điều gì? Có phải ngài cáo tội với sự hư hỏng về giới, cáo tội với sự hư hỏng về hạnh kiểm, cáo tội với sự hư hỏng về quan điểm?’",
+   "para_no": 1,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "2. Nếu vị ấy nói như vầy: ‘Hoặc là tôi cáo tội với sự hư hỏng về giới, hoặc là cáo tội với sự hư hỏng về hạnh kiểm, hoặc là cáo tội với sự hư hỏng về quan điểm.’ Vị ấy nên được nói như sau: ‘Vậy đại đức có biết sự hư hỏng về giới, có biết sự hư hỏng về hạnh kiểm, có biết sự hư hỏng về quan điểm không?’",
+   "para_no": 2,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "3. Nếu vị ấy nói như vầy: ‘Này đại đức, tôi biết sự hư hỏng về giới, tôi biết sự hư hỏng về hạnh kiểm, tôi biết sự hư hỏng về quan điểm.’ Vị ấy nên được nói như sau: ‘Này đại đức, vậy điều gì là sự hư hỏng về giới, điều gì là sự hư hỏng về hạnh kiểm, điều gì là sự hư hỏng về quan điểm?’",
+   "para_no": 3,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "4. Nếu vị ấy nói như vầy: ‘Bốn tội pārājika, mười ba tội saṅghādisesa, đó là sự hư hỏng về giới. Tội thullaccaya, tội pācittiya, tội pāṭidesanīya, tội dukkaṭa, tội dubbhāsita, đó là sự hư hỏng về hạnh kiểm. Tà kiến, hữu biên kiến, đó là sự hư hỏng về quan điểm.’ Vị ấy nên được nói như sau: ‘Này đại đức, việc mà ngài cáo tội vị tỳ khưu này, có phải ngài cáo tội do đã được thấy, cáo tội do đã được nghe, cáo tội do sự nghi ngờ?’",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "pācittiya",
+    "pāṭidesanīya",
+    "dukkaṭa",
+    "dubbhāsita"
+   ],
+   "para_no": 4,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "5. Nếu vị ấy nói như vầy: ‘Hoặc là tôi cáo tội do đã được thấy, hoặc là cáo tội do đã được nghe, hoặc là cáo tội do sự nghi ngờ.’ Vị ấy nên được nói như sau: ‘Này đại đức, việc mà ngài cáo tội vị tỳ khưu này do đã được thấy, ngài đã thấy gì, ngài đã thấy thế nào, ngài đã thấy khi nào, ngài đã thấy ở đâu? Có phải ngài đã thấy vị (ấy) đang phạm tội pārājika, đã thấy vị (ấy) đang phạm tội saṅghādisesa? ―(như trên)― tội thullaccaya? ―(như trên)― tội pācittiya? ―(như trên)― tội pāṭidesanīya? ―(như trên)― tội dukkaṭa? Có phải đã thấy vị (ấy) đang phạm tội dubbhāsita? Và ngài đã ở đâu? Và vị tỳ khưu này đã ở đâu? Và ngài đã làm gì? Và vị tỳ khưu này đã làm gì?’",
+   "italic": [
+    "pārājika",
+    "saṅghādisesa",
+    "thullaccaya",
+    "pācittiya",
+    "pāṭidesanīya",
+    "dukkaṭa",
+    "dubbhāsita"
+   ],
+   "para_no": 5,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "6. Nếu vị ấy nói như vầy: ‘Này đại đức, tôi quả không cáo tội vị tỳ khưu này do đã được thấy, tuy nhiên tôi cáo tội do đã được nghe.’ Vị ấy nên được nói như sau: ‘Này đại đức, việc mà ngài cáo tội vị tỳ khưu này do đã được nghe, ngài đã nghe gì, ngài đã nghe thế nào, ngài đã nghe khi nào, ngài đã nghe ở đâu? Có phải đã nghe rằng: ‘Vị (ấy) đã phạm tội pārājika’? ―(như trên)― tội saṅghādisesa’? ―(như trên)― tội thullaccaya’? ―(như trên)― tội pācittiya’? ―(như trên)― tội pāṭidesanīya’? ―(như trên)― tội dukkaṭa’? Có phải đã nghe rằng: ‘Vị (ấy) đã phạm tội dubbhāsita’? Có phải đã nghe từ vị tỳ khưu, đã nghe từ vị tỳ khưu ni, đã nghe từ cô ni tu tập sự, đã nghe từ vị sa di, đã nghe từ vị sa di ni, đã nghe từ nam cư sĩ, đã nghe từ nữ cư sĩ, đã nghe từ các đức vua, đã nghe từ các quan đại thần của đức vua, đã nghe từ các ngoại đạo, đã nghe từ các đệ tử của ngoại đạo?’",
+   "italic": [
+    "pārājika’",
+    "saṅghādisesa’",
+    "thullaccaya’",
+    "pācittiya’",
+    "pāṭidesanīya’",
+    "dukkaṭa’",
+    "dubbhāsita’"
+   ],
+   "para_no": 6,
+   "pdf_page": 175,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "7. Nếu vị ấy nói như vầy: ‘Này đại đức, tôi quả không cáo tội vị tỳ khưu này do đã được nghe, tuy nhiên tôi cáo tội do sự nghi ngờ.’ Vị ấy nên được nói như sau: ‘Này đại đức, việc mà ngài cáo tội vị tỳ khưu này do sự nghi ngờ, ngài nghi ngờ gì, nghi ngờ như thế nào, nghi ngờ khi nào, nghi ngờ ở đâu? Có phải ngài nghi ngờ rằng: ‘Vị (ấy) đã phạm tội pārājika’? ―nt― tội saṅghādisesa’? ―nt― tội thullaccaya’? ―nt― tội pācittiya’? ―nt― tội pāṭidesanīya’? ―nt― tội dukkaṭa’? Có phải ngài nghi ngờ rằng: ‘Vị (ấy) đã phạm tội dubbhāsita’? Có phải ngài nghi ngờ sau khi nghe từ vị tỳ khưu, ―nt― từ vị tỳ khưu ni? ―nt― từ cô ni tu tập sự? ―nt― từ vị sa di? ―nt― từ vị sa di ni? ―nt― từ nam cư sĩ? ―nt― từ nữ cư sĩ? ―nt― từ các đức vua? ―nt― từ các quan đại thần của đức vua? ―nt― từ các ngoại đạo? Có phải ngài nghi ngờ sau khi nghe từ các đệ tử của ngoại đạo?’",
+   "italic": [
+    "pārājika’",
+    "saṅghādisesa’",
+    "thullaccaya’",
+    "pācittiya’",
+    "pāṭidesanīya’",
+    "dukkaṭa",
+    "dubbhāsita’"
+   ],
+   "para_no": 7,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "8. Điều được thấy tương tợ với điều đã được thấy, điều được thấy phù hợp với điều đã được thấy, căn cứ vào điều đã được thấy mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy.",
+   "italic": [
+    "Điều được thấy tương tợ với điều đã được thấy, điều được thấy phù hợp với điều đã được thấy, căn cứ vào điều đã được thấy mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy"
+   ],
+   "para_no": 8,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "9. Điều được nghe tương tợ với điều đã được nghe, điều được nghe phù hợp với điều đã được nghe, căn cứ vào điều đã được nghe mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy.",
+   "italic": [
+    "Điều được nghe tương tợ với điều đã được nghe, điều được nghe phù hợp với điều đã được nghe, căn cứ vào điều đã được nghe mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy"
+   ],
+   "para_no": 9,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "10. Điều được cảm nhận tương tợ với điều đã được cảm nhận, điều được cảm nhận phù hợp với điều đã được cảm nhận, căn cứ vào điều đã được cảm nhận mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy.",
+   "italic": [
+    "Điều được cảm nhận tương tợ với điều đã được cảm nhận, điều được cảm nhận phù hợp với điều đã được cảm nhận, căn cứ vào điều đã được cảm nhận mà không thừa nhận thì bị nghi ngờ là không thanh tịnh; vị ấy do sự thừa nhận thì nên hành lễ Uposatha với vị ấy"
+   ],
+   "para_no": 10,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "11. Đối với sự cáo tội, việc gì là đầu tiên, việc gì là ở giữa, việc gì là kết cuộc? − Đối với sự cáo tội, hành động thỉnh ý là đầu tiên, sự tiến hành là ở giữa, sự dàn xếp là kết cuộc.",
+   "para_no": 11,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "12. Có bao nhiêu căn nguyên, có bao nhiêu sự việc, có bao nhiêu nền tảng của sự cáo tội? Vị cáo tội với bao nhiêu biểu hiện? − Có hai căn nguyên, có ba sự việc, có năm nền tảng của sự cáo tội. Vị cáo tội với hai biểu hiện.",
+   "para_no": 12,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "13. Hai căn nguyên của sự cáo tội là gì? − Có nguyên cớ hoặc không có nguyên cớ. Đây là hai căn nguyên của sự cáo tội.",
+   "para_no": 13,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "14. Ba sự việc của sự cáo tội là gì? − Do đã được thấy, do đã được nghe, do sự nghi ngờ. Đây là ba sự việc của sự cáo tội.",
+   "para_no": 14,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "15. Năm nền tảng của sự cáo tội là gì? − ‘Tôi sẽ nói đúng thời không phải không đúng thời; tôi sẽ nói với sự thật không phải với sự không thật; tôi sẽ nói mềm mỏng không thô lỗ; tôi sẽ nói có liên hệ đến mục đích không phải không liên hệ đến mục đích; tôi sẽ nói với tâm từ không phải với nội tâm có sân hận.’ Đây là năm nền tảng của sự cáo tội.",
+   "para_no": 15,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "16. Vị cáo tội với hai biểu hiện gì? − Vị cáo tội bằng thân hoặc là cáo tội bằng khẩu. Vị cáo tội với hai biểu hiện này.",
+   "para_no": 16,
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 177,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

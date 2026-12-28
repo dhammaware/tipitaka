@@ -19,6 +19,9 @@ on:
       - 'data/tamtangpaliviet/vinaya/bu-vb-7*.json'
       - 'data/tamtangpaliviet/vinaya/bu-vb-8*.json'
       - 'data/tamtangpaliviet/vinaya/bu-vb-9.json'
+      - 'data/tamtangpaliviet/vinaya/mv-*.json'
+      - 'data/tamtangpaliviet/vinaya/pv-*.json'
+      - 'data/tamtangpaliviet/vinaya/cv-*.json'
       - 'data/tamtangpaliviet/khuddaka/**'
       - 'tools/tamtang_ingest_khuddaka.py'
       - 'tools/test_tamtang_ingest_khuddaka.py'
@@ -26,9 +29,12 @@ on:
       - 'tools/tamtang_khuddaka_report.py'
       - 'data/tamtangpaliviet/tech-fixes-khuddaka.json'
       - 'tools/tamtang_build_*.py'
+      - 'tools/tamtang_volume_outline.py'
+      - 'data/tamtangpaliviet/vinaya-order.json'
       - 'tools/test_tamtang_build_page.py'
       - 'tools/vinaya_links.py'
       - 'tools/test_vinaya_links.py'
+      - 'tools/test_tamtang_volume_pages.py'
       - 'tools/test_tamtang_build_sutta_pages.py'
       - 'tools/search_index.py'
       - 'tools/test_search_index.py'
@@ -36,6 +42,10 @@ on:
       - 'tools/test_stray_font.mjs'
       - 'tools/test_asset_cache.py'
       - 'tools/test_external_links.py'
+      - 'tools/test_councils.py'
+      - 'tools/test_search_spacing.js'
+      - 'tools/home_build.py'
+      - 'tools/test_home_build.py'
       - 'site/**'
       - '.github/workflows/bjt-*.yml'
   workflow_dispatch:
@@ -75,7 +85,9 @@ jobs:
       - name: Kiểm phần BJT đã nạp cho /pali/ (dựng ngược ra đúng chữ Sinhala)
         run: python3 -I tools/test_pali_load_bjt.py
       - name: Kiểm chép nguyên bản và MANIFEST
-        run: python3 -I tools/test_bjt_sync.py
+        run: |
+          python3 -I tools/test_bjt_sync.py
+          python3 -I tools/test_bjt_sync_branch.py
       - name: Kiểm dựng khối, khối trùng hash, bài mẫu
         run: python3 -I tools/test_bjt_extract.py
       - name: Kiểm dựng lại các bài đang mở khi nguồn đổi
@@ -88,12 +100,22 @@ jobs:
         run: python3 -I tools/test_bjt_align.py
       - name: Kiểm nối Pāli BJT với bản Việt của Tạng Luật
         run: python3 -I tools/test_vinaya_links.py
+      - name: Kiểm xếp hàng Đại Phẩm, Tiểu Phẩm, Tập Yếu (tập 4 đến 9), đủ chữ BJT, đúng thứ tự
+        run: python3 -I tools/test_bjt_align_volumes.py
       - name: Kiểm trang song ngữ và trang hai lớp
         run: python3 -I tools/test_tamtang_build_page.py
+      - name: Kiểm trang Tạng Luật tập 4 đến 9 (chữ hai bên đúng dữ liệu, nhãn chờ duyệt, thứ tự bài)
+        run: python3 -I tools/test_tamtang_volume_pages.py
       - name: Kiểm trang và mục lục Tạng Kinh
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare
         run: python3 -I tools/test_external_links.py
+      - name: Kiểm trang Các kỳ Kết tập (câu Pāli đúng bản duyệt, liên kết trúng đoạn, noindex)
+        run: python3 -I tools/test_councils.py
+      - name: Kiểm tìm chữ Pāli bị tách rời
+        run: node tools/test_search_spacing.js
+      - name: Kiểm Trang chủ (số độ phủ khớp cây, liên kết trúng bài, nút giải thích)
+        run: python3 -I tools/test_home_build.py
       - name: Kiểm tệp mã và kiểu không mang số bản, có quy tắc hỏi lại
         run: python3 -I tools/test_asset_cache.py
       - name: Kiểm chỉ mục tìm trong nội dung bài

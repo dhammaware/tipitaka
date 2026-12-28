@@ -276,7 +276,7 @@ def build_page(page, prev, following, shell):
         '<a href="%s.html">%s ›</a>' % (following['id'], E(page_label(following))) if following else '<span></span>')
     main = ('<main id="main"><article class="read vo kn"><p class="kick ui">%s</p><h1>%s</h1>'
             '<p class="src ui">Tập %s · bản lưu trữ tham khảo, chỉ có tiếng Việt <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-vo" aria-label="Về trang này">i</button></p>'
-            '<div class="itip" id="i-vo" hidden>Trang này lưu giữ bản dịch tiếng Việt của Tỳ khưu Indacanda để tham khảo, giữ nguyên văn. Phần chữ Pāli đối chiếu sẽ thêm sau. Phần rà soát bản dịch của Hòa thượng Thích Minh Châu nằm ở DhammaPāṭha, là một trang riêng.</div>\n'
+            '<div class="itip" id="i-vo" hidden>Đây là bản dịch tiếng Việt của Tỳ khưu Indacanda, lưu để tham khảo. Phần chữ Pāli đối chiếu sẽ thêm sau. Phần rà soát bản dịch của Hòa thượng Thích Minh Châu nằm ở DhammaPāṭha, là một trang riêng.</div>\n'
             '%s%s\n%s\n<aside class="note srcn">%s</aside>%s</article></main>') % (E(kick), E(page['name']), first['volume'], dpt_line(page), jump_bar(page), body, source, pager)
     title = page['name'] + ' · ' + (page['above'][0] + ' · ' if book.get('merge') and page['above'] else '') + book['vi']
     return shell.replace('{{TITLE}}', E(title)).replace('{{MAIN}}', main)
@@ -328,7 +328,7 @@ def build_index(books, shell):
         cards.append('<details class="bk"%s><summary><span class="bk-n">%s</span> <span class="bk-p" lang="pi">%s</span> <span class="bk-c">%s</span></summary><div class="bk-b">%s</div></details>' % (
             ' open' if BOOKS[book].get('open') else '', E(BOOKS[book]['vi']), E(BOOKS[book]['pali']), book_count(book, pages), body))
     main = ('<main id="main"><article class="read vo kn toc"><h1><svg class="h1i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14"/></svg>Tạng Kinh</h1>'
-            '<p class="src ui">Bản lưu trữ tham khảo: bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-toc" aria-label="Về mục lục này">i</button></p>'
+            '<p class="src ui">Bản lưu trữ tham khảo: bản dịch tiếng Việt của Tỳ khưu Indacanda <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-toc" aria-label="Về mục lục này">i</button></p>'
             '<div class="itip" id="i-toc" hidden>Bấm tên sách để mở hoặc gập danh sách bài. Tên bài theo bản dịch; ở nguồn viết hoa cả dòng, ở đây chỉ viết hoa đầu chữ. Các sách khác sẽ thêm dần. Phần rà soát bản dịch của Hòa thượng Thích Minh Châu nằm ở DhammaPāṭha, là một trang riêng.</div>'
             '<h2 class="vgrp">%s</h2><p class="vwork" lang="pi">Khuddakanikāya</p>%s</article></main>') % (NIKAYA, ''.join(cards))
     return shell.replace('{{TITLE}} · Tạng Kinh', 'Mục lục Tạng Kinh').replace('{{MAIN}}', main)

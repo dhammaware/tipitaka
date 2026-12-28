@@ -1,7 +1,7 @@
 {
  "text_id": "bu-vb-3-10",
  "bjt": "data/bjt/batch/bu-vb-3-10.bjt.json",
- "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
  "note": "Lô Saṅghādisesa 8 đến 13: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
  "review": {
   "status": "đã duyệt",
@@ -11,7 +11,7 @@
   "flags": {
    "k2": [
     "khối chia 2 hàng",
-    "nghi lỗi nguồn BJT: kaṭamodakatissakaṃ, ngay trên là kaṭamorakatissako; cakkabhedanti.” hai chỗ (dấu đóng đặt sai), có lẽ là cakkabheda”nti.; thiếu dấu mở trước etha mayaṃ thứ nhì; giữ nguyên"
+    "nghi lỗi nguồn BJT: cakkabhedanti.” hai chỗ (dấu đóng đặt sai), có lẽ là cakkabheda”nti.; thiếu dấu mở trước etha mayaṃ thứ nhì; giữ nguyên"
    ],
    "k3": [
     "khối chia 2 hàng",
@@ -49,10 +49,10 @@
    [1, 1, "6d50e36a914a1c78"]
   ],
   "k2": [
-   [2, 61, "a3b8cd70e7270323"]
+   [2, 61, "edb0593bfab2d98b"]
   ],
   "k3": [
-   [2, 24, "a3b8cd70e7270323"]
+   [2, 24, "edb0593bfab2d98b"]
   ],
   "k4": [
    [3, 12, "db9781487dc93f5b"]

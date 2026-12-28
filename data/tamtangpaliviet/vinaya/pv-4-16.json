@@ -1,0 +1,102 @@
+{
+ "schema": 2,
+ "id": "pv-4-16",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "PHÂN TÍCH CÁCH DÀN XẾP:",
+ "chapter_no": 4,
+ "chapter_vi": "PHÂN TÍCH CÁCH DÀN XẾP:",
+ "part_no": 16,
+ "part_title_vi": "16. PHẦN ĐƯỢC GẮN LIỀN:",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   413,
+   413
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "vi": "16. PHẦN ĐƯỢC GẮN LIỀN:",
+   "pdf_page": 413,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "‘Sự tranh tụng’ hay là ‘cách dàn xếp,’ các pháp này được gắn liền hay không được gắn liền? Và đối với các pháp này có thể phân tích chia chẽ để chỉ rõ sự khác biệt?",
+   "pdf_page": 413,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "− ‘Sự tranh tụng’ hay là ‘cách dàn xếp,’ các pháp này không được gắn liền, không phải được gắn liền. Và đối với các pháp này có thể phân tích chia chẽ để chỉ rõ sự khác biệt. Vị ấy nên được nói rằng: Chớ có như thế! ‘Sự tranh tụng’ hay là ‘cách dàn xếp,’ các pháp này được gắn liền, không phải không được gắn liền. Và đối với các pháp này không thể phân tích chia chẽ để chỉ rõ sự khác biệt. Lý do của điều ấy là gì? Không phải đức Thế Tôn đã nói rằng: ‘Này các tỳ khưu, đây là bốn sự tranh tụng và bảy cách dàn xếp. Các sự tranh tụng được làm lắng dịu bởi các cách dàn xếp, các cách dàn xếp được làm lắng dịu bởi các sự tranh tụng.’ Như vậy, các pháp này được gắn liền, không phải không được gắn liền. Và đối với các pháp này không thể phân tích chia chẽ để chỉ rõ sự khác biệt.’",
+   "pdf_page": 413,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "center",
+   "vi": "Dứt phần Được Gắn Liền là thứ mười sáu.",
+   "pdf_page": 413,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 413,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

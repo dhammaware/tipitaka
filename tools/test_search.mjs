@@ -3,7 +3,9 @@ import assert from 'node:assert';
 import { readFileSync } from 'node:fs';
 
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
-const code = read('site/assets/search.js'), index = JSON.parse(read('site/vi/vinaya/search.json'));
+const code = read('site/assets/search.js'), main = JSON.parse(read('site/vi/vinaya/search.json'));
+// chỉ mục Tạng Luật từ 26/12/2026 chia thành tệp con: gộp lại theo thứ tự tệp chính liệt kê
+const vinayaParts = main.parts || [], index = { texts: Object.assign({}, ...(main.parts ? vinayaParts.map(n => JSON.parse(read('site/vi/vinaya/' + n))) : [main]).map(d => d.texts)) };
 const calls = [];
 async function load(lang) {
   const window = {}, document = { documentElement: { lang }, currentScript: { src: 'http://x/assets/search.js' } };
@@ -59,13 +61,14 @@ assert.equal(E.T.texts(34), 'Show more texts (34 left)');
 assert.deepEqual(Object.keys(S.T), Object.keys(E.T));
 
 // 7. chỉ tải đúng tệp chỉ mục, không kèm chữ gõ; không dùng cú pháp mà Safari cũ không hiểu
-assert.deepEqual(calls, ['http://x/vi/vinaya/search.json', 'http://x/vi/vinaya/search.json']);
+const vinayaCalls = ['search.json', ...vinayaParts].map(n => 'http://x/vi/vinaya/' + n);
+assert.deepEqual(calls, [...vinayaCalls, ...vinayaCalls]);
 assert(!/sendBeacon|XMLHttpRequest|localStorage/.test(code) && !code.includes('(?<'));
 
 // 7b. mỗi Tạng một chỉ mục: chưa chọn thì không tìm và không tải; chọn rồi thì tải đúng tệp của Tạng ấy, kết quả không lẫn nhau
 assert.equal(S.search('tỳ khưu', '', 'sutta').flat().length, 0);
 await S.load('sutta'); await S.load('sutta');
-assert.deepEqual(calls.slice(2), ['http://x/vi/sutta/search.json']);
+assert.deepEqual(calls.slice(2 * vinayaCalls.length), ['http://x/vi/sutta/search.json']);
 assert(S.search('tỳ khưu', '', 'sutta').flat().every(h => h.r.pk === 'sutta') && hits('tỳ khưu').every(h => h.r.pk === 'vinaya'));
 const kinds = Object.keys(JSON.parse(read('site/assets/search-index.json')).mb);
 assert(kinds.includes('vinaya') && kinds.every(k => /^(?:vinaya|sutta|abhidhamma|(?:bjt|ms)\/[a-z]+)$/.test(k)));
@@ -122,11 +125,14 @@ assert(S.search('mahākkhandhakaṃ', '', 'bjt/vp').flat().some(h => h.r.id === 
 assert(S.search('tena kho pana samayena aññataro māṇavako', '', 'bjt/vp').flat().some(h => h.r.id === 'bjt/vp-mv-1--2'));
 assert(!S.search('------------', '', 'bjt/vp').flat().length);
 
-// Tạng Thắng Pháp đợt 1 (bjt/ap, thư mục abhidhamma): một tệp chỉ mục, tìm thấy tựa cuối bài và chữ trong bài
+// Tạng Thắng Pháp (bjt/ap, thư mục abhidhamma): đủ bảy bộ, chỉ mục chia ba tệp con, tìm thấy tựa cuối bài và chữ trong bài
 await S.load('bjt/ap');
-assert.equal(JSON.parse(read('site/pali/bjt/search/ap.json')).parts, undefined);
+assert.deepEqual(JSON.parse(read('site/pali/bjt/search/ap.json')).parts, ['ap-1.json', 'ap-2.json', 'ap-3.json']);
 assert(S.search('hetugocchakaṃ', '', 'bjt/ap').flat().some(h => h.r.id.startsWith('bjt/ap-dhs-1-1#')));
 assert(S.search('saṅgahāsaṅgaha pada niddeso', '', 'bjt/ap').flat().some(h => h.r.id === 'bjt/ap-dhk-2'));
+assert(S.search('hevatthīkathā', '', 'bjt/ap').flat().some(h => h.r.id.startsWith('bjt/ap-kvu-1-9')));
+assert(S.search('uppattiṭṭhānavāro', '', 'bjt/ap').flat().some(h => h.r.id === 'bjt/ap-yam-7-1'));
+assert(S.search('vitakkattikaṃ niṭṭhitaṃ', '', 'bjt/ap').flat().some(h => h.r.id === 'bjt/ap-pat-1-9--2'));
 assert(!S.search('------------', '', 'bjt/ap').flat().length);
 
 // 7d. tiếng Việt khớp trọn từng tiếng, đúng dấu đã gõ (Sư dặn 24/12/2026); so với phép đếm riêng, không dùng mã của search.js

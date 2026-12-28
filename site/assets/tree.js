@@ -3,8 +3,8 @@
   var box = document.getElementById('tree'), btn = document.getElementById('tree-btn'), shell = document.querySelector('.shell');
   if (!box || !shell) return;
   var vi = document.documentElement.lang !== 'en';
-  var T = vi ? { ph: 'Lọc theo tên', lab: 'Lọc cây thư mục', all: 'Tất cả', none: 'Không có mục khớp', n: ' mục khớp', open: 'Mở cây thư mục', close: 'Đóng cây thư mục', nav: 'Cây thư mục Tam tạng', lang: 'Tiếng Việt', texts: ' bài', textsL: 'Mở danh sách bài của trang này', two: 'Pāli – Việt', pos: 'Vị trí của trang đang đọc', ilab: 'Về ô lọc và hai nút bên cạnh', cl: 'Thu gọn tất cả', ex: 'Mở rộng tất cả', tip: 'Gõ một phần tên bài hoặc chương để lọc cây; có dấu hay không dấu đều được, nhiều từ thì mục phải có đủ các từ. Thư mục có bài khớp tự mở; xoá chữ thì cây thu gọn lại. Hai nút bên cạnh thu gọn về tên các bộ hoặc mở rộng mọi thư mục; không đổi trang đang đọc. Chữ gõ chỉ xử lý trong trình duyệt của quý vị, không gửi đi đâu và không được lưu.' }
-              : { ph: 'Filter by name', lab: 'Filter the tree', all: 'All', none: 'No match', n: ' matches', open: 'Open the tree', close: 'Close the tree', nav: 'Tipiṭaka tree', lang: 'Vietnamese', texts: ' texts', textsL: 'Open the list of texts on this page', pos: 'Where this page sits', ilab: 'About the filter and the two buttons beside it', cl: 'Collapse all', ex: 'Expand all', tip: 'Type part of a book or chapter name to filter the tree; with or without diacritics; with several words, an entry must have all of them. Folders with a match open by themselves; clearing the box folds the tree again. The two buttons beside it fold the tree back to the book names or expand every folder; they do not change the page you are reading. What you type stays in your browser: it is not sent anywhere or saved.' };
+  var T = vi ? { ph: 'Lọc theo tên', lab: 'Lọc cây thư mục', all: 'Tất cả', none: 'Không có mục khớp', n: ' mục khớp', open: 'Mở cây thư mục', close: 'Đóng cây thư mục', nav: 'Cây thư mục Tam tạng', lang: 'Tiếng Việt', texts: ' bài', textsL: 'Mở danh sách bài của trang này', two: 'Pāli – Việt', pos: 'Vị trí của trang đang đọc', ilab: 'Về ô lọc và hai nút bên cạnh', cl: 'Thu gọn tất cả', ex: 'Mở rộng tất cả', tip: 'Gõ một phần tên bài hoặc chương để lọc cây; có dấu hay không dấu đều được, nhiều từ thì mục phải có đủ các từ. Thư mục có bài khớp tự mở; xoá chữ thì cây thu gọn lại. Hai nút bên cạnh thu gọn về tên các bộ hoặc mở rộng mọi thư mục; không đổi trang đang đọc.' }
+              : { ph: 'Filter by name', lab: 'Filter the tree', all: 'All', none: 'No match', n: ' matches', open: 'Open the tree', close: 'Close the tree', nav: 'Tipiṭaka tree', lang: 'Vietnamese', texts: ' texts', textsL: 'Open the list of texts on this page', pos: 'Where this page sits', ilab: 'About the filter and the two buttons beside it', cl: 'Collapse all', ex: 'Expand all', tip: 'Type part of a book or chapter name to filter the tree; with or without diacritics; with several words, an entry must have all of them. Folders with a match open by themselves; clearing the box folds the tree again. The two buttons beside it fold the tree back to the book names or expand every folder; they do not change the page you are reading.' };
   // Bỏ dấu để lọc "pārājika" bằng "parajika"; cùng quy tắc foldKey của website (ṃ ṁ về m, đ về d).
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   var here = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
@@ -28,11 +28,30 @@
         d.appendChild(sm); var u2 = document.createElement('ul'); d.appendChild(u2); li.appendChild(d);
         rec.det = d; rec.sub = build(n.c, u2, depth + 1, dir);
       } else if (link) li.appendChild(link); else li.appendChild(document.createTextNode(n.t));
-      rec.cur = n.i === here; ul.appendChild(li); items.push(rec); rec.parent = null; rec.sub = rec.sub || [];
+      rec.cur = n.i === here; rec.n = n; rec.dir = dir; ul.appendChild(li); items.push(rec); rec.parent = null; rec.sub = rec.sub || [];
       rec.sub.forEach(function (c) { c.parent = rec; });
       ul._recs = (ul._recs || []).concat([rec]);
     });
     return ul._recs;
+  }
+  // Địa chỉ của một mục cấp trên: có trang riêng thì tới trang ấy; không có thì tới mục lục, đúng chỗ của mục (#<bài đầu của mục>~<tầng>)
+  function firstText(n) { return n.i || n.p || (n.c || []).reduce(function (id, c) { return id || firstText(c); }, ''); }
+  function upHref(r) {
+    if (r.n.i) return r.dir + r.n.i + '.html' + query;
+    var index = (own ? root : r.dir) + 'index.html' + query;
+    return r.depth ? index + '#' + firstText(r.n) + '~' + r.depth : index + (own ? '#' + r.n.k : '');
+  }
+  // Ở trang mục lục: mở các khung chứa mục ghi trong địa chỉ rồi cuộn tới tên mục; không thấy tên thì tới bài đầu của mục
+  function goToEntry() {
+    var h = /^#([\w-]+)~(\d)$/.exec(location.hash), main = document.getElementById('main'); if (!h || !main) return;
+    var link = [].slice.call(main.querySelectorAll('a[href]')).filter(function (a) { return a.getAttribute('href').split(/[?#]/)[0].split('/').pop() === h[1] + '.html'; })[0];
+    if (!link) return;
+    var r = items.filter(function (x) { return x.depth === +h[2] && x.sub.length && firstText(x.n) === h[1]; })[0], to = link;
+    if (r) [].slice.call(main.querySelectorAll('.vwork,.vgrp,.pg,.bk-g,.bk-p,.bk-n,.bk-n .lv,.bk-n .le,.sg summary > span,.sg-p > span,.sg-v > span')).forEach(function (e) {
+      if (e.compareDocumentPosition(link) & 4 && e.textContent.split(' › ').some(function (t) { return fold(t) === fold(r.t); })) to = e;   // tên phẩm ở mục lục có thể ghép nhiều tầng: "A › B"
+    });
+    for (var d = link.parentElement; d; d = d.parentElement) if (d.tagName === 'DETAILS') d.open = true;
+    to.style.scrollMarginTop = '16px'; to.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
   // Trang của một phẩm gồm nhiều bài ngắn (khung danh sách #texts): thanh vị trí nói đang ở bài nào, kèm nút "77 bài" mở danh sách.
   function textList(bar) {
@@ -89,23 +108,23 @@
     // Cây về sau khi trang đã cuộn tới #neo hoặc chỗ đang đọc: cột chữ hẹp lại, trang dài thêm. Nhớ đoạn đang nằm đầu màn hình để trả nó về đúng chỗ.
     var keep = scrollY > 0 && [].slice.call(document.querySelectorAll('.rw,.tx h2')).filter(function (e) { return e.getBoundingClientRect().bottom > 48; })[0], keepY = keep && keep.getBoundingClientRect().top;
     box.classList.add('on'); shell.classList.add('has-tree'); box.setAttribute('aria-label', T.nav);
-    // Thanh vị trí cố định khi cuộn: Tạng › tập › chương › bài, kèm nhãn ngôn ngữ của bản đọc (học từ cách TipitakaPali.org đặt đường dẫn dưới thanh tab).
+    // Thanh vị trí cố định khi cuộn: Tạng › tập › chương › bài (các tầng trên là liên kết, bài đang đọc thì không), kèm nhãn ngôn ngữ của bản đọc (học từ cách TipitakaPali.org đặt đường dẫn dưới thanh tab).
     var here_r = items.filter(function (r) { return r.cur; })[0], main = document.getElementById('main');
     if (here_r && main) {
-      var path = []; for (var q = here_r; q; q = q.parent) path.unshift(q.t);
+      var path = []; for (var q = here_r; q; q = q.parent) path.unshift(q);
       var bar = document.createElement('nav'); bar.className = 'rbar'; bar.setAttribute('aria-label', T.pos);
       var tag = document.createElement('span'); tag.className = 'rtag'; tag.textContent = T.two && document.querySelector('.read.bi') ? T.two : (shell.getAttribute('data-tag') || T.lang); bar.appendChild(tag);
-      // Tương Ưng có tới bảy tầng: chỉ giữ Tạng, tầng ngay trên và trang đang đọc; các tầng giữa gộp thành "…", rê chuột thì hiện tên
-      var mid = own && path.length > 4 ? path.splice(1, path.length - 3, '…') : [];
-      path.forEach(function (t, k) {
+      // Tương Ưng có tới bảy tầng, Tập Yếu có sáu: chỉ giữ Tạng, tầng ngay trên và trang đang đọc; các tầng giữa gộp thành "…", rê chuột thì hiện tên
+      var mid = path.length > 4 ? path.splice(1, path.length - 3, null).map(function (r) { return r.t; }) : [];
+      path.forEach(function (r, k) {
         var last = k === path.length - 1;
-        if (k) { var sp = document.createElement('span'); sp.className = 'rsep'; sp.setAttribute('aria-hidden', 'true'); sp.textContent = '›'; if (!last && k < path.length - 2) sp.className += ' rx'; bar.appendChild(sp); }
-        var e = document.createElement('span'); e.className = 'rc' + (last ? ' rl' : (k === 0 ? ' rf' : (k < path.length - 2 ? ' rx' : ' rp'))); e.textContent = t; if (mid.length && k === 1) e.title = mid.join(' › '); if (last) e.setAttribute('aria-current', 'page'); bar.appendChild(e);
+        if (k) { var sp = document.createElement('span'); sp.className = 'rsep'; sp.setAttribute('aria-hidden', 'true'); sp.textContent = '›'; if (!last) sp.className += k < path.length - 2 ? ' rx' : ' ry'; bar.appendChild(sp); }
+        var e = document.createElement(last || !r ? 'span' : 'a'); if (!last && r) e.href = upHref(r); e.className = 'rc' + (last ? ' rl' : (k === path.length - 2 ? ' rp' : (k ? ' rx' : ' rf'))); e.textContent = r ? r.t : '…'; if (mid.length && k === 1) e.title = mid.join(' › '); if (last) e.setAttribute('aria-current', 'page'); bar.appendChild(e);
       });
       main.insertBefore(bar, main.firstChild);
       textList(bar);
     }
-    toCur();
+    toCur(); goToEntry();
     if (keep) scrollBy({ top: keep.getBoundingClientRect().top - keepY, behavior: 'instant' });
   }
   var bd = document.createElement('div'); bd.className = 'tree-bd'; bd.hidden = true; document.body.appendChild(bd);

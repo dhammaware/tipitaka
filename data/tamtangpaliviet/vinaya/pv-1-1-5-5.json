@@ -1,0 +1,774 @@
+{
+ "schema": 2,
+ "id": "pv-1-1-5-5",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "ĐẠI PHÂN TÍCH",
+ "chapter_no": 1,
+ "chapter_vi": "ĐẠI PHÂN TÍCH",
+ "part_no": 1,
+ "part_title_vi": "1. PHẦN QUY ĐỊNH TẠI ĐÂU:",
+ "section_no": 5,
+ "section_title_vi": "1. 5. CHƯƠNG PĀCITTIYA:",
+ "vagga_no": 5,
+ "vagga_title_vi": "5. 5.",
+ "closing_title_vi": "Phẩm Đạo Sĩ Lõa Thể là thứ năm.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   103,
+   107
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "5. 5.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Điều pācittiya đến vị tự tay cho vật thực cứng hoặc vật thực mềm đến đạo sĩ lõa thể, hoặc nam du sĩ ngoại đạo, hoặc nữ du sĩ ngoại đạo đã được quy định tại đâu? – Đã được quy định tại thành Vesāli.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Ānanda.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Ānanda đã cho nữ du sĩ ngoại đạo nọ hai cái bánh ngọt nghĩ rằng một cái.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều lông cừu. ―(như trên)―",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "2. Điều pācittiya đến vị (nói với) vị tỳ khưu rằng: ‘Này đại đức, hãy đến. Chúng ta sẽ vào làng hoặc thị trấn để khất thực,’ sau khi bảo bố thí hoặc bảo đừng bố thí cho vị ấy rồi đuổi đi đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya (nói với) vị tỳ khưu rằng: ‘Này đại đức, hãy đến. Chúng ta sẽ vào làng để khất thực,’ sau khi bảo đừng bố thí cho vị ấy rồi đã đuổi đi.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do ba nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 103,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "3. Điều pācittiya đến vị đi vào gia đình chỉ có cặp vợ chồng rồi ngồi xuống đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 3,
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya đã đi vào gia đình chỉ có cặp vợ chồng rồi ngồi xuống.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "4. Điều pācittiya đến vị cùng với người nữ ngồi xuống ở chỗ ngồi kín đáo, được che khuất đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 4,
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya đã cùng với người nữ ngồi xuống ở chỗ ngồi kín đáo, được che khuất.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "5. Điều pācittiya đến vị cùng với người nữ một nam một nữ ngồi ở nơi kín đáo đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 5,
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya đã cùng với người nữ một nam một nữ ngồi ở nơi kín đáo.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "6. Điều pācittiya đến vị, khi đã được thỉnh mời khi đã có bữa trai phạn, còn đi đến các gia đình trước bữa ăn hoặc sau bữa ăn mà không thông báo cho vị tỳ khưu hiện diện đã được quy định tại đâu? – Đã được quy định tại thành Rājagaha.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 6,
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya, khi đã được thỉnh mời, khi đã có bữa trai phạn, còn đi đến các gia đình trước bữa ăn hoặc sau bữa ăn.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có bốn điều quy định thêm.",
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều Kaṭhina. ―(như trên)―",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 105,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "7. Điều pācittiya đến vị yêu cầu dược phẩm trị bệnh vượt quá thời hạn (thỉnh cầu) đã được quy định tại đâu? – Đã được quy định tại xứ Sakka.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 7,
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư khi được Mahānāma dòng Sakya nói rằng: ‘Thưa các ngài, xin hãy chờ cho ngày hôm nay’ đã không chờ đợi.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "8. Điều pācittiya đến vị đi để xem quân đội động binh đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 8,
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã đi để xem quân đội động binh.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có một điều quy định thêm.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều lông cừu. ―(như trên)―",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "9. Điều pācittiya đến vị cư ngụ trong binh đội quá ba đêm đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 9,
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã cư ngụ trong binh đội quá ba đêm.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều lông cừu. ―(như trên)―",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "10. Điều pācittiya đến vị đi đến nơi tập trận đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 10,
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã đi đến nơi tập trận.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều lông cừu. ―(như trên)―",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "center",
+   "vi": "Phẩm Đạo Sĩ Lõa Thể là thứ năm.",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 107,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

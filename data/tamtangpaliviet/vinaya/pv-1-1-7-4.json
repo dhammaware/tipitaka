@@ -1,0 +1,407 @@
+{
+ "schema": 2,
+ "id": "pv-1-1-7-4",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "ĐẠI PHÂN TÍCH",
+ "chapter_no": 1,
+ "chapter_vi": "ĐẠI PHÂN TÍCH",
+ "part_no": 1,
+ "part_title_vi": "1. PHẦN QUY ĐỊNH TẠI ĐÂU:",
+ "section_no": 7,
+ "section_title_vi": "1. 7. CÁC ĐIỀU SEKHIYA:",
+ "vagga_no": 4,
+ "vagga_title_vi": "7. 4.",
+ "closing_title_vi": "Phẩm Đồ Ăn Khất Thực là thứ tư.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   143,
+   145
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "7. 4.",
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Điều dukkaṭa đến vị thọ dụng đồ khất thực không nghiêm trang do không có sự tôn trọng đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 1,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã thọ dụng đồ khất thực không nghiêm trang do không có sự tôn trọng.",
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "2. Điều dukkaṭa đến vị nhìn chỗ này chỗ nọ trong khi thọ dụng đồ khất thực do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 2,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "3. Điều dukkaṭa đến vị lựa chọn món này món nọ trong khi thọ dụng đồ khất thực do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 3,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "4. Điều dukkaṭa đến vị thọ dụng quá nhiều xúp do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 4,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "5. Điều dukkaṭa đến vị vun lên thành đống rồi thọ dụng đồ khất thực do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 5,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "6. Điều dukkaṭa đến vị dùng cơm che lấp xúp và thức ăn do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 6,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "7. Điều dukkaṭa đến vị không bị bệnh yêu cầu xúp và cơm vì nhu cầu của bản thân rồi thọ thực do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 7,
+   "pdf_page": 143,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có một điều quy định thêm.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: có thể sanh lên do thân và do ý, không do khẩu; có thể sanh lên do thân, do khẩu, và do ý. ―(như trên)―",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "8. Điều dukkaṭa đến vị nhìn vào bình bát của các vị khác với ý định tìm lỗi do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 8,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "9. Điều dukkaṭa đến vị làm vắt cơm lớn do không có sự tôn trọng ―(như trên)―",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 9,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "10. Điều dukkaṭa đến vị làm vắt cơm dài do không có sự tôn trọng đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "dukkaṭa"
+   ],
+   "para_no": 10,
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã làm vắt cơm dài do không có sự tôn trọng.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do một nguồn sanh tội là sanh lên do thân và do ý, không do khẩu. ―(như trên)―",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "center",
+   "vi": "Phẩm Đồ Ăn Khất Thực là thứ tư.",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 145,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

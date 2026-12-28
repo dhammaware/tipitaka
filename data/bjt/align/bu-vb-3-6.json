@@ -1,7 +1,7 @@
 {
  "text_id": "bu-vb-3-6",
  "bjt": "data/bjt/batch/bu-vb-3-6.bjt.json",
- "source_commit": "0e53332d94648a5a9a57c2cf54fa3dfd22556486",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
  "note": "Lô Saṅghādisesa 6 và 7: máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026). Mỗi đoạn: [mục, số chữ, mã băm mục].",
  "review": {
   "status": "đã duyệt",
@@ -90,11 +90,8 @@
    "k94": [
     "nghi lỗi nguồn BJT: dấu ngoặc trong lời dặn thiếu hoặc lẫn kép với đơn; giữ nguyên"
    ],
-   "k96": [
-    "nghi lỗi nguồn BJT: kārukānaṃ, có lẽ là kārakānaṃ (cùng mục có ba chỗ); giữ nguyên"
-   ],
    "k98": [
-    "nghi lỗi nguồn BJT: kārukānaṃ, có lẽ là kārakānaṃ (cùng mục có ba chỗ); dấu ngoặc trong lời dặn thiếu hoặc lẫn kép với đơn; giữ nguyên"
+    "nghi lỗi nguồn BJT: dấu ngoặc trong lời dặn thiếu hoặc lẫn kép với đơn; giữ nguyên"
    ],
    "k63": [
     "hai bản khác nhau: BJT ghi dvinnaṃ saṅghādisesena dukkaṭassa (hai tội saṅghādisesa và một tội dukkaṭa), bản Việt ghi hai tội dukkaṭa với tội saṅghādisesa"
@@ -398,13 +395,13 @@
    [95, 42, "7141e3b2640f2d85"]
   ],
   "k96": [
-   [96, 46, "8774eb0be0915c02"]
+   [96, 46, "01b31807e8f697e9"]
   ],
   "k97": [
    [97, 42, "8da7be597b3fb34a"]
   ],
   "k98": [
-   [98, 50, "26513c6a518ae002"]
+   [98, 50, "dc85143af10659b5"]
   ],
   "k99": [
    [99, 45, "70fd6cb637c19536"]

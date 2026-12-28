@@ -104,16 +104,5 @@ html[data-script=both] .pr.two .vs{padding-left:1.2em}
 html[data-script=both] .pr .na{margin-top:4px}
 }
 /* Mục lục Tương Ưng: mỗi tương ưng một khung bấm để mở, trong khung là các phẩm */
-.sg{margin:0 16px;border-top:1px solid var(--rule)}.bk-g0+.sg{margin-top:4px}
-.bk .sg summary{align-items:center;min-height:44px;padding:6px 0 6px 22px;font:500 15px/1.45 Inter,system-ui,sans-serif;color:var(--ink)}
-.bk .sg summary::before{left:3px;top:18px;border-color:var(--brand);transform:rotate(-45deg)}
-.bk .sg[open] summary::before{top:16px;transform:rotate(45deg)}
-.sg summary:hover{color:var(--brand)}
-.sg summary:focus-visible,.sg a:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;border-radius:4px}
-.sg-c{color:var(--muted);font-weight:400;font-size:13px;white-space:nowrap}
-.sg ol{list-style:none;margin:0;padding:0 0 10px 22px;font:400 15px/1.45 Inter,system-ui,sans-serif}
-.sg a{display:inline-flex;align-items:center;min-height:40px;margin-right:4px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
-.sg a:hover{color:var(--brand);text-decoration:underline}
-.sg-p{margin-top:10px}.sg-p>span{font-weight:600;color:var(--head)}.sg-p>ol{padding:0 0 6px 18px}.sg-v{padding:9px 0 2px}.sg-i{padding-left:18px}
 @media (max-width:400px){#tree-btn:not([hidden])+.btn{display:none}}
 .toc.pr .vgrp{margin-bottom:12px}

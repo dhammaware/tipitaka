@@ -21,8 +21,17 @@
    "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
   },
   "verbatim": true,
-  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
-  "fixes": []
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào ngoài chỗ ghi ở fixes.",
+  "fixes": [
+   {
+    "unit": 7,
+    "kind": "typo",
+    "find": "Tổng cọng",
+    "replace": "Tổng cộng",
+    "note": "PDF in \"Tổng cọng\"; sửa theo lời Sư dặn 26/12/2026.",
+    "date": "2026-12-26"
+   }
+  ]
  },
  "pali_source": null,
  "units": [
@@ -138,7 +147,7 @@
   {
    "n": 7,
    "kind": "body",
-   "vi": "Tổng cọng Vinayapiṭaka - Tạng Luật sẽ được ấn tống thành 9 tập.",
+   "vi": "Tổng cộng Vinayapiṭaka - Tạng Luật sẽ được ấn tống thành 9 tập.",
    "italic": [
     "Vinayapiṭaka - Tạng Luật"
    ],

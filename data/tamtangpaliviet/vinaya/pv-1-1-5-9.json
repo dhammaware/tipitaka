@@ -1,0 +1,1014 @@
+{
+ "schema": 2,
+ "id": "pv-1-1-5-9",
+ "pitaka": "vinaya",
+ "title_pali": null,
+ "title_vi": "ĐẠI PHÂN TÍCH",
+ "chapter_no": 1,
+ "chapter_vi": "ĐẠI PHÂN TÍCH",
+ "part_no": 1,
+ "part_title_vi": "1. PHẦN QUY ĐỊNH TẠI ĐÂU:",
+ "section_no": 5,
+ "section_title_vi": "1. 5. CHƯƠNG PĀCITTIYA:",
+ "vagga_no": 9,
+ "vagga_title_vi": "5. 9.",
+ "closing_title_vi": "Phẩm Đức Vua là thứ chín.",
+ "translation": {
+  "translator": "Tỳ khưu Indacanda",
+  "work": "Tập Yếu, tập I (Parivārapāḷi)",
+  "volume": 8,
+  "source_url": "https://www.tamtangpaliviet.net/TTPV/ttpv_08_Par_I.pdf",
+  "source_format": "pdf",
+  "pdf_pages": [
+   123,
+   131
+  ],
+  "retrieved": "2026-12-25",
+  "source_file_sha256": "a4842592500675a06ffbbf9f48437df59c1e0e4924193e6f6b7c2d0811c72718",
+  "consent": {
+   "date": "2026-12-19",
+   "note": "data/tamtangpaliviet/LICENSE-NOTE.md"
+  },
+  "verbatim": true,
+  "normalised": "Nối các dòng của một đoạn; bỏ đầu trang và số trang; số chú thích đánh lại từ 1 trong mỗi bài, dấu [*] đổi thành số và kèm lời ở phần phụ chú cuối sách. Không sửa chữ hay dấu nào.",
+  "fixes": []
+ },
+ "pali_source": null,
+ "units": [
+  {
+   "n": 1,
+   "kind": "center",
+   "vi": "5. 9.",
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 2,
+   "kind": "body",
+   "vi": "1. Điều pācittiya đến vị đi vào hậu cung của đức vua khi chưa báo tin trước đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 1,
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 3,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Ānanda.",
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 4,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Ānanda đã đi vào hậu cung của đức vua khi chưa báo tin trước.",
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 5,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 6,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều Kaṭhina. ―(như trên)―",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 7,
+   "kind": "body",
+   "vi": "2. Điều pācittiya đến vị nhặt lấy vật quý giá đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 2,
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 8,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến vị tỳ khưu nọ.",
+   "pdf_page": 123,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 9,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, vị tỳ khưu nọ đã nhặt lấy vật quý giá.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 10,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có hai điều quy định thêm.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 11,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 12,
+   "kind": "body",
+   "vi": "3. Điều pācittiya đến vị đi vào làng lúc sái thời không báo cho vị tỳ khưu hiện diện đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 3,
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 13,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 14,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã đi vào làng lúc sái thời.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 15,
+   "kind": "body",
+   "vi": "– Có một điều quy định, có ba điều quy định thêm.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 16,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do hai nguồn sanh tội: (như) ở điều Kaṭhina. ―(như trên)―",
+   "italic": [
+    "Kaṭhina"
+   ],
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 17,
+   "kind": "body",
+   "vi": "4. Điều pācittiya đến vị bảo làm ống đựng kim bằng xương, hoặc bằng ngà, hoặc bằng sừng đã được quy định tại đâu? – Đã được quy định tại xứ Sakka.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 4,
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 18,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến nhiều vị tỳ khưu.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 19,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, nhiều vị tỳ khưu không biết chừng mực đã yêu cầu nhiều ống đựng kim.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 20,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 21,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 22,
+   "kind": "body",
+   "vi": "5. Điều pācittiya đến vị bảo làm giường hoặc ghế vượt quá kích thước đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 5,
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 23,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Upananda con trai dòng Sakya.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 24,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Upananda con trai dòng Sakya đã nằm ở giường cao.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 25,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 26,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 27,
+   "kind": "body",
+   "vi": "6. Điều pācittiya đến vị bảo làm giường hoặc ghế có độn bông gòn đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 6,
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 28,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 29,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã bảo làm giường và ghế có độn bông gòn.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 30,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 31,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 125,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 32,
+   "kind": "body",
+   "vi": "7. Điều pācittiya đến vị bảo làm tấm lót ngồi vượt quá kích thước đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 7,
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 33,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 34,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã sử dụng các tấm lót ngồi không đúng kích thước.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 35,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 36,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 37,
+   "kind": "body",
+   "vi": "8. Điều pācittiya đến vị bảo làm y đắp ghẻ vượt quá kích thước đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 8,
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 38,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 39,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã sử dụng các y đắp ghẻ không đúng kích thước.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 40,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 41,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 42,
+   "kind": "body",
+   "vi": "9. Điều pācittiya đến vị bảo làm vải choàng tắm mưa vượt quá kích thước đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 9,
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 43,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến các tỳ khưu nhóm Lục Sư.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 44,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, các tỳ khưu nhóm Lục Sư đã sử dụng các vải choàng tắm mưa không đúng kích thước.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 45,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 46,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 47,
+   "kind": "body",
+   "vi": "10. Điều pācittiya đến vị bảo làm y bằng kích thước y của đức Thiện Thệ đã được quy định tại đâu? – Đã được quy định tại thành Sāvatthi.",
+   "italic": [
+    "pācittiya"
+   ],
+   "para_no": 10,
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 48,
+   "kind": "body",
+   "vi": "Liên quan đến ai? – Liên quan đến đại đức Nanda.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 49,
+   "kind": "body",
+   "vi": "Về sự việc gì? – Trong sự việc ấy, đại đức Nanda đã sử dụng y bằng kích thước y của đức Thiện Thệ.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 50,
+   "kind": "body",
+   "vi": "– Có một điều quy định.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 51,
+   "kind": "body",
+   "vi": "– Trong sáu nguồn sanh tội, điều ấy sanh lên do sáu nguồn sanh tội: ―(như trên)―",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 52,
+   "kind": "center",
+   "vi": "Phẩm Đức Vua là thứ chín.",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 53,
+   "kind": "center",
+   "vi": "Dứt chín mươi hai điều pācittiya.",
+   "italic": [
+    "pācittiya"
+   ],
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 54,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 127,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 55,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC PHẦN NÀY:",
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 56,
+   "kind": "body",
+   "vi": "1. Nói dối, sự mắng nhiếc, nói đâm thọc, theo từng câu, hai điều về việc nằm, việc thuyết giảng, và luôn cả việc tuyên bố, tội xấu, và việc đào xới.",
+   "italic": [
+    "Nói dối, sự mắng nhiếc, nói đâm thọc, theo từng câu, hai điều về việc nằm, việc thuyết giảng, và luôn cả việc tuyên bố, tội xấu, và việc đào xới"
+   ],
+   "para_no": 1,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 57,
+   "kind": "body",
+   "vi": "2. Thảo mộc, nói tráo trở, vị đã phàn nàn, giường và việc nằm được nói đến, vị đến trước, việc lôi kéo ra, loại có chân tháo rời được, cửa lớn, và có sinh vật.",
+   "italic": [
+    "Thảo mộc, nói tráo trở, vị đã phàn nàn, giường và việc nằm được nói đến, vị đến trước, việc lôi kéo ra, loại có chân tháo rời được, cửa lớn, và có sinh vật"
+   ],
+   "para_no": 2,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 58,
+   "kind": "body",
+   "vi": "3. Chưa được chỉ định, khi (mặt trời) đã lặn, chỗ trú ngụ (của tỳ khưu ni), và vì vật chất, vị cho (y), vị may (y), với sự hẹn trước, (chung) thuyền, (nếu) thọ thực, (ngồi) chung.",
+   "italic": [
+    "Chưa được chỉ định, khi (mặt trời) đã lặn, chỗ trú ngụ (của tỳ khưu ni), và vì vật chất, vị cho (y), vị may (y), với sự hẹn trước, (chung) thuyền, (nếu) thọ thực, (ngồi) chung"
+   ],
+   "para_no": 3,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 59,
+   "kind": "body",
+   "vi": "4. Vật thực (ở phước xá), (vật thực) chung nhóm, (thọ thực) nơi khác, bánh ngọt, vị đã ngăn (vật thực), đối với vị đã ngăn (vật thực), lúc sái thời, sự tích trữ, sữa tươi, với tăm xỉa răng, các điều ấy là mười.",
+   "italic": [
+    "Vật thực (ở phước xá), (vật thực) chung nhóm, (thọ thực) nơi khác, bánh ngọt, vị đã ngăn (vật thực), đối với vị đã ngăn (vật thực), lúc sái thời, sự tích trữ, sữa tươi, với tăm xỉa răng, các điều ấy là mười"
+   ],
+   "para_no": 4,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 60,
+   "kind": "body",
+   "vi": "5. Nữ đạo sĩ lõa thể, việc đuổi đi, sau khi đi vào, được che khuất, và với nơi kín đáo, vị đã được thỉnh mời, với các vật dụng, (xem) đội quân, việc trú ngụ (nơi binh đội), nơi tập trận.",
+   "italic": [
+    "Nữ đạo sĩ lõa thể, việc đuổi đi, sau khi đi vào, được che khuất, và với nơi kín đáo, vị đã được thỉnh mời, với các vật dụng, (xem) đội quân, việc trú ngụ (nơi binh đội), nơi tập trận"
+   ],
+   "para_no": 5,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 61,
+   "kind": "body",
+   "vi": "6. Rượu, ngón tay, việc chơi giỡn (ở trong nước), sự không tôn trọng, và sự làm cho kinh sợ, ngọn lửa, việc tắm, việc hoại sắc, đích thân (chú nguyện), và do việc thu giấu.",
+   "italic": [
+    "Rượu, ngón tay, việc chơi giỡn (ở trong nước), sự không tôn trọng, và sự làm cho kinh sợ, ngọn lửa, việc tắm, việc hoại sắc, đích thân (chú nguyện), và do việc thu giấu"
+   ],
+   "para_no": 6,
+   "pdf_page": 129,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 62,
+   "kind": "body",
+   "vi": "7. Cố ý (giết hại), nước (có sinh vật), và (khơi lại) các hành sự, (che giấu) tội xấu, chưa đủ hai mươi tuổi, (đám người) đạo tặc, người nữ, trong khi chỉ ra, về việc ngụ chung, và với vị (sa di) đã bị trục xuất.",
+   "italic": [
+    "Cố ý (giết hại), nước (có sinh vật), và (khơi lại) các hành sự, (che giấu) tội xấu, chưa đủ hai mươi tuổi, (đám người) đạo tặc, người nữ, trong khi chỉ ra, về việc ngụ chung, và với vị (sa di) đã bị trục xuất"
+   ],
+   "para_no": 7,
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 63,
+   "kind": "body",
+   "vi": "8. Theo Pháp, việc gây ra bối rối, sự giả vờ ngu dốt, với cú đánh, về sự giá tay (dọa đánh), và không có nguyên cớ, cố ý, tôi sẽ lắng nghe, về việc phê phán, vị bỏ đi, sau khi cùng hội chúng cho đi, vị thuyết phục dâng cá nhân.",
+   "italic": [
+    "Theo Pháp, việc gây ra bối rối, sự giả vờ ngu dốt, với cú đánh, về sự giá tay (dọa đánh), và không có nguyên cớ, cố ý, tôi sẽ lắng nghe, về việc phê phán, vị bỏ đi, sau khi cùng hội chúng cho đi, vị thuyết phục dâng cá nhân"
+   ],
+   "para_no": 8,
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 64,
+   "kind": "body",
+   "vi": "9. Và của đức vua, vật quý giá, vị hiện diện, kim may, và (chân) giường, (độn) bông gòn, vật lót ngồi, và (y đắp) ghẻ, (choàng tắm) thuộc mùa mưa, và với (y) đức Thiện Thệ.",
+   "italic": [
+    "Và của đức vua, vật quý giá, vị hiện diện, kim may, và (chân) giường, (độn) bông gòn, vật lót ngồi, và (y đắp) ghẻ, (choàng tắm) thuộc mùa mưa, và với (y) đức Thiện Thệ"
+   ],
+   "para_no": 9,
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 65,
+   "kind": "center",
+   "vi": "*****",
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 66,
+   "kind": "heading",
+   "vi": "TÓM LƯỢC CÁC PHẨM NÀY:",
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 67,
+   "kind": "body",
+   "vi": "Nói dối, thảo mộc, và giáo giới, vật thực, và đạo sĩ lõa thể, (uống) rượu, có sinh vật, (theo) Pháp, với phẩm về đức vua, các phẩm ấy là chín.",
+   "italic": [
+    "Nói dối, thảo mộc, và giáo giới, vật thực, và đạo sĩ lõa thể, (uống) rượu, có sinh vật, (theo) Pháp, với phẩm về đức vua, các phẩm ấy là chín"
+   ],
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  },
+  {
+   "n": 68,
+   "kind": "center",
+   "vi": "--ooOoo--",
+   "pdf_page": 131,
+   "pali_ids": [],
+   "align": {
+    "method": "none",
+    "level": "none",
+    "checked": false
+   },
+   "section": 0
+  }
+ ],
+ "footnotes": [],
+ "status": "draft",
+ "sections": []
+}

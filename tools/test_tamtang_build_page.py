@@ -22,7 +22,7 @@ for k in ('reviewer', 'checked', 'pali_ids'): ok(k not in page, 'lộ trường 
 ok(not any('ṁ' in x for x in re.findall(r'<div class="pl" lang="pi">(.*?)</div>', page, flags=re.S)), 'còn ṁ trong cột Pāli')
 # 4. noindex, nguồn có đủ
 ok('noindex' in page, 'thiếu noindex')
-CREDIT = '<p>Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).</p><p>Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Chuyển tự từ chữ Sinhala, không sửa lời kinh.</p>'
+CREDIT = '<p>Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).</p><p>Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Chuyển tự từ chữ Sinhala.</p>'
 ok('<aside class="note srcn">' + CREDIT + '</aside>' in page, 'khung ghi nguồn khác câu đã chốt')
 # dòng ghi dịch giả ở mọi trang đọc: đúng câu Sư chốt 24/12/2026, chữ thuần
 for folder in ('vinaya', 'sutta'):
@@ -32,7 +32,7 @@ for folder in ('vinaya', 'sutta'):
         ok(bool(box) and box.group(1) == 'Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).', 'dòng ghi dịch giả %s/%s' % (folder, f))
 # đường dẫn đầu trang phải là Tạng Luật
 c = re.search(r'<span class="crumb hide-s">.*?</span>\n', page, flags=re.S)
-ok(bool(c) and 'Tạng Luật' in c.group(0) and 'Chính sách' not in c.group(0), 'đường dẫn đầu trang sai')
+ok(bool(c) and 'Tạng Luật' in c.group(0) and 'Bảo mật' not in c.group(0), 'đường dẫn đầu trang sai')
 # logo đã có chữ Tipiṭaka: đường dẫn đứng sau không lặp lại chữ ấy, ở mọi trang Luật, Kinh
 bars = 0
 for folder, name in (('vinaya', 'Tạng Luật'), ('sutta', 'Tạng Kinh')):

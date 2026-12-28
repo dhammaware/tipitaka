@@ -95,6 +95,7 @@ for key, nikaya in P.NIKAYAS.items():
     assert [P.number_of('ms', P.unit_of('ms', key, n)) for n in every] == list(every), key
     assert [v[1] for v in nikaya['vaggas']] == sorted({v[1] for v in nikaya['vaggas']}), key
 items = {ed: P.pages(ed) for ed in P.EDITIONS}
+linked = {(key, bjt) for key, bjt, _ in P.crosswalk(items)}      # bài BJT có lối sang Mahāsaṅgīti
 for ed, rows in items.items():
     assert [p['key'] for p in rows] == sorted((p['key'] for p in rows), key=list(P.NIKAYAS).index), ed
     for key in P.keys_of(ed):
@@ -108,7 +109,7 @@ for ed, rows in items.items():
             assert [t['unit'] for t in p['texts']] == p['units']
             continue
         assert [P.unit_of(ed, p['key'], t['number']) for t in p['texts']] == p['units']
-assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 94], 'ms': [35, 149, 0, 0, 0, 0, 0]}
+assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 293, 256, 0, 0, 0]}
 assert [p['title'] for p in items['bjt']][:3] == ['Brahmajālasutta', 'Sāmaññaphalasutta', 'Ambaṭṭhasutta']
 
 # 2. BJT: ghép mọi trang lại ra đúng từng mục và từng chú thích của dữ liệu; dựng ngược từng mẩu chữ ra đúng chữ Sinhala
@@ -148,7 +149,7 @@ for cell, e in zip(cells, want):
 
 # 3. Mahāsaṅgīti: ghép lại ra đúng mọi câu, đúng thứ tự
 got = squeeze(' '.join(squeeze(''.join(c['parts'])) for p in items['ms'] for c in parsed['ms/sutta/%s.html' % p['id']].cells))
-full = ''.join(t for key in P.keys_of('ms') for n in range(1, P.NIKAYAS[key]['last'] + 1) for t in P.load_ms('%s%d' % (key, n)).values())
+full = ''.join(t for key in P.keys_of('ms') for u in P.ms_order(key) for t in P.load_ms(u).values())
 assert re.sub(r'\s', '', got) == re.sub(r'\s', '', full)
 assert not set(re.split(r'[\s—]+', got)) - set(re.split(r'[\s—]+', full)), 'có chỗ dính chữ'
 
@@ -161,7 +162,7 @@ assert not verses(1) and {'dn32:7.27', 'dn32:7.56', 'dn32:12.167', 'dn32:12.196'
 assert {'dn30:1.9.24'} <= verses(30) and {'dn19:45.16'} <= verses(19)
 assert not any(k.startswith(('dn15:', 'dn16:3.33.')) for n in (15, 16) for k in verses(n))
 # bài hết bằng dòng kết; bài cuối phẩm của Trung Bộ thì hết bằng kệ tóm tắt; mn142 còn một dòng nhắc tên bài
-last = {t['unit']: t['rows'][-1].kind for p in items['ms'] for t in p['texts'] if p['id'] != 'dn16'}
+last = {t['unit']: t['rows'][-1].kind for p in items['ms'] if p['key'] in ('dn', 'mn') for t in p['texts'] if p['id'] != 'dn16'}
 assert {u for u, kind in last.items() if kind != 'ct'} == {'mn%d' % n for n in (10, 20, 30, 40, 60, 70, 80, 90, 110, 120, 130, 142)}, last
 assert last['mn142'] == 'p' and {kind for u, kind in last.items() if u not in ('mn142',)} == {'ct', 'vs'}
 assert all(r.kind == 'p' for p in items['ms'] if p['id'] == 'mn57' for r in p['rows'] if 'samattaṃ samādinnaṃ' in r.lines[0])
@@ -221,7 +222,7 @@ for ed, rows in items.items():
             assert page.ids.count(t['unit']) == 1, (p['id'], t['unit'])
             if p['part'] == 1:
                 assert ('sutta/%s.html%s' % (p['id'], '#' + t['unit'] if k else ''), 'a') in index.links, t['unit']
-assert sum(len(p['texts']) > 1 for p in items['bjt'] if 'tiers' not in p) == 16 and [p['units'] for p in items['ms'] if len(p['texts']) > 1] == [['mn110', 'mn111'], ['mn131', 'mn132'], ['mn144', 'mn145']]
+assert sum(len(p['texts']) > 1 for p in items['bjt'] if 'tiers' not in p) == 16 and [p['units'] for p in items['ms'] if 'tiers' not in p and len(p['texts']) > 1] == [['mn110', 'mn111'], ['mn131', 'mn132'], ['mn144', 'mn145']]
 
 # 4f. tên bài 26 mỗi ấn bản một khác, giữ tên riêng của từng bên
 assert [next(t['title'] for p in items[ed] if p['key'] == 'mn' for t in p['texts'] if t['number'] == 26) for ed in ('bjt', 'ms')] == ['Ariyapariyesanasutta', 'Pāsarāsisutta']
@@ -249,11 +250,11 @@ for p in sn:
         assert re.match(r'\[?[A-ZĀĪŪÑṬḌṆḶ]', t['title']) and not SINHALA.search(t['title']), t['unit']
     raw, many = parsed['bjt/sutta/%s.html' % p['id']].raw, len(p['texts'])
     assert P.part_name(p)[0] == P.part_name(p['texts'][0])[0], p['id']      # trang một bài và danh sách bài ghi cùng một số, kể cả dải số
-    assert ('heading' in p) == (many > 1) == ('class="ut cp"' in raw) and len(re.findall('<details class="txs(?: num)? ui"', raw)) == (many >= P.LIST_FROM) and 'class="same ui"' not in raw, p['id']
+    assert ('heading' in p) == (many > 1) == ('class="ut cp"' in raw) and len(re.findall('<details class="txs(?: num)? ui"', raw)) == (many >= P.LIST_FROM) and ('class="same ui"' in raw) == any((p['key'], t['unit']) in linked for t in p['texts']), p['id']
     assert ('<details class="txs ui" id="texts" open>' in raw) == (P.LIST_FROM <= many <= P.LIST_OPEN), p['id']
 index = parsed['bjt/index.html']
 toc = [h for h, _ in index.links if h.startswith('sutta/sn-')]
-assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 + 4 and 'sn-' not in parsed['ms/index.html'].raw
+assert toc == ['sutta/%s.html' % p['id'] for p in sn] and index.raw.count('<details class="sg">') == 55 + 11 + 18 + 5 + 7 and 'sn-' not in parsed['ms/index.html'].raw
 
 
 def walk(nodes):
@@ -265,7 +266,22 @@ def walk(nodes):
 nodes = [n for n in walk(json.loads(built['bjt/tree.json'])) if P.key_of(n.get('i') or n.get('p') or '') == 'sn']
 assert [n['i'] for n in nodes if 'i' in n] == [p['id'] for p in sn]
 assert [(n['p'], n['s']) for n in nodes if 'p' in n] == [(p['id'], t['unit']) for p in sn if len(p['texts']) > 1 for t in p['texts']]
-assert 'Tương Ưng' not in built['ms/tree.json']
+# Mahāsaṅgīti: đủ bài đã nạp, đúng thứ tự; số bài ghi ở mục lục khớp dữ liệu; tầng tựa lấy từ câu khép và câu đầu bài
+for key, count in (('sn', 1937), ('an', 2033)):
+    mine = [t['unit'] for p in items['ms'] if p['key'] == key and p['part'] == 1 for t in p['texts']]
+    assert mine == P.ms_order(key) and len(mine) == count == P.NIKAYAS[key]['last_ms'], (key, len(mine))
+    assert set(mine) == set(P.ms_units(key)), key
+assert [t for t in dict.fromkeys(p['tiers'][0] for p in items['ms'] if p['key'] == 'sn')] == ['Sagāthāvagga', 'Nidānavagga', 'Khandhavagga', 'Saḷāyatanavagga', 'Mahāvagga']
+assert len({p['tiers'][1] for p in items['ms'] if p['key'] == 'sn'}) == 56 and len({p['tiers'][0] for p in items['ms'] if p['key'] == 'an'}) == 11
+# lối nối giữa hai ấn bản ở Tương Ưng, Tăng Chi: một đối một, có ở cả hai trang, đi và về đúng bài
+pairs = P.crosswalk(items)
+assert len({b for _, b, _ in pairs}) == len(pairs) == len({m for _, _, m in pairs}) >= 800
+at = {(ed, t['unit']): (p['id'], k) for ed, rows in items.items() for p in rows if p['key'] in P.MS_TIERED and p['part'] == 1 for k, t in enumerate(p['texts'])}
+for key, bjt, ms in pairs:
+    for here, unit, there, other in (('bjt', bjt, 'ms', ms), ('ms', ms, 'bjt', bjt)):
+        page, k = at[there, other]
+        link = '../../%s/sutta/%s.html%s' % (there, page, '#' + other if k else '')
+        assert link in {h for h, _ in parsed['%s/sutta/%s.html' % (here, at[here, unit][0])].links}, (key, unit, link)
 
 # 4h. Tăng Chi: 11 chương pháp số, tên các tầng khớp mã bài; bài nguồn không đặt tên thì gọi bằng số in đủ
 an = [p for p in items['bjt'] if p['key'] == 'an']
@@ -281,7 +297,7 @@ odd = {t['unit']: P.part_name(t)[0] for p in an for t in p['texts'] if t['unit']
 assert odd == {'an-1-10-21': '1.10.21–30', 'an-2-17-1': '1–50. Akusalapeyyāla', 'an-4-3-1-7': '7. Mūsikāsutta', 'an-4-8-4': '4.8.4–30', 'an-5-6-2-1': '1. Bhattuddesaka sutta', 'an-5-6-2-2': '2–5. Dutiyabhattuddesakādisuttāni', 'an-7-3-1': '1–510. Rāgādipeyyāla suttāni', 'an-8-2-5': '8.2.10.1–27'}, odd
 for p in an:
     raw, many = parsed['bjt/sutta/%s.html' % p['id']].raw, len(p['texts'])
-    assert ('heading' in p) == ('class="ut cp"' in raw) and (many == 1 or 'heading' in p) and raw.count('<details class="txs ui"') + raw.count('<details class="txs num ui"') == (many >= P.LIST_FROM) and 'class="same ui"' not in raw, p['id']
+    assert ('heading' in p) == ('class="ut cp"' in raw) and (many == 1 or 'heading' in p) and raw.count('<details class="txs ui"') + raw.count('<details class="txs num ui"') == (many >= P.LIST_FROM) and ('class="same ui"' in raw) == any((p['key'], t['unit']) in linked for t in p['texts']), p['id']
     for t in p['texts']:      # số in của bài đúng là số trong nguồn: dòng số, hoặc số đứng đầu đoạn văn khi bài không có dòng số
         lines = [re.findall(r'\d+', P.plain(r.lines[-1])) for r in t['rows'] if r.kind in ('ct', 'hd')]      # hai dòng số thì số của bài ở dòng sau
         assert re.findall(r'\d+', t['printed']) in lines or t['unit'] in UNLINED and any(P.plain(r.lines[0]).startswith(t['printed'].replace('–', '-') + '.') for r in t['rows']), t['unit']
@@ -382,7 +398,6 @@ nodes = [n for n in walk(json.loads(built['bjt/tree.json'])) if P.key_of(n.get('
 assert [n['i'] for n in nodes if 'i' in n] == [p['id'] for p in kn]
 assert [(n['p'], n['s']) for n in nodes if 'p' in n] == [(p['id'], t['unit']) for p in kn if len(p['texts']) > 1 for t in p['texts']]
 assert 'Tiểu Bộ' not in built['ms/tree.json']
-assert 'Tăng Chi' not in built['ms/tree.json'] and 'an-' not in {h[6:9] for h, _ in parsed['ms/index.html'].links}
 # trang sách có chú thích không dấu dẫn: Tương Ưng 18, Tăng Chi 10 (trên 9 trang web), Tiểu Bộ 14 (trên 14 trang web)
 loose = {(units[p['id']][0], r.page) for p in items['bjt'] for r in p['unmarked'].values()}
 assert collections.Counter(P.key_of(f) for f, _ in loose) == {'sn': 18, 'an': 10, 'kn': 14} and collections.Counter(p['key'] for p in items['bjt'] if p['unmarked']) == {'sn': 20, 'an': 9, 'kn': 14}, loose
@@ -392,7 +407,9 @@ strays = {}      # dấu Sinhala lạc chỗ trong nguồn: đúng năm dấu S�
 for name, page in parsed.items():
     assert len(page.ids) == len(set(page.ids)), ('neo trùng', name)
     assert '<meta name="robots" content="noindex, nofollow">' in page.raw and page.raw.count('<h1') == 1, name
-    assert len(page.raw.encode('utf-8')) <= 250 * 1024, ('trang quá 250 KB', name)
+    # Puggalakathā là một bài liền mạch, Sư chốt 25/12/2026 giữ một trang
+    # mục lục BJT liệt kê đủ Tam Tạng, 8.355 bài (nén còn khoảng 27 KB khi tải)
+    assert len(page.raw.encode('utf-8')) <= {'bjt/abhidhamma/ap-kvu-1-1.html': 270, 'bjt/index.html': 280}.get(name, 250) * 1024, ('trang quá mức cho phép', name)
     assert page.raw.count('class="lv"') == page.raw.count('class="le"'), name
     text = re.sub(r' data-native="[^"]*"', '', page.raw)
     signs = re.findall(r'<span class="stray" lang="pi-Sinh">(.)</span>([^<]*)<span class="stray ui"><button', text)
@@ -479,11 +496,14 @@ for name, page in parsed.items():
     ed = P.EDITIONS[name.split('/')[0]]
     assert re.search(r'<p class="src ui">.*?<span class="nw"><span class="lv">%s</span><span class="le" lang="en">%s</span> <button class="ibtn"' % ed['land'], page.raw), name
 
-# 6. Trang chủ: nút "Kinh" của hai ấn bản mở đúng mục lục; Tạng chưa có dữ liệu thì không có nút
+# 6. Trang chủ: nút "Mở mục lục" của hai ấn bản mở đúng mục lục; Tạng chưa có dữ liệu thì không có nút
 for lang, query in (('vi', ''), ('en', '?lang=en')):
     home = P.read(os.path.join(SITE, lang, 'index.html'))
-    assert re.findall(r'<div class="pk">(.*?)</div>', home) and re.findall(r'href="\.\./pali/([^"]*)"', home) == ['bjt/index.html' + query, 'ms/index.html' + query], lang
+    contents = ['bjt/index.html' + query, 'ms/index.html' + query]
+    assert re.findall(r'href="\.\./pali/([^"]*)"', ''.join(re.findall(r'<div class="pk">(.*?)</div>', home))) == contents, lang
+    # các liên kết Pāli khác (khung "Đọc theo Tạng", bốn ô) cũng chỉ mở hai mục lục ấy; test_home_build.py kiểm chỗ mở
+    assert {x.split('#')[0] for x in re.findall(r'href="\.\./pali/([^"]*)"', home)} == set(contents), lang
     assert not SINHALA.search(home)
     for href in re.findall(r'<a href="([^"#?]+)', home[home.index('<main'):]):
         assert href.startswith('https://') or os.path.isfile(os.path.join(SITE, lang, href)), (lang, href)
-print('ĐẠT: %d trang đọc, %d mục và chú thích BJT, %d bài Mahāsaṅgīti khớp từng chữ' % (sum(map(len, items.values())), len(cells), sum(P.NIKAYAS[k]['last'] for k in P.keys_of('ms'))))
+print('ĐẠT: %d trang đọc, %d mục và chú thích BJT, %d bài Mahāsaṅgīti khớp từng chữ' % (sum(map(len, items.values())), len(cells), sum(P.NIKAYAS[k].get('last_ms', P.NIKAYAS[k]['last']) for k in P.keys_of('ms'))))

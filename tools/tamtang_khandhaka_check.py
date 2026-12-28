@@ -39,7 +39,33 @@ SUSPECTS = [   # (mã bài, chữ trong PDF, số lần, loại); chỉ ghi ch�
     ('cv-3-9', 'saṅghā-disesa', 1, 'gạch nối giữa chữ'), ('cv-3-11', 'hphạt', 2, 'chữ gõ'),
     ('cv-3-11', 'không được trong sạch thứ nhì', 1, 'câu kết khác tiêu đề'), ('cv-4-2', 'Daba Mallaputta', 1, 'chữ Pāli'),
     ('cv-4-2', 'Malla-putta', 1, 'gạch nối giữa chữ'), ('cv-4-5', 'đúngPháp', 1, 'dính chữ'), ('cv-4-6', 'kếtvới', 1, 'dính chữ'),
-    ('cv-4-9', 'đưa đưa', 1, 'chữ lặp'), ('cv-appendix-v6', 'Luậṭ', 1, 'chữ gõ'), ('cv-appendix-v6', 'Rhydavis', 1, 'tên riêng')]
+    ('cv-4-9', 'đưa đưa', 1, 'chữ lặp'), ('cv-appendix-v6', 'Luậṭ', 1, 'chữ gõ'), ('cv-appendix-v6', 'Rhydavis', 1, 'tên riêng'),
+    # Tập 7
+    ('cv-front-v7', 'đống thời', 1, 'chữ gõ'), ('cv-front-v7', 'đại điện', 1, 'chữ gõ'), ('cv-front-v7', 'phát triến', 1, 'chữ gõ'),
+    ('cv-front-v7', 'TIỂU SỰ :', 1, 'dấu cách thừa'), ('cv-front-v7', 'Upajjahāyavattaṃ', 1, 'chữ Pāli ở mục lục'),
+    ('cv-5-1', 'Pháp thoại thoại', 2, 'chữ lặp'), ('cv-5-2', 'giương soi', 1, 'chữ gõ'), ('cv-5-2', 'đã đã', 1, 'chữ lặp'),
+    ('cv-6-1', '-Này', 3, 'thiếu dấu cách, thiếu dấu mở ngoặc kép'), ('cv-6-2', 'Anātha-piṇḍika', 1, 'gạch nối giữa chữ'), ('cv-6-2', 'Upanananda', 1, 'chữ Pāli'),
+    ('cv-7-1', 'Manānāma', 1, 'chữ Pāli'), ('cv-7-1', 'đức Thế Tôn đức Thế Tôn', 1, 'chữ lặp'), ('cv-7-1', 'Ajātasattuđã', 1, 'dính chữ'),
+    ('cv-7-2', 'Ajātasatthu', 1, 'chữ Pāli'), ('cv-7-3', 'Vesali', 1, 'chữ Pāli'), ('cv-7-3', 'về về', 2, 'chữ lặp'), ('cv-8-14', 'mànatta', 1, 'chữ Pāli'),
+    ('cv-10-1', 'Uppalavanṇṇā', 1, 'chữ Pāli'), ('cv-10-2', 'đã đã', 1, 'chữ lặp'), ('cv-10-2', 'này này', 1, 'chữ lặp'), ('cv-10-2', 'trong trong', 1, 'chữ lặp'),
+    ('cv-11', 'ngheo theo', 1, 'chữ gõ'), ('cv-12-2', 'Sabbakāmi ', 2, 'chữ Pāli'),
+    # Tập 8
+    ('pv-front-v8', 'đống thời', 1, 'chữ gõ'), ('pv-front-v8', 'phát triến', 1, 'chữ gõ'),
+    ('pv-front-v8', '3. VIPATTIVĀRO - PHÂN TÍCH GIỚI TỲ KHƯU NI', 1, 'tên phần ở mục lục khác chánh văn'),
+    ('pv-1-1-1', 'Buddha-rakkhita', 1, 'gạch nối giữa chữ'), ('pv-1-1-1', 'thêm,.', 1, 'dấu câu'), ('pv-1-1-3', 'với với', 4, 'chữ lặp'),
+    ('pv-1-1-3', 'tambapaṇṇī', 1, 'chữ Pāli'), ('pv-1-2-2', 'thullaccaya;.', 1, 'dấu câu'), ('pv-2-1-2', 'tỳ khưu ni tỳ khưu ni', 1, 'chữ lặp'),
+    ('pv-3-2', '(Gây )', 1, 'dấu cách thừa'), ('pv-4-0', 'saṅghā-disesa', 2, 'gạch nối giữa chữ'),
+    # Tập 9
+    ('pv-6-3', 'sạchh', 2, 'chữ gõ'), ('pv-7-2', 'TRẢ LỞI', 1, 'chữ gõ'), ('pv-9-3', 'điều aniya là', 1, 'chữ Pāli'), ('pv-9-3', 'nhiệm vự', 1, 'chữ gõ'),
+    ('pv-10-3', 'Được được', 3, 'chữ lặp'), ('pv-10-8', '(sam-āpatti)', 1, 'gạch nối giữa chữ'), ('pv-13-1', 'kính trọng.’”', 1, 'thiếu dấu mở ngoặc kép'),
+    ('pv-15-0', 'v.v...).', 1, 'thiếu dấu mở ngoặc đơn'), ('pv-15-2', 'chô ngụ', 2, 'chữ gõ'), ('pv-16-1', '1 PHẨM', 1, 'thiếu dấu chấm sau số phẩm'),
+    ('pv-16-5', 'có năm yếu tố.’', 1, 'dấu đóng ngoặc thừa'), ('pv-17', 'người người', 1, 'chữ lặp'), ('pv-18', '51 .', 1, 'dấu cách thừa'),
+    ('pv-19', 'này tỳ khưu, ‘ vị ấy', 1, 'dấu đóng ngoặc in thành dấu mở'), ('pv-19', 'cười, ?', 1, 'dấu câu'),
+    ('pv-20-5', 'tiền bối ờ nơi', 1, 'chữ gõ'), ('pv-20-5', 'Jambu-dīpa', 1, 'gạch nối giữa chữ'),
+    ('pv-appendix-v9', 'ba-la-đề đề-xá-ni', 1, 'thiếu gạch nối'), ('pv-appendix-v9', 'Khandakapucchā', 1, 'chữ Pāli'), ('pv-appendix-v9', 'pubbātīnaṃ', 1, 'chữ Pāli'),
+    ('pv-6-2', 'và và', 1, 'chữ lặp ở chú thích cuối trang'), ('pv-appendix-v9', 'khằng định', 1, 'chữ gõ'), ('pv-appendix-v9', 'saṇgho', 1, 'chữ Pāli'),
+    ('pv-appendix-v9', 'vị ấy” (VinA. vii, 1342)', 1, 'dấu ngoặc kép không khớp dấu mở'), ('pv-appendix-v9', 'lưỡng căn?’ (', 1, 'dấu ngoặc đơn không khớp dấu mở'),
+    ('pv-appendix-v9', 'nói dối (VinA. vii, 1342-1343)', 1, 'thiếu dấu đóng ngoặc'), ('pv-appendix-v9', 'ngoại đạo: Mahāvagga', 1, 'thiếu dấu mở ngoặc đơn')]
 VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách không khớp nhau])
     4: ('mv', 'Đại Phẩm I', 'từ trang 3 đến 517', [
         'Trang tệp 311 (trang in 269): phần phụ chú có mục "Chừa ra khoảng cách giữa các ranh giới", trong câu không có dấu [*] trỏ tới. Mục này chỉ nằm ở `mv-appendix-v4`.',
@@ -56,7 +82,24 @@ VOLUMES = {    # tập -> (tiền tố, tên, câu về số trang, [chỗ sách
         'Bài `cv-3-11`: tiêu đề in "CHÍN TRƯỜNG HỢP ĐƯỢC TRONG SẠCH THỨ NHÌ", câu kết in "Dứt chín trường hợp không được trong sạch thứ nhì". BJT: "dutiyamūlāyapaṭikassanavisuddhinavakaṃ niṭṭhitaṃ", tức là được trong sạch.',
         'Chương IV, mục 9: mục lục ghi "Cách làm lắng dịu sự tranh tụng", tiêu đề ở chánh văn in "CÁCH GIẢI QUYẾT SỰ TRANH TỤNG".',
         'Trang tệp 478 là trang trắng có in số 437, trang 479 (phần phụ chú) cũng in số 437. Không có chữ nào bị bỏ. Trong chánh văn không có trang in lặp, không có mục phụ chú nào in nhầm số trang.',
-        'Chỗ lược "―nt―" và "―(như trên)―" cùng dùng xen nhau trong tập; giữ nguyên như in.'])}
+        'Chỗ lược "―nt―" và "―(như trên)―" cùng dùng xen nhau trong tập; giữ nguyên như in.']),
+    7: ('cv', 'Tiểu Phẩm II', 'từ trang 3 đến 599', [
+        'Chương VI, VII, IX, X, XII chia theo câu kết tụng phẩm; chương VIII chia theo 14 mục có đánh số; chương XI là một bài. Chương V chỉ in câu kết "Tụng phẩm thứ nhì." và tiêu đề "TỤNG PHẨM THỨ BA", không có câu kết của tụng phẩm thứ nhất, nên `cv-5-1` gồm cả hai tụng phẩm đầu.',
+        'Chương V in tiêu đề "1. CÁC TIỂU SỰ:" mà không có mục 2.',
+        'Chương IX, trang tệp 499 (`cv-9-2`, khối 17) và chương XII, trang tệp 607 (`cv-12-1`, khối 7): lời vẫn đủ, chỉ thiếu số đoạn 17 và 3 so với BJT.',
+        'Chương XII ở BJT đánh số lại từ 1 cho mười sự việc; bản Việt dùng số La Mã nhỏ (ii., iii.) hoặc không đánh số.']),
+    8: ('pv', 'Tập Yếu I', 'từ trang 3 đến 395', [
+        'Tập Yếu không chia chương I, II… như Đại Phẩm và Tiểu Phẩm, mà chia bộ, phần, chương, phẩm có đánh số. Mã bài ghi đủ các cấp: `pv-1-1-5-3` là bộ 1 (Đại Phân Tích), phần 1, chương 5, phẩm 3. Cột "Chương" ở bảng trên là bộ.',
+        'Phần Phân Tích Cách Dàn Xếp đánh số tiếp (6 đến 21) từ Sự Trùng Lặp Liên Tục nên cùng bộ 4; Phần Câu Hỏi Bao Nhiêu không in số, đứng trước phần 1, là `pv-4-0`.',
+        'Mục lục in trang 80 cho chương Pāṭidesanīya (Đại Phân Tích), chánh văn bắt đầu ở trang 88. Các bài khác khớp mục lục.',
+        'Mục lục in "3. VIPATTIVĀRO - PHÂN TÍCH GIỚI TỲ KHƯU NI" (trang 270), chánh văn in "3. PHẦN SỰ HƯ HỎNG:". Mục lục in "Quy Định Ở Đâu", chánh văn in "Quy Định Tại Đâu".',
+        'Bài kệ về các vị trưởng lão kế thừa Tạng Luật (`pv-1-1-1`, `pv-2-1-1`): bản Việt đánh số La Mã i. đến xiv., BJT đánh số 1 đến 14.',
+        '`pv-4-21` có một chỗ gộp số ("2 - 3."), BJT đánh riêng 2 và 3.']),
+    9: ('pv', 'Tập Yếu II', 'từ trang 3 đến 319', [
+        'Tập này không đánh số bộ; mã bài đánh số tiếp tập 8, từ bộ 5 (Các Câu Hỏi về Bộ Hợp Phần) đến bộ 20 (Năm Phẩm), cùng số với cách chia của BJT. Lời của bộ đứng trước tiêu đề phần đầu tiên là phần 0 (`pv-9-0`, `pv-10-0`, `pv-14-0`, `pv-15-0`).',
+        'Mục lục in trang 162 cho phần "Sự Thẩm Vấn của Vị Xét Xử" (`pv-14-1`), chánh văn bắt đầu ở trang 164. Mục lục ghi riêng "Tóm Lược Nhóm Năm Phẩm" (trang 316), dữ liệu để ở cuối `pv-20-5`.',
+        'Trang in 307 (trang tệp 347, `pv-20-1`): trong câu in các dấu "[m] … [m] … [o]", phần phụ chú có [m], [n], [o]. Lời phụ chú gắn theo thứ tự nên dấu [m] sau nhận mục [n].',
+        'Dấu phụ chú ở tập này in [a], [b]… vì một trang có nhiều dấu; ba chỗ vẫn in [*].'])}
 
 
 def load(path):
@@ -109,7 +152,7 @@ def suspects(volume):
     for text_id, needle, count, kind in SUSPECTS:
         d = load(os.path.join(VI, 'vinaya', text_id + '.json')); found = 0
         if d['translation']['volume'] != volume: continue
-        for u in d['units']:
+        for u in d['units'] + [n for n in d['footnotes'] if n['source'] == 'footnote']:    # lời phụ chú đã có ở bài appendix
             for m in re.finditer(re.escape(needle), u['vi']):
                 found += 1; a, b = max(0, m.start() - 30), m.end() + 25
                 yield text_id, u['n'], u['pdf_page'], kind, needle, ('…' if a else '') + u['vi'][a:b].replace('|', '\\|') + ('…' if b < len(u['vi']) else '')

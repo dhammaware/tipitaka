@@ -1,4 +1,5 @@
-# Dựng trang đọc chỉ có cột Việt cho các bài Tạng Luật chưa ghép Pāli, cùng trang mục lục /vi/vinaya/.
+# Dựng trang đọc chỉ có cột Việt cho các bài Tạng Luật chưa ghép Pāli, cùng trang mục lục /vi/vinaya/ và cây thư mục.
+# Tập 4 đến 9: các bài có Pāli do tamtang_build_page.py dựng; tệp này dựng phần đầu sách và phần phụ chú (tên, tầng mục ở tamtang_volume_outline.py).
 # Giữ nguyên lời dịch và chú thích; không thêm số đoạn hay ký hiệu vào phần dịch (số trong trang là của chính nguồn).
 # Chạy: python3 tools/tamtang_build_vi_pages.py
 import functools, html, json, os, re, sys
@@ -8,12 +9,13 @@ import tamtang_build_page as B
 import bjt_page
 import search_index
 import vinaya_links
+import tamtang_volume_outline as outline
 ROOT = B.ROOT; E = html.escape
 V = os.path.join(ROOT, 'data/tamtangpaliviet/vinaya'); OUT = os.path.join(ROOT, 'site/vi/vinaya')
 # bài có trang song ngữ riêng (tamtang_build_page.py dựng): bài đã verified và mọi bài trong danh sách trắng BJT
 PALI_PAGE = {'bu-vb-ay2'} | bjt_page.published(ROOT)
 FRONT = {'bu-vb-front-v1': 'Tập 1: mục lục, lời giới thiệu, chữ viết tắt', 'bu-vb-front-v2': 'Tập 2: mục lục, lời giới thiệu, chữ viết tắt',
-         'bi-vb-front': 'Tập 3: mục lục, lời giới thiệu, chữ viết tắt'}
+         'bi-vb-front': 'Tập 3: mục lục, lời giới thiệu, chữ viết tắt', **outline.VIETNAMESE_ONLY}
 
 @functools.lru_cache(maxsize=None)
 def order():
@@ -62,6 +64,7 @@ def neighbours(i):
 def group_heading(d):
     # bài đầu phẩm có hai tiêu đề liền nhau, tên phẩm rồi tên điều học, và số của tên điều học nối tiếp số của phẩm
     # (5. 2. rồi 5. 2. 1.): trả về (tên phẩm, tên điều học); bài khác trả về None
+    if outline.is_volume_text(d['id']): return None      # tập 4 trở đi có tầng mục riêng
     hs = lead_headings(d)
     if len(hs) < 2: return None
     a, b = (re.findall(r'\d+', re.match(r'[\d. ]*', x).group(0)) for x in (hs[0], hs[1]))
@@ -70,6 +73,7 @@ def group_heading(d):
 def label(d):
     f = d['units'][0]
     if d['id'] in FRONT: return FRONT[d['id']]
+    if outline.is_volume_text(d['id']): return outline.outline(d)[1]
     g = group_heading(d)
     if g: return g[1]
     return f['vi'] if f['kind'] == 'heading' else d['title_vi']
@@ -81,7 +85,7 @@ def template():
     # tệp mã và kiểu không mang số bản ?v=: site/_headers bắt trình duyệt hỏi lại ETag mỗi lần mở (tools/test_asset_cache.py giữ quy tắc này)
     h, a = re.subn(r'<script src="../../assets/tk\.js"></script>', '<script src="../../assets/tk.js"></script>\n<script src="../../assets/tree.js"></script>', h)
     if a != 1 or h.count('../../assets/tk.css"') != 1: raise SystemExit('Mẫu trang đã đổi, không đặt được CSS và JS')
-    h = h.replace('<title>Chính sách & Điều khoản · Tipiṭaka</title>', '<title>{{TITLE}} · Tạng Luật · Tipiṭaka</title>')
+    h = h.replace('<title>Bảo mật & Bản quyền · Tipiṭaka</title>', '<title>{{TITLE}} · Tạng Luật · Tipiṭaka</title>')
     # đường dẫn đầu trang: › Tạng Luật, đứng ngay sau chữ Tipiṭaka của logo nên không ghi lại chữ ấy (mẫu gốc ghi tên trang Chính sách)
     h = re.sub(r'<span class="crumb hide-s">.*?</span>\n', '<span class="crumb hide-s"><span aria-hidden="true">› </span><a href="index.html">Tạng Luật</a></span>\n', h, count=1, flags=re.S)
     # nút mở cây thư mục (chỉ hiện khi tree.js chạy, trên màn hẹp)
@@ -110,6 +114,25 @@ def render_desc(cid, docs):
     body = B.italicise(txt, u.get('italic'))
     return ('<aside class="chd ui"><p class="chd-t">Lời giới thiệu của tập nói về chương này</p>'
             '<p class="chd-x" lang="vi">%s</p><p class="chd-s"><a href="%s.html#k%d">Lời giới thiệu, tập %d</a></p></aside>') % (body, fid, n, vol)
+
+# lời giới thiệu từng chương ở hộp nổi của mục lục: phần đầu của mã bài -> (mã trang đầu tập, số khối). Tập 1 đến 3 dùng lại DESC,
+# riêng chương Verañjā có hẳn một đoạn dài hơn. Phân Tích Cách Dàn Xếp (pv-4-6) và Điều Lợi Ích (pv-8) được nguồn tả chung trong đoạn của chương đứng trước.
+LEAD = {**{k: v[:2] for k, v in DESC.items()}, 'bu-vb-1': ('bu-vb-front-v1', 311),
+        **{'mv-%d' % c: ('mv-front-v4', c + 9) for c in range(1, 6)}, **{'mv-%d' % c: ('mv-front-v5', c + 2) for c in range(6, 11)},
+        **{'cv-%d' % c: ('cv-front-v6', c + 9) for c in range(1, 5)}, **{'cv-%d' % c: ('cv-front-v7', c + 4) for c in range(5, 13)},
+        **{'pv-%d' % c: ('pv-front-v8', c + 5) for c in range(1, 5)},
+        **{'pv-%d' % c: ('pv-front-v9', c - 1 if c < 8 else c - 2) for c in range(5, 21)}}
+
+# hai chỗ ấy có thêm một dòng ở đầu hộp nổi để người đọc biết là lời dẫn chung
+SHARED_LEAD = {'pv-4-6', 'pv-8'}
+
+def lead_of(first):
+    # lời giới thiệu của chương có bài đầu là first: (mã khối, chữ nguyên văn chỉ bỏ dấu đầu dòng hay số thứ tự của danh sách), không có thì None
+    key = first if first in LEAD else '-'.join(first.split('-')[:2])
+    if key not in LEAD: return None
+    fid, n = LEAD[key]
+    u = next(x for x in load(fid)['units'] if x['n'] == n)
+    return '%s-%d' % (fid, n), B.italicise(re.sub(r'^(?:- |● |\d+\. )', '', u['vi']).strip(), u.get('italic'))
 
 LONG_CHAPTER = 15   # chương có trên 15 bài thì gập lại
 
@@ -169,7 +192,7 @@ def render_kids(items, phams):
 
 def chapter_extras(i):
     # mô tả chương và danh sách bài của trang mở đầu chương, cho trang có Pāli; bài thường trả về chuỗi rỗng
-    ids = order()
+    ids = [x for x in order() if not outline.is_volume_text(x)]      # tập 4 trở đi không có trang mở đầu chương
     if not any(x.startswith(i + '-') for x in ids): return ''
     docs = {x: load(x) for x in ids}; titles = {x: label(docs[x]) for x in ids}; vols = {x: docs[x]['translation']['volume'] for x in ids}
     groups = {x: group_heading(docs[x])[0] for x in ids if group_heading(docs[x])}
@@ -198,8 +221,9 @@ def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     if kidlist: kidlist = desc + kidlist                  # chương có danh sách bài: mô tả đứng dưới câu mở đầu, trên danh sách
     else: rows.insert(0, desc) if desc else None          # chương không có danh sách: mô tả đứng đầu trang
     fns = render_footnotes(d)
-    tip = ('Trang này chỉ có bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. Phần chữ Pāli đối chiếu sẽ thêm sau, '
+    tip = ('Trang này chỉ có bản dịch tiếng Việt của Tỳ khưu Indacanda. Phần chữ Pāli đối chiếu sẽ thêm sau, '
            'khi từng đoạn đã được người đọc xem kỹ.')
+    if d['id'] in outline.VIETNAMESE_ONLY: tip = 'Phần này của sách hiện có tiếng Việt.'
     src = source_line()
     pn = render_pager(prev, nxt)
     main = ('<main id="main"><article class="read vo">%s<h1>%s</h1>'
@@ -212,14 +236,92 @@ def source_line():
     """Dòng cuối trang ghi dịch giả (câu chữ Sư chốt 24/12/2026): chữ thuần, không liên kết ra ngoài."""
     return '<p>Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).</p>'
 
-def build_index(ids, titles, vols, groups):
-    parts = []
-    for v, work in ((1, 'Phân Tích Giới Tỳ Khưu, tập I'), (2, 'Phân Tích Giới Tỳ Khưu, tập II'), (3, 'Phân Tích Giới Tỳ Khưu Ni')):
-        lis = ''.join('<li>%s<a href="%s.html">%s</a>%s</li>' % ('<span class="pg">%s</span>' % E(groups[i]) if i in groups else '', i, E(titles[i]), '<span class="m">có đối chiếu Pāli</span>' if i in PALI_PAGE else '') for i in ids if vols[i] == v)
-        parts.append('<h2 class="vgrp">Tập %d</h2><p class="vwork">%s</p><ul class="list vlist">%s</ul>' % (v, E(work), lis))
-    intro = ('<p class="src ui">Bản dịch tiếng Việt của Tỳ khưu Indacanda, giữ nguyên văn. '
-             'Phần chữ Pāli đối chiếu sẽ thêm dần ở từng bài.</p>')
-    main = '<main id="main"><article class="read vo"><h1>Tạng Luật</h1>%s%s</article></main>' % (intro, ''.join(parts))
+def node_texts(node):
+    """Mã các bài nằm trong một mục của cây: không kể trang mở đầu chương, phần đầu sách và phần phụ chú."""
+    if node.get('c'): return [i for c in node['c'] for i in node_texts(c)]
+    return [] if node['i'] in FRONT else [node['i']]
+
+def first_text(node): return node['i'] if node.get('i') else first_text(node['c'][0])
+
+def group_nodes(nodes, phams):
+    """Gom các bài liền nhau của một phẩm: danh sách (tên phẩm hoặc None, các mục). Tên lấy từ bài đầu phẩm (khoá g của cây);
+    chương Sekhiya nguồn chỉ đánh số bài nên tên phẩm lấy ở mục lục đầu tập (toc_phams)."""
+    out, key = [], None
+    for n in nodes:
+        p = num_path(n['i']) if n.get('i') else None
+        head = p[:-1] if p and len(p) > 1 else None
+        if n.get('g') or head != key or not out:
+            key = head
+            name = n.get('g') or (phams.get(tuple(str(x) for x in head)) if head and len(head) == 2 and n['i'].startswith('bu-') else None)
+            if name or not out or out[-1][0]: out.append((name, []))
+        out[-1][1].append(n)
+    return out
+
+def build_index(tree, titles, pending):
+    """Mục lục Tạng Luật: mỗi tập một khung, mỗi chương một dòng bấm mở, phẩm nằm trong chương. <details> nên tắt JavaScript vẫn mở được."""
+    phams = toc_phams({'bu-vb-front-v2': load('bu-vb-front-v2')}, 'bu-vb-front-v2')
+
+    def pali_mark(i): return '' if i not in PALI_PAGE else 'có đối chiếu Pāli, chờ duyệt' if i in pending else 'có đối chiếu Pāli'
+
+    def shared_mark(ids):
+        # nhãn đối chiếu chỉ ghi một lần, ở tầng cao nhất mà mọi bài cùng một nhãn; các tầng dưới không lặp lại
+        marks = {pali_mark(i) for i in ids}
+        return marks.pop() if len(marks) == 1 else ''
+
+    def note(ids, told):
+        mark = '' if told else shared_mark(ids)
+        return '%d bài%s' % (len(ids), ' · ' + mark if mark else ''), told or bool(mark)
+
+    def link(n, told, lead=''):
+        mark = '' if told else pali_mark(n['i'])
+        return '<a href="%s.html"%s>%s</a>%s' % (n['i'], lead, E(titles[n['i']]), ' <span class="sg-c">%s</span>' % mark if mark else '')
+
+    leads = {}      # mã khối -> lời giới thiệu, đặt ẩn ở cuối mục lục cho note-tip.js đọc
+    def lead_attr(first):
+        found = lead_of(first)
+        if not found: return ''
+        leads['lead-' + found[0]] = found[1]
+        return ' data-note="lead-%s"%s' % (found[0], ' data-note-about="Lời dẫn gộp chung với chương đứng trước."' if first in SHARED_LEAD else '')
+
+    def fold(name, nodes, told, depth, opening=None, grouped=True, lead=''):
+        text, told = note([i for n in nodes for i in node_texts(n)], told)
+        first = '<li><a href="%s.html">Trang mở đầu chương</a></li>' % opening if opening else ''
+        return '<details class="sg"><summary><span%s>%s</span> <span class="sg-c">%s</span></summary><ol>%s%s</ol></details>' % (lead, E(name), text, first,
+            rows(nodes, told, depth + 1) if grouped else ''.join(row(n, told, depth + 1) for n in nodes))      # bài của một phẩm thì không gom lại nữa
+
+    def rows(nodes, told, depth):
+        # depth: 1 là trong một chương, 2 là trong một phần hay một phẩm; sâu hơn thì chỉ còn tên nhóm đứng trên danh sách
+        out = ''
+        for name, group in group_nodes(nodes, phams):
+            if name and all(not re.search(r'[^\W\d_]', titles[n['i']]) for n in group):      # bài nguồn chỉ đặt tên bằng số: một hàng ô số
+                out += '<li class="sg-p"><span>%s</span><ul class="sg-n">%s</ul></li>' % (E(name), ''.join(
+                    '<li><a href="%s.html" aria-label="%s">%d</a></li>' % (n['i'], E(titles[n['i']]), num_path(n['i'])[-1]) for n in group))
+            elif name: out += '<li>%s</li>' % fold(name, group, told, depth, grouped=False)
+            else: out += ''.join(row(n, told, depth) for n in group)
+        return out
+
+    def row(n, told, depth):
+        if not n.get('c'): return '<li>%s</li>' % link(n, told)
+        if depth < 2: return '<li>%s</li>' % fold(n['t'], n['c'], told, depth, n.get('i'))
+        return '<li class="sg-p"><span>%s</span><ol>%s</ol></li>' % (E(n['t']), rows(n['c'], told, depth + 1))
+
+    cards = []
+    for v, vol in enumerate(tree[0]['c'], 1):
+        text, told = note(node_texts(vol), False); body = ''
+        for name, group in group_nodes(vol['c'], {}):
+            if name: body += fold(name, group, told, 0, grouped=False, lead=lead_attr(group[0]['i'])); continue
+            for n in group:
+                lead = lead_attr(n.get('i') or first_text(n))
+                body += fold(n['t'], n['c'], told, 0, n.get('i'), lead=lead) if n.get('c') else '<div class="sg sg-1">%s</div>' % link(n, told, lead)
+        cards.append('<details class="bk"><summary><span class="bk-n">Tập %d</span> <span class="bk-p">%s</span> <span class="bk-c">%s</span></summary><div class="bk-b">%s</div></details>' % (v, E(vol['t']), text, body))
+    intro = ('<p class="src ui">Bản dịch tiếng Việt của Tỳ khưu Indacanda. '
+             'Phần chữ Pāli đối chiếu sẽ thêm dần ở từng bài; ở chỗ ghi “chờ duyệt”, việc xếp chữ Pāli theo từng đoạn chưa được đọc lại hết. '
+             '<button class="ibtn" type="button" aria-expanded="false" aria-controls="i-toc" aria-label="Về mục lục này">i</button></p>'
+             '<div class="itip" id="i-toc" hidden>Bấm tên tập, tên chương hoặc tên phẩm để mở hay gập danh sách bài. Ở chương Sekhiya, mỗi ô số là một điều học. '
+             'Trên máy tính, đưa chuột vào tên chương thì hiện lời giới thiệu về chương ấy, trích nguyên văn Lời giới thiệu ở đầu tập. '
+             'Nhãn “có đối chiếu Pāli” ghi ở tập hay chương nào thì đúng cho mọi bài trong đó; nếu chỉ một số bài có, nhãn nằm ngay ở bài ấy.</div>')
+    notes = '<div hidden>%s</div>' % ''.join('<p id="%s" lang="vi">%s</p>' % x for x in leads.items())
+    main = '<main id="main"><article class="read vo toc vtoc"><h1>Tạng Luật</h1>%s%s%s</article></main>' % (intro, ''.join(cards), notes)
     return PAGE.replace('{{TITLE}} · Tạng Luật', 'Mục lục').replace('{{MAIN}}', main)
 
 def num_path(i):
@@ -246,7 +348,7 @@ def short_codes(ids):
         out[i] = '%s%d' % (code, a) if a == b else '%s%d-%d' % (code, a, b)
     return out
 
-def build_tree(ids, titles, vols, groups):
+def build_tree(ids, titles, vols, groups, docs=None):
     codes = short_codes(ids)
     works = {1: 'Phân Tích Giới Tỳ Khưu, tập I', 2: 'Phân Tích Giới Tỳ Khưu, tập II', 3: 'Phân Tích Giới Tỳ Khưu Ni'}
     vol_nodes = []
@@ -261,6 +363,7 @@ def build_tree(ids, titles, vols, groups):
             while stack and not (len(stack[-1][0]) < len(p) and p[:len(stack[-1][0])] == stack[-1][0]): stack.pop()
             (stack[-1][1].setdefault('c', []) if stack else top['c']).append(node); stack.append((p, node))
         vol_nodes.append(top)
+    if docs: vol_nodes += outline.build_tree(ids, docs)
     return [{'t': 'Tạng Luật', 'k': 'vinaya', 'c': vol_nodes}]   # k: khoá Tạng để chọn biểu tượng (vinaya | sutta | abhidhamma)
 
 def main():
@@ -268,12 +371,13 @@ def main():
     PAGE = template(); ids = order(); os.makedirs(OUT, exist_ok=True)
     docs = {i: load(i) for i in ids}; titles = {i: label(docs[i]) for i in ids}; vols = {i: docs[i]['translation']['volume'] for i in ids}
     groups = {i: group_heading(docs[i])[0] for i in ids if group_heading(docs[i])}
-    tree = build_tree(ids, titles, vols, groups); kids = build_kids(tree, docs); phams = toc_phams(docs, 'bu-vb-front-v2'); n = 0
+    pending = {i for i in ids if outline.is_volume_text(i) and i in PALI_PAGE and bjt_page.pending_notes(ROOT, i) is not None}
+    tree = build_tree(ids, titles, vols, groups, docs); kids = build_kids(tree, docs); phams = toc_phams(docs, 'bu-vb-front-v2'); n = 0
     for k, i in enumerate(ids):
         if i in PALI_PAGE: continue
         prev = ids[k - 1] if k else None; nxt = ids[k + 1] if k + 1 < len(ids) else None
         open(os.path.join(OUT, i + '.html'), 'w', encoding='utf-8').write(build_page(docs[i], prev, nxt, titles, kids, phams, docs)); n += 1
-    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(build_index(ids, titles, vols, groups))
+    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(build_index(tree, titles, pending))
     import tamtang_build_sutta_pages as sutta      # nhập ở đây vì tệp ấy cũng nhập tệp này
     tree.append(sutta.build_tree(sutta.all_books()))      # cây thư mục chung cho cả hai Tạng
     json.dump(tree, open(os.path.join(ROOT, 'site/assets/tree.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
