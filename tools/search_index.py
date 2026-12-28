@@ -132,8 +132,12 @@ def stale_parts(root, pitaka):
     return sorted(f for f in glob.glob(base + '-[0-9]*.json') if re.fullmatch(re.escape(base) + r'-\d+\.json', f) and f not in keep)
 
 
+# Sách Tiểu Bộ ở Mahāsaṅgīti: mã bài bắt đầu bằng tên sách (ja547, tha-ap12, dhp1-20), khác mã BJT (kn-ja-…); cùng danh sách MS_KN_BOOKS ở pali_build_pages.py
+MS_KN = re.compile(r'(?:kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil)(?=\d)')
+
+
 def nikaya_of(page_id):
-    return re.match('[a-z]*', page_id).group()
+    return 'kn' if MS_KN.match(page_id) else re.match('[a-z]*', page_id).group()
 
 
 def stray_pages(root):

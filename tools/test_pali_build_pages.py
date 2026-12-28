@@ -109,7 +109,7 @@ for ed, rows in items.items():
             assert [t['unit'] for t in p['texts']] == p['units']
             continue
         assert [P.unit_of(ed, p['key'], t['number']) for t in p['texts']] == p['units']
-assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 293, 256, 0, 0, 0]}
+assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 293, 256, 550, 0, 0]}
 assert [p['title'] for p in items['bjt']][:3] == ['Brahmajālasutta', 'Sāmaññaphalasutta', 'Ambaṭṭhasutta']
 
 # 2. BJT: ghép mọi trang lại ra đúng từng mục và từng chú thích của dữ liệu; dựng ngược từng mẩu chữ ra đúng chữ Sinhala
@@ -273,6 +273,16 @@ for key, count in (('sn', 1937), ('an', 2033)):
     assert set(mine) == set(P.ms_units(key)), key
 assert [t for t in dict.fromkeys(p['tiers'][0] for p in items['ms'] if p['key'] == 'sn')] == ['Sagāthāvagga', 'Nidānavagga', 'Khandhavagga', 'Saḷāyatanavagga', 'Mahāvagga']
 assert len({p['tiers'][1] for p in items['ms'] if p['key'] == 'sn'}) == 56 and len({p['tiers'][0] for p in items['ms'] if p['key'] == 'an'}) == 11
+# Tiểu Bộ ở Mahāsaṅgīti: đủ 2.748 bài theo thứ tự tệp kê, 20 sách đúng thứ tự, mỗi bài đúng một trang (bài dài có thêm trang "--2")
+kn = [p for p in items['ms'] if p['key'] == 'kn']
+mine = [t['unit'] for p in kn if p['part'] == 1 for t in p['texts']]
+assert mine == P.ms_order('kn') and len(mine) == P.NIKAYAS['kn']['last_ms'] == 2748 and set(mine) == set(P.ms_units('kn')), len(mine)
+assert list(dict.fromkeys(p['tiers'][0] for p in kn)) == list(P.MS_KN_BOOKS.values()), list(dict.fromkeys(p['tiers'][0] for p in kn))
+assert len(kn) == 550 and all(p['tiers'] and p['label'] != None for p in kn)
+# tên sách, tên bài lấy từ chính nguồn
+names = {t['unit']: (p['tiers'], t['label'], t['title']) for p in kn for t in p['texts']}
+assert names['ud1.1'] == (('Udāna',), '1.1', 'Paṭhamabodhisutta') and names['ja1'][2] == 'Apaṇṇakajātaka' and names['dhp1'][0] == ('Dhammapada', 'Yamakavagga') and names['dhp2'][2] == ''
+assert names['ps1.0'][2] == 'Mātikā' and names['tha-ap10'][0][0] == 'Therāpadāna' and names['mil5.3.12'][1] == '5.3.12'
 # lối nối giữa hai ấn bản ở Tương Ưng, Tăng Chi: một đối một, có ở cả hai trang, đi và về đúng bài
 pairs = P.crosswalk(items)
 assert len({b for _, b, _ in pairs}) == len(pairs) == len({m for _, _, m in pairs}) >= 800
@@ -397,7 +407,6 @@ assert [h for h, _ in index.links if h.startswith('sutta/kn-')] == ['sutta/%s.ht
 nodes = [n for n in walk(json.loads(built['bjt/tree.json'])) if P.key_of(n.get('i') or n.get('p') or '') == 'kn']
 assert [n['i'] for n in nodes if 'i' in n] == [p['id'] for p in kn]
 assert [(n['p'], n['s']) for n in nodes if 'p' in n] == [(p['id'], t['unit']) for p in kn if len(p['texts']) > 1 for t in p['texts']]
-assert 'Tiểu Bộ' not in built['ms/tree.json']
 # trang sách có chú thích không dấu dẫn: Tương Ưng 18, Tăng Chi 10 (trên 9 trang web), Tiểu Bộ 14 (trên 14 trang web)
 loose = {(units[p['id']][0], r.page) for p in items['bjt'] for r in p['unmarked'].values()}
 assert collections.Counter(P.key_of(f) for f, _ in loose) == {'sn': 18, 'an': 10, 'kn': 14} and collections.Counter(p['key'] for p in items['bjt'] if p['unmarked']) == {'sn': 20, 'an': 9, 'kn': 14}, loose

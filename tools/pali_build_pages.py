@@ -65,7 +65,7 @@ NIKAYAS = {
     },
     'sn': {'name': ('Tương Ưng Bộ', 'Saṃyutta Nikāya'), 'pali': 'Saṃyuttanikāya', 'last': 2190, 'last_ms': 1937, 'fold': 1, 'prose': (), 'verse': ()},
     'an': {'name': ('Tăng Chi Bộ', 'Aṅguttara Nikāya'), 'pali': 'Aṅguttaranikāya', 'last': 1849, 'last_ms': 2033, 'fold': 0, 'prose': (), 'verse': ()},
-    'kn': {'name': ('Tiểu Bộ', 'Khuddaka Nikāya'), 'pali': 'Khuddakanikāya', 'last': 2573, 'only': 'bjt', 'fold': 0,
+    'kn': {'name': ('Tiểu Bộ', 'Khuddaka Nikāya'), 'pali': 'Khuddakanikāya', 'last': 2573, 'last_ms': 2748, 'prose': (), 'verse': (), 'fold': 0,
            'books': ('khp', 'dhp', 'ud', 'iti', 'snp', 'vv', 'pv', 'thag', 'thig', 'jat', 'ap', 'bv', 'cp', 'mn', 'nc', 'ps', 'nett', 'petk'), 'plain': ('bv',),
            'own': ('mn', 'nc', 'ps', 'nett', 'petk')},      # plain: sách không chia phẩm, tựa cấp 2 là tên bài
     'vp': {'name': PITAKAS['vinaya'], 'pali': 'Vinayapiṭaka', 'last': 641, 'only': 'bjt', 'fold': 0, 'pitaka': 'vinaya',
@@ -132,9 +132,17 @@ def pitaka_of(key):
     return NIKAYAS[key].get('pitaka', 'sutta')
 
 
+# Các sách Tiểu Bộ ở Mahāsaṅgīti, theo thứ tự sách, đứng đầu mã bài (kp1, dhp1-20, ud1.1, tha-ap12, ja547--2); mã BJT của Tiểu Bộ thì bắt đầu bằng kn-.
+MS_KN_BOOKS = {
+    'kp': 'Khuddakapāṭha', 'dhp': 'Dhammapada', 'ud': 'Udāna', 'iti': 'Itivuttaka', 'snp': 'Suttanipāta', 'vv': 'Vimānavatthu', 'pv': 'Petavatthu',
+    'thag': 'Theragāthā', 'thig': 'Therīgāthā', 'tha-ap': 'Therāpadāna', 'thi-ap': 'Therīapadāna', 'bv': 'Buddhavaṃsa', 'cp': 'Cariyāpiṭaka', 'ja': 'Jātaka',
+    'mnd': 'Mahāniddesa', 'cnd': 'Cūḷaniddesa', 'ps': 'Paṭisambhidāmagga', 'ne': 'Nettippakaraṇa', 'pe': 'Peṭakopadesa', 'mil': 'Milindapañha'}
+MS_KN_ID = re.compile('(%s)(?=\\d)' % '|'.join(sorted(MS_KN_BOOKS, key=len, reverse=True)))
+
+
 def key_of(ident):
-    """Khoá bộ của một mã bài, mã trang hay mã câu: dn-2-3, dn16--2, dn16:3.33.1 đều là dn."""
-    return re.match('[a-z]*', ident).group()
+    """Khoá bộ của một mã bài, mã trang hay mã câu: dn-2-3, dn16--2, dn16:3.33.1 đều là dn; ja547, tha-ap12, dhp1-20 của Mahāsaṅgīti đều là kn."""
+    return 'kn' if MS_KN_ID.match(ident) else re.match('[a-z]*', ident).group()
 
 
 def is_built(ident):
@@ -611,7 +619,8 @@ def verse_keys(segments):
     return {keys[k] for k in found} | set(keys) & set(NIKAYAS[key_of(keys[0])]['verse'])
 
 
-MS_TIERED = ('sn', 'an')      # bộ mà một tệp nguồn có thể mang nhiều bài, mã bài dạng 35.33 hay dải 12.72-81
+MS_TIERED = ('sn', 'an', 'kn')      # bộ mà một tệp nguồn có thể mang nhiều bài (mã bài dạng 35.33, dải 12.72-81, hay kệ Pháp Cú dhp1 trong tệp dhp1-20); tên bài lấy ở ms_names
+CROSSED = ('sn', 'an')      # bộ có lối nối giữa hai ấn bản; Tiểu Bộ hai ấn bản chia bài khác nhau, chưa nối
 
 
 @functools.lru_cache(maxsize=None)
@@ -672,6 +681,11 @@ SAMYUTTA_END = re.compile(r'(\w+saṃyutta)ṃ (?:samatt|\w*(?:maṃ|yaṃ|ttha�
 NIPATA_END = re.compile(r'(\w+nipāta)pāḷi niṭṭhitā')
 
 
+def ms_label(ident):
+    """Số bài theo mã bài: ud1.1 là 1.1, ja547 là 547, dhp1-20 không có (kệ nằm trong tệp, mã bài là dhp1), tha-ap12 là 12; sn35.33 là 35.33."""
+    return re.sub(r'^[a-z]+(?:-[a-z]+)?', '', ident)
+
+
 def ms_order(key):
     """Mã bài của bộ theo thứ tự sách (thứ tự của tệp kê trang)."""
     return list(dict.fromkeys(u for p in load('pages-ms.json')['pages'] if key_of(p['id']) == key for u in p['units']))
@@ -680,6 +694,8 @@ def ms_order(key):
 @functools.lru_cache(maxsize=None)
 def ms_names(key):
     """{mã bài: (các tầng tựa, số bài như nguồn ghi, tên bài)}."""
+    if key == 'kn':
+        return ms_names_kn()
     groups = {}
     for ident in ms_order(key):
         groups.setdefault(int(ident[len(key):].split('.')[0]), []).append(ident)
@@ -717,6 +733,28 @@ def ms_names(key):
     return out
 
 
+LEADING_NUMBER = re.compile(r'^\d+(?:\.\d+)*\.? ?')
+
+
+@functools.lru_cache(maxsize=None)
+def ms_names_kn():
+    """{mã bài: (các tầng tựa, số bài, tên bài)} của Tiểu Bộ ở Mahāsaṅgīti. Mỗi bài mang đủ các dòng tựa ở đầu bài (câu :0.n): tên sách (hoặc số bài, như "Udāna 1.1"),
+    nipāta, phẩm, tên bài. Tên sách lấy ở MS_KN_BOOKS cho thống nhất. Kệ Pháp Cú chỉ mang tựa ở kệ đầu của mỗi truyện: kệ sau theo tầng của kệ trước, không tên.
+    Dòng "Namo tassa…" ở bài đầu một số sách không phải tựa."""
+    out, above = {}, ()
+    for ident in ms_order('kn'):
+        book = MS_KN_ID.match(ident).group(1)
+        heads = [t.strip() for k, t in load_ms(ident).items() if re.search(r':0\.\d+$', k) and not t.startswith('Namo tassa')]
+        if heads:
+            middle = [h for h in heads[1:-1] if h != MS_KN_BOOKS[book]]
+            above = (MS_KN_BOOKS[book],) + tuple(middle)
+            title = LEADING_NUMBER.sub('', heads[-1]) if len(heads) > 1 else ''
+        else:
+            title = ''
+        out[ident] = (above or (MS_KN_BOOKS[book],), ms_label(ident), title)
+    return out
+
+
 # ---- Lối nối Tương Ưng, Tăng Chi giữa hai ấn bản ----
 # Hai ấn bản đánh số bài khác nhau nên không nối theo số. Chỉ nối khi trong cùng một tương ưng (một chương pháp số)
 # hai bài trùng tên và phần lớn chữ giống nhau; không chắc thì không nối.
@@ -733,7 +771,7 @@ def same_text(a, b):
 def crosswalk(every):
     """[(khoá bộ, mã bài bjt, mã bài ms)] đã đối được bằng tên và chữ."""
     out = []
-    for key in MS_TIERED:
+    for key in CROSSED:
         sides = {}
         for edition, items in every.items():
             for page in items:
@@ -757,7 +795,7 @@ def number_of(edition, unit):
     """Số bài trong bộ: dn16 là 16; ở BJT dn-2-3 là bài 3 của phẩm thứ hai."""
     key = key_of(unit)
     if edition == 'ms':
-        return unit[len(key):] if key in MS_TIERED else int(unit[len(key):])
+        return ms_label(unit) if key in MS_TIERED else int(unit[len(key):])
     prefix, k = unit.rsplit('-', 1)
     return next(first for _, first, code in NIKAYAS[key]['vaggas'] if code == prefix) + int(k) - 1
 
@@ -1060,7 +1098,8 @@ def grouped(pages, at):
 
 
 def count_of(pages):
-    n = sum(len(p['texts']) for p in pages)
+    # trang "(tiếp)" của ấn bản Mahāsaṅgīti lặp lại bài của trang trước nên không đếm; ở BJT giữ cách đếm cũ
+    n = sum(len(p['texts']) for p in pages if p['part'] == 1 or p['script_edition'] != 'ms')
     return both(('%d bài' % n, '%d text%s' % (n, '' if n == 1 else 's')))
 
 
@@ -1170,7 +1209,7 @@ def build():
     pairs = crosswalk(every)
     own = {edition: dict(places[edition]) for edition in places}
     for edition in places:
-        places[edition] = {k: v for k, v in places[edition].items() if k[0] not in MS_TIERED}
+        places[edition] = {k: v for k, v in places[edition].items() if k[0] not in CROSSED}
     for key, bjt, ms in pairs:
         places['bjt'][key, ms] = own['bjt'][key, bjt]
         places['ms'][key, bjt] = own['ms'][key, ms]

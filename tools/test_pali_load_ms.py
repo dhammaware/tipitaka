@@ -34,6 +34,7 @@ mn = {'sutta/mn/mn%d' % n for n in range(1, 153)}
 check('đủ 34 bài Trường Bộ', dn <= set(manifest['files']))
 check('đủ 152 bài Trung Bộ', mn <= set(manifest['files']))
 check('đủ bài Tương Ưng, Tăng Chi', sum(n.startswith('sutta/sn/') for n in manifest['files']) > 1000 and sum(n.startswith('sutta/an/') for n in manifest['files']) > 1000)
+check('đủ sách Tiểu Bộ', sum(n.startswith('sutta/kn/') for n in manifest['files']) == 2351)
 check('phạm vi nạp đúng SCOPE.txt', all(any(name.startswith(s + '/') for s in M.read_scope()) for name in manifest['files']))
 for name in sorted((dn | mn) & set(manifest['files'])):
     with open(os.path.join(M.OUT, name + '.json'), encoding='utf-8') as f:
