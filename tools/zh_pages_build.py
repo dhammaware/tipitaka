@@ -11,11 +11,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'site')
 DATA = os.path.join(ROOT, 'data', 'i18n')
-PAGES = ['index.html', 'privacy.html']          # trang đã có bản tiếng Hoa; trang khác vẫn dẫn về bản tiếng Anh
+PAGES = ['index.html', 'privacy.html', 'councils.html']          # trang đã có bản tiếng Hoa; trang khác vẫn dẫn về bản tiếng Anh
 LANGS = {'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans'}  # mã thư mục -> thuộc tính lang
 GROUP_LABELS = {'vi': 'VI', 'en': 'EN', 'zh-hant': '繁', 'zh-hans': '简'}
-ATTRS = ('aria-label', 'title', 'alt', 'placeholder')
-NUM = re.compile(r'\d[\d,]*')
+ATTRS = ('aria-label', 'title', 'alt', 'placeholder', 'data-l')
+NUM = re.compile(r'\d+(?:,\d{3})*')
 SKIP_TAGS = ('script', 'style')
 
 
@@ -93,7 +93,9 @@ def set_group(page_html, current, page):
 
 def retarget_links(page_html, code):
     """Liên kết sang trang tiếng Anh cùng tên đổi sang bản tiếng Hoa khi trang ấy đã có."""
-    return re.sub(r'href="\.\./en/(%s)"' % '|'.join(re.escape(p) for p in PAGES), lambda m: 'href="../%s/%s"' % (code, m.group(1)), page_html)
+    page_html = re.sub(r'href="\.\./en/(%s)"' % '|'.join(re.escape(p) for p in PAGES), lambda m: 'href="../%s/%s"' % (code, m.group(1)), page_html)
+    # trang đọc Pāli nhận ?lang=zh-hant, ?lang=zh-hans (pali.js)
+    return re.sub(r'(href="[^"]*/pali/[^"]*?)\?lang=en', lambda m: m.group(1) + '?lang=' + code, page_html)
 
 
 def build_one(code, page, memory_note):

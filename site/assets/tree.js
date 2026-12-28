@@ -8,8 +8,8 @@ tk.ready.then(function () {
   // Bỏ dấu để lọc "pārājika" bằng "parajika"; cùng quy tắc foldKey của website (ṃ ṁ về m, đ về d).
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   var here = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
-  // Cây riêng của một ấn bản Pāli (/pali/): data-root là gốc của các trang ấy, tên tiếng Anh nằm ở khoá e, bản Anh giữ ?lang=en
-  var own = shell.getAttribute('data-root'), query = own && !vi ? '?lang=en' : '';
+  // Cây riêng của một ấn bản Pāli (/pali/): data-root là gốc của các trang ấy, tên tiếng Anh nằm ở khoá e, các bản khác Việt giữ ?lang=<mã ngôn ngữ>
+  var own = shell.getAttribute('data-root'), query = own && !vi ? '?lang=' + tk.code : '';
   var items = [], root = new URL(own || '../vi/', new URL(shell.getAttribute('data-tree'), location.href)).href;
   function build(nodes, ul, depth, dir) {   // dir: thư mục của Tạng, lấy theo khoá k ở tầng trên cùng
     nodes.forEach(function (n) {

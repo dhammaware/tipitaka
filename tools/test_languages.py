@@ -9,7 +9,8 @@ assert len(set(codes)) == len(codes), 'mã ngôn ngữ trùng'
 assert len({l['hreflang'].lower() for l in langs}) == len(langs), 'hreflang trùng'
 assert cfg['default'] in codes and cfg['fallback'] in codes
 for l in langs:
-    assert set(l) == {'code', 'hreflang', 'name', 'live'}, ('khoá lạ hoặc thiếu', l)
+    assert set(l) == {'code', 'hreflang', 'name', 'live', 'badge'}, ('khoá lạ hoặc thiếu', l)
+    assert 1 <= len(l['badge']) <= 2 and '<' not in l['badge'], ('ký hiệu lạ', l['code'])
     assert re.fullmatch(r'[a-z]+(-[a-z]+)?', l['code']) and l['name'].strip() and isinstance(l['live'], bool)
 
 def slots(text):
@@ -49,4 +50,19 @@ assert 'Giao diện' not in js and 'Appearance' not in js, 'chữ giao diện ph
 for f in ('reader.js', 'tree.js', 'search.js'):
     code = open(os.path.join(ROOT, 'site', 'assets', f), encoding='utf-8').read()
     assert "!== 'en'" not in code and 'T = vi ?' not in code, (f, 'còn bảng chữ theo ngôn ngữ hoặc phép so với en')
+# Nhãn tĩnh trang /pali/: hai bản Hoa cùng khoá, cùng chỗ điền; mọi nhãn của hai trang mục lục và một trang đọc đều có bản Hoa
+import html, re
+pl = {c: json.load(open(os.path.join(I18N, 'pali', c + '.json'), encoding='utf-8')) for c in ('zh-hant', 'zh-hans')}
+assert set(pl['zh-hant']['text']) == set(pl['zh-hans']['text']) and set(pl['zh-hant']['suffix']) == set(pl['zh-hans']['suffix'])
+for c, t in pl.items():
+    for k, v in t['text'].items():
+        assert k.count('{n}') == v.count('{n}'), (c, k)
+for page in ('pali/bjt/index.html', 'pali/ms/index.html', 'pali/bjt/sutta/an-1-1-1.html'):
+    src = open(os.path.join(ROOT, 'site', page), encoding='utf-8').read()
+    labels = re.findall(r'<span class="le"[^>]*>([^<]*)</span>', src) + re.findall(r'data-en-(?:aria-label|title)="([^"]*)"', src)
+    for label in labels:
+        key = re.sub(r'\d+(?:,\d{3})*', '{n}', ' '.join(html.unescape(label).split()))
+        if ' · ' in key and key.split(' · ')[0] in ('Sutta Piṭaka', 'Vinaya Piṭaka', 'Abhidhamma Piṭaka'):
+            continue   # đường dẫn tên Pāli, giữ nguyên
+        assert key in pl['zh-hant']['text'] or any(key.endswith(x) for x in pl['zh-hant']['suffix']), (page, 'thiếu nhãn tiếng Hoa', key)
 print('ĐẠT')
