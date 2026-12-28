@@ -2,9 +2,9 @@
   "default": "vi",
   "fallback": "en",
   "languages": [
-    {"code": "vi", "hreflang": "vi", "name": "Tiếng Việt", "live": true},
-    {"code": "en", "hreflang": "en", "name": "English", "live": true},
-    {"code": "zh-hant", "hreflang": "zh-Hant", "name": "繁體中文", "live": true},
-    {"code": "zh-hans", "hreflang": "zh-Hans", "name": "简体中文", "live": true}
+    {"code": "vi", "hreflang": "vi", "name": "Tiếng Việt", "live": true, "flag": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"1\"/><path d=\"M12 8.6l.9 2.5h2.6l-2.1 1.6.8 2.5-2.2-1.5-2.2 1.5.8-2.5-2.1-1.6h2.6z\"/>"},
+    {"code": "en", "hreflang": "en", "name": "English", "live": true, "flag": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"1\"/><path d=\"M12 6v12M3 12h18M3.5 6.5l17 11M20.5 6.5l-17 11\"/>"},
+    {"code": "zh-hant", "hreflang": "zh-Hant", "name": "繁體中文", "live": true, "flag": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"1\"/><path d=\"M3 12h9V6\"/><circle cx=\"7.5\" cy=\"9\" r=\"1.3\"/><path d=\"M7.5 6.9v.3M7.5 10.8v.3M5.4 9h.3M9.3 9h.3\"/>"},
+    {"code": "zh-hans", "hreflang": "zh-Hans", "name": "简体中文", "live": true, "flag": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"1\"/><path d=\"M7.5 7.8l.6 1.7h1.7l-1.4 1.1.5 1.7-1.4-1-1.4 1 .5-1.7-1.4-1.1h1.7z\"/><path d=\"M11.6 8.4h.01M12.8 10h.01M12.8 12h.01M11.6 13.6h.01\"/>"}
   ]
 }

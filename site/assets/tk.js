@@ -34,7 +34,11 @@ ready.then(function(){if(N.lang){lb.setAttribute("aria-label",N.lang);lb.title=N
 mk(lb,lm,function(){lm.textContent="";var h=document.createElement("b");h.textContent=N.lang||"Language";lm.appendChild(h);
 var A=[].slice.call(ls.querySelectorAll("a[hreflang]"));
 (CFG.languages||[]).forEach(function(c){if(!c.live)return;var a=A.filter(function(x){return x.getAttribute("hreflang").toLowerCase()===c.hreflang.toLowerCase()})[0];if(!a)return;
-var i=document.createElement("a");i.setAttribute("href",a.getAttribute("href"));i.setAttribute("hreflang",c.hreflang);i.lang=c.hreflang;i.textContent=c.name;if(a.getAttribute("aria-current")==="true")i.setAttribute("aria-current","true");lm.appendChild(i)})})}
+var i=document.createElement("a");i.setAttribute("href",a.getAttribute("href"));i.setAttribute("hreflang",c.hreflang);i.lang=c.hreflang;if(c.flag){var g=document.createElementNS("http://www.w3.org/2000/svg","svg");g.setAttribute("viewBox","0 0 24 24");g.setAttribute("aria-hidden","true");g.innerHTML=c.flag;i.appendChild(g)}i.appendChild(document.createTextNode(c.name));if(a.getAttribute("aria-current")==="true")i.setAttribute("aria-current","true");lm.appendChild(i)});place()});
+// Hộp ngôn ngữ đứng ngay dưới nút địa cầu, canh giữa nút và không tràn mép màn hình
+function place(){if(lm.hidden)return;var p=lm.offsetParent||document.documentElement,o=p.getBoundingClientRect(),b=lb.getBoundingClientRect(),W=document.documentElement.clientWidth,w=lm.offsetWidth;
+lm.style.right="auto";lm.style.left=Math.max(8,Math.min(b.left+b.width/2-w/2,W-w-8))-o.left-p.clientLeft+"px";lm.style.top=b.bottom-o.top-p.clientTop+6+"px"}
+window.addEventListener("resize",place)}
 document.addEventListener("click",function(){document.querySelectorAll(".menu").forEach(function(m){m.hidden=true})});
 // Hộp ghi chú nổi khi rê chuột vào mốc chú thích [n] hoặc tên chương có lời giới thiệu (data-note) (note-tip.js); chỉ nạp khi trang có những chỗ ấy
 if(CS&&CS.src&&document.querySelector("a.fr,[data-note]")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}

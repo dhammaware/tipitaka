@@ -9,7 +9,9 @@ assert len(set(codes)) == len(codes), 'mã ngôn ngữ trùng'
 assert len({l['hreflang'].lower() for l in langs}) == len(langs), 'hreflang trùng'
 assert cfg['default'] in codes and cfg['fallback'] in codes
 for l in langs:
-    assert set(l) == {'code', 'hreflang', 'name', 'live'}, ('khoá lạ hoặc thiếu', l)
+    assert set(l) == {'code', 'hreflang', 'name', 'live', 'flag'}, ('khoá lạ hoặc thiếu', l)
+    # biểu tượng cờ là hình SVG nét mảnh một màu: chỉ rect, path, circle, không màu riêng
+    assert __import__('re').fullmatch(r'(<(rect|path|circle) [^<>]*/>)+', l['flag']) and 'fill=' not in l['flag'] and 'stroke=' not in l['flag'], ('biểu tượng lạ', l['code'])
     assert re.fullmatch(r'[a-z]+(-[a-z]+)?', l['code']) and l['name'].strip() and isinstance(l['live'], bool)
 
 def slots(text):
