@@ -126,6 +126,18 @@ jobs:
               fi
               echo
               sed 's/^/    /' /tmp/pali.txt
+              # Trang Luật tập 4 đến 9 đọc thẳng data/pali/bjt, workflow này không dựng lại được: nhắc người rà chạy tay.
+              if grep -Eq 'vp-(mv|cv|pv)' /tmp/pali-changed.txt; then
+                echo
+                echo '**Có tệp Luật tập 4 đến 9 (vp-mv, vp-cv, vp-pv) đổi.** Trước khi gộp, chạy tay trên nhánh này, đúng thứ tự:'
+                echo
+                echo '    python3 -I tools/bjt_align_volumes.py refresh'
+                echo '    python3 -I tools/tamtang_build_page.py volumes'
+                echo '    python3 -I tools/pali_build_pages.py'
+                echo '    python3 -I tools/search_index.py'
+                echo
+                echo 'Rồi kiểm: `python3 -I tools/bjt_align_volumes.py check` và `python3 -I tools/test_tamtang_volume_pages.py`. Lệnh đầu dừng thì rà tay, chưa gộp.'
+              fi
             fi
             echo
             echo "Workflow này không tự gộp."

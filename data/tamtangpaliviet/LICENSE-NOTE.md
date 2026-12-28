@@ -1,6 +1,6 @@
-# data/tamtangpaliviet: ghi chú nguồn và điều kiện sử dụng (BẢN NHÁP)
+# data/tamtangpaliviet: ghi chú nguồn và điều kiện sử dụng
 
-Thư mục này chưa có dữ liệu. Ghi chú này được điền đầy đủ trước khi nạp tệp đầu tiên.
+Thư mục này giữ bản dịch Tạng Luật (9 tập) và một số bộ thuộc Tiểu Bộ, dạng JSON; từng đợt nạp ghi ở Nhật ký nạp cuối tệp. Bản HTML gốc (`source/raw/`, `source/01_07.htm`) lưu ngoài kho công khai; các đường dẫn ấy bên dưới chỉ để tra xuất xứ.
 
 ## Nguồn
 | Mục | Nội dung |
@@ -12,15 +12,15 @@ Thư mục này chưa có dữ liệu. Ghi chú này được điền đầy đ�
 | Người xin phép | Tổng Biên tập DhammaWare, thư đề ngày 17/12/2026 |
 
 ## Điều kiện của người dịch (ghi theo thư hồi âm)
-Nguyên văn đoạn điều kiện trong thư hồi âm: "Chỉ cần tôn trọng quy định chung khi sử dụng văn bản của người khác, vd: không tùy tiện sửa đổi, có trích dẫn nguồn, v.v...."
+Tóm tắt thư ngày 19/12/2026: người dịch đồng ý cho dùng, với điều kiện giữ các quy định chung khi dùng văn bản của người khác, trong đó có không tự ý sửa đổi và ghi nguồn. Thư gốc do Sư giữ ngoài kho.
 
 Cách kho này giữ điều kiện ấy:
 1. **Giữ nguyên văn bản.** Lời dịch được chép đúng như nguồn, không sửa, không viết lại, không gộp hay cắt ý. Chỉ đổi định dạng kỹ thuật khi cần (HTML/PDF sang JSON) và ghi rõ ở trường `source.normalised`. Lỗi chính tả, nếu thấy, không tự sửa; ghi riêng và báo người dịch qua Sư.
 2. **Ghi nguồn rõ ràng ở mỗi chỗ dùng.** Trên từng trang đọc ghi tên người dịch và tên trang nguồn bằng chữ thuần: "Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net)." Không gắn liên kết ra trang ngoài (Sư quyết 24/12/2026). Tên tập, địa chỉ trang gốc và ngày lấy lưu ở dữ liệu từng bài (`translation`), ở các tệp MANIFEST trong `source/raw/` và ở `LICENSE-NOTE.md` này; trang Chính sách mục 4 (Ghi nguồn) nêu lại.
-3. **"v.v."** trong thư nghĩa là còn các quy định chung khác khi dùng văn bản của người khác. Chỗ nào chưa rõ, hỏi lại người dịch trước khi làm.
+3. **Các quy định chung khác.** Hai điều trên là ví dụ trong thư, không phải danh sách đủ. Chỗ nào chưa rõ, hỏi lại người dịch trước khi làm.
 4. **Đổi mã chữ Việt (Sư chốt 19/12/2026).** Nếu nguồn dùng bảng mã cũ thì chữ được đổi sang Unicode. Đây là chuyển đổi định dạng kỹ thuật, không phải sửa chữ; mỗi tệp ghi thao tác ở `translation.normalised`. Chú thích "ND", mục lục, bảng thuật ngữ và lời giới thiệu của dịch giả được giữ nguyên.
 5. **Lỗi thiếu dấu cách (Sư dặn 20/12/2026).** Chỗ thiếu dấu cách rõ ràng do gõ dính chữ được sửa kỹ thuật bằng cách thêm đúng một dấu cách (ví dụ "tai.Kín" thành "tai. Kín"); không đổi chữ nào. Tệp HTML gốc giữ nguyên để đối chiếu. Mọi chỗ sửa ghi ở mục Nhật ký nạp bên dưới và ở `SPACE-FIXES.md` (danh sách để báo ngài Indacanda); đây là phần ngoại lệ có chủ đích của điểm 1, chỉ cho dấu cách.
-7. **Thư cho phép sửa lỗi kỹ thuật (21/12/2026, 11:22).** Tỳ khưu Indacanda hồi âm Sư, nguyên văn: "Những lỗi thuộc về kỹ thuật ấy thì Sư mạnh dạn sửa lại. Và đương nhiên sẽ còn có nhiều lỗi đa dạng khác nữa." Ngài gửi kèm hai tư liệu: trang các văn bản song ngữ dạng PDF (xem `THAM-CHIEU.md`) và văn bản sưu tập các lỗi đã phát hiện ở bản PDF (Sư sẽ chuyển sau). Thư này thay điều 1 và điều 5 ở chỗ: lỗi kỹ thuật được sửa trực tiếp ở lớp nạp dữ liệu, không phải chỉ ghi sổ. Kỷ luật giữ nguyên:
+7. **Thư cho phép sửa lỗi kỹ thuật (21/12/2026, 11:22).** Tóm tắt: Tỳ khưu Indacanda hồi âm, đồng ý để Sư sửa các lỗi thuộc về kỹ thuật và cho biết có thể còn những lỗi khác. Ngài gửi kèm hai tư liệu: trang các văn bản song ngữ dạng PDF (xem `THAM-CHIEU.md`) và văn bản sưu tập các lỗi đã phát hiện ở bản PDF (Sư sẽ chuyển sau). Thư này thay điều 1 và điều 5 ở chỗ: lỗi kỹ thuật được sửa trực tiếp ở lớp nạp dữ liệu, không phải chỉ ghi sổ. Kỷ luật giữ nguyên:
    - **Sư dặn 21/12/2026 (12:53): ngài đã cho phép thì sửa luôn các lỗi đã ghi sổ và ghi lại báo cáo cho ngài.** Đã sửa 28 chỗ (dính chữ, dấu cách thừa, chữ lặp liền nhau, chữ gõ sai), liệt kê ở `tech-fixes.json`, áp ở lớp nạp (`tamtang_ingest_vinaya.py`), ghi ở `translation.fixes` của từng bài (`kind`: `joined_words`, `extra_space`, `repeated_word`, `typo`).
    - Sư xác nhận 21/12/2026 (13:13): ba chỗ "tội tội tăng tàn" (mục lục, mỗi tập một chỗ) thừa một chữ "tội", đã sửa. Còn đúng "biệt biệt giải thoát" (Sư đã xác nhận đúng nên đã bỏ khỏi sổ).
    - Sư xác nhận 21/12/2026 (13:21): "Chắn chắn" vô nghĩa, sửa "Chắc chắn" là đúng, giữ nguyên bản sửa (PDF của ngài cũng ghi "Chắn chắn"). Đối chiếu từng chỗ với ba tệp PDF song ngữ của ngài (`pdf-crosscheck.json`, `tools/tamtang_pdf_crosscheck.py`; PDF không nằm trong kho): 32 chỗ sửa, 8 chỗ PDF đã đúng (lỗi chỉ ở HTML), 24 chỗ PDF cũng ghi như vậy; hai tiêu đề còn chờ cũng có trong PDF.
@@ -31,18 +31,18 @@ Cách kho này giữ điều kiện ấy:
    - **Đối chiếu bản PDF song ngữ** khi nghi ngờ chỗ nào ở bản HTML; chỗ hai bản khác nhau thì ghi sổ, không tự chọn.
    - Báo cáo từng đợt cho ngài bằng `BAO-CAO-INDACANDA-2026-12-21.md` (lưu ở kho docs) (do `tools/tamtang_indacanda_report.py` dựng từ `SOURCE-ERRORS.md`).
 8. **Bản PDF là văn bản chính (thư 24/12/2026, 09:02).** Ngài Indacanda cho biết PDF là văn bản cuối cùng, bản HTML trên mạng là văn bản đầu tiên, không cần tìm lỗi ở trang web nữa. Sư dặn 10:02: lấy PDF làm nguồn chuẩn cho dữ liệu; nạp HTML cho tiện nhưng phải đối chiếu với PDF, chỗ lệch thì theo PDF; báo ngài chỉ báo lỗi còn trong bản PDF (`PDF-ERRORS.md` (lưu ở kho docs)). Không tự sửa lời dịch. Quy ước và sổ lệch nội bộ: `PDF-DIFF.md` (lưu ở kho docs).
-6. Không nạp hàng loạt trước khi Sư duyệt đặc tả và trang Chính sách. Kho vẫn riêng tư, trang vẫn `noindex`.
+6. Không nạp hàng loạt trước khi Sư duyệt đặc tả và trang Chính sách. Kho công khai từ 26/12/2026; trang vẫn `noindex`.
 
 ## Điều khoản trên trang nguồn
 Các trang đã xem (trang chủ, `TTPV/TTPV_Home.htm`, `TTPV/TTPV_LuocDo.htm`, `VHoc/VHoc_CBDM.htm`, ngày 19/12/2026) không có thông báo bản quyền hay điều khoản sử dụng. Sự chấp thuận bằng thư ở trên là căn cứ duy nhất. Bản chụp thư do Sư giữ ngoài kho.
 
 ## Ghi chú khi công khai kho (Sư chốt 25/12/2026)
-Thư của người dịch cho phép dùng bản dịch "cho website tipitaka.dhammaware.org". Vì vậy kho công khai mới chưa đưa vào các tệp HTML gốc đã tải (`source/raw/`) và `pdf-text.json`; chỉ hỏi người dịch khi tiện. Các báo cáo gửi người dịch và sổ đối chiếu PDF lưu ở kho docs, không nằm trong kho này.
+Sự đồng ý của người dịch là cho việc dùng bản dịch trên website tipitaka.dhammaware.org. Vì vậy kho công khai mới chưa đưa vào các tệp HTML gốc đã tải (`source/raw/`) và `pdf-text.json`; chỉ hỏi người dịch khi tiện. Các báo cáo gửi người dịch và sổ đối chiếu PDF lưu ở kho docs, không nằm trong kho này.
 
 ## Nhật ký nạp
 | Ngày | Nguồn | Tệp nguồn | Phạm vi | Ghi chú |
 |---|---|---|---|---|
-| 20/12/2026 | www.tamtangpaliviet.net/VHoc/01/01_07.htm (neo 04.2) | `source/01_07.htm` | Aniyata 2 và câu kết chương (bài mẫu) | Đổi mã số HTML thành Unicode, bỏ thẻ trình bày; chữ giữ nguyên. Chưa ghép Pāli. |
+| 20/12/2026 | www.tamtangpaliviet.net/VHoc/01/01_07.htm (neo 04.2) | `source/01_07.htm` | Aniyata 2 và câu kết chương (bài mẫu) | Đổi mã số HTML thành Unicode, bỏ thẻ trình bày; chữ giữ nguyên. Chưa ghép Pāli. 28/12/2026: gỡ tệp HTML khỏi kho công khai; SHA-256 của tệp còn ở `vinaya/bu-vb-ay2.json`. |
 | 20/12/2026 | như trên | như trên | Aniyata 2, khối 14 | **Sửa dấu cách:** "tai.Kín" thành "tai. Kín" (nguồn gõ dính; chữ không đổi). Chi tiết ở `SPACE-FIXES.md`. |
 | 20/12/2026 | www.tamtangpaliviet.net/VHoc/01, 02, 03 (Phân Tích Giới Tỳ Khưu I, II và Tỳ Khưu Ni) | `source/raw/VHoc/{01,02,03}/*` (22 tệp HTML) + `source/raw/MANIFEST.json` | Tạng Luật tập 1–3, chỉ lưu bản gốc | Tải bằng trình duyệt của Sư (base64), SHA-256 đã đối chiếu từng tệp. Chưa chuyển đổi, chưa nạp vào JSON. Nguồn dùng bảng mã windows-1252 kèm mã số HTML. |
 | 20/12/2026 | như dòng trên (22 tệp gốc đã lưu) | `source/raw/VHoc/{01,02,03}/*` | Tạng Luật tập 1–3: 361 tệp trong `vinaya/` (340 bài, phần mở đầu chương, tên tập, mục lục và lời giới thiệu) | Nạp dạng cột Việt, chưa ghép Pāli, `status` draft. Chữ giữ nguyên; chú thích chân trang và "(ND)" giữ nguyên lời. Bỏ thanh điều hướng và phần tên tập lặp ở đầu mỗi tệp (liệt kê ở `NAV-DROPPED.md`). Thêm một dấu cách ở 3 chỗ dính chữ: `bu-vb-2-2` khối 74, `bu-vb-3-8` khối 55, `bu-vb-6-2-2` khối 2 (xem `SPACE-FIXES.md`). Công cụ: `tools/tamtang_ingest_vinaya.py`. Không thêm số đoạn hay ký hiệu vào lời dịch. |

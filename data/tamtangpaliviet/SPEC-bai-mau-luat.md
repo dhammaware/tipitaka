@@ -81,7 +81,7 @@ Quy tắc:
 4. **Tạng Kinh: chưa khảo sát.** Làm trọn bài mẫu đầu tiên của Tạng Luật cho ổn định rồi mới sang Tạng Kinh.
 
 ## 5. Bài mẫu đã chuyển (20/12/2026)
-- Nguồn: trang `01_07` do Sư lưu về qua đoạn mã đổi chữ có dấu thành mã số (tệp gốc ở `source/01_07.htm`, SHA-256 trong JSON). Không còn ký tự "�"; chữ Latin-1 và ngoặc kép cong còn nguyên. Hai lần lưu trước hỏng bảng mã nên không dùng.
+- Nguồn: trang `01_07` do Sư lưu về qua đoạn mã đổi chữ có dấu thành mã số (tệp gốc `01_07.htm` lưu ngoài kho công khai, SHA-256 trong JSON). Không còn ký tự "�"; chữ Latin-1 và ngoặc kép cong còn nguyên. Hai lần lưu trước hỏng bảng mã nên không dùng.
 - Công cụ: `tools/tamtang_html_to_json.py <tệp> <neo bắt đầu> <neo kết thúc> <đầu ra>`; chỉ bỏ thẻ trình bày, gộp khoảng trắng, giữ chữ nghiêng (`italic`) và số chú thích (`footnotes`).
 - Kết quả: `vinaya/bu-vb-ay2.json`, 38 khối (tiêu đề, 5 đoạn đánh số 1–5, các đoạn giải từ không đánh số, câu kết chương). Phần Aniyata 2 không có chú thích cuối trang (`footnotes` trống) và không có "(ND)".
 - Kiểm: chữ của 38 khối khớp chữ của đoạn nguồn sau khi bỏ thẻ (so độc lập, bỏ khoảng trắng); không có "�".

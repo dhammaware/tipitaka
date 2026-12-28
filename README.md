@@ -1,4 +1,4 @@
-# tipitaka-source
+# Tipiṭaka · Tàng kinh các Trưởng lão bộ
 
 Mã nguồn và dữ liệu của **Tàng kinh các Trưởng lão bộ** (tipitaka.dhammaware.org), thành viên của DhammaWare: Tipiṭaka Pāli của Theravāda, kèm bản dịch tiếng Việt, đọc trên web.
 
@@ -11,7 +11,7 @@ Source and data for the Theravāda Pāli Tipiṭaka reader at tipitaka.dhammawar
 | `site/` | Website tĩnh (HTML, CSS, JS, phông) do máy dựng |
 | `data/bjt/`, `data/pali/bjt/` | Pāli theo ấn bản Buddha Jayanti (BJT), chuyển tự Sinhala sang La-tinh bằng bảng ánh xạ cố định |
 | `data/pali/ms/` | Pāli theo Mahāsaṅgīti (Kết tập lần thứ sáu), qua SuttaCentral |
-| `data/tamtangpaliviet/` | Bản dịch Việt Tạng Luật và Tạng Kinh; bản gốc tải về giữ nguyên ở `source/raw/` |
+| `data/tamtangpaliviet/` | Bản dịch Việt của Tỳ khưu Indacanda: Tạng Luật và một số bộ thuộc Tiểu Bộ. Bản gốc tải về không nằm trong kho này |
 | `tools/` | Công cụ nạp dữ liệu, dựng trang và kiểm thử (Python 3, Node) |
 | `.github/workflows/` | Đồng bộ BJT hằng tuần và kiểm thử |
 
