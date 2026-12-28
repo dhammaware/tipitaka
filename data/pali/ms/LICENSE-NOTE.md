@@ -8,7 +8,7 @@
 | Người chuyển sang dạng dữ liệu | Blake Walsh và Bhikkhu Sujato, cho SuttaCentral |
 | Kho lấy về | `suttacentral/bilara-data`, nhánh `published`, thư mục `root/pli/ms` |
 | Commit | `608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6` |
-| Ngày lấy | 24/12/2026 (Trường Bộ, Trung Bộ); 27/12/2026 (Tương Ưng, Tăng Chi); 28/12/2026 (Tiểu Bộ) |
+| Ngày lấy | 24/12/2026 (Trường Bộ, Trung Bộ); 27/12/2026 (Tương Ưng, Tăng Chi); 28/12/2026 (Tiểu Bộ, Tạng Luật) |
 | Tên ghi trên trang | "Mahāsaṅgīti · theo Kết tập lần thứ sáu, Miến Điện" (Sư chốt 24/12/2026) |
 
 ## Quyền: phạm vi công cộng
@@ -31,3 +31,4 @@ SuttaCentral cho biết họ giữ đúng bản Mahāsaṅgīti, chỉ chỉnh v
 | 27/12/2026 | Tương Ưng Bộ (`sutta/sn`) | 1.819 | 43.468 | 1937 bài, cùng commit nguồn. Trang Chính sách ghi phần này trước khi trang mở. |
 | 27/12/2026 | Tăng Chi Bộ (`sutta/an`) | 1.408 | 41.843 | 2033 bài, cùng commit nguồn. Trang Chính sách ghi phần này trước khi trang mở. |
 | 28/12/2026 | Tiểu Bộ (`sutta/kn`) | 2.351 | 155.801 | 20 sách, 2.748 bài, cùng commit nguồn. Các tệp đã nạp không đổi. Trang đọc có noindex như các bộ trước. |
+| 28/12/2026 | Tạng Luật (`vinaya`) | 422 | 73.949 | 442 bài (một số tệp mang nhiều bài), cùng commit nguồn. Các tệp đã nạp không đổi. Trang đọc có noindex. |
