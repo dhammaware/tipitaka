@@ -1,0 +1,38 @@
+name: Nạp chỉ mục tìm theo ý nghĩa
+
+# Chỉ mục được nạp ở đây, không nạp trong lượt tìm của người đọc.
+# Bản xem trước và trang chính dùng chung một chỉ mục; nhánh thử nghiệm dưới đây bỏ đi sau khi gộp.
+on:
+  push:
+    branches:
+      - main
+      - tipitaka/tk1-meaning-search
+    paths:
+      - 'site/assets/dhp-meaning.json'
+      - 'site/assets/dhp-topics.json'
+      - 'worker/corpus.js'
+      - 'tools/load_meaning_index.mjs'
+      - '.github/workflows/meaning-index.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: meaning-index
+  cancel-in-progress: false
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Nạp chỉ mục lên Vectorize
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node tools/load_meaning_index.mjs

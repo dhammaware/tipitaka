@@ -45,6 +45,7 @@ on:
       - 'tools/test_councils.py'
       - 'tools/meaning_corpus.py'
       - 'tools/test_meaning_worker.mjs'
+      - 'tools/load_meaning_index.mjs'
       - 'site/assets/dhp-topics.json'
       - 'worker/**'
       - 'tools/test_search_spacing.js'
