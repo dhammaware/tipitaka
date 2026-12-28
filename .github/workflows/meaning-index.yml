@@ -1,12 +1,11 @@
 name: Nạp chỉ mục tìm theo ý nghĩa
 
 # Chỉ mục được nạp ở đây, không nạp trong lượt tìm của người đọc.
-# Bản xem trước và trang chính dùng chung một chỉ mục; nhánh thử nghiệm dưới đây bỏ đi sau khi gộp.
+# Bản xem trước và trang chính dùng chung một chỉ mục, nên chỉ nạp từ main (hoặc chạy tay).
 on:
   push:
     branches:
       - main
-      - tipitaka/tk1-meaning-search
     paths:
       - 'site/assets/dhp-meaning.json'
       - 'site/assets/dhp-topics.json'
