@@ -70,7 +70,7 @@ def coverage():
     if len(vi['vinaya']['c']) != len(VOLUMES) or [n['t'] for n in vi_books] != [b[1] for b in BOOKS]:
         raise SystemExit('Danh sách tập hoặc sách trong home_build.py khác cây bản Việt: sửa VOLUMES, BOOKS.')
     return {'bjt': {k: count_texts(n) for k, n in bjt.items()}, 'nikaya': {k: count_texts(n) for k, n in nikayas.items()}, 'first': {k: first_text(n) for k, n in nikayas.items()},
-            'ms': {n['e']: (count_texts(n), first_text(n)) for n in ms['sutta']['c']}, 'ms_vinaya': count_texts(ms['vinaya']) if 'vinaya' in ms else 0, 'ms_books': len(next(n for n in ms['sutta']['c'] if n['e'] == 'Khuddaka Nikāya')['c']), 'ms_pitakas': set(ms), 'khuddaka': khuddaka,
+            'ms': {n['e']: (count_texts(n), first_text(n)) for n in ms['sutta']['c']}, 'ms_pitaka': {k: count_texts(ms[k]) for k in ('vinaya', 'abhidhamma') if k in ms}, 'ms_books': len(next(n for n in ms['sutta']['c'] if n['e'] == 'Khuddaka Nikāya')['c']), 'ms_pitakas': set(ms), 'khuddaka': khuddaka,
             'pali_only': [n for n in khuddaka if n['t'] not in [b[2] for b in BOOKS]]}
 
 
@@ -177,8 +177,8 @@ class Page:
         def ms(key):
             if key not in d['ms_pitakas']:
                 return (0, 'Mahāsaṅgīti', soon)
-            if key == 'vinaya':
-                return (2, 'Mahāsaṅgīti', t('đủ, %s', 'complete, %s') % self.texts(d['ms_vinaya']))
+            if key in ('vinaya', 'abhidhamma'):
+                return (2, 'Mahāsaṅgīti', t('đủ, %s', 'complete, %s') % self.texts(d['ms_pitaka'][key]))
             names = [t(n[1], n[2].split()[0]) for n in NIKAYAS if n[2] in d['ms']] + [t('Tiểu Bộ', 'Khuddaka')] * ('Khuddaka Nikāya' in d['ms'])
             return (1, 'Mahāsaṅgīti', t(', '.join(names), ', '.join(names[:-1]) + ' and ' + names[-1]))
         info, body = self.info('i-cards', t('Giải thích: bốn ô này', 'About: these four boxes'),

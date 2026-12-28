@@ -64,7 +64,7 @@ html:not([data-script]) .pr .nt{display:none}
 .pr .fn{margin:0 0 4px}
 .pr .fn a{padding:4px}
 .pr .srcn{margin-top:26px}.pr .srcn p{margin:0}
-.pr .kpn{flex-wrap:wrap}.pr .kpn a{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.pr .kpn{flex-wrap:wrap}.pr .kpn a{display:inline-flex;align-items:center;gap:6px;min-height:44px;max-width:100%;overflow-wrap:anywhere}
 .pr .stray:lang(pi-Sinh){font-family:"TK Sinhala Sign",serif;color:var(--muted)}
 .pr .stray .ibtn{margin:0 2px 0 6px;vertical-align:middle}
 /* Trang chứa vài bài ngắn: dòng kê đầu trang, và tựa riêng của từng bài từ bài thứ hai */
