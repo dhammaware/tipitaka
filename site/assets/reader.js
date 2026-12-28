@@ -250,7 +250,7 @@
   function paliEntries(out, tree, e, root) {
     (function walk(ns, path, k) { ns.forEach(function (n) {
       var t = !vi && n.e ? (tk.N.tree.names[n.e] || n.e) : n.t, m = /^(\d+)\. /.exec(t);
-      var g = n.i || n.p, pre = g && /^[a-z]+/.exec(g)[0]; if (g) { var c = entry({ i: n.i, p: n.p, s: n.s, t: t, a: m && GR[pre] ? pre + m[1] : '' }, path, ''); c.i = e + '/' + c.i; c.side = ''; c.h = root + 'pali/' + e + '/' + k + '/' + g + '.html' + (vi ? '' : '?lang=en') + (n.s ? '#' + n.s : ''); out.push(c); }
+      var g = n.i || n.p, pre = g && /^[a-z]+/.exec(g)[0]; if (g) { var c = entry({ i: n.i, p: n.p, s: n.s, t: t, a: m && GR[pre] ? pre + m[1] : '' }, path, ''); c.i = e + '/' + c.i; c.side = ''; c.h = root + 'pali/' + e + '/' + k + '/' + g + '.html' + (vi ? '' : '?lang=' + tk.code) + (n.s ? '#' + n.s : ''); out.push(c); }
       if (n.c) walk(n.c, path.concat(t), k || n.k);
     }); })(tree, [T.pitaka[e]]);
   }
