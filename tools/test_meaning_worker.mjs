@@ -26,6 +26,11 @@ const ask = async (q, origin = 'https://x.test') => {
 };
 ok((await ask('hận thù'))[0] === 503, 'lần đầu phải báo đang chuẩn bị');
 ok(store.size === 846, 'phải nạp đủ 423 kệ, hai lớp chữ: ' + store.size);
+// Vectorize chưa thấy dữ liệu vừa nạp: lượt hỏi lại không được nạp lần nữa
+const seen = env.VECTORS.getByIds, loaded = calls;
+env.VECTORS.getByIds = async () => [];
+ok((await ask('hận thù'))[0] === 503 && calls === loaded, 'chưa thấy chỉ mục thì không nạp lại');
+env.VECTORS.getByIds = seen;
 const [status, body] = await ask('hận thù');
 ok(status === 200 && body.verses.join() === '5,1', 'kết quả phải là số kệ, không lặp');
 ok(Object.keys(body).join() === 'verses', 'không trả gì ngoài số kệ');

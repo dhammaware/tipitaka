@@ -22,16 +22,24 @@ async function embed(env, texts) {
   return (await env.AI.run(MODEL, { text: texts })).data;
 }
 
+// Vừa nạp xong thì Vectorize chưa thấy ngay: nhớ lượt nạp trong máy chủ để lượt hỏi lại không nạp lần nữa (tốn hạn mức).
+const REINDEX_AFTER = 120000;
+let pending = null;
+
 // Nạp chỉ mục lần đầu, hoặc khi chữ kệ đổi. Dấu mã băm nằm ở vector cuối, nạp sau cùng.
 async function ensureIndex(env, url) {
   const { items, hash } = await loadCorpus(env, url);
   const [marker] = await env.VECTORS.getByIds([items[items.length - 1].id]);
   if (marker && marker.metadata && marker.metadata.hash === hash) return true;
-  for (let i = 0; i < items.length; i += BATCH) {
-    const part = items.slice(i, i + BATCH);
-    const vectors = await embed(env, part.map(x => x.text));
-    await env.VECTORS.upsert(part.map((x, j) => ({ id: x.id, values: vectors[j], metadata: { hash } })));
-  }
+  if (pending && pending.hash === hash && Date.now() - pending.at < REINDEX_AFTER) return false;
+  pending = { hash, at: Date.now() };
+  try {
+    for (let i = 0; i < items.length; i += BATCH) {
+      const part = items.slice(i, i + BATCH);
+      const vectors = await embed(env, part.map(x => x.text));
+      await env.VECTORS.upsert(part.map((x, j) => ({ id: x.id, values: vectors[j], metadata: { hash } })));
+    }
+  } catch (e) { pending = null; throw e; }   // nạp dở thì lượt sau nạp lại
   return false;   // Vectorize cần một lúc mới tìm được trên dữ liệu vừa nạp
 }
 
