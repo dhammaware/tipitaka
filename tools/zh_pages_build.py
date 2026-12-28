@@ -1,0 +1,159 @@
+# Dựng trang tiếng Hoa (Phồn thể /zh-hant/, Giản thể /zh-hans/) từ trang tiếng Anh cùng tên, theo bảng dịch khoá bằng câu tiếng Anh.
+# Cấu trúc trang lấy nguyên từ site/en/<trang>.html; chỉ chữ (nút, nhãn, thuộc tính aria-label, title, alt, placeholder, mô tả) đổi theo
+# data/i18n/<mã>/memory.json. Thêm ngôn ngữ mới (Miến, Thái) chỉ cần thêm một bảng dịch và một dòng trong LANGS, không sửa mã.
+# Chạy: python3 tools/zh_pages_build.py (ghi lại), thêm --check để chỉ so; --missing in các câu chưa có bản dịch.
+import html
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, 'site')
+DATA = os.path.join(ROOT, 'data', 'i18n')
+PAGES = ['index.html', 'privacy.html']          # trang đã có bản tiếng Hoa; trang khác vẫn dẫn về bản tiếng Anh
+LANGS = {'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans'}  # mã thư mục -> thuộc tính lang
+GROUP_LABELS = {'vi': 'VI', 'en': 'EN', 'zh-hant': '繁', 'zh-hans': '简'}
+ATTRS = ('aria-label', 'title', 'alt', 'placeholder')
+NUM = re.compile(r'\d[\d,]*')
+SKIP_TAGS = ('script', 'style')
+
+
+def load_memory(code):
+    with open(os.path.join(DATA, code, 'memory.json'), encoding='utf-8') as f:
+        m = json.load(f)
+    return set(m['keep']), m['t']
+
+
+def normalize(text):
+    """Khoá tra: bỏ khoảng trắng thừa, số đổi thành {n} (số giữ nguyên thứ tự khi thay lại)."""
+    text = re.sub(r'\s+', ' ', html.unescape(text)).strip()
+    return NUM.sub('{n}', text), NUM.findall(text)
+
+
+def has_words(text):
+    return re.search(r'[A-Za-zĀ-ſḌ-ỹ]', text) is not None
+
+
+class Translator:
+    def __init__(self, code):
+        self.keep, self.t = load_memory(code)
+        self.missing = []
+
+    def tr(self, raw):
+        """Trả về bản dịch của một đoạn chữ (đã giữ khoảng trắng đầu cuối), hoặc nguyên văn nếu thuộc danh sách giữ nguyên."""
+        key, nums = normalize(raw)
+        if not has_words(key) or key in self.keep:
+            return raw
+        if key not in self.t:
+            self.missing.append(key)
+            return raw
+        out = self.t[key]
+        for i, n in enumerate(nums, 1):          # {n1}, {n2}... khi thứ tự số trong bản dịch khác bản Anh
+            out = out.replace('{n%d}' % i, n)
+        for n in nums:
+            out = out.replace('{n}', n, 1)
+        lead, trail = raw[:len(raw) - len(raw.lstrip())], raw[len(raw.rstrip()):]
+        return lead + html.escape(out, quote=False) + trail
+
+
+def translate_page(src, tr, code, name):
+    parts, skip, out = re.split(r'(<[^>]+>)', src), None, []
+    for p in parts:
+        if p.startswith('<'):
+            m = re.match(r'</?([a-zA-Z0-9]+)', p)
+            tag, closing = (m.group(1).lower(), p.startswith('</')) if m else ('', False)
+            if tag in SKIP_TAGS:
+                skip = None if closing else tag
+            for a in ATTRS:
+                p = re.sub(r'(\s%s=")([^"]*)(")' % a, lambda mm: mm.group(1) + html.escape(tr.tr(html.unescape(mm.group(2))), quote=True).replace('&amp;amp;', '&amp;') + mm.group(3), p)
+            if tag == 'meta' and re.search(r'name="description"|property="og:(title|description)"', p):
+                p = re.sub(r'(\scontent=")([^"]*)(")', lambda mm: mm.group(1) + html.escape(tr.tr(html.unescape(mm.group(2))), quote=True) + mm.group(3), p)
+            out.append(p)
+        else:
+            out.append(p if skip else tr.tr(p))
+    return ''.join(out)
+
+
+def lang_group(current, page):
+    """Nhóm liên kết ngôn ngữ (dự phòng khi tắt JavaScript, và là nguồn địa chỉ cho nút xổ xuống của tk.js)."""
+    order = ['vi', 'en', 'zh-hant', 'zh-hans']
+    names = {'vi': 'vi', 'en': 'en', 'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans'}
+    links = ['<a href="../%s/%s" hreflang="%s" lang="%s"%s>%s</a>' % (c, page, names[c], names[c], ' aria-current="true"' if c == current else ' ', GROUP_LABELS[c]) for c in order]
+    links = [l.replace(' >', '>') for l in links]
+    return '<span class="langs" role="group" aria-label="Language">%s</span>' % '<i>|</i>'.join(links)
+
+
+def set_group(page_html, current, page):
+    new, n = re.subn(r'<span class="langs".*?</span>', lambda m: lang_group(current, page), page_html, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit('%s: không thấy nhóm liên kết ngôn ngữ' % page)
+    return new
+
+
+def retarget_links(page_html, code):
+    """Liên kết sang trang tiếng Anh cùng tên đổi sang bản tiếng Hoa khi trang ấy đã có."""
+    return re.sub(r'href="\.\./en/(%s)"' % '|'.join(re.escape(p) for p in PAGES), lambda m: 'href="../%s/%s"' % (code, m.group(1)), page_html)
+
+
+def build_one(code, page, memory_note):
+    with open(os.path.join(SITE, 'en', page), encoding='utf-8') as f:
+        src = f.read()
+    tr = Translator(code)
+    out = set_group(retarget_links(src, code), code, page)
+    out = translate_page(out, tr, code, page)
+    out = out.replace('<html lang="en">', '<html lang="%s">' % LANGS[code], 1)
+    if page == 'index.html':
+        # Ghi rõ trang này chỉ dịch giao diện; lời kinh vẫn là Pāli và tiếng Việt
+        note = '<p class="lead">%s</p>' % html.escape(tr.t.get('__lang_note__', ''), quote=False)
+        out, n = re.subn(r'(<p class="lead">.*?</p>)', lambda m: m.group(1) + note, out, count=1, flags=re.S)
+        if n != 1 or not tr.t.get('__lang_note__'):
+            raise SystemExit('%s/%s: thiếu chỗ chèn hoặc thiếu câu __lang_note__' % (code, page))
+    return out, tr.missing
+
+
+def main():
+    check, show_missing = '--check' in sys.argv, '--missing' in sys.argv
+    stale, missing_all = [], {}
+    for code in LANGS:
+        if not os.path.exists(os.path.join(DATA, code, 'memory.json')):
+            continue
+        for page in PAGES:
+            out, missing = build_one(code, page, None)
+            if missing:
+                missing_all.setdefault(code, {})[page] = sorted(set(missing))
+                continue
+            path = os.path.join(SITE, code, page)
+            old = open(path, encoding='utf-8').read() if os.path.exists(path) else None
+            if old != out:
+                stale.append('%s/%s' % (code, page))
+                if not check:
+                    os.makedirs(os.path.dirname(path), exist_ok=True)
+                    with open(path, 'w', encoding='utf-8') as f:
+                        f.write(out)
+    # nhóm liên kết ngôn ngữ của trang Việt, Anh luôn cập nhật theo danh sách trang có bản tiếng Hoa
+    for lang in ('vi', 'en'):
+        for page in PAGES:
+            path = os.path.join(SITE, lang, page)
+            old = open(path, encoding='utf-8').read()
+            new = set_group(old, lang, page)
+            if new != old:
+                stale.append('%s/%s' % (lang, page))
+                if not check:
+                    with open(path, 'w', encoding='utf-8') as f:
+                        f.write(new)
+    if missing_all:
+        for code, pages in missing_all.items():
+            for page, keys in pages.items():
+                print('%s/%s: thiếu %d câu dịch' % (code, page, len(keys)))
+                if show_missing:
+                    for k in keys:
+                        print('  ', json.dumps(k, ensure_ascii=False))
+        raise SystemExit(1)
+    if check and stale:
+        raise SystemExit('Trang tiếng Hoa chưa khớp (%s): chạy python3 tools/zh_pages_build.py' % ', '.join(stale))
+    print('Trang tiếng Hoa: %s' % ('đã ghi lại ' + ', '.join(stale) if stale else 'khớp'))
+
+
+if __name__ == '__main__':
+    main()
