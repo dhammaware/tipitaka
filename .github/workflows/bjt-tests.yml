@@ -32,6 +32,8 @@ on:
       - 'tools/tamtang_volume_outline.py'
       - 'data/tamtangpaliviet/vinaya-order.json'
       - 'tools/test_tamtang_build_page.py'
+      - 'tools/vinaya_links.py'
+      - 'tools/test_vinaya_links.py'
       - 'tools/test_tamtang_volume_pages.py'
       - 'tools/test_tamtang_build_sutta_pages.py'
       - 'tools/search_index.py'
@@ -96,6 +98,8 @@ jobs:
         run: python3 -I tools/test_bjt_publish.py
       - name: Kiểm xếp hàng các lô BJT
         run: python3 -I tools/test_bjt_align.py
+      - name: Kiểm nối Pāli BJT với bản Việt của Tạng Luật
+        run: python3 -I tools/test_vinaya_links.py
       - name: Kiểm xếp hàng Đại Phẩm, Tiểu Phẩm, Tập Yếu (tập 4 đến 9), đủ chữ BJT, đúng thứ tự
         run: python3 -I tools/test_bjt_align_volumes.py
       - name: Kiểm trang song ngữ và trang hai lớp
