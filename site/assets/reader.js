@@ -271,6 +271,8 @@
   }
   // Không có row: hộp nổi của các trang bên trong. Có row (ô tìm lớn ở Trang chủ): gõ ngay tại ô ấy, kết quả xổ ngay dưới mép ô.
   function buildSpot(row) {
+    // Ô tìm ở Trang chủ: ba cách tìm trong khay "Tùy chọn nâng cao"; 'title' (mặc định) giữ nguyên lối cũ. Khai báo ở đầu vì inline() dùng ngay.
+    var mode = 'title', A = T.adv, mx = null, mst = null, mlist = null, asked = '', sending = false;
     var d = row ? el('div', 'sd-pop') : dlg('rd-spot'); d.setAttribute('aria-label', T.find);
     var top = el('div', 'sd-top'), inp = el('input'); inp.type = 'search'; inp.placeholder = T.ph; inp.setAttribute('aria-label', T.fLab); inp.autocomplete = 'off'; inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', String(!row)); inp.setAttribute('aria-controls', 'sd-list');
     if (row) inline(); else {
@@ -325,7 +327,7 @@
       gb.querySelectorAll('.ft-b').forEach(function (b) { if (b._k) b.hidden = !inScope(b._k); });
       gb.querySelectorAll('.ft-ed').forEach(function (g) { g.hidden = ![].some.call(g.querySelectorAll('.ft-b'), function (b) { return b._k && !b.hidden; }); });
     }
-    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT) st.textContent = T.noTitle; }
+    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT && mode === 'title') st.textContent = T.noTitle; }
     function inside() { if (!on.length) return; clearTimeout(timer); timer = setTimeout(show, 120); }
     // Nút của từng phần đã có chỉ mục, phần đang đọc đứng đầu. Ấn bản Pāli có hai bước: bấm ấn bản để hiện các bộ, rồi chọn bộ. Không tự tải phần nào.
     function pitakaButtons() {
@@ -360,13 +362,36 @@
       var S = window.tkSearch.T; gh.textContent = S.head; gr.appendChild(fl); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', S.filter);
       ['', 'vi', 'pi'].forEach(function (v, k) { var b = btn('ft-o', null); b.textContent = S.langs[k]; b.setAttribute('aria-pressed', String(v === lang)); b.addEventListener('click', function () { lang = v; [].forEach.call(fl.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); }); show(); }); fl.appendChild(b); });
     }
+    function meaningBox() {
+      mx = el('div', 'sd-mean'); mx.hidden = true; var note = el('p', 'rd-note', A.note), go = btn('mean-go', null, A.go);
+      mx.ready = function (v) { note.hidden = go.hidden = !v; };     // lời dặn và nút Tìm chỉ hiện khi câu chưa gửi
+      mst = el('p', 'rd-note'); mst.setAttribute('aria-live', 'polite'); mlist = el('ul', 'mean-list');
+      go.addEventListener('click', askMeaning); mx.appendChild(note); mx.appendChild(go); mx.appendChild(mst); mx.appendChild(mlist); body.appendChild(mx);
+    }
+    // Chỉ gửi câu hỏi khi người đọc bấm Tìm hoặc Enter; meaning.js chỉ tải lúc ấy
+    function askMeaning() {
+      var q = inp.value.trim(); if (!q || sending) return;
+      sending = true; asked = q; d._open(); mx.ready(false); mlist.textContent = ''; mst.textContent = '';
+      new Promise(function (ok, no) { if (window.tkMeaning) return ok(); var c = document.createElement('script'); c.src = assets + 'meaning.js'; c.onload = ok; c.onerror = function () { c.remove(); no(); }; document.head.appendChild(c); })
+        .then(function () { return window.tkMeaning.ask(q, mst, mlist, A); }, function () { mst.textContent = A.fail; })
+        .then(function () { sending = false; if (inp.value.trim() !== asked) render(); });
+    }
     var act = -1, items = [];
     function setAct(i, still) { items.forEach(function (li, k) { li.setAttribute('aria-selected', String(k === i)); li.classList.toggle('on', k === i); }); act = i; if (items[i]) { if (still) body.scrollTop = 0; else items[i].scrollIntoView({ block: 'nearest' }); inp.setAttribute('aria-activedescendant', items[i].id); } }
     function render() {
-      list.textContent = ''; items = []; act = -1; var q = fold(inp.value); ex.hidden = !!q || !!row; pv.hidden = !!q; st.textContent = ''; noT = false; fx.hidden = !q;
+      list.textContent = ''; items = []; act = -1; var q = fold(inp.value);
+      if (mx) mx.hidden = mode !== 'meaning';
+      list.hidden = st.hidden = mode !== 'title';
+      if (mode === 'meaning') {
+        ex.hidden = pv.hidden = fx.hidden = true; inp.removeAttribute('aria-activedescendant');
+        if (inp.value.trim() !== asked && !sending) { mst.textContent = ''; mlist.textContent = ''; mx.ready(true); }
+        if (inp.value.trim()) d._open(); else d.close();
+        return;
+      } ex.hidden = !!q || !!row; pv.hidden = !!q; st.textContent = ''; noT = false; fx.hidden = !q;
       if (row) { if (q) d._open(); else d.close(); }
       if (!q) return;
       pitakaButtons();
+      if (mode === 'content') { inside(); return; }
       if (!cat) { loadCat().then(function () { if (!d.hidden) render(); }, function () { st.textContent = T.fail; }); return; }
       var toks = words(q), raw = inp.value.toLowerCase().normalize('NFC').trim(), id = q.replace(/\s+/g, ''), hits = [];
       if (!toks.length) return;
@@ -387,11 +412,64 @@
     inp.addEventListener('input', render);
     inp.addEventListener('keydown', function (e) {
       if (e.isComposing || e.keyCode === 229) return;     // bộ gõ đang ghép chữ thì chưa nhận phím
+      if (mode === 'meaning' && e.key === 'Enter') { e.preventDefault(); askMeaning(); return; }
+      if (mode !== 'title') {     // mũi tên xuống: từ ô gõ vào phần kết quả
+        if (e.key === 'ArrowDown') { e.preventDefault(); if (d.hidden) render(); var f0 = stops()[0]; if (f0) f0.focus(); }
+        return;
+      }
       if (row && d.hidden && inp.value.trim() && (e.key === 'ArrowDown' || e.key === 'Enter')) { e.preventDefault(); render(); return; }   // khung đã đóng bằng Esc: mở lại
       if (e.key === 'ArrowDown') { e.preventDefault(); if (items.length) setAct((act + 1) % items.length); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); if (items.length) setAct((act - 1 + items.length) % items.length); }
       else if (e.key === 'Enter') { e.preventDefault(); var a = items[act] && items[act].querySelector('a'); if (a) location.href = a.href; }
     });
+    // các chỗ dừng bàn phím trong khung kết quả (bỏ chỗ đang ẩn)
+    function stops() { return [].filter.call(body.querySelectorAll('a[href],button:not([disabled])'), function (x) { return x.offsetParent && !x.classList.contains('ibtn'); }); }
+    function setMode(m) {
+      mode = m; asked = '';
+      var tip = document.getElementById('hm-i0'); if (tip) { if (tip._first == null) tip._first = tip.textContent; tip.textContent = m === 'title' ? tip._first : A['tip_' + m]; }
+      inp.placeholder = A[m][2]; inp.setAttribute('aria-label', m === 'title' ? T.fLab : A[m][0]);
+      if (m === 'meaning') { inp.maxLength = 200; if (!mx) meaningBox(); } else inp.removeAttribute('maxlength');
+      row.querySelector('.ao-btn').classList.toggle('on', m !== 'title');
+      d.classList.toggle('m-content', m === 'content');
+      [].forEach.call(row.querySelectorAll('.ao-opt'), function (o) { o.setAttribute('aria-checked', String(o._m === m)); });
+      render();
+    }
+    // Nút và khay "Tùy chọn nâng cao"; ngôn ngữ để trống tên cách tìm theo ý nghĩa thì khay chỉ có hai cách
+    function options(box) {
+      row.classList.add('ao');
+      var b = btn('ao-btn', A.label), tray = el('div', 'ao-tray'), group = el('div'), opts = [];
+      b.title = A.label; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'ao-tray'); b.setAttribute('aria-haspopup', 'menu');
+      b.appendChild(svg('<path d="M4 6h16M7 12h10M10 18h4"/>')); b.appendChild(el('span', null, A.btn)); var cv = svg('<path d="M6 9l6 6 6-6"/>'); cv.setAttribute('class', 'cv'); b.appendChild(cv);
+      tray.id = 'ao-tray'; tray.hidden = true; group.setAttribute('role', 'menu'); group.setAttribute('aria-label', A.head);
+      var head = el('p', 'ao-head', A.head); head.setAttribute('aria-hidden', 'true'); tray.appendChild(head); tray.appendChild(group);
+      function toggle(v) {
+        tray.hidden = !v; b.setAttribute('aria-expanded', String(v));
+        if (v) { d.close(); (opts.filter(function (o) { return o._m === mode; })[0] || opts[0]).focus({ preventScroll: true }); }
+      }
+      ['title', 'content', 'meaning'].forEach(function (m) {
+        if (!A[m][0]) return;     // để trống: ngôn ngữ này chưa có cách tìm ấy
+        var o = btn('ao-opt'), s = el('span'); o._m = m; o.setAttribute('role', 'menuitemradio'); o.setAttribute('aria-checked', String(m === mode)); o.tabIndex = -1;
+        s.appendChild(el('b', null, A[m][0])); s.appendChild(el('small', null, A[m][1])); o.appendChild(s);
+        o.addEventListener('click', function () { toggle(false); setMode(m); inp.focus({ preventScroll: true }); if (inp.value.trim() && m !== 'meaning') render(); });
+        opts.push(o); group.appendChild(o);
+      });
+      b.addEventListener('click', function () { toggle(tray.hidden); });
+      b.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { e.preventDefault(); toggle(true); } });
+      tray.addEventListener('keydown', function (e) {
+        var i = opts.indexOf(document.activeElement), n = opts.length, to = { ArrowDown: (i + 1) % n, ArrowUp: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key];
+        if (to !== undefined) { e.preventDefault(); opts[to].focus(); }
+      });
+      row.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tray.hidden) { e.preventDefault(); toggle(false); b.focus({ preventScroll: true }); } });
+      row.addEventListener('focusout', function (e) { if (e.relatedTarget && !row.contains(e.relatedTarget)) toggle(false); });
+      d._shut = function () { toggle(false); };     // bấm ra ngoài: inline() gọi
+      inp.addEventListener('focus', function () { if (!tray.hidden) toggle(false); });
+      d.addEventListener('keydown', function (e) {
+        if (mode === 'title' || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
+        var all = stops(), i = all.indexOf(document.activeElement); if (i < 0) return;
+        e.preventDefault(); if (e.key === 'ArrowUp' && !i) inp.focus(); else (all[i + (e.key === 'ArrowDown' ? 1 : -1)] || all[i]).focus();
+      });
+      row.appendChild(b); row.appendChild(tray);
+    }
     // Trang chủ: thay liên kết bằng ô gõ thật; khung kết quả nằm trong .hm-row, đè lên phần dưới nên không đẩy trang
     function inline() {
       var a = row.querySelector('.hm-find'), f = el('div', 'hm-find'), sp = a.querySelector('span'), vv = window.visualViewport, main = row.closest('main'), inside = false;
@@ -409,7 +487,9 @@
       var chip = btn('hm-sc'), name = el('span'); chip.hidden = true; chip.appendChild(name); chip.appendChild(svg('<path d="M7 7l10 10M17 7 7 17"/>')); f.insertBefore(chip, inp);
       function setScope(s) { scope = s; chip.hidden = !s; f.classList.toggle('scoped', !!s); name.textContent = s ? T.scope[s] : ''; chip.title = T.unscope; chip.setAttribute('aria-label', s ? T.scope[s] + '. ' + T.unscope : ''); scopeButtons(); out.textContent = ''; if (inp.value.trim()) render(); }
       chip.addEventListener('click', function () { setScope(''); inp.focus(); });
+      options(f);
       d._home = function (sec, s) {
+        if (mode !== 'title' && (sec || (s && mode === 'meaning'))) setMode('title');
         if (!sec) { if (s != null) setScope(s); inp.focus(); return; }
         inp.value = ''; render(); d._open();
         drawLists(sec).then(function () { var h = pv.querySelector('[data-k]'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } });
@@ -421,7 +501,7 @@
       row.addEventListener('focusout', function (e) { if (e.relatedTarget && !row.contains(e.relatedTarget)) d.close(); });
       // pointerup vì iPhone không gửi click ở chỗ trống; kéo cuộn trang thì không tính là bấm ra ngoài
       document.addEventListener('pointerdown', function (e) { inside = !!e.target.closest('.hm-row,.info-tip'); }, true);
-      document.addEventListener('pointerup', function (e) { if (!d.hidden && !inside && !e.target.closest('.hm-row,.info-tip')) d.close(); }, true);
+      document.addEventListener('pointerup', function (e) { if (inside || e.target.closest('.hm-row,.info-tip')) return; d._shut(); if (!d.hidden) d.close(); }, true);
     }
     if (!row) d.addEventListener('close', function () { inp.value = ''; render(); });
     // sec: 'saved' hoặc 'recent' thì đưa danh sách ấy lên đầu tầm nhìn và không bật bàn phím của điện thoại
