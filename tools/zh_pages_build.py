@@ -94,6 +94,8 @@ def set_group(page_html, current, page):
 def retarget_links(page_html, code):
     """Liên kết sang trang tiếng Anh cùng tên đổi sang bản tiếng Hoa khi trang ấy đã có."""
     page_html = re.sub(r'href="\.\./en/(%s)"' % '|'.join(re.escape(p) for p in PAGES), lambda m: 'href="../%s/%s"' % (code, m.group(1)), page_html)
+    # ảnh dấu và ảnh chia sẻ có chữ Hán riêng (icons_build.py), dùng chung cho Phồn thể và Giản thể
+    page_html = re.sub(r'((?:seal|apple-touch-icon|og-image))-en(\.(?:svg|png))', r'\1-zh\2', page_html)
     # trang đọc Pāli nhận ?lang=zh-hant, ?lang=zh-hans (pali.js)
     return re.sub(r'(href="[^"]*/pali/[^"]*?)\?lang=en', lambda m: m.group(1) + '?lang=' + code, page_html)
 

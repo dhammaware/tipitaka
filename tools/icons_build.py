@@ -1,7 +1,7 @@
 # Dựng bộ biểu tượng "ba phiến lá bối buộc dây đỏ" (mẫu H2, phương án A, Sư chọn ngày 21/12/2026):
 # favicon.svg, favicon.ico, apple-touch-icon.png, og-image.png. Chữ được đổi thành nét vẽ, không phụ thuộc phông của máy đọc.
 # Chỉ chạy khi mẫu đổi: python3 tools/icons_build.py (cần fonttools, brotli, pillow, playwright và Chrome).
-import io, math, os
+import io, math, os, sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.boundsPen import BoundsPen
@@ -12,6 +12,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'site')
 INK, PAPER, CREAM, LEAF, CORD, BRIGHT = '#2E1F16', '#F4EBD3', '#F4EBD3', '#D9BB85', '#9B2D1F', '#E8503A'
 FONTS = [TTFont(os.path.join(SITE, 'assets/fonts/SourceSerif4-%s-600.woff2' % n)) for n in ('latin', 'latin-ext', 'vietnamese')]
+# chữ Hán của cung dưới bản tiếng Hoa: phông cắt riêng đúng bảy chữ (Noto Serif TC 600, SIL OFL)
+FONTS.append(TTFont(os.path.join(ROOT, 'tools/fonts/NotoSerifTC-seal-600.woff2')))
 
 def glyph(ch):
     for f in FONTS:
@@ -52,8 +54,9 @@ def petal(x, y, angle, base, length, width, fill, stroke, sw):
             % (base, base + (length - base) * .25, -width, base + (length - base) * .75, -width * .8, length,
                base + (length - base) * .75, width * .8, base + (length - base) * .25, width, base, fill, stroke, sw, x, y, angle))
 
-# chữ cung dưới theo ngôn ngữ trang; cung trên giống nhau (Sư chốt 21/12/2026). Hậu tố tệp: '' là bản Việt, '-en' là bản Anh.
-LOWER = {'': 'TÀNG KINH CÁC TRƯỞNG LÃO BỘ', '-en': 'THERAVĀDA PĀLI TIPIṬAKA'}
+# chữ cung dưới theo ngôn ngữ trang; cung trên giống nhau (Sư chốt 21/12/2026). Hậu tố tệp: '' là bản Việt, '-en' là bản Anh,
+# '-zh' dùng chung cho Phồn thể và Giản thể (bảy chữ này hai lối viết giống nhau; Sư chốt 28/12/2026).
+LOWER = {'': 'TÀNG KINH CÁC TRƯỞNG LÃO BỘ', '-en': 'THERAVĀDA PĀLI TIPIṬAKA', '-zh': '上座部巴利三藏'}
 
 def seal(suffix=''):
     # dấu lớn, khung 400×400
@@ -63,7 +66,9 @@ def seal(suffix=''):
               % (LEAF, INK, i * 3.75))
     for r, w in ((179, 2.4), (174, .8), (130, 2.4), (125, .8)):
         o += circle(200, 200, r, 'none', INK, w)
-    for text, radius, size, gap, top in (('VINAYA · SUTTA · ABHIDHAMMA', 142, 23.0, 2.4, True), (LOWER[suffix], 162, 21.0, 2.0, False)):
+    # chữ Hán cao hơn chữ La-tinh và ít chữ: hạ bán kính, giãn rộng hơn
+    lower = (LOWER[suffix], 161, 24.0, 9.0, False) if suffix == '-zh' else (LOWER[suffix], 162, 21.0, 2.0, False)
+    for text, radius, size, gap, top in (('VINAYA · SUTTA · ABHIDHAMMA', 142, 23.0, 2.4, True), lower):
         while measure(text, size, gap) > radius * math.radians(160):       # chừa chỗ cho hai chấm ở 3 và 9 giờ
             size -= .25; gap = max(1.0, gap - .05)
         o += arc_text(text, radius, size, gap, top)
@@ -112,12 +117,14 @@ def header_logo(color):
     body = '<g transform="scale(.1)">%s</g>%s' % (emblem(), block('Tipiṭaka', 28, color, 49, 29))
     return '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="40" viewBox="0 0 %d 40">%s</svg>' % (width, width, body)
 
-def main():
+def main(suffixes=()):
+    # có nêu hậu tố (ví dụ: -zh) thì chỉ dựng ảnh của ngôn ngữ ấy, không đụng logo, favicon và ảnh khác
     out = os.path.join(SITE, 'assets')
-    for name, color in (('logo.svg', INK), ('logo-dark.svg', PAPER)):
+    for name, color in () if suffixes else (('logo.svg', INK), ('logo-dark.svg', PAPER)):
         open(os.path.join(out, name), 'w', encoding='utf-8').write(header_logo(color))
-    open(os.path.join(out, 'logo-mark.svg'), 'w', encoding='utf-8').write(svg(emblem(), 400, 40))
-    open(os.path.join(out, 'favicon.svg'), 'w', encoding='utf-8').write(svg(mark(), 16, 32))
+    if not suffixes:
+        open(os.path.join(out, 'logo-mark.svg'), 'w', encoding='utf-8').write(svg(emblem(), 400, 40))
+        open(os.path.join(out, 'favicon.svg'), 'w', encoding='utf-8').write(svg(mark(), 16, 32))
     with sync_playwright() as p:
         browser = p.chromium.launch(channel='chrome'); page = browser.new_page()
         def shot(html, w, h, transparent=False):
@@ -126,9 +133,10 @@ def main():
         def small(px):
             page.set_content('<body style="margin:0">' + svg(mark(), 16, px))
             return Image.open(io.BytesIO(page.screenshot(omit_background=True, clip={'x': 0, 'y': 0, 'width': px, 'height': px}))).convert('RGBA')
-        imgs = [small(n) for n in (48, 32, 16)]
-        imgs[0].save(os.path.join(SITE, 'favicon.ico'), sizes=[(48, 48), (32, 32), (16, 16)], append_images=imgs[1:])
-        for suffix in LOWER:
+        if not suffixes:
+            imgs = [small(n) for n in (48, 32, 16)]
+            imgs[0].save(os.path.join(SITE, 'favicon.ico'), sizes=[(48, 48), (32, 32), (16, 16)], append_images=imgs[1:])
+        for suffix in suffixes or LOWER:
             mark_large = seal(suffix)
             open(os.path.join(out, 'seal%s.svg' % suffix), 'w', encoding='utf-8').write(svg(mark_large, 400, 400))
             shot('<div style="width:180px;height:180px;background:%s;display:grid;place-items:center">%s</div>' % (PAPER, svg(mark_large, 400, 172)), 180, 180) \
@@ -164,4 +172,4 @@ def layout(text, size):
         out.append((d, x, s)); x += adv * s
     return out
 
-if __name__ == '__main__': main()
+if __name__ == '__main__': main(sys.argv[1:])
