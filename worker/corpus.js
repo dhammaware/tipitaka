@@ -1,0 +1,30 @@
+// Chữ đem lập chỉ mục tìm theo ý nghĩa, dùng chung cho Worker (lượt tìm) và tools/load_meaning_index.mjs (nạp chỉ mục).
+export const MODEL = '@cf/baai/bge-m3';
+export const INDEX_NAME = 'tipitaka-dhp-trial';
+export const CORPUS_PATH = '/assets/dhp-meaning.json';
+export const TOPICS_PATH = '/assets/dhp-topics.json';
+export const VERSE_SPACE = 'verse';
+export const TOPIC_SPACE = 'topic-v4';
+// Đổi cách chuẩn bị chữ trước khi nhúng thì tăng số này để chỉ mục được nạp lại.
+const PREPARATION = 'v4';
+
+// Mã chủ đề theo tên (băm FNV-1a), để thêm hay xếp lại bảng chủ đề không làm lệch chỉ mục đang phục vụ.
+export function topicKey(name) {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(name)) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  return h.toString(16).padStart(8, '0');
+}
+
+// Số kệ ở đầu dòng ("[05] 5." hay "5.(5)") không mang nghĩa, chỉ làm nhiễu phép so.
+function plainText(text) {
+  return text.replace(/^\s*(\[[^\]]*\]\s*)?([\d\-–, ]+[a-z]?\.\s*)?(\(\d+[^)]*\)\s*)?/, '');
+}
+
+export async function buildCorpus(corpusText, topicText) {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(PREPARATION + corpusText + topicText));
+  const hash = [...new Uint8Array(digest)].slice(0, 8).map(b => b.toString(16).padStart(2, '0')).join('');
+  const items = [];
+  for (const v of JSON.parse(corpusText).verses) for (const layer of ['vi', 'pi']) if (v[layer]) items.push({ id: layer + ':' + v.n, namespace: VERSE_SPACE, text: plainText(v[layer].t) });
+  for (const t of JSON.parse(topicText).topics) [t.name, ...t.vi, ...t.en].forEach((phrase, k) => items.push({ id: 't:' + topicKey(t.name) + ':' + k, namespace: TOPIC_SPACE, text: phrase }));
+  return { items, hash };
+}
