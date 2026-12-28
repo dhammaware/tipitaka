@@ -1,5 +1,5 @@
 # Sinh bản Giản thể (zh-Hans) từ bản Phồn thể (zh-Hant) đã viết tay: chỉ bước phụ này dùng OpenCC, và chỉ cho cặp zh-hant -> zh-hans.
-# Đầu vào:  data/i18n/zh-hant/memory.json, site/assets/i18n/zh-hant.json
+# Đầu vào:  data/i18n/zh-hant/memory.json, site/assets/i18n/zh-hant.json, site/assets/i18n/pali/zh-hant.json
 # Đầu ra:   data/i18n/zh-hans/memory.json, site/assets/i18n/zh-hans.json (đã commit; người đọc không tải thêm gì, OpenCC chỉ chạy lúc dựng)
 # Từ cần dịch khác với bảng chuyển chuẩn ghi ở data/i18n/zh-hans-overrides.json (cụm Phồn thể -> cụm Giản thể, áp dụng trước OpenCC).
 # Chạy: python3 tools/zh_hans_build.py (ghi lại), thêm --check để chỉ so. Cần: pip install opencc-python-reimplemented
@@ -58,6 +58,8 @@ def main():
     jobs = [(os.path.join(DATA, 'zh-hans', 'memory.json'), {'keep': mem['keep'], 't': walk(mem['t'], conv)})]
     with open(os.path.join(UI, 'zh-hant.json'), encoding='utf-8') as f:
         jobs.append((os.path.join(UI, 'zh-hans.json'), walk(json.load(f), conv)))
+    with open(os.path.join(UI, 'pali', 'zh-hant.json'), encoding='utf-8') as f:   # nhãn trang tĩnh /pali/
+        jobs.append((os.path.join(UI, 'pali', 'zh-hans.json'), walk(json.load(f), conv)))
     for path, obj in jobs:
         text = dump(path, obj)
         old = open(path, encoding='utf-8').read() if os.path.exists(path) else None
