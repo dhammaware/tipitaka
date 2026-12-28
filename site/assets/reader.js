@@ -396,6 +396,11 @@
       if (!toks.length) return;
       // cùng hạng thì mục khớp đúng dấu đứng trước, rồi theo thứ tự trong sách
       cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
+      // không khớp gì: thử coi khoảng trắng là thừa ("sati patthana" là satipatthana)
+      if (!hits.length && toks.length > 1 && id.length > 5 && !/\d/.test(id)) {
+        var joined = new RegExp('(^| )' + toks.join(' ?'));
+        cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if (joined.test(c.w.join(' '))) hits.push({ c: c, sc: 10, o: ord }); });
+      }
       hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
       if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {

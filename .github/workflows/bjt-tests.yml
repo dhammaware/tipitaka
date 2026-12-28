@@ -44,6 +44,7 @@ on:
       - 'tools/meaning_corpus.py'
       - 'tools/test_meaning_worker.mjs'
       - 'worker/**'
+      - 'tools/test_search_spacing.js'
       - 'tools/home_build.py'
       - 'tools/test_home_build.py'
       - 'site/**'
@@ -112,6 +113,8 @@ jobs:
         run: python3 -I tools/meaning_corpus.py --check
       - name: Kiểm Worker tìm theo ý nghĩa
         run: node tools/test_meaning_worker.mjs
+      - name: Kiểm tìm chữ Pāli bị tách rời
+        run: node tools/test_search_spacing.js
       - name: Kiểm Trang chủ (số độ phủ khớp cây, liên kết trúng bài, nút giải thích)
         run: python3 -I tools/test_home_build.py
       - name: Kiểm tệp mã và kiểu không mang số bản, có quy tắc hỏi lại
