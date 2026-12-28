@@ -75,7 +75,7 @@ SOURCE = source_grams()
 
 # Bài Mahāsaṅgīti đã nạp, mọi bộ: {'dn16': chữ của bài, 'sn35.33': …}. Một tệp của Tương Ưng, Tăng Chi mang nhiều bài nên gom theo mã câu.
 MS_UNITS = {}
-for path in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True) + glob.glob(os.path.join(ROOT, 'data/pali/ms/vinaya/**/*.json'), recursive=True):
+for path in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True) + glob.glob(os.path.join(ROOT, 'data/pali/ms/vinaya/**/*.json'), recursive=True) + glob.glob(os.path.join(ROOT, 'data/pali/ms/abhidhamma/**/*.json'), recursive=True):
     with open(path, encoding='utf-8') as f:
         for key, segment in json.load(f).items():
             MS_UNITS.setdefault(key.split(':')[0], []).append(segment)
@@ -104,7 +104,7 @@ def leaks(text, text_id, is_page, ms=False):
         hit -= own_grams(text_id) | (ms_grams(text_id) if ms else set())
         # trang nhiều bài: kể cả chữ Mahāsaṅgīti của các bài có trong trang, theo đúng mã bài ghi trong trang,
         # và chỗ giáp giữa hai bài liền nhau (bỏ thẻ đi thì câu cuối bài này nối vào câu đầu bài sau)
-        units = re.findall(r'<(?:div|section) class="ut(?: cp)?" id="((?:mn|sn|an|kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil|pli-tv-[a-z\-]+?)\d[\d.\-]*)">', text) if ms and is_page else []
+        units = re.findall(r'<(?:div|section) class="ut(?: cp)?" id="((?:mn|sn|an|kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil|pli-tv-[a-z\-]+?|ds|vb|dt|pp|kv|ya|patthana)\d[\d.\-]*)">', text) if ms and is_page else []
         if units:
             page = list(dict.fromkeys([text_id.split('--')[0]] + units))
             hit -= set().union(*(ms_grams(u) for u in page))
@@ -152,7 +152,7 @@ def scan(root):
                 raw = read(path)
                 if os.path.relpath(path, root) in COUNCILS:      # câu trích ngắn đã duyệt; test_councils.py buộc đúng danh sách, phần còn lại của trang vẫn soi
                     raw = re.sub(r'<q lang="pi">[^<]{1,200}</q>', '', raw)
-                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) in (MS_PAGES, MS_PAGES[:-len('sutta')] + 'vinaya'))
+                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) in (MS_PAGES, MS_PAGES[:-len('sutta')] + 'vinaya', MS_PAGES[:-len('sutta')] + 'abhidhamma'))
             if found:
                 out.append((os.path.relpath(path, root), found))
     return out, count
@@ -176,7 +176,7 @@ assert leaks(plain + line['native'], 'bu-vb-4-1', True)
 assert leaks(plain + '<p>' + line['latin'] + '</p>', 'bu-vb-4-1', True)
 assert leaks(json.dumps([line['latin']], ensure_ascii=False), 'tree', False)
 # lời Mahāsaṅgīti trùng BJT chỉ được miễn ở đúng trang của bài ấy; nơi khác, dù tệp mang cùng tên, vẫn bị bắt
-assert {'dn16', 'mn1', 'sn1.1', 'an1.1'} <= set(MS_UNITS) and len(MS_UNITS) == 34 + 152 + 1937 + 2033 + 2748 + 442, len(MS_UNITS)
+assert {'dn16', 'mn1', 'sn1.1', 'an1.1'} <= set(MS_UNITS) and len(MS_UNITS) == 34 + 152 + 1937 + 2033 + 2748 + 442 + 1102, len(MS_UNITS)
 for unit in ('dn16', 'mn1'):
     segments = ' '.join(MS_UNITS[unit])
     assert leaks(segments, unit, True) and not leaks(segments, unit, True, ms=True), unit

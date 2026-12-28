@@ -72,7 +72,7 @@ NIKAYAS = {
            'books': ('prj', 'pct', 'mv', 'cv', 'pv')},
     # Tạng Thắng Pháp, đủ bảy bộ, 916 bài.
     # Thứ tự books là thứ tự truyền thống (Sư chốt 25/12/2026), không theo số tập in: tệp kê xếp kvu thứ ba.
-    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 916, 'only': 'bjt', 'fold': 0, 'pitaka': 'abhidhamma',
+    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 916, 'last_ms': 1102, 'prose': (), 'verse': (), 'fold': 0, 'pitaka': 'abhidhamma',
            'books': ('dhs', 'vbh', 'dhk', 'pug', 'kvu', 'yam', 'pat')},
 }
 EDITIONS = {
@@ -140,10 +140,17 @@ MS_KN_BOOKS = {
 MS_KN_ID = re.compile('(%s)(?=\\d)' % '|'.join(sorted(MS_KN_BOOKS, key=len, reverse=True)))
 
 
+# Bảy bộ Thắng Pháp ở Mahāsaṅgīti (ds1.1, vb1, kv1.1, ya10.2.1, patthana24.3); tên bộ là dòng tựa đầu của nguồn. Mã BJT bắt đầu bằng ap-.
+MS_AP_BOOKS = {'ds': 'Dhammasaṅgaṇī', 'vb': 'Vibhaṅga', 'dt': 'Dhātukathā', 'pp': 'Puggalapaññatti', 'kv': 'Kathāvatthu', 'ya': 'Yamaka', 'patthana': 'Paṭṭhānapakaraṇa'}
+MS_AP_ID = re.compile('(%s)(?=\\d)' % '|'.join(MS_AP_BOOKS))
+
+
 def key_of(ident):
     """Khoá bộ của một mã bài, mã trang hay mã câu: dn-2-3, dn16--2, dn16:3.33.1 đều là dn; ja547, tha-ap12, dhp1-20 của Mahāsaṅgīti đều là kn."""
     if ident.startswith('pli-tv-'):      # Tạng Luật ở Mahāsaṅgīti: pli-tv-bu-vb-pj1, pli-tv-kd11, pli-tv-pvr1.1 (BJT dùng vp-…)
         return 'vp'
+    if MS_AP_ID.match(ident):
+        return 'ap'
     return 'kn' if MS_KN_ID.match(ident) else re.match('[a-z]*', ident).group()
 
 
@@ -621,7 +628,8 @@ def verse_keys(segments):
     return {keys[k] for k in found} | set(keys) & set(NIKAYAS[key_of(keys[0])]['verse'])
 
 
-MS_TIERED = ('sn', 'an', 'kn', 'vp')      # bộ mà một tệp nguồn có thể mang nhiều bài (mã bài dạng 35.33, dải 12.72-81, hay kệ Pháp Cú dhp1 trong tệp dhp1-20); tên bài lấy ở ms_names
+PITAKA_DIRS = {'vp': 'vinaya', 'ap': 'abhidhamma'}      # thư mục dữ liệu Mahāsaṅgīti của hai Tạng không chia bộ
+MS_TIERED = ('sn', 'an', 'kn', 'vp', 'ap')      # bộ mà một tệp nguồn có thể mang nhiều bài (mã bài dạng 35.33, dải 12.72-81, hay kệ Pháp Cú dhp1 trong tệp dhp1-20); tên bài lấy ở ms_names
 CROSSED = ('sn', 'an')      # bộ có lối nối giữa hai ấn bản; Tiểu Bộ hai ấn bản chia bài khác nhau, chưa nối
 
 
@@ -629,7 +637,7 @@ CROSSED = ('sn', 'an')      # bộ có lối nối giữa hai ấn bản; Tiểu
 def ms_units(key):
     """{mã bài: {mã câu: chữ}} của cả bộ; mã bài là phần đứng trước dấu hai chấm của mã câu."""
     out = {}
-    folder = os.path.join(DATA, 'ms', 'vinaya') if key == 'vp' else os.path.join(DATA, 'ms', 'sutta', key)
+    folder = os.path.join(DATA, 'ms', PITAKA_DIRS[key]) if key in PITAKA_DIRS else os.path.join(DATA, 'ms', 'sutta', key)
     for path in glob.glob(os.path.join(folder, '**', '*.json'), recursive=True):
         for segment, text in load(os.path.relpath(path, DATA)).items():
             out.setdefault(segment.split(':')[0], {})[segment] = text
@@ -703,6 +711,8 @@ def ms_names(key):
         return ms_names_kn()
     if key == 'vp':
         return ms_names_vp()
+    if key == 'ap':
+        return ms_names_ap()
     groups = {}
     for ident in ms_order(key):
         groups.setdefault(int(ident[len(key):].split('.')[0]), []).append(ident)
@@ -780,6 +790,20 @@ def ms_names_vp():
         else:
             title = ''
         out[ident] = (above, ms_label(ident), title)
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def ms_names_ap():
+    """{mã bài: (các tầng tựa, số bài, tên bài)} của Tạng Thắng Pháp ở Mahāsaṅgīti. Mỗi bài mang đủ các dòng tựa :0.n: tên bộ (Yamaka thì không, bắt đầu từ phần), các tầng giữa, tên bài.
+    Tên bộ lấy ở MS_AP_BOOKS cho thống nhất; số đầu tựa ("2.1.1. Kāmāvacarakusala") đã có ở số bài nên bỏ khỏi tên."""
+    out = {}
+    for ident in ms_order('ap'):
+        book = MS_AP_ID.match(ident).group(1)
+        heads = [t.strip() for k, t in load_ms(ident).items() if re.search(r':0\.\d+$', k)]
+        if heads and heads[0] == MS_AP_BOOKS[book]:
+            heads = heads[1:]
+        out[ident] = ((MS_AP_BOOKS[book],) + tuple(heads[:-1]), ms_label(ident), LEADING_NUMBER.sub('', heads[-1]) if heads else '')
     return out
 
 
