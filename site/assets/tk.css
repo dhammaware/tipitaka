@@ -34,7 +34,9 @@ header.top .wrap{display:flex;align-items:center;gap:8px;min-height:56px;padding
 .menu[hidden]{display:none}
 /* Hộp xổ xuống có chiều cao tối đa và cuộn dọc, để 6 đến 8 ngôn ngữ vẫn vừa khi xoay ngang điện thoại */
 .menu{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain}
-.menu a{display:flex;align-items:center;min-height:40px;padding:6px 8px;border-radius:6px;color:inherit;text-decoration:none}
+.menu a{display:flex;gap:8px;align-items:center;min-height:40px;padding:6px 8px;border-radius:6px;color:inherit;text-decoration:none}
+/* ký hiệu chữ trong khung viền mảnh, cùng màu chữ */
+.lg-badge{display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:22px;border:1px solid currentColor;border-radius:5px;font-size:11px;font-weight:600;line-height:1}
 .menu a:hover{background:var(--soft)}
 .menu a[aria-current=true]{background:var(--soft);font-weight:600}
 .menu button{display:flex;gap:8px;align-items:center;width:100%;min-height:40px;border:0;background:none;color:inherit;font:inherit;padding:6px 8px;border-radius:6px;cursor:pointer;text-align:left}
