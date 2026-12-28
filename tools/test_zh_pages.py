@@ -31,6 +31,7 @@ for code, lang in B.LANGS.items():
         if page == 'index.html':   # bỏ câu ghi rõ chỉ dịch giao diện (đoạn lead thứ hai do công cụ chèn) trước khi so cấu trúc
             zh, n = re.subn(r'(<p class="lead">.*?</p>)<p class="lead">.*?</p>', r'\1', zh, count=1, flags=re.S)
             assert n == 1, (code, page, 'thiếu câu ghi rõ chỉ dịch giao diện')
+        en = re.sub(r'((?:seal|apple-touch-icon|og-image))-en(\.(?:svg|png))', r'\1-zh\2', en)   # trang tiếng Hoa dùng ảnh dấu chữ Hán
         assert tags(en) == tags(zh), (code, page, 'cấu trúc lệch trang Anh')
         assert 'noindex' in zh, (code, page, 'trang tiếng Hoa phải noindex như các trang khác')
         assert not re.search(r'[ăâđêôơưĂÂĐÊÔƠƯ]', re.sub(r'<[^>]+>', ' ', zh).replace('Tàng Kinh Các', '').replace('Thích Minh Châu', '')), (code, page, 'còn chữ Việt')
