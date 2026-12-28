@@ -241,7 +241,7 @@ Máy sinh từ `tools/bjt_align.py`, không sửa tay. Sư và Gemini duyệt ng
 | k13 | mātugāmo nāma manussitthi, na yakkhī, na petī, na tiracchānagatā. antamaso tadahujātāpi dārikā, pageva mahattarī. | Người nữ nghĩa là nữ nhân loại, không phải nữ Dạ-xoa, không phải ma nữ, không phải loài thú cái, ngay cả đứa bé gái mới sanh ngày hôm ấy cho đến bà lão. |  |
 | k14 | saddhinti ekato. | Với: cùng chung. |  |
 | k15 | kāyasaṃsaggaṃ samāpajjeyyāti ajjhācāro vuccati. | Thực hiện việc xúc chạm thân thể: được gọi là sự vi phạm. |  |
-| k16 | hattho nāma kapparaṃ upādāyaṃ yāva agganakhā. | Tay nghĩa là tính từ cùi chỏ cho đến các đầu móng tay. | nghi lỗi nguồn BJT: upādāyaṃ, có lẽ là upādāya (37 chỗ khác); giữ nguyên |
+| k16 | hattho nāma kapparaṃ upādāya yāva agganakhā. | Tay nghĩa là tính từ cùi chỏ cho đến các đầu móng tay. | nghi lỗi nguồn BJT: upādāyaṃ, có lẽ là upādāya (37 chỗ khác); giữ nguyên |
 | k17 | veṇī nāma suddhakesā vā, suttamissā vā, mālāmissā vā, hiraññamissā vā, suvaṇṇamissā vā, muttāmissā vā, maṇimissā vā. | Búi tóc nghĩa là tóc thuần túy, hoặc là (tóc) có trộn lẫn chỉ sợi, hoặc là có trộn lẫn tràng hoa, hoặc là có trộn lẫn bạc, hoặc là có trộn lẫn vàng, hoặc có trộn lẫn ngọc trai, hoặc có trộn lẫn ngọc ma-ni. |  |
 | k18 | aṅgaṃ nāma hatthañca veṇiñca ṭhapetvā avasesaṃ aṅgaṃ nāma. | Bộ phận nghĩa là ngoại trừ tay và búi tóc, phần còn lại gọi là bộ phận. |  |
 | k19 | 8. āmasanā parāmasanā omasanā ummasanā olaṅghanā ullaṅghanā ākaḍḍhanā patikaḍḍhanā abhiniggaṇhanā abhinippīḷanā gahaṇaṃ chupanaṃ. | 8. Sự sờ vào, sự vuốt ve, sự vuốt xuống, sự vuốt lên, sự uốn xuống, sự nâng lên, sự kéo vào, sự đẩy ra, sự giữ lại, sự ôm chặt, sự nắm lấy, sự chạm vào. |  |
