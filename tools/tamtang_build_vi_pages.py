@@ -203,8 +203,8 @@ def pali_link(i):
     """Lối sang chữ Pāli BJT của đúng bài này ở /pali/bjt/vinaya/ (vinaya_links.py); bài chưa có bên Pāli thì không bày."""
     hit = vinaya_links.pali_for_vi(i)
     if not hit: return ''
-    page, unit = hit
-    return ('<div class="xlink ui"><span>Chữ Pāli</span><ul><li><a href="../../pali/bjt/vinaya/%s.html#%s" lang="vi">Ấn bản Buddha Jayanti (BJT)</a></li></ul></div>' % (page, unit))
+    page, anchor = hit
+    return ('<div class="xlink ui"><span>Chữ Pāli</span><ul><li><a href="../../pali/bjt/vinaya/%s.html#%s" lang="vi">Ấn bản Buddha Jayanti (BJT)</a></li></ul></div>' % (page, anchor))
 
 def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     t = d['translation']; rows = []; units = d['units']

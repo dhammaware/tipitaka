@@ -426,6 +426,10 @@ for name, page in parsed.items():
         if target:
             assert os.path.isfile(SITE + target), (name, href)
         if anchor:
+            if path and not target.startswith('/pali/'):      # tới đúng hàng của trang bản dịch Việt (vinaya_links.py)
+                with open(SITE + target, encoding='utf-8') as f:
+                    assert 'id="%s"' % anchor in f.read(), (name, href)
+                continue
             other = parsed[posixpath.relpath(target, '/pali')] if path else page
             assert anchor in other.ids, (name, href)
 

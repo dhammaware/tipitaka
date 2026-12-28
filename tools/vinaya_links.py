@@ -1,14 +1,31 @@
 # Bảng nối hai chiều giữa trang Pāli BJT (/pali/bjt/vinaya/) và trang bản dịch Việt (/vi/vinaya/) của Tạng Luật.
 # Chỉ nối ở nơi ánh xạ chắc chắn; không đoán. Không sửa chữ nào của kinh hay của lời dịch, chỉ thêm liên kết.
-# Quy tắc: mã bài Pāli (mã đơn vị trong data/pali/pages-bjt.json) đổi sang đường số in của bản Việt, rồi kiểm bản Việt có thật.
+# Tập 1 đến 3: mã bài Pāli (mã đơn vị trong data/pali/pages-bjt.json) đổi sang đường số in của bản Việt, rồi kiểm bản Việt có thật.
+# Tập 4 đến 9 (Đại Phẩm, Tiểu Phẩm, Tập Yếu): hai bên chia bài khác nhau và có 15 bài lệch số, nên KHÔNG nối theo số.
+# Bảng lập từ tệp xếp data/bjt/align/ (mỗi mục BJT thuộc hàng nào của bài Việt nào); nguồn BJT đổi mà tệp xếp đã refresh thì bảng tự theo.
 # Chạy kiểm: python3 -I tools/test_vinaya_links.py
+import bisect
+import collections
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tamtang_volume_outline as outline
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VI_DATA = 'data/tamtangpaliviet/vinaya'
 PAGES = 'data/pali/pages-bjt.json'
+UNITS = 'data/pali/units-bjt.json'
+ALIGN = 'data/bjt/align'
+
+# Bài Việt mở đầu bằng một dòng tựa mà BJT đặt ở cuối bài trước ("samathabhedo", ngay trên "6. pariyāyavāro"): coi như bắt đầu ở bài Pāli ghi đây
+STARTS_AT = {'pv-4-6': 'vp-pv-4-6'}
+
+# Một liên kết từ trang Pāli sang bản Việt. row: hàng cần tới trong bài Việt ('k16'), None là đầu bài;
+# place: chỗ bài Việt bắt đầu giữa bài Pāli (trang sách, thứ tự mục), None là ngay đầu bài Pāli hoặc đầu trang web
+Link = collections.namedtuple('Link', 'vi row place')
 
 # Bài mà quy tắc số không bắt được, mỗi dòng có lý do:
 EXCEPTIONS = {
@@ -69,21 +86,72 @@ def tables(root=ROOT):
     return pali, back
 
 
+def volume_tables(root=ROOT):
+    """Tập 4 đến 9: ((mã trang, mã bài BJT) -> [Link] theo thứ tự lời kinh, mã bài Việt -> (mã trang, neo)).
+    Neo là mã bài BJT khi bài Việt bắt đầu ở đầu bài ấy hoặc đầu trang web; bắt đầu giữa bài thì neo mang mã bài Việt."""
+    def read(path):
+        with open(os.path.join(root, path), encoding='utf-8') as f:
+            return json.load(f)
+    pages = collections.defaultdict(list)      # mã bài BJT -> [(chỗ trang web bắt đầu, mã trang)]
+    for page in read(PAGES)['pages']:
+        for unit in page['units'] if page.get('pitaka') == 'vinaya' else ():
+            pages[unit].append((tuple(page['from'][1:]) if 'from' in page else (0, 0), page['id']))
+    starts = collections.defaultdict(list)      # tệp BJT -> [(chỗ bắt đầu, mã bài BJT)]
+    for unit in read(UNITS)['units']:
+        if unit['id'] in pages:
+            starts[unit['start'][0]].append((tuple(unit['start'][1:]), unit['id']))
+    owner = collections.defaultdict(dict)      # tệp BJT -> {thứ tự mục: (mã bài Việt, hàng chứa chữ đầu của mục, có phải hàng đầu bài)}
+    for name in os.listdir(os.path.join(root, ALIGN)):
+        if not re.match(r'(?:mv|cv|pv)-', name):
+            continue
+        data = read(ALIGN + '/' + name)
+        opening = next(iter(data['rows']))
+        for row, spans in data['rows'].items():
+            for block, first, _, _ in spans:
+                if first == 0:
+                    owner[os.path.basename(data['bjt'])[:-5]][block] = (data['text_id'], row, row == opening)
+    pali, back = collections.defaultdict(list), {}
+    for name in owner:
+        places = [(sheet['pageNum'], k) for sheet in read('data/pali/bjt/%s.json' % name)['pages'] for k in range(len(sheet['entries']))]
+        starts[name].sort()
+        before = None
+        for block, (vi, row, opening) in sorted(owner[name].items()):
+            place = places[block]
+            unit = starts[name][bisect.bisect_right(starts[name], (place, '~')) - 1][1]
+            page = pages[unit][bisect.bisect_right(pages[unit], (place, '~')) - 1][1]
+            here = pali[page, unit]
+            if vi in STARTS_AT and unit != STARTS_AT[vi]:
+                continue
+            if not here:      # đầu bài Pāli, hoặc đầu trang web của bài bị cắt
+                here.append(Link(vi, None if opening or vi in STARTS_AT else row, None))
+                back.setdefault(vi, (page, unit))
+            elif vi != before:
+                here.append(Link(vi, None, place))
+                back.setdefault(vi, (page, vi))
+            before = vi
+    return dict(pali), back
+
+
 _CACHE = {}
 
 
 def cached():
     if not _CACHE:
-        _CACHE['t'] = tables()
-    return _CACHE['t']
+        _CACHE['t'], _CACHE['v'] = tables(), volume_tables()
+    return _CACHE
 
 
-def vi_for_unit(unit):
-    """Dùng ở trang Pāli: mã bài Việt của một bài BJT, hoặc None."""
-    hit = cached()[0].get(unit)
-    return hit[1] if hit else None
+def title_of(vi_id):
+    """Tên bài Việt (tập 4 đến 9), như tên ở đầu trang của bài ấy."""
+    return outline.heading(_read('%s/%s.json' % (VI_DATA, vi_id)))[1]
+
+
+def links_of(page, unit):
+    """Dùng ở trang Pāli: [Link] sang các bài Việt của một bài BJT trên một trang web; chưa chắc thì danh sách rỗng."""
+    hit = cached()['t'][0].get(unit)
+    return [Link(hit[1], None, None)] if hit else cached()['v'][0].get((page, unit), [])
 
 
 def pali_for_vi(vi_id):
-    """Dùng ở trang Việt: (mã trang, mã bài BJT) của một bài Việt, hoặc None."""
-    return cached()[1].get(vi_id)
+    """Dùng ở trang Việt: (mã trang, neo) của một bài Việt, hoặc None."""
+    return cached()['t'][1].get(vi_id) or cached()['v'][1].get(vi_id)
