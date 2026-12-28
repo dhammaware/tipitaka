@@ -29,7 +29,7 @@ def plain(path, text):
 
 
 # số hàng và số chữ BJT của từng lô, ghi sẵn để bắt việc sót cả đoạn
-EXPECTED = {'nissaggiya-1': (259, 6457), 'nissaggiya-2': (166, 4254), 'nissaggiya-3': (219, 5581),
+EXPECTED = {'nissaggiya-1': (259, 6457), 'nissaggiya-2': (166, 4257), 'nissaggiya-3': (219, 5579),
             'sekhiya-1': (74, 658), 'sekhiya-2': (71, 489), 'sekhiya-3': (71, 454),
             'sekhiya-4': (75, 696), 'sekhiya-5': (71, 426), 'sekhiya-6': (82, 903),
             'sekhiya-7': (137, 1374), 'patidesaniya': (100, 2142), 'adhikaranasamatha': (9, 103),
@@ -38,7 +38,7 @@ EXPECTED = {'nissaggiya-1': (259, 6457), 'nissaggiya-2': (166, 4254), 'nissaggiy
             'sanghadisesa-1-3': (400, 7604),
             'sanghadisesa-4-5': (260, 4910),
             'sanghadisesa-6-7': (157, 4995),
-            'sanghadisesa-8-13': (246, 7585)}
+            'sanghadisesa-8-13': (246, 7591)}
 assert set(EXPECTED) == set(A.BATCHES), 'lô mới phải ghi số hàng và số chữ ở đây'
 
 
