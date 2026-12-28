@@ -494,9 +494,9 @@ a.hm-find:active{border-color:var(--brand);background:var(--soft)}
 .hm-row{margin-top:24px}.hm-find{height:56px;padding-left:20px}.hm-row>.ibtn{top:17px}
 }
 /* Ô tìm Trang chủ: nút và khay "Tùy chọn nâng cao" (reader.js dựng; không có JavaScript thì ô giữ như cũ) */
-.hm-row.ao .hm-find{padding-right:192px}.hm-row.ao>.ibtn{right:158px}
-.ao-btn{position:absolute;right:8px;top:9px;display:flex;align-items:center;justify-content:center;gap:7px;width:140px;height:44px;padding:0;border:1px solid var(--line);border-radius:22px;background:var(--soft);color:var(--ink);font:500 14px/1 Inter,system-ui,sans-serif;cursor:pointer}
-.ao-btn svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.ao-btn .cv{width:14px;height:14px}.ao-btn[aria-expanded=true] .cv{transform:rotate(180deg)}
+.hm-row.ao .hm-find{padding-right:96px}.hm-row.ao>.ibtn{right:62px}
+.ao-btn{position:absolute;right:8px;top:9px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--ink);cursor:pointer}
+.ao-btn svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .ao-btn[aria-expanded=true],.ao-btn.on{border-color:var(--brand);color:var(--brand)}
 .ao-tray{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 10px);padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 12px 32px rgba(0,0,0,.24);font:400 15px/1.45 Inter,system-ui,sans-serif}
 .ao-tray[hidden]{display:none}.ao-head{margin:0 0 6px;color:var(--muted);font-size:13px}
@@ -510,7 +510,7 @@ a.hm-find:active{border-color:var(--brand);background:var(--soft)}
 .sd-mean .mean-list h2{border:0;margin:0 0 6px;padding:0;font:600 15px/1.4 Inter,system-ui,sans-serif;color:var(--ink)}
 @media (max-width:560px){
 .hm-row.ao .hm-find{gap:8px;padding:0 88px 0 16px}.hm-row.ao>.ibtn{right:54px}
-.ao-btn{top:8px;width:38px;height:40px}.ao-btn span,.ao-btn .cv{display:none}
+.ao-btn{top:8px;width:38px;height:40px}
 .ao-tray{padding:10px 8px}
 }
 @media (prefers-reduced-motion:reduce){.hm-find,.bks a,.rv>*::after,.rv .trad+.trad::after,.toc .bk::after,.bk-c{transition:none}}

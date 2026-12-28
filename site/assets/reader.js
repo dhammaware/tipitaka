@@ -439,7 +439,7 @@
       row.classList.add('ao');
       var b = btn('ao-btn', A.label), tray = el('div', 'ao-tray'), group = el('div'), opts = [];
       b.title = A.label; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'ao-tray'); b.setAttribute('aria-haspopup', 'menu');
-      b.appendChild(svg('<path d="M4 6h16M7 12h10M10 18h4"/>')); b.appendChild(el('span', null, A.btn)); var cv = svg('<path d="M6 9l6 6 6-6"/>'); cv.setAttribute('class', 'cv'); b.appendChild(cv);
+      b.appendChild(svg('<path d="M3.5 5h17l-6.5 7.5V19l-4 2v-8.5z"/>'));     // phễu lọc; tên nút ở aria-label và title
       tray.id = 'ao-tray'; tray.hidden = true; group.setAttribute('role', 'menu'); group.setAttribute('aria-label', A.head);
       var head = el('p', 'ao-head', A.head); head.setAttribute('aria-hidden', 'true'); tray.appendChild(head); tray.appendChild(group);
       function toggle(v) {
