@@ -22,7 +22,7 @@ hant, hans = [json.load(open(os.path.join(DATA, c, 'memory.json'), encoding='utf
 assert set(hant['t']) == set(hans['t']) and hant['keep'] == hans['keep']
 # 4. Cấu trúc: thẻ HTML của trang tiếng Hoa trùng trang Anh (chỉ chữ khác), và thuộc tính lang đúng
 def tags(h):
-    return [re.sub(r'\s(aria-label|title|alt|placeholder|content|href|hreflang|lang|aria-current)="[^"]*"', '', t) for t in re.findall(r'<[^>]+>', h)]
+    return [re.sub(r'\s(aria-label|title|alt|placeholder|data-l|content|href|hreflang|lang|aria-current)="[^"]*"', '', t) for t in re.findall(r'<[^>]+>', h)]
 for code, lang in B.LANGS.items():
     for page in B.PAGES:
         en = open(os.path.join(SITE, 'en', page), encoding='utf-8').read()
@@ -41,7 +41,8 @@ for term in g['terms']:
     if term.get('ui'):
         continue
     for key, val in hant['t'].items():
-        if key in skip or term['en'] not in key:
+        # tên sách Nikāyasaṅgraha chỉ chứa chữ Nikāya, không phải thuật ngữ "bộ"
+        if key in skip or term['en'] not in key.replace('Nikāyasaṅgraha', ''):
             continue
         # chỉ xét khi cả câu là thuật ngữ, hoặc thuật ngữ đứng riêng giữa câu dài; tên riêng ghép (ví dụ "Dīgha Nikāya · BJT") cũng phải dùng đủ
         assert term['zh-hant'] in val, ('bản dịch chưa dùng đúng thuật ngữ', term['en'], key, val)
