@@ -17,7 +17,7 @@ const topicsText = readFileSync(new URL('site/assets/dhp-topics.json', root), 'u
 const { topics } = JSON.parse(topicsText);
 const phrases = topics.flatMap(t => [t.name, ...t.vi, ...t.en]).length;
 const store = new Map(), bad = [];
-let limited = false, calls = 0, score = 0.6, topicMatches = [];
+let limited = false, calls = 0, score = 0.6, topicMatches = [], oldMatches = [];
 const sent = [];
 const env = {
   ASSETS: { fetch: async u => new Response(String(u).endsWith('dhp-topics.json') ? topicsText : corpus) },
@@ -25,7 +25,7 @@ const env = {
   VECTORS: {
     getByIds: async ids => ids.filter(i => store.has(i)).map(i => store.get(i)),
     upsert: async list => list.forEach(v => store.set(v.id, v)),
-    query: async (v, { namespace }) => ({ matches: namespace === TOPIC_SPACE ? topicMatches : [{ id: 'vi:5', score }, { id: 'pi:5', score: 0.3 }, { id: 'pi:1', score: 0.2 }] })
+    query: async (v, { namespace }) => ({ matches: namespace === TOPIC_SPACE ? topicMatches : namespace === 'topic' ? oldMatches : [{ id: 'vi:5', score }, { id: 'pi:5', score: 0.3 }, { id: 'pi:1', score: 0.2 }] })
   },
   SEARCH_LIMIT: { limit: async () => ({ success: !limited }) }
 };
@@ -71,6 +71,10 @@ topicMatches = [{ id: 't:' + topicKey(topics[0].name) + ':0', score: 0.9 }, { id
 const boosted = (await ask('giận quá'))[1].verses;
 ok(boosted[0] === 5 && boosted.length === 8 && boosted.slice(1).every(n => topics[0].verses.includes(n)), 'chủ đề phải đưa kệ của nó lên, ngay sau kệ khớp chữ: ' + boosted.join());
 topicMatches = [];
+// trước lượt nạp đầu tiên: dùng ngăn chủ đề cũ, mã theo thứ tự
+oldMatches = [{ id: 't:0:0', score: 0.9 }];
+ok((await ask('giận quá'))[1].verses.length === 8, 'ngăn chủ đề mới còn trống thì dùng ngăn cũ');
+oldMatches = [];
 ok((await ask('ab'))[0] === 400 && (await ask('a'.repeat(201)))[0] === 400, 'giới hạn độ dài');
 ok((await ask('hận thù', 'https://other.test'))[0] === 403, 'chặn tên miền khác');
 limited = true; const before = calls;
