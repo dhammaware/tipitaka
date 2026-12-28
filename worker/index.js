@@ -33,8 +33,7 @@ function rank(verseMatches, topicMatches, topics) {
   }
   const byKey = new Map(topics.map(t => [topicKey(t.name), t]));
   for (const m of topicMatches) {
-    const key = m.id.split(':')[1];
-    const t = byKey.get(key) || (key.length < 4 ? topics[Number(key)] : undefined);
+    const t = byKey.get(m.id.split(':')[1]);
     for (const n of t ? t.verses : []) if (!topic.has(n)) topic.set(n, m.score);
   }
   const low = verseMatches[verseMatches.length - 1].score;      // kệ ngoài TOP_K: coi như bằng mức thấp nhất đã thấy
@@ -58,10 +57,8 @@ async function search(request, env) {
   const { topics } = JSON.parse(await readAsset(env, url, TOPICS_PATH));
   const [vector] = await embed(env, [q]);
   const [verses, near] = await Promise.all([VERSE_SPACE, TOPIC_SPACE].map(namespace => env.VECTORS.query(vector, { topK: TOP_K, namespace })));
-  // TẠM: ngăn chủ đề mới chưa được CI nạp thì dùng ngăn cũ (mã theo thứ tự chủ đề). Bỏ đoạn này sau lượt nạp đầu tiên.
-  const themes = near.matches.length ? near.matches : (await env.VECTORS.query(vector, { topK: TOP_K, namespace: 'topic' })).matches;
   if (!verses.matches.length) return reply(503, { error: 'not-ready' });   // chỉ mục chưa được nạp lần nào
-  const hits = rank(verses.matches, themes, topics);
+  const hits = rank(verses.matches, near.matches, topics);
   if (!hits.length || hits[0].score < MIN_SCORE) return reply(200, { verses: [] });
   return reply(200, { verses: hits.slice(0, MAX_HITS).map(h => h.n) });
 }
