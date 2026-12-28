@@ -9,7 +9,8 @@ assert len(set(codes)) == len(codes), 'mã ngôn ngữ trùng'
 assert len({l['hreflang'].lower() for l in langs}) == len(langs), 'hreflang trùng'
 assert cfg['default'] in codes and cfg['fallback'] in codes
 for l in langs:
-    assert set(l) == {'code', 'hreflang', 'name', 'live'}, ('khoá lạ hoặc thiếu', l)
+    assert set(l) == {'code', 'hreflang', 'name', 'live', 'badge'}, ('khoá lạ hoặc thiếu', l)
+    assert 1 <= len(l['badge']) <= 2 and '<' not in l['badge'], ('ký hiệu lạ', l['code'])
     assert re.fullmatch(r'[a-z]+(-[a-z]+)?', l['code']) and l['name'].strip() and isinstance(l['live'], bool)
 
 def slots(text):
