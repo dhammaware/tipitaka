@@ -70,7 +70,7 @@ def coverage():
     if len(vi['vinaya']['c']) != len(VOLUMES) or [n['t'] for n in vi_books] != [b[1] for b in BOOKS]:
         raise SystemExit('Danh sách tập hoặc sách trong home_build.py khác cây bản Việt: sửa VOLUMES, BOOKS.')
     return {'bjt': {k: count_texts(n) for k, n in bjt.items()}, 'nikaya': {k: count_texts(n) for k, n in nikayas.items()}, 'first': {k: first_text(n) for k, n in nikayas.items()},
-            'ms': {n['e']: (count_texts(n), first_text(n)) for n in ms['sutta']['c']}, 'ms_pitakas': set(ms), 'khuddaka': khuddaka,
+            'ms': {n['e']: (count_texts(n), first_text(n)) for n in ms['sutta']['c']}, 'ms_vinaya': count_texts(ms['vinaya']) if 'vinaya' in ms else 0, 'ms_books': len(next(n for n in ms['sutta']['c'] if n['e'] == 'Khuddaka Nikāya')['c']), 'ms_pitakas': set(ms), 'khuddaka': khuddaka,
             'pali_only': [n for n in khuddaka if n['t'] not in [b[2] for b in BOOKS]]}
 
 
@@ -138,6 +138,9 @@ class Page:
         volumes = ''.join('<li><a href="%svinaya/%s.html">%s</a></li>' % (self.vi_root, i, t(vi, en)) for i, vi, en in VOLUMES)
         books = ''.join('<li><a href="%ssutta/%s.html">%s</a></li>' % (self.vi_root, i, t(vi, en)) for i, vi, en in BOOKS)
         pali_only = ' '.join('<a href="%s">%s</a>' % (self.contents('bjt', first_text(b), 2), b['t']) for b in rest)
+        ms = d['ms'].get('Khuddaka Nikāya')
+        kms = ('<a href="%s" aria-label="%s · Mahāsaṅgīti">Mahāsaṅgīti</a>' % (self.contents('ms', ms[1]), t('Tiểu Bộ', 'Khuddaka Nikāya')),
+               t('BJT %d sách · Mahāsaṅgīti %d sách', 'BJT %d books · Mahāsaṅgīti %d books') % (total, d['ms_books'])) if ms else ('', '%d %s%s' % (total, t('sách', 'books'), self.not_loaded()))
         kn, vi_sutta = self.contents('bjt', d['first']['Khuddaka Nikāya']), self.vi_root + 'sutta/index.html'
         rows = ''.join(self.nikaya_row(*n) for n in NIKAYAS)
         return ('<section class="door"><div class="door-h"><h2>%s</h2>%s</div>%s<p class="door-s">%s</p>\n' % (t('Đọc theo Tạng', 'Read by Piṭaka'), di, db, t('Mỗi phần ghi rõ dịch giả và phần đã có, phần chưa có', 'Each part names its translator, and what is and is not here yet'))
@@ -148,7 +151,7 @@ class Page:
                 + rows
                 + '<div class="nk-r"><div class="nk-n"><b><a href="%s">%s</a> %s</b><i%s>%s</i></div>' % (kn, t('Tiểu Bộ', 'Khuddaka Nikāya'), ki, self.pi(), t('Khuddaka Nikāya', 'Minor Collection'))
                 + '<div class="nk-c"><span class="k">%s</span><div class="nk-l"><a href="%s">%s</a></div><small>%s</small></div>' % (t('Bản Việt', 'Vietnamese'), vi_sutta, t('%d trong %d sách', '%d of %d books') % (done, total), t('Tỳ khưu Indacanda dịch', 'Bhikkhu Indacanda'))
-                + '<div class="nk-c"><span class="k">Pāli</span><div class="nk-l"><a href="%s" aria-label="%s · BJT">BJT</a></div><small>%d %s%s</small></div></div>%s\n' % (kn, t('Tiểu Bộ', 'Khuddaka Nikāya'), total, t('sách', 'books'), self.not_loaded(), kb)
+                + '<div class="nk-c"><span class="k">Pāli</span><div class="nk-l"><a href="%s" aria-label="%s · BJT">BJT</a>%s</div><small>%s</small></div></div>%s\n' % (kn, t('Tiểu Bộ', 'Khuddaka Nikāya'), kms[0], kms[1], kb)
                 + '<ul class="kn8">%s</ul>\n' % books
                 + '<details class="more"><summary>%s</summary><p%s>%s</p></details></div></section></div></section>' % (t('%s sách mới có Pāli' % self.word(len(rest)).capitalize(), '%s books in Pāli only' % self.word(len(rest)).capitalize()), self.pi(), pali_only))
 
@@ -174,8 +177,10 @@ class Page:
         def ms(key):
             if key not in d['ms_pitakas']:
                 return (0, 'Mahāsaṅgīti', soon)
-            names = [t(n[1], n[2].split()[0]) for n in NIKAYAS if n[2] in d['ms']]
-            return (1, 'Mahāsaṅgīti', t(', '.join(names), ' and '.join(names)))
+            if key == 'vinaya':
+                return (2, 'Mahāsaṅgīti', t('đủ, %s', 'complete, %s') % self.texts(d['ms_vinaya']))
+            names = [t(n[1], n[2].split()[0]) for n in NIKAYAS if n[2] in d['ms']] + [t('Tiểu Bộ', 'Khuddaka')] * ('Khuddaka Nikāya' in d['ms'])
+            return (1, 'Mahāsaṅgīti', t(', '.join(names), ', '.join(names[:-1]) + ' and ' + names[-1]))
         info, body = self.info('i-cards', t('Giải thích: bốn ô này', 'About: these four boxes'),
                                t('Bấm tên một tạng để mở mục lục: Luật tạng mở mục lục bản Việt; Kinh tạng và Thắng pháp mở mục lục Pāli BJT, là bản đang có đủ bài. Bấm “Tìm trong…” thì con trỏ về ô tìm ở đầu trang và chỉ tìm trong tạng ấy. Chấm đặc là đã đủ, chấm nửa là có một phần, chấm rỗng là chưa có.',
                                  'Press a name to open its contents: the Vinaya opens the Vietnamese contents; the Sutta and the Abhidhamma open the Pāli contents of the BJT edition, which is complete. “Search the…” takes you to the search box at the top and searches that Piṭaka only. A full dot means complete, a half dot means in part, an empty dot means not here yet.'))

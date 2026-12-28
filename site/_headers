@@ -39,3 +39,5 @@
   Cache-Control: no-cache
 /assets/tree.json
   Cache-Control: no-cache
+/assets/i18n/*
+  Cache-Control: no-cache

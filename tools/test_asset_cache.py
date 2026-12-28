@@ -6,6 +6,10 @@ for line in open(os.path.join(SITE, '_headers'), encoding='utf-8'):
     if line.startswith('/'): path = line.strip()
     elif line.strip() and not line.startswith('#'): rules.setdefault(path, []).append(line.strip())
 assets = {'/assets/' + f for f in os.listdir(os.path.join(SITE, 'assets')) if f.endswith(('.js', '.css', '.json'))}
+# Thư mục con của assets (ví dụ i18n/ chứa chữ giao diện theo ngôn ngữ) dùng một quy tắc chung /assets/<thư mục>/*
+for d in os.listdir(os.path.join(SITE, 'assets')):
+    full = os.path.join(SITE, 'assets', d)
+    if os.path.isdir(full) and any(f.endswith(('.js', '.css', '.json')) for f in os.listdir(full)): assets.add('/assets/%s/*' % d)
 assert set(rules) == assets, ('quy tắc trong _headers không khớp thư mục assets', set(rules) ^ assets)
 assert all(v == ['Cache-Control: no-cache'] for v in rules.values())
 for root, _, files in os.walk(SITE):
