@@ -8,14 +8,15 @@ writeFileSync(copy, readFileSync(new URL('worker/index.js', root)));
 const worker = (await import('file://' + copy)).default;
 const corpus = readFileSync(new URL('site/assets/dhp-meaning.json', root), 'utf8');
 const store = new Map(), bad = [];
-let limited = false, calls = 0;
+let limited = false, calls = 0, score = 0.6;
+const sent = [];
 const env = {
   ASSETS: { fetch: async () => new Response(corpus) },
-  AI: { run: async (model, { text }) => { calls++; return { data: text.map(() => [1, 0]) }; } },
+  AI: { run: async (model, { text }) => { calls++; sent.push(...text); return { data: text.map(() => [1, 0]) }; } },
   VECTORS: {
     getByIds: async ids => ids.filter(i => store.has(i)).map(i => store.get(i)),
     upsert: async list => list.forEach(v => store.set(v.id, v)),
-    query: async () => ({ matches: [{ id: 'vi:5' }, { id: 'pi:5' }, { id: 'pi:1' }] })
+    query: async () => ({ matches: [{ id: 'vi:5', score }, { id: 'pi:5', score: 0.3 }, { id: 'pi:1', score: 0.2 }] })
   },
   SEARCH_LIMIT: { limit: async () => ({ success: !limited }) }
 };
@@ -26,6 +27,10 @@ const ask = async (q, origin = 'https://x.test') => {
 };
 ok((await ask('hận thù'))[0] === 503, 'lần đầu phải báo đang chuẩn bị');
 ok(store.size === 846, 'phải nạp đủ 423 kệ, hai lớp chữ: ' + store.size);
+const originals = JSON.parse(corpus).verses.flatMap(v => ['vi', 'pi'].filter(l => v[l]).map(l => v[l].t));
+ok(sent.slice(0, 846).every((t, i) => originals[i].endsWith(t) && t.length > 20), 'chỉ được bỏ phần đầu dòng, giữ nguyên chữ kệ');
+const numbered = sent.slice(0, 846).filter(t => /^\s*(\[?\d|\(\d)/.test(t));
+ok(!numbered.length, 'chữ đem nhúng không được còn số kệ ở đầu: ' + numbered.slice(0, 5).join(' | '));
 // Vectorize chưa thấy dữ liệu vừa nạp: lượt hỏi lại không được nạp lần nữa
 const seen = env.VECTORS.getByIds, loaded = calls;
 env.VECTORS.getByIds = async () => [];
@@ -34,6 +39,10 @@ env.VECTORS.getByIds = seen;
 const [status, body] = await ask('hận thù');
 ok(status === 200 && body.verses.join() === '5,1', 'kết quả phải là số kệ, không lặp');
 ok(Object.keys(body).join() === 'verses', 'không trả gì ngoài số kệ');
+score = 0.4;
+const off = await ask('giá vàng hôm nay');
+ok(off[0] === 200 && off[1].verses.length === 0, 'câu lạc đề thì không trả kệ nào');
+score = 0.6;
 ok((await ask('ab'))[0] === 400 && (await ask('a'.repeat(201)))[0] === 400, 'giới hạn độ dài');
 ok((await ask('hận thù', 'https://other.test'))[0] === 403, 'chặn tên miền khác');
 limited = true; const before = calls;

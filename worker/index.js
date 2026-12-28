@@ -3,6 +3,16 @@
 const MODEL = '@cf/baai/bge-m3';
 const CORPUS_PATH = '/assets/dhp-meaning.json';
 const MIN_QUERY = 3, MAX_QUERY = 200, TOP_K = 20, MAX_HITS = 8, BATCH = 100;
+// Câu gần nhất vẫn dưới mức này thì coi là câu hỏi ngoài kinh, không trả kệ nào.
+// Đo bằng bge-m3 (28/12/2026): 40 câu đúng đề thấp nhất 0,492; 15 câu lạc đề có 13 câu dưới 0,47.
+const MIN_SCORE = 0.47;
+// Đổi cách chuẩn bị chữ trước khi nhúng thì tăng số này để chỉ mục được nạp lại.
+const PREPARATION = 'v2';
+
+// Số kệ ở đầu dòng ("[05] 5." hay "5.(5)") không mang nghĩa, chỉ làm nhiễu phép so.
+function plainText(text) {
+  return text.replace(/^\s*(\[[^\]]*\]\s*)?([\d\-–, ]+[a-z]?\.\s*)?(\(\d+[^)]*\)\s*)?/, '');
+}
 
 function reply(status, body) {
   return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
@@ -11,10 +21,10 @@ function reply(status, body) {
 async function loadCorpus(env, url) {
   const res = await env.ASSETS.fetch(new URL(CORPUS_PATH, url));
   const text = await res.text();
-  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(PREPARATION + text));
   const hash = [...new Uint8Array(digest)].slice(0, 8).map(b => b.toString(16).padStart(2, '0')).join('');
   const items = [];
-  for (const v of JSON.parse(text).verses) for (const layer of ['vi', 'pi']) if (v[layer]) items.push({ id: layer + ':' + v.n, text: v[layer].t });
+  for (const v of JSON.parse(text).verses) for (const layer of ['vi', 'pi']) if (v[layer]) items.push({ id: layer + ':' + v.n, text: plainText(v[layer].t) });
   return { items, hash };
 }
 
@@ -58,6 +68,7 @@ async function search(request, env) {
   if (!await ensureIndex(env, url)) return reply(503, { error: 'preparing' });
   const [vector] = await embed(env, [q]);
   const { matches } = await env.VECTORS.query(vector, { topK: TOP_K });
+  if (!matches.length || matches[0].score < MIN_SCORE) return reply(200, { verses: [] });
   const seen = new Set(), hits = [];
   for (const m of matches) {
     const n = Number(m.id.split(':')[1]);
