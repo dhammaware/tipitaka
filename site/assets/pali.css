@@ -26,6 +26,10 @@ html:not([data-script]) .pr .nt{display:none}
 .same a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);color:var(--ink);text-decoration:none;white-space:nowrap}
 .same a:hover{border-color:var(--brand);color:var(--brand);background:var(--soft)}
 .same a:focus-visible,.seg button:focus-visible,.pr sup a:focus-visible,.pr .fn a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* Bản Việt chia một bài Pāli thành nhiều bài: danh sách tên ở đầu, và nút đặt giữa lời kinh ngay chỗ từng bài bắt đầu (khung chung .xlink ở tk.css) */
+.xlink.many a,.xlink.mark a{padding:6px 14px;overflow-wrap:anywhere}
+.pr .rows .xlink.mark{margin:22px 0 6px;padding-top:18px;border-top:1px solid var(--line);scroll-margin-top:56px}
+.pr .xlink.mark:target{background:none}.pr .xlink.mark:target a{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand)}
 /* Ba cách hiện chữ */
 .segr{display:flex;align-items:center;gap:10px;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .segr[hidden]{display:none}

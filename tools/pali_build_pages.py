@@ -183,8 +183,9 @@ def plain(text):
 class Row:
     """Một đoạn: loại (p văn xuôi, vs kệ, ct canh giữa, hd tựa), các dòng, và trang sách nếu nguồn có ghi."""
 
-    def __init__(self, kind, lines, page=None, native=None, level=None):
+    def __init__(self, kind, lines, page=None, native=None, level=None, place=None):
         self.kind, self.lines, self.page, self.native, self.level = kind, lines, page, native, level      # level: cấp tựa của BJT
+        self.place = place      # chỗ trong tệp BJT: (trang sách, thứ tự mục)
 
 
 def note_id(page, mark):
@@ -325,10 +326,12 @@ def part_of(page, ident):
 
 def bjt_rows(units, page, ident, notes):
     """Các đoạn của một bài; chú thích của bài ghi thêm vào notes {mã neo: Row}, dùng chung cho cả trang."""
-    rows, own = [], {}
-    for number, entries, footnotes in bjt_sheets(units, ident, part_of(page, ident)):
+    rows, own, part = [], {}, part_of(page, ident)
+    first = part and part[0] or units[ident][1]
+    for number, entries, footnotes in bjt_sheets(units, ident, part):
+        skipped = first[1] if number == first[0] else 0      # số mục của trang sách đứng trước bài
         # nguồn có một mục rỗng (mn-1-2, trang 308): không có chữ nào để hiện; mục chỉ có vạch ngăn thì bỏ
-        rows += [Row(BJT_KIND[e['type']], e['text'].split('\n'), number, e.get('native'), e.get('level') if e['type'] == 'heading' else None) for e in entries if e['text'].strip() and e['text'] not in RULES]
+        rows += [Row(BJT_KIND[e['type']], e['text'].split('\n'), number, e.get('native'), e.get('level') if e['type'] == 'heading' else None, (number, k)) for k, e in enumerate(entries, skipped) if e['text'].strip() and e['text'] not in RULES]
         for e in footnotes:
             mark = NOTE.match(e['text']).group(1)
             key = note_id(number, mark)
@@ -951,13 +954,32 @@ def twin_link(edition, page, text, places, extra=''):
         both(('Ấn bản khác', 'Other editions')), other, places[place], both(EDITIONS[other]['land']), extra)
 
 
-def vi_link(edition, unit):
-    """Lối sang bản dịch Việt của đúng bài Tạng Luật này (/vi/vinaya/). Chỉ ấn bản BJT, chỉ bài có bản Việt chắc chắn (vinaya_links.py)."""
-    vi = vinaya_links.vi_for_unit(unit) if edition == 'bjt' else None
-    if not vi:
+def vi_button(link, label):
+    return '<a href="../../../vi/vinaya/%s.html%s" lang="vi">%s</a>' % (link.vi, '#' + link.row if link.row else '', label)
+
+
+def vi_link(edition, page, unit):
+    """Lối sang bản dịch Việt của đúng bài Tạng Luật này (/vi/vinaya/). Chỉ ấn bản BJT, chỉ bài có bản Việt chắc chắn (vinaya_links.py).
+    Bản Việt chia bài Pāli thành nhiều bài thì bày danh sách tên các bài, kèm nút (i)."""
+    links = vinaya_links.links_of(page['id'], unit) if edition == 'bjt' else []
+    if not links:
         return ''
-    return '<div class="xlink ui"><span>%s</span><ul><li><a href="../../../vi/vinaya/%s.html" lang="vi">%s</a></li></ul></div>' % (
-        both(('Bản dịch Việt', 'Vietnamese translation')), vi, both(('Tỳ khưu Indacanda', 'Bhikkhu Indacanda')))
+    if len(links) == 1:
+        return '<div class="xlink ui"><span>%s</span><ul><li>%s</li></ul></div>' % (
+            both(('Bản dịch Việt', 'Vietnamese translation')), vi_button(links[0], both(('Tỳ khưu Indacanda', 'Bhikkhu Indacanda'))))
+    button, text = tip('i-vi-' + unit, ('Về các bài của bản dịch Việt', 'About the texts of the Vietnamese translation'),
+                       ('Bản dịch Việt chia phần này thành %d bài. Bấm tên bài để mở bản dịch. Trong lời kinh, nút của mỗi bài đặt ngay chỗ bài ấy bắt đầu.' % len(links),
+                        'The Vietnamese translation divides this part into %d texts. Choose a title to open the translation. Within the Pāli, each text has its own button where it begins.' % len(links)))
+    return '<div class="xlink many ui"><span>%s %s</span><ul>%s</ul></div>%s' % (
+        both(('Bản dịch Việt · Tỳ khưu Indacanda', 'Vietnamese translation · Bhikkhu Indacanda')), button,
+        ''.join('<li>%s</li>' % vi_button(x, E(vinaya_links.title_of(x.vi))) for x in links), text)
+
+
+def vi_marks(edition, page, unit):
+    """Nút đặt giữa lời kinh, ngay trước đoạn mở đầu của từng bài Việt: {chỗ trong tệp BJT: HTML}. Neo mang mã bài Việt để trang Việt trỏ về."""
+    return {x.place: '<div class="xlink mark ui" id="%s"><span>%s</span><ul><li>%s</li></ul></div>\n' % (
+        x.vi, both(('Bản dịch Việt', 'Vietnamese translation')), vi_button(x, E(vinaya_links.title_of(x.vi))))
+        for x in (vinaya_links.links_of(page['id'], unit) if edition == 'bjt' else []) if x.place}
 
 
 def rows_html(edition, page, places, seen, chip=('', '')):
@@ -968,15 +990,18 @@ def rows_html(edition, page, places, seen, chip=('', '')):
     for k, text in enumerate(page['texts']):
         short = 'heading' in page
         if k and not short:
-            out.append('<div class="ut" id="%s"><h2 lang="pi-Latn">%s</h2>%s%s</div>' % (text['unit'], both(part_name(text)), twin_link(edition, page, text, places), vi_link(edition, text['unit'])))
-        rows = [row_html(row, number + i, page['notes'], seen) for i, row in enumerate(text['rows'], 1)]
+            out.append('<div class="ut" id="%s"><h2 lang="pi-Latn">%s</h2>%s%s</div>' % (text['unit'], both(part_name(text)), twin_link(edition, page, text, places), vi_link(edition, page, text['unit'])))
+        marks = vi_marks(edition, page, text['unit'])
+        rows = [marks.pop(row.place, '') + row_html(row, number + i, page['notes'], seen) for i, row in enumerate(text['rows'], 1)]
+        if marks:
+            raise SystemExit('nút sang bản Việt không có đoạn để đặt: %s %s' % (text['unit'], sorted(marks)))
         number += len(rows)
         body = '<div class="rows">\n%s\n</div>' % '\n'.join(rows)
         if short:
             twin = twin_link(edition, page, text, places, button)
             if twin:
                 body, button, explain = twin + explain + '\n' + body, '', ''
-        out.append('<section class="ut cp" id="%s">%s%s</section>' % (text['unit'], vi_link(edition, text['unit']), body) if short else body)
+        out.append('<section class="ut cp" id="%s">%s%s</section>' % (text['unit'], vi_link(edition, page, text['unit']), body) if short else body)
     return '\n'.join(out)
 
 
@@ -1009,7 +1034,7 @@ def page_html(edition, page, before, after, places):
     notes = notes_html(page['notes'], seen, page.get('unmarked'))
     stray = STRAY_TIP[1] if STRAY_TIP[0] in rows + notes else ''
     twin_ed = '' if 'heading' in page else twin_link(edition, page, page, places, chip)
-    twin = twin_ed + ('' if 'heading' in page else vi_link(edition, page['texts'][0]['unit']))
+    twin = twin_ed + ('' if 'heading' in page else vi_link(edition, page, page['texts'][0]['unit']))
     names, nikaya = page.get('heading') or part_name(page), NIKAYAS[page['key']]['name']
     main = ('<main id="main"><article class="read pr"%s data-script-code="pi-%s"><p class="kick ui">%s</p><h1 lang="pi-Latn">%s</h1><p class="nt" lang="pi-%s" hidden></p>'
             '%s%s%s%s%s%s%s\n%s\n%s%s<aside class="note srcn"><p>%s</p></aside></article></main>') % (
