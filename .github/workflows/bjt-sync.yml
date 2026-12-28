@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
   pull-requests: write
+# Hai lượt không chạy cùng lúc, để lượt sau thấy được nhánh của lượt trước.
+concurrency:
+  group: bjt-sync
+  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -82,7 +86,15 @@ jobs:
           PALI: ${{ steps.pali.outputs.changed }}
         run: |
           set -euo pipefail
-          B="bjt-sync/$(date -u +%Y-%m-%d)"
+          DAY="bjt-sync/$(date -u +%Y-%m-%d)"
+          SOURCE="$(git -C /tmp/tipitaka.lk rev-parse --short HEAD)"
+          PRS="$(gh pr list --head "$DAY" --state all --json number --jq length)"
+          # Trong ngày đã có lượt khác: cùng bản nguồn thì dừng êm, khác bản nguồn thì mở nhánh riêng.
+          B="$(python3 -I tools/bjt_sync_branch.py "$DAY" "$SOURCE" "$PRS" "$GITHUB_RUN_NUMBER")"
+          if [ -z "$B" ]; then
+            echo "Nhánh $DAY đã có cùng bản nguồn $SOURCE và đã có PR. Không cần làm gì thêm." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           git config user.name "DhammaWare"
           git config user.email "dev@dhammaware.org"
           git checkout -b "$B"
@@ -97,7 +109,7 @@ jobs:
             echo "Nguồn đã đổi nhưng chưa nạp lại được phần nào. Xem nhật ký bước Nạp lại phần /pali/."
             exit 1
           fi
-          git commit -m "[CF-Pages-Skip] Đồng bộ bản gốc BJT từ pathnirvana/tipitaka.lk ($(git -C /tmp/tipitaka.lk rev-parse --short HEAD))" -m "Tài-khoản: tk1"
+          git commit -m "[CF-Pages-Skip] Đồng bộ bản gốc BJT từ pathnirvana/tipitaka.lk ($SOURCE)" -m "Tài-khoản: tk1"
           git push origin "$B"
           {
             echo "Bản gốc BJT có tệp đổi so với lần kéo trước (điều kiện 1 của Path Nirvana)."
@@ -126,6 +138,18 @@ jobs:
               fi
               echo
               sed 's/^/    /' /tmp/pali.txt
+              # Trang Luật tập 4 đến 9 đọc thẳng data/pali/bjt, workflow này không dựng lại được: nhắc người rà chạy tay.
+              if grep -Eq 'vp-(mv|cv|pv)' /tmp/pali-changed.txt; then
+                echo
+                echo '**Có tệp Luật tập 4 đến 9 (vp-mv, vp-cv, vp-pv) đổi.** Trước khi gộp, chạy tay trên nhánh này, đúng thứ tự:'
+                echo
+                echo '    python3 -I tools/bjt_align_volumes.py refresh'
+                echo '    python3 -I tools/tamtang_build_page.py volumes'
+                echo '    python3 -I tools/pali_build_pages.py'
+                echo '    python3 -I tools/search_index.py'
+                echo
+                echo 'Rồi kiểm: `python3 -I tools/bjt_align_volumes.py check` và `python3 -I tools/test_tamtang_volume_pages.py`. Lệnh đầu dừng thì rà tay, chưa gộp.'
+              fi
             fi
             echo
             echo "Workflow này không tự gộp."

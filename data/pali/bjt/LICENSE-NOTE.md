@@ -22,7 +22,7 @@ Thư đồng ý của Path Nirvana và mọi điều kiện: `data/bjt/LICENSE-N
 `bjt-sync.yml` chạy mỗi thứ Hai 04:17 giờ Việt Nam, theo dõi đúng các tệp trong `SCOPE.txt`. Chữ Pāli của nguồn đổi thì mở PR nháp, không tự gộp. Nạp thêm tệp thì thêm tên vào `SCOPE.txt`, bjt-sync theo dõi ngay.
 
 ## Trước khi mở công khai
-Việc báo trước cho Path Nirvana, theo lời hứa ngày 20/12/2026, đã xong ngày 24/12/2026: họ hồi âm lúc 21:24, cho tiến hành và không cần báo thêm; các bộ sau không phải gửi thư báo nữa (nguyên văn ở Nhật ký nạp của `data/bjt/LICENSE-NOTE.md`). Các điều kiện ngày 20/12/2026 vẫn giữ đủ. Trang chỉ lên sau khi trang Chính sách mới có hiệu lực.
+Việc báo trước cho Path Nirvana, theo lời hứa ngày 20/12/2026, đã xong ngày 24/12/2026: họ hồi âm lúc 21:24, cho tiến hành và không cần báo thêm; các bộ sau không phải gửi thư báo nữa (tóm tắt ở Nhật ký nạp của `data/bjt/LICENSE-NOTE.md`). Các điều kiện ngày 20/12/2026 vẫn giữ đủ. Trang chỉ lên sau khi trang Chính sách mới có hiệu lực.
 
 ## Nhật ký nạp
 | Ngày | Phần | Số tệp | Trang sách | Mục | Chú thích | Kèm chữ gốc |
