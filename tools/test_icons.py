@@ -4,7 +4,7 @@ SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 pages = glob.glob(os.path.join(SITE, '**/*.html'), recursive=True)
 for p in pages:
     h = open(p, encoding='utf-8').read().split('</head>')[0]
-    suffix = '-en' if os.path.relpath(p, SITE).startswith('en' + os.sep) else ''   # trang tiếng Anh dùng ảnh bản Pāli
+    suffix = '-en' if os.path.relpath(p, SITE).split(os.sep)[0] in ('en', 'zh-hant', 'zh-hans') else ''   # trang tiếng Anh và tiếng Hoa dùng ảnh bản Pāli (chưa có ảnh chữ Hoa)
     for need in ('href="/favicon.ico?v=1"', 'href="/assets/favicon.svg?v=1"', 'href="/apple-touch-icon%s.png?v=1"' % suffix, '/assets/og-image%s.png?v=1' % suffix):
         assert h.count(need) == 1, (p, need)
 
