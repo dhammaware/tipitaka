@@ -180,7 +180,8 @@ for lang in ('vi', 'en'):
     # Bản dịch Tạng Luật đã đủ 9 tập; hai chương kể kết tập phải có liên kết ngay trong bảng
     row = re.search(r'<tr><th scope="row"><a href="[^"]*vinaya/index\.html"[^>]*>.*?</tr>', read(lang + '/councils.html'), re.S)[0]
     assert '1–9' in text(row) and all('vinaya/%s.html"' % page in row for page in ('cv-11', 'cv-12-1')), ('bảng ấn bản thiếu hai chương kết tập', lang)
-assert scope['ms'] == {'sutta': ['Trường Bộ', 'Trung Bộ', 'Tương Ưng Bộ', 'Tăng Chi Bộ', 'Tiểu Bộ']}, scope['ms']
+assert scope['ms']['sutta'] == ['Trường Bộ', 'Trung Bộ', 'Tương Ưng Bộ', 'Tăng Chi Bộ', 'Tiểu Bộ'] and set(scope['ms']) == {'vinaya', 'sutta'}, scope['ms']
+assert scope['ms']['vinaya'] == ['Mahāvibhaṅga', 'Bhikkhunivibhaṅga', 'Mahāvagga', 'Cūḷavagga', 'Parivāra', 'Dvemātikāpāḷi'], scope['ms']['vinaya']
 
 # Lối vào đã mở theo lời duyệt 27/12/2026: đúng Trang chủ, mục lục hai ấn bản Pāli và trang Chính sách; không trang nào khác
 ENTRIES = {os.path.join(*p.split('/')) for p in ('vi/index.html', 'en/index.html', 'pali/bjt/index.html', 'pali/ms/index.html', 'vi/privacy.html', 'en/privacy.html')}

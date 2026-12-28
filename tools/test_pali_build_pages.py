@@ -109,7 +109,7 @@ for ed, rows in items.items():
             assert [t['unit'] for t in p['texts']] == p['units']
             continue
         assert [P.unit_of(ed, p['key'], t['number']) for t in p['texts']] == p['units']
-assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 293, 256, 550, 0, 0]}
+assert {ed: [sum(p['key'] == key for p in rows) for key in P.NIKAYAS] for ed, rows in items.items()} == {'bjt': [34, 131, 254, 206, 427, 163, 361], 'ms': [35, 149, 293, 256, 550, 160, 0]}
 assert [p['title'] for p in items['bjt']][:3] == ['Brahmajālasutta', 'Sāmaññaphalasutta', 'Ambaṭṭhasutta']
 
 # 2. BJT: ghép mọi trang lại ra đúng từng mục và từng chú thích của dữ liệu; dựng ngược từng mẩu chữ ra đúng chữ Sinhala
@@ -148,7 +148,7 @@ for cell, e in zip(cells, want):
     assert re.sub(r'\s', '', ''.join(again)) == re.sub(r'\s', '', P.plain(original)), e['text'][:80]
 
 # 3. Mahāsaṅgīti: ghép lại ra đúng mọi câu, đúng thứ tự
-got = squeeze(' '.join(squeeze(''.join(c['parts'])) for p in items['ms'] for c in parsed['ms/sutta/%s.html' % p['id']].cells))
+got = squeeze(' '.join(squeeze(''.join(c['parts'])) for p in items['ms'] for c in parsed['ms/%s/%s.html' % (P.pitaka_of(p['key']), p['id'])].cells))
 full = ''.join(t for key in P.keys_of('ms') for u in P.ms_order(key) for t in P.load_ms(u).values())
 assert re.sub(r'\s', '', got) == re.sub(r'\s', '', full)
 assert not set(re.split(r'[\s—]+', got)) - set(re.split(r'[\s—]+', full)), 'có chỗ dính chữ'
@@ -418,7 +418,7 @@ for name, page in parsed.items():
     assert '<meta name="robots" content="noindex, nofollow">' in page.raw and page.raw.count('<h1') == 1, name
     # Puggalakathā là một bài liền mạch, Sư chốt 25/12/2026 giữ một trang
     # mục lục BJT liệt kê đủ Tam Tạng, 8.355 bài (nén còn khoảng 27 KB khi tải)
-    assert len(page.raw.encode('utf-8')) <= {'bjt/abhidhamma/ap-kvu-1-1.html': 270, 'bjt/index.html': 280}.get(name, 250) * 1024, ('trang quá mức cho phép', name)
+    assert len(page.raw.encode('utf-8')) <= {'bjt/abhidhamma/ap-kvu-1-1.html': 270, 'bjt/index.html': 280, 'ms/index.html': 280}.get(name, 250) * 1024, ('trang quá mức cho phép', name)
     assert page.raw.count('class="lv"') == page.raw.count('class="le"'), name
     text = re.sub(r' data-native="[^"]*"', '', page.raw)
     signs = re.findall(r'<span class="stray" lang="pi-Sinh">(.)</span>([^<]*)<span class="stray ui"><button', text)
