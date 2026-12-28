@@ -1,8 +1,8 @@
 /* Tìm trong nội dung bài: tệp này và chỉ mục (vi/<tạng>/search.json, pali/<ấn bản>/search/<bộ>.json) chỉ tải khi người đọc bấm nút của phần ấy. Chữ gõ không rời trình duyệt. */
 (function () {
-  var vi = document.documentElement.lang !== 'en', base = document.currentScript.src.replace(/assets\/[^/]*$/, '');
-  var T = vi ? { head: 'Trong nội dung bài', langs: ['Tất cả', 'Việt', 'Pāli'], filter: 'Chọn lớp chữ', layer: { vi: 'Việt', bjt: 'Pāli · BJT', ms: 'Pāli · Mahāsaṅgīti' }, none: function (q, many, p) { return 'Không thấy đúng ' + (many ? 'cụm' : 'chữ') + ' “' + q + '” trong các sách ' + p + ' đang có.'; }, count: function (p, t) { return p + ' đoạn trong ' + t + ' bài'; }, tier: ['', 'Chỉ khớp khi bỏ dấu', 'Có đủ các từ, không liền nhau', 'Khớp một phần của từ'], again: 'Câu này lặp lại trong bài: ', place: function (n) { return 'chỗ ' + n; }, more: function (n) { return 'Thêm ' + n + ' đoạn trong bài này'; }, texts: function (n) { return 'Hiện thêm bài (còn ' + n + ')'; } }
-    : { head: 'Inside the texts', langs: ['All', 'Vietnamese', 'Pāli'], filter: 'Choose the text layer', layer: { vi: 'Vietnamese', bjt: 'Pāli · BJT', ms: 'Pāli · Mahāsaṅgīti' }, none: function (q, many, p) { return 'The exact ' + (many ? 'phrase' : 'word') + ' “' + q + '” was not found in the books available here: ' + p + '.'; }, count: function (p, t) { return p + (p === 1 ? ' passage in ' : ' passages in ') + t + (t === 1 ? ' text' : ' texts'); }, tier: ['', 'Matches only without diacritics', 'All the words, not side by side', 'Matches part of a word'], again: 'Repeated in this text: ', place: function (n) { return 'place ' + n; }, more: function (n) { return n + ' more in this text'; }, texts: function (n) { return n === 1 ? 'Show 1 more text' : 'Show more texts (' + n + ' left)'; } };
+  var vi = tk.code === 'vi', base = document.currentScript.src.replace(/assets\/[^/]*$/, '');
+  // Chữ giao diện ở i18n/<mã>.json, nhóm "search" (mẫu có {tên} do tk.fmt điền)
+  var T = tk.N.search, F = tk.fmt;
   var loaded = {}, loading = {}, PER_TEXT = 2, PER_TIER = 10;
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   // Bỏ dấu từng ký tự để vị trí chữ khớp trùng với nguyên văn
@@ -73,12 +73,12 @@
     function add(sets) {
       sets.forEach(function (same) {
         var box = el('div'), a = link(same[0], 'ft-a'); a.appendChild(el('span', 'ft-l', T.layer[same[0].r.layer])); a.appendChild(same[0].cut); box.appendChild(a);
-        if (same.length > 1) { var p = el('p', 'ft-d', T.again); same.slice(1).forEach(function (h, i) { if (i) p.appendChild(document.createTextNode(', ')); var b = link(h, 'ft-e'); b.textContent = T.place(i + 2); p.appendChild(b); }); box.appendChild(p); }
+        if (same.length > 1) { var p = el('p', 'ft-d', T.again); same.slice(1).forEach(function (h, i) { if (i) p.appendChild(document.createTextNode(', ')); var b = link(h, 'ft-e'); b.textContent = F(T.place, { n: i + 2 }); p.appendChild(b); }); box.appendChild(p); }
         list.appendChild(box);
       });
     }
     add(once.slice(0, PER_TEXT));
-    if (once.length > PER_TEXT) { var m = el('button', 'sv-l', T.more(once.slice(PER_TEXT).reduce(function (n, x) { return n + x.length; }, 0))); m.type = 'button'; m.addEventListener('click', function () { m.remove(); add(once.slice(PER_TEXT)); list.children[PER_TEXT].querySelector('a').focus(); }); s.appendChild(m); }
+    if (once.length > PER_TEXT) { var m = el('button', 'sv-l', F(T.more, { n: once.slice(PER_TEXT).reduce(function (n, x) { return n + x.length; }, 0) })); m.type = 'button'; m.addEventListener('click', function () { m.remove(); add(once.slice(PER_TEXT)); list.children[PER_TEXT].querySelector('a').focus(); }); s.appendChild(m); }
     return s;
   }
   // Vẽ kết quả vào box. pitakas: [{ k: khoá, t: tên }] đã tải; có từ hai phần thì chia theo phần, mỗi phần xếp bậc riêng
@@ -89,11 +89,11 @@
   // Bậc 0 hiện thẳng; các bậc sau chỉ hiện số lượng trên một nút, bấm mới mở
   function tiersOf(box, tiers, byId, tag, q, name) {
     if (typed(q).join('').length < 2) return;
-    if (!tiers[0].length) box.appendChild(el('p', 'rd-note', T.none(q, typed(q).length > 1, name)));
+    if (!tiers[0].length) box.appendChild(el('p', 'rd-note', F(T.none, { q: q, many: typed(q).length > 1, p: name })));
     tiers.forEach(function (hits, i) {
       if (!hits.length) return;
-      var gs = group(hits), sec = el('div', 'ft-t'), cnt = T.count(hits.length, gs.length), shown = 0, body = el('div');
-      function more() { gs.slice(shown, shown += PER_TIER).forEach(function (g) { body.appendChild(textBox(g, byId[g.id], tag)); }); if (gs.length > shown) { var m = el('button', 'sv-l', T.texts(gs.length - shown)); m.type = 'button'; m.addEventListener('click', function () { m.remove(); var at = body.children.length; more(); var a = body.children[at].querySelector('a'); if (a) a.focus(); }); body.appendChild(m); } }
+      var gs = group(hits), sec = el('div', 'ft-t'), cnt = F(T.count, { p: hits.length, t: gs.length }), shown = 0, body = el('div');
+      function more() { gs.slice(shown, shown += PER_TIER).forEach(function (g) { body.appendChild(textBox(g, byId[g.id], tag)); }); if (gs.length > shown) { var m = el('button', 'sv-l', (gs.length - shown === 1 && T.texts_one ? T.texts_one : F(T.texts, { n: gs.length - shown }))); m.type = 'button'; m.addEventListener('click', function () { m.remove(); var at = body.children.length; more(); var a = body.children[at].querySelector('a'); if (a) a.focus(); }); body.appendChild(m); } }
       if (i) {
         var b = el('button', 'ft-n', T.tier[i] + ' · ' + cnt); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); body.hidden = true;
         b.addEventListener('click', function () { body.hidden = !body.hidden; b.setAttribute('aria-expanded', String(!body.hidden)); if (!shown) more(); });

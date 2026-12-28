@@ -5,14 +5,17 @@ var R=document.documentElement,S=["auto","light","dark","oled","dusk","mangostee
 var BASE=CS&&CS.src?CS.src.replace(/tk\.js.*$/,""):"/assets/";
 function J(f){return fetch(BASE+"i18n/"+f+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()})}
 var N={skins:[],sizes:[],fonts:[]},CFG={languages:[]};
-var ready=J("languages").catch(function(){return CFG}).then(function(c){CFG=c;var dl=(R.lang||"").toLowerCase(),m=(c.languages||[]).filter(function(x){return x.hreflang.toLowerCase()===dl})[0],code=m?m.code:c["default"]||"vi";
+var CODE=(R.lang||"").toLowerCase();// mã ngôn ngữ của trang (vi, en, zh-hant, zh-hans...); ngôn ngữ lạ thì lấy mặc định sau khi nạp bảng cấu hình
+// Điền mẫu chữ: {tên} thay bằng giá trị; {tên:số ít|số nhiều} chọn theo giá trị (số bằng 1 thì chọn nhánh đầu, đúng/sai thì sai chọn nhánh đầu)
+function fmt(s,v){return s.replace(/\{(\w+)(?::([^|}]*)\|([^}]*))?\}/g,function(m,k,a,b){var x=v[k];if(a===undefined)return x;return(typeof x==="boolean"?x:x!==1)?b:a})}
+var ready=J("languages").catch(function(){return CFG}).then(function(c){CFG=c;var dl=CODE,m=(c.languages||[]).filter(function(x){return x.hreflang.toLowerCase()===dl})[0],code=m?m.code:c["default"]||"vi";CODE=code;window.tk.code=code;
 return J(code).catch(function(){return null}).then(function(s){if(s&&!s.partial)return s;return J(c.fallback||"en").catch(function(){return{}}).then(function(f){return Object.assign({},f,s||{})})})}).then(function(s){Object.keys(s).forEach(function(k){N[k]=s[k]})});
 function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}function p(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 var sk=g("dw-skin","auto"),zi=+g("dw-zoom","0")||0,fo=g("dw-font","serif");
 function ap(){if(sk==="auto")R.removeAttribute("data-skin");else R.setAttribute("data-skin",sk);R.setAttribute("data-font",fo);document.querySelectorAll("main,footer").forEach(function(e){e.style.zoom=Z[zi]})}
 ap();
 // Cổng cho reader.js (hộp Cài đặt đọc, ô tìm): dùng chung biểu tượng, tên nền và hàm áp dụng
-window.tk={IC:IC,N:N,S:S,ready:ready,cfg:function(){return CFG},set:function(o){if(o.skin!=null)sk=o.skin;if(o.zoom!=null)zi=+o.zoom;if(o.font!=null)fo=o.font;ap()}};
+window.tk={IC:IC,N:N,S:S,ready:ready,fmt:fmt,code:CODE,cfg:function(){return CFG},set:function(o){if(o.skin!=null)sk=o.skin;if(o.zoom!=null)zi=+o.zoom;if(o.font!=null)fo=o.font;ap()}};
 // reader.js dùng tk.N nên chỉ nạp sau khi chữ giao diện về tới
 if(CS&&CS.src&&typeof HTMLDialogElement==="function")ready.then(function(){var rs=document.createElement("script");rs.src=BASE+"reader.js";rs.defer=true;document.head.appendChild(rs)});
 function mk(btn,menu,fill){btn.addEventListener("click",function(e){e.stopPropagation();var o=menu.hidden;document.querySelectorAll(".menu").forEach(function(m){m.hidden=true});menu.hidden=!o;btn.setAttribute("aria-expanded",String(o));if(o)ready.then(fill)})}

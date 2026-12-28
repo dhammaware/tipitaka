@@ -1,10 +1,10 @@
 // Cây thư mục Tam tạng: nạp tree.json tĩnh, gập mở bằng <details>, ô lọc nhanh chạy cục bộ (không gửi chữ gõ đi đâu, không lưu gì).
-(function () {
+// Chạy sau khi chữ giao diện đã nạp (tk.ready)
+tk.ready.then(function () {
   var box = document.getElementById('tree'), btn = document.getElementById('tree-btn'), shell = document.querySelector('.shell');
   if (!box || !shell) return;
-  var vi = document.documentElement.lang !== 'en';
-  var T = vi ? { ph: 'Lọc theo tên', lab: 'Lọc cây thư mục', all: 'Tất cả', none: 'Không có mục khớp', n: ' mục khớp', open: 'Mở cây thư mục', close: 'Đóng cây thư mục', nav: 'Cây thư mục Tam tạng', lang: 'Tiếng Việt', texts: ' bài', textsL: 'Mở danh sách bài của trang này', two: 'Pāli – Việt', pos: 'Vị trí của trang đang đọc', ilab: 'Về ô lọc và hai nút bên cạnh', cl: 'Thu gọn tất cả', ex: 'Mở rộng tất cả', tip: 'Gõ một phần tên bài hoặc chương để lọc cây; có dấu hay không dấu đều được, nhiều từ thì mục phải có đủ các từ. Thư mục có bài khớp tự mở; xoá chữ thì cây thu gọn lại. Hai nút bên cạnh thu gọn về tên các bộ hoặc mở rộng mọi thư mục; không đổi trang đang đọc.' }
-              : { ph: 'Filter by name', lab: 'Filter the tree', all: 'All', none: 'No match', n: ' matches', open: 'Open the tree', close: 'Close the tree', nav: 'Tipiṭaka tree', lang: 'Vietnamese', texts: ' texts', textsL: 'Open the list of texts on this page', pos: 'Where this page sits', ilab: 'About the filter and the two buttons beside it', cl: 'Collapse all', ex: 'Expand all', tip: 'Type part of a book or chapter name to filter the tree; with or without diacritics; with several words, an entry must have all of them. Folders with a match open by themselves; clearing the box folds the tree again. The two buttons beside it fold the tree back to the book names or expand every folder; they do not change the page you are reading.' };
+  // Chữ giao diện ở i18n/<mã>.json, nhóm "tree"; vi chỉ là cờ cho phần đường dẫn và tên mục (trang đang đọc bằng tiếng Việt)
+  var vi = tk.code === 'vi', T = tk.N.tree;
   // Bỏ dấu để lọc "pārājika" bằng "parajika"; cùng quy tắc foldKey của website (ṃ ṁ về m, đ về d).
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   var here = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
@@ -13,7 +13,7 @@
   var items = [], root = new URL(own || '../vi/', new URL(shell.getAttribute('data-tree'), location.href)).href;
   function build(nodes, ul, depth, dir) {   // dir: thư mục của Tạng, lấy theo khoá k ở tầng trên cùng
     nodes.forEach(function (n) {
-      if (!vi && n.e) n.t = n.e;
+      if (!vi && n.e) n.t = T.names[n.e] || n.e;
       if (depth === 0) dir = root + (n.k || 'vinaya') + '/';
       var li = document.createElement('li'); if (depth === 0) { li.className = 't0'; if (n.k) li.setAttribute('data-k', n.k); }
       var rec = { li: li, key: fold((n.g ? n.g + ' ' : '') + n.t), t: n.t, depth: depth };
@@ -137,4 +137,4 @@
   var tree = fetch(shell.getAttribute('data-tree'), { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
   if (!own) window.tkTree = tree;
   tree.then(init).catch(function () { if (btn) btn.hidden = true; });
-})();
+});
