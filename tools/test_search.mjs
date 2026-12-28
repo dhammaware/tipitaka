@@ -3,6 +3,8 @@ import assert from 'node:assert';
 import { readFileSync } from 'node:fs';
 
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+// tk.js (giao diện chung) không chạy được ngoài trình duyệt: lấy riêng hàm điền mẫu chữ fmt, chữ giao diện đọc từ i18n/<mã>.json
+const fmt = new Function('return ' + /function fmt\(s,v\)\{.*\}\n/.exec(read('site/assets/tk.js'))[0].replace(/^function fmt/, 'function'))();
 const code = read('site/assets/search.js'), main = JSON.parse(read('site/vi/vinaya/search.json'));
 // chỉ mục Tạng Luật từ 26/12/2026 chia thành tệp con: gộp lại theo thứ tự tệp chính liệt kê
 const vinayaParts = main.parts || [], index = { texts: Object.assign({}, ...(main.parts ? vinayaParts.map(n => JSON.parse(read('site/vi/vinaya/' + n))) : [main]).map(d => d.texts)) };
@@ -10,7 +12,8 @@ const calls = [];
 async function load(lang) {
   const window = {}, document = { documentElement: { lang }, currentScript: { src: 'http://x/assets/search.js' } };
   const fetch = async url => { calls.push(url); return { ok: true, json: async () => JSON.parse(read('site/' + url.slice(9))) }; };
-  new Function('window', 'document', 'fetch', code)(window, document, fetch);
+  const tk = { code: lang, N: { search: JSON.parse(read('site/assets/i18n/' + lang + '.json')).search }, fmt };
+  new Function('window', 'document', 'fetch', 'tk', code)(window, document, fetch, tk);
   await window.tkSearch.load('vinaya');
   const { T, search } = window.tkSearch;
   return { T, load: window.tkSearch.load, search: (q, lang, pitaka = 'vinaya') => search(q, lang, pitaka) };
@@ -51,14 +54,18 @@ for (const q of ['', ' ', 'a', '(', '[*', '\\', '“']) assert.equal(hits(q).len
 assert(hits('bố (thí').length);
 
 // 6. số ít và số nhiều tiếng Anh; hai ngôn ngữ đủ khoá như nhau
-assert.equal(E.T.count(1, 1), '1 passage in 1 text');
-assert.equal(E.T.count(2, 1), '2 passages in 1 text');
-assert.equal(E.T.count(3, 2), '3 passages in 2 texts');
-assert.equal(E.T.more(1), '1 more in this text');
-assert.equal(E.T.more(12), '12 more in this text');
-assert.equal(E.T.texts(1), 'Show 1 more text');
-assert.equal(E.T.texts(34), 'Show more texts (34 left)');
-assert.deepEqual(Object.keys(S.T), Object.keys(E.T));
+assert.equal(fmt(E.T.count, { p: 1, t: 1 }), '1 passage in 1 text');
+assert.equal(fmt(E.T.count, { p: 2, t: 1 }), '2 passages in 1 text');
+assert.equal(fmt(E.T.count, { p: 3, t: 2 }), '3 passages in 2 texts');
+assert.equal(fmt(E.T.more, { n: 1 }), '1 more in this text');
+assert.equal(fmt(E.T.more, { n: 12 }), '12 more in this text');
+assert.equal(E.T.texts_one, 'Show 1 more text');
+assert.equal(fmt(E.T.texts, { n: 34 }), 'Show more texts (34 left)');
+assert.equal(fmt(E.T.none, { q: 'x', many: false, p: 'A' }), 'The exact word “x” was not found in the books available here: A.');
+assert.equal(fmt(E.T.none, { q: 'x y', many: true, p: 'A' }), 'The exact phrase “x y” was not found in the books available here: A.');
+assert.equal(fmt(S.T.none, { q: 'x', many: false, p: 'A' }), 'Không thấy đúng chữ “x” trong các sách A đang có.');
+const keysOf = T => Object.keys(T).filter(k => !k.endsWith('_one'));
+assert.deepEqual(keysOf(S.T), keysOf(E.T));
 
 // 7. chỉ tải đúng tệp chỉ mục, không kèm chữ gõ; không dùng cú pháp mà Safari cũ không hiểu
 const vinayaCalls = ['search.json', ...vinayaParts].map(n => 'http://x/vi/vinaya/' + n);
@@ -72,9 +79,11 @@ assert.deepEqual(calls.slice(2 * vinayaCalls.length), ['http://x/vi/sutta/search
 assert(S.search('tỳ khưu', '', 'sutta').flat().every(h => h.r.pk === 'sutta') && hits('tỳ khưu').every(h => h.r.pk === 'vinaya'));
 const kinds = Object.keys(JSON.parse(read('site/assets/search-index.json')).mb);
 assert(kinds.includes('vinaya') && kinds.every(k => /^(?:vinaya|sutta|abhidhamma|(?:bjt|ms)\/[a-z]+)$/.test(k)));
-// mọi phần trong tệp kê đều có tên trên nút, đủ hai thứ tiếng; không bày bộ chưa có
-const reader = read('site/assets/reader.js'), names = ['pitaka', 'nikaya'].map(n => [...reader.matchAll(new RegExp(`\\b${n}: (\\{[^}]*\\})`, 'g'))].map(m => new Function('return ' + m[1])()));
-assert(names.every(n => n.length === 2));
+// mọi phần trong tệp kê đều có tên trên nút, đủ mọi ngôn ngữ đang mở (tên ở i18n/<mã>.json, nhóm reader); không bày bộ chưa có
+const reader = read('site/assets/reader.js');
+const liveLangs = JSON.parse(read('site/assets/i18n/languages.json')).languages.filter(l => l.live).map(l => l.code);
+const names = ['pitaka', 'nikaya'].map(n => liveLangs.map(c => JSON.parse(read('site/assets/i18n/' + c + '.json')).reader[n]));
+assert(names.every(n => n.length === liveLangs.length));
 for (const k of kinds) { const [a, b] = k.split('/'); assert(names[0].every(t => t[a]) && (!b || names[1].every(t => t[b])), k); }
 // 7c. hai ấn bản Pāli: mỗi bộ một chỉ mục ở /pali/<ấn bản>/search/, mã bài có tên ấn bản đứng trước, lớp chữ đúng ấn bản
 for (const [k, id] of [['bjt', 'bjt/dn-2-3'], ['ms', 'ms/dn16']]) {

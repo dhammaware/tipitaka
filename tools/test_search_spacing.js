@@ -2,6 +2,8 @@
 const path = require('path');
 global.document = { documentElement: { lang: 'vi' }, currentScript: { src: 'http://x/assets/search.js' } };
 global.window = {};
+// Chữ giao diện của search.js nằm ở i18n/vi.json (nhóm search); tk.js không chạy được ngoài trình duyệt nên chỉ giả lập phần cần dùng
+global.tk = { code: 'vi', N: { search: require('../site/assets/i18n/vi.json').search }, fmt: (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => v[k]) };
 const rows = [[1, 'bjt', 'cattāro satipaṭṭhānā bhāvetabbā'], [2, 'bjt', 'sati ca sampajaññañca'], [3, 'vi', 'sati patthana trong lời Việt']];
 global.fetch = () => Promise.resolve({ ok: true, json: () => Promise.resolve({ texts: { 'bjt/x': rows } }) });
 require(path.join(__dirname, '..', 'site', 'assets', 'search.js'));
