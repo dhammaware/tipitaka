@@ -631,7 +631,11 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 
 /* Chữ không dùng khoảng trắng giữa từ và có dấu chồng tầng (tiếng Hoa, tiếng Thái, tiếng Miến): giãn dòng thoáng, ngắt dòng gọn. Dùng phông của máy theo đúng thuộc tính lang; không tải phông chữ nào. */
 :lang(zh-Hant),:lang(zh-Hans){line-height:1.8;line-break:strict;word-break:normal;overflow-wrap:anywhere}
-:lang(th),:lang(my){line-height:1.95;line-break:strict;word-break:normal;overflow-wrap:anywhere}
+:lang(th),:lang(my){line-height:1.95;line-break:strict;word-break:normal;overflow-wrap:break-word}
+/* Chữ Thái nghiêng giả khó đọc; khi tắt JavaScript, hàng liên kết ngôn ngữ xuống dòng thay vì tràn ngang */
+html:lang(th) ::placeholder{font-style:normal}
+.mt-note{margin:0 0 8px;font-size:14px;color:var(--muted)}.mt-note a{color:inherit}
+.langs{flex-wrap:wrap}
 html:lang(zh-Hant) body{font-family:"Source Serif 4",Georgia,"PingFang TC","Microsoft JhengHei","Noto Serif CJK TC","Noto Sans CJK TC",serif}
 html:lang(zh-Hans) body{font-family:"Source Serif 4",Georgia,"PingFang SC","Microsoft YaHei","Noto Serif CJK SC","Noto Sans CJK SC",serif}
 html:lang(th) body{font-family:"Source Serif 4",Georgia,"Thonburi","Leelawadee UI","Noto Sans Thai",Tahoma,serif}

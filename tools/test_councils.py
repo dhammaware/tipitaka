@@ -185,7 +185,10 @@ assert scope['ms']['abhidhamma'] == ['Dhammasaṅgaṇī', 'Vibhaṅga', 'Dhātu
 assert scope['ms']['vinaya'] == ['Mahāvibhaṅga', 'Bhikkhunivibhaṅga', 'Mahāvagga', 'Cūḷavagga', 'Parivāra', 'Dvemātikāpāḷi'], scope['ms']['vinaya']
 
 # Lối vào đã mở theo lời duyệt 27/12/2026: đúng Trang chủ, mục lục hai ấn bản Pāli và trang Chính sách; không trang nào khác
-ENTRIES = {os.path.join(*p.split('/')) for p in ('vi/index.html', 'en/index.html', 'pali/bjt/index.html', 'pali/ms/index.html', 'vi/privacy.html', 'en/privacy.html', 'zh-hant/index.html', 'zh-hant/privacy.html', 'zh-hans/index.html', 'zh-hans/privacy.html')}
+# trang chủ và trang Chính sách của mỗi ngôn ngữ đang mở (languages.json), cùng hai mục lục Pāli
+with open(os.path.join(SITE, 'assets', 'i18n', 'languages.json'), encoding='utf-8') as f:
+    CODES = [l['code'] for l in json.load(f)['languages'] if l['live']]
+ENTRIES = {os.path.join(*p.split('/')) for p in ['pali/bjt/index.html', 'pali/ms/index.html'] + ['%s/%s' % (c, n) for c in CODES for n in ('index.html', 'privacy.html')]}
 linked = set()
 for folder, _, names in os.walk(SITE):
     for name in names:

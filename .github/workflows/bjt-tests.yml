@@ -133,7 +133,7 @@ jobs:
         run: python3 -I tools/test_asset_cache.py
       - name: Kiểm bảng ngôn ngữ giao diện và tệp chữ theo ngôn ngữ
         run: python3 -I tools/test_languages.py
-      - name: Kiểm trang tiếng Hoa (bảng dịch đủ, Giản thể khớp Phồn thể, thuật ngữ chung)
+      - name: Kiểm trang các ngôn ngữ dịch (cấu trúc, Giản thể khớp Phồn thể, thuật ngữ chung; câu chưa dịch chỉ nhắc)
         run: |
           pip install opencc-python-reimplemented
           python3 -I tools/test_zh_pages.py

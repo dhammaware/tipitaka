@@ -8,8 +8,10 @@ var N={skins:[],sizes:[],fonts:[]},CFG={languages:[]};
 var CODE=(R.lang||"").toLowerCase();// mã ngôn ngữ của trang (vi, en, zh-hant, zh-hans...); ngôn ngữ lạ thì lấy mặc định sau khi nạp bảng cấu hình
 // Điền mẫu chữ: {tên} thay bằng giá trị; {tên:số ít|số nhiều} chọn theo giá trị (số bằng 1 thì chọn nhánh đầu, đúng/sai thì sai chọn nhánh đầu)
 function fmt(s,v){return s.replace(/\{(\w+)(?::([^|}]*)\|([^}]*))?\}/g,function(m,k,a,b){var x=v[k];if(a===undefined)return x;return(typeof x==="boolean"?x:x!==1)?b:a})}
+// Ngôn ngữ dịch: câu mới chưa có thì tạm lấy câu dự phòng (tiếng Anh). Bảng names và nhánh số ít (_one) không bù, vì thiếu là chủ ý.
+function merge(f,s){var o={},k;for(k in f)if(!/_one$/.test(k))o[k]=f[k];for(k in s)o[k]=k!=="names"&&f[k]&&s[k]&&typeof s[k]==="object"&&!Array.isArray(s[k])?merge(f[k],s[k]):s[k];return o}
 var ready=J("languages").catch(function(){return CFG}).then(function(c){CFG=c;var dl=CODE,m=(c.languages||[]).filter(function(x){return x.hreflang.toLowerCase()===dl})[0],code=m?m.code:c["default"]||"vi";CODE=code;window.tk.code=code;
-return J(code).catch(function(){return null}).then(function(s){if(s&&!s.partial)return s;return J(c.fallback||"en").catch(function(){return{}}).then(function(f){return Object.assign({},f,s||{})})})}).then(function(s){Object.keys(s).forEach(function(k){N[k]=s[k]})});
+var fb=c.fallback||"en";return J(code).catch(function(){return null}).then(function(s){if(s&&!s.partial&&(code===c["default"]||code===fb))return s;return J(fb).catch(function(){return{}}).then(function(f){return merge(f,s||{})})})}).then(function(s){Object.keys(s).forEach(function(k){N[k]=s[k]})});
 function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}function p(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 var sk=g("dw-skin","auto"),zi=+g("dw-zoom","0")||0,fo=g("dw-font","serif");
 function ap(){if(sk==="auto")R.removeAttribute("data-skin");else R.setAttribute("data-skin",sk);R.setAttribute("data-font",fo);document.querySelectorAll("main,footer").forEach(function(e){e.style.zoom=Z[zi]})}
