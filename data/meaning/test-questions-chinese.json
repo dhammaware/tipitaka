@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "description": "20 câu hỏi ý nghĩa bằng tiếng Hoa (Phồn thể và Giản thể). verses là kệ Pháp Cú, suttas là bài Trung Bộ kỳ vọng (trúng một là đạt); vi là nghĩa câu hỏi. Bản thảo, chờ duyệt, chữ Hoa chưa có người đọc tiếng Hoa rà.",
+ "scopes": {
+  "dhp": "Pháp Cú trả lời được"
+ },
+ "groups": {
+  "hant": "Phồn thể",
+  "hans": "Giản thể"
+ },
+ "questions": [
+  {"id": "hant-01", "group": "hant", "scope": "dhp", "question": "怎樣才能不再生氣？", "vi": "Làm sao hết nóng giận?", "verses": [221, 222, 223, 231], "suttas": ["mn21"]},
+  {"id": "hant-02", "group": "hant", "scope": "dhp", "question": "被別人辱罵時，該怎麼辦？", "vi": "Bị người khác chửi mắng thì nên làm gì?", "verses": [3, 4, 5, 6, 81, 227, 399], "suttas": ["mn21", "mn145"]},
+  {"id": "hant-03", "group": "hant", "scope": "dhp", "question": "心一直胡思亂想，靜不下來", "vi": "Tâm cứ suy nghĩ lung tung, không yên được", "verses": [33, 34, 35, 36, 37], "suttas": ["mn20", "mn19"]},
+  {"id": "hant-04", "group": "hant", "scope": "dhp", "question": "打坐時怎麼觀察呼吸？", "vi": "Ngồi thiền theo dõi hơi thở thế nào?", "verses": [276, 372, 374], "suttas": ["mn118", "mn62"]},
+  {"id": "hant-05", "group": "hant", "scope": "dhp", "question": "親人過世了，我非常悲傷", "vi": "Người thân mất, tôi đau buồn quá", "verses": [212, 213, 287, 288], "suttas": ["mn87"]},
+  {"id": "hant-06", "group": "hant", "scope": "dhp", "question": "我很怕死", "vi": "Tôi sợ chết", "verses": [21, 128, 129, 287], "suttas": ["mn130", "mn131"]},
+  {"id": "hant-07", "group": "hant", "scope": "dhp", "question": "人死後會去哪裡？", "vi": "Chết rồi đi về đâu?", "verses": [17, 18, 126, 306], "suttas": ["mn135", "mn136"]},
+  {"id": "hant-08", "group": "hant", "scope": "dhp", "question": "壞人為什麼還能過得很好？", "vi": "Người ác sao vẫn sống sung sướng?", "verses": [69, 119, 120], "suttas": ["mn136"]},
+  {"id": "hant-09", "group": "hant", "scope": "dhp", "question": "怎樣選擇值得跟隨的老師？", "vi": "Làm sao chọn thầy để theo học?", "verses": [76, 208], "suttas": ["mn47", "mn95"]},
+  {"id": "hant-10", "group": "hant", "scope": "dhp", "question": "說謊有什麼害處？", "vi": "Nói dối có hại gì?", "verses": [176, 306], "suttas": ["mn61"]},
+  {"id": "hant-11", "group": "hant", "scope": "dhp", "question": "喝酒上癮要怎麼戒掉？", "vi": "Uống rượu, nghiện ngập thì bỏ thế nào?", "verses": [246, 247]},
+  {"id": "hant-12", "group": "hant", "scope": "dhp", "question": "我很懶惰，不想努力", "vi": "Lười biếng, không muốn cố gắng", "verses": [7, 112, 280, 325], "suttas": ["mn16"]},
+  {"id": "hant-13", "group": "hant", "scope": "dhp", "question": "總是貪戀欲樂，怎麼放下？", "vi": "Cứ ham muốn dục lạc, làm sao buông?", "verses": [186, 187, 215, 216, 335], "suttas": ["mn13", "mn14", "mn54", "mn75"]},
+  {"id": "hant-14", "group": "hant", "scope": "dhp", "question": "修行時老是打瞌睡", "vi": "Hay buồn ngủ lúc tu tập", "verses": [325, 280]},
+  {"id": "hant-15", "group": "hant", "scope": "dhp", "question": "人生很苦，怎樣才能離苦？", "vi": "Cuộc đời này khổ, làm sao thoát khổ?", "verses": [277, 278, 279, 190, 191, 192], "suttas": ["mn141", "mn9"]},
+  {"id": "hant-16", "group": "hant", "scope": "dhp", "question": "一切無常，沒有一個「我」", "vi": "Vạn vật vô thường, không có cái tôi", "verses": [277, 279], "suttas": ["mn22", "mn35", "mn109"]},
+  {"id": "hant-17", "group": "hant", "scope": "dhp", "question": "看到別人比我好就嫉妒", "vi": "Ganh tị khi người khác hơn mình", "verses": [365, 262], "suttas": ["mn135"]},
+  {"id": "hant-18", "group": "hant", "scope": "dhp", "question": "怎樣和睦相處，不爭吵？", "vi": "Làm sao sống hòa thuận, không cãi nhau?", "verses": [5, 6, 133], "suttas": ["mn48", "mn128", "mn104"]},
+  {"id": "hant-19", "group": "hant", "scope": "dhp", "question": "做過壞事的人還能改過自新嗎？", "vi": "Kẻ từng làm ác có sửa đổi được không?", "verses": [172, 173], "suttas": ["mn86"]},
+  {"id": "hant-20", "group": "hant", "scope": "dhp", "question": "一個人住在森林裡覺得害怕", "vi": "Ở một mình trong rừng thấy sợ", "verses": [305, 329, 330], "suttas": ["mn4", "mn17"]},
+  {"id": "hans-01", "group": "hans", "scope": "dhp", "question": "怎样才能不再生气？", "vi": "Làm sao hết nóng giận?", "verses": [221, 222, 223, 231], "suttas": ["mn21"]},
+  {"id": "hans-02", "group": "hans", "scope": "dhp", "question": "被别人辱骂时，该怎么办？", "vi": "Bị người khác chửi mắng thì nên làm gì?", "verses": [3, 4, 5, 6, 81, 227, 399], "suttas": ["mn21", "mn145"]},
+  {"id": "hans-03", "group": "hans", "scope": "dhp", "question": "心一直胡思乱想，静不下来", "vi": "Tâm cứ suy nghĩ lung tung, không yên được", "verses": [33, 34, 35, 36, 37], "suttas": ["mn20", "mn19"]},
+  {"id": "hans-04", "group": "hans", "scope": "dhp", "question": "打坐时怎么观察呼吸？", "vi": "Ngồi thiền theo dõi hơi thở thế nào?", "verses": [276, 372, 374], "suttas": ["mn118", "mn62"]},
+  {"id": "hans-05", "group": "hans", "scope": "dhp", "question": "亲人过世了，我非常悲伤", "vi": "Người thân mất, tôi đau buồn quá", "verses": [212, 213, 287, 288], "suttas": ["mn87"]},
+  {"id": "hans-06", "group": "hans", "scope": "dhp", "question": "我很怕死", "vi": "Tôi sợ chết", "verses": [21, 128, 129, 287], "suttas": ["mn130", "mn131"]},
+  {"id": "hans-07", "group": "hans", "scope": "dhp", "question": "人死后会去哪里？", "vi": "Chết rồi đi về đâu?", "verses": [17, 18, 126, 306], "suttas": ["mn135", "mn136"]},
+  {"id": "hans-08", "group": "hans", "scope": "dhp", "question": "坏人为什么还能过得很好？", "vi": "Người ác sao vẫn sống sung sướng?", "verses": [69, 119, 120], "suttas": ["mn136"]},
+  {"id": "hans-09", "group": "hans", "scope": "dhp", "question": "怎样选择值得跟随的老师？", "vi": "Làm sao chọn thầy để theo học?", "verses": [76, 208], "suttas": ["mn47", "mn95"]},
+  {"id": "hans-10", "group": "hans", "scope": "dhp", "question": "说谎有什么害处？", "vi": "Nói dối có hại gì?", "verses": [176, 306], "suttas": ["mn61"]},
+  {"id": "hans-11", "group": "hans", "scope": "dhp", "question": "喝酒上瘾要怎么戒掉？", "vi": "Uống rượu, nghiện ngập thì bỏ thế nào?", "verses": [246, 247]},
+  {"id": "hans-12", "group": "hans", "scope": "dhp", "question": "我很懒惰，不想努力", "vi": "Lười biếng, không muốn cố gắng", "verses": [7, 112, 280, 325], "suttas": ["mn16"]},
+  {"id": "hans-13", "group": "hans", "scope": "dhp", "question": "总是贪恋欲乐，怎么放下？", "vi": "Cứ ham muốn dục lạc, làm sao buông?", "verses": [186, 187, 215, 216, 335], "suttas": ["mn13", "mn14", "mn54", "mn75"]},
+  {"id": "hans-14", "group": "hans", "scope": "dhp", "question": "修行时老是打瞌睡", "vi": "Hay buồn ngủ lúc tu tập", "verses": [325, 280]},
+  {"id": "hans-15", "group": "hans", "scope": "dhp", "question": "人生很苦，怎样才能离苦？", "vi": "Cuộc đời này khổ, làm sao thoát khổ?", "verses": [277, 278, 279, 190, 191, 192], "suttas": ["mn141", "mn9"]},
+  {"id": "hans-16", "group": "hans", "scope": "dhp", "question": "一切无常，没有一个「我」", "vi": "Vạn vật vô thường, không có cái tôi", "verses": [277, 279], "suttas": ["mn22", "mn35", "mn109"]},
+  {"id": "hans-17", "group": "hans", "scope": "dhp", "question": "看到别人比我好就嫉妒", "vi": "Ganh tị khi người khác hơn mình", "verses": [365, 262], "suttas": ["mn135"]},
+  {"id": "hans-18", "group": "hans", "scope": "dhp", "question": "怎样和睦相处，不争吵？", "vi": "Làm sao sống hòa thuận, không cãi nhau?", "verses": [5, 6, 133], "suttas": ["mn48", "mn128", "mn104"]},
+  {"id": "hans-19", "group": "hans", "scope": "dhp", "question": "做过坏事的人还能改过自新吗？", "vi": "Kẻ từng làm ác có sửa đổi được không?", "verses": [172, 173], "suttas": ["mn86"]},
+  {"id": "hans-20", "group": "hans", "scope": "dhp", "question": "一个人住在森林里觉得害怕", "vi": "Ở một mình trong rừng thấy sợ", "verses": [305, 329, 330], "suttas": ["mn4", "mn17"]}
+ ]
+}
