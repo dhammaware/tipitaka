@@ -10,6 +10,8 @@ on:
       - 'site/assets/dhp-meaning.json'
       - 'site/assets/dhp-topics.json'
       - 'data/meaning/mn-sujato.json'
+      - 'site/assets/vinaya-meaning.json'
+      - 'site/assets/vinaya-questions.json'
       - 'worker/corpus.js'
       - 'tools/load_meaning_index.mjs'
       - '.github/workflows/meaning-index.yml'

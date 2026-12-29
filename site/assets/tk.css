@@ -623,6 +623,7 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .mean-list p{margin:6px 0}
 .mean-list a{color:inherit;text-decoration:none}
 .mean-list a:hover,.mean-list a:focus-visible{text-decoration:underline}
+.mean-list .mean-caution{color:var(--muted);font-size:14px;font-style:italic}
 .read .mean-list h2{border:0;margin:0 0 6px;padding:0}
 /* Lối sang bản kia của cùng một bài (Pāli BJT ↔ bản dịch Việt của Tạng Luật): nhãn đứng trước, nút viền mảnh bọc dòng */
 .xlink{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 16px;font:400 14px/1.4 Inter,system-ui,sans-serif;color:var(--muted)}

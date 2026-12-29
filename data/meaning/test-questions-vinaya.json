@@ -1,0 +1,268 @@
+{
+ "version": 1,
+ "description": "Câu thử cho phần Tạng Luật; viết khác lời kho câu hỏi. Bản thảo, chờ duyệt.",
+ "questions": [
+  {
+   "q": "đi ngủ mà bỏ y ở chùa khác qua đêm thì có sao không",
+   "rules": [
+    "bu-np2"
+   ]
+  },
+  {
+   "q": "xa y một đêm có phải xả y không ạ",
+   "rules": [
+    "bu-np2"
+   ]
+  },
+  {
+   "q": "thưa sư, quá giờ ngọ con ăn cơm được không",
+   "rules": [
+    "bu-pc37"
+   ]
+  },
+  {
+   "q": "chiều tối ăn bánh có phạm không",
+   "rules": [
+    "bu-pc37"
+   ]
+  },
+  {
+   "q": "đồ ăn hôm qua còn lại hôm nay dùng được không",
+   "rules": [
+    "bu-pc38"
+   ]
+  },
+  {
+   "q": "sư có được cầm tiền không",
+   "rules": [
+    "bu-np18"
+   ]
+  },
+  {
+   "q": "phật tử cúng tiền thì sư nhận hay không",
+   "rules": [
+    "bu-np18"
+   ]
+  },
+  {
+   "q": "mua hàng bằng tiền có phạm không",
+   "rules": [
+    "bu-np19",
+    "bu-np20"
+   ]
+  },
+  {
+   "q": "uống bia có phạm giới không",
+   "rules": [
+    "bu-pc51"
+   ]
+  },
+  {
+   "q": "lỡ uống chút rượu trong thuốc thì sao",
+   "rules": [
+    "bu-pc51"
+   ]
+  },
+  {
+   "q": "đập muỗi có tội không",
+   "rules": [
+    "bu-pc61"
+   ]
+  },
+  {
+   "q": "giết con gián thì phạm gì",
+   "rules": [
+    "bu-pc61"
+   ]
+  },
+  {
+   "q": "nhổ cỏ trong sân chùa được không",
+   "rules": [
+    "bu-pc11"
+   ]
+  },
+  {
+   "q": "cuốc đất trồng cây có được không",
+   "rules": [
+    "bu-pc10"
+   ]
+  },
+  {
+   "q": "nói láo thì sao",
+   "rules": [
+    "bu-pc1"
+   ]
+  },
+  {
+   "q": "mắng người khác tỳ khưu phạm gì",
+   "rules": [
+    "bu-pc2"
+   ]
+  },
+  {
+   "q": "khoe mình chứng đạo với phật tử",
+   "rules": [
+    "bu-pc8",
+    "bu-pj4"
+   ]
+  },
+  {
+   "q": "nắm tay phụ nữ có phạm không",
+   "rules": [
+    "bu-ss2"
+   ]
+  },
+  {
+   "q": "ở trong phòng kín một mình với cô gái",
+   "rules": [
+    "bu-pc44",
+    "bu-pc45",
+    "bu-ay1"
+   ]
+  },
+  {
+   "q": "ngủ chung nhà với người nữ được không",
+   "rules": [
+    "bu-pc6"
+   ]
+  },
+  {
+   "q": "lấy trộm đồ thì phạm tội gì",
+   "rules": [
+    "bu-pj2"
+   ]
+  },
+  {
+   "q": "giết người có còn là tu sĩ không",
+   "rules": [
+    "bu-pj3"
+   ]
+  },
+  {
+   "q": "được phép có mấy cái bát",
+   "rules": [
+    "bu-np21"
+   ]
+  },
+  {
+   "q": "thuốc như mật ong cất được bao nhiêu ngày",
+   "rules": [
+    "bu-np23"
+   ]
+  },
+  {
+   "q": "y dư được cất mấy hôm",
+   "rules": [
+    "bu-np1"
+   ]
+  },
+  {
+   "q": "nhặt được tiền rơi thì làm thế nào",
+   "rules": [
+    "bu-pc84",
+    "bu-np18"
+   ]
+  },
+  {
+   "q": "đang ăn mà ngậm cơm nói chuyện được không",
+   "rules": [
+    "bu-sk43"
+   ]
+  },
+  {
+   "q": "ăn mà phát ra tiếng nhóp nhép",
+   "rules": [
+    "bu-sk50"
+   ]
+  },
+  {
+   "q": "đứng đi tiểu có lỗi không",
+   "rules": [
+    "bu-sk73"
+   ]
+  },
+  {
+   "q": "tắm mỗi ngày có phạm không",
+   "rules": [
+    "bu-pc57"
+   ]
+  },
+  {
+   "q": "đốt lửa sưởi ấm mùa đông được không",
+   "rules": [
+    "bu-pc56"
+   ]
+  },
+  {
+   "q": "xem quân đội diễu hành được không",
+   "rules": [
+    "bu-pc48"
+   ]
+  },
+  {
+   "q": "đánh sư huynh đệ thì sao",
+   "rules": [
+    "bu-pc74"
+   ]
+  },
+  {
+   "q": "ni ăn tỏi có sao không",
+   "rules": [
+    "bi-pc1"
+   ]
+  },
+  {
+   "q": "ni được ngồi xe không",
+   "rules": [
+    "bi-pc85"
+   ]
+  },
+  {
+   "q": "uống nước lọc không ai dâng được không",
+   "rules": [
+    "bu-pc40"
+   ]
+  },
+  {
+   "q": "thọc lét bạn đồng tu",
+   "rules": [
+    "bu-pc52"
+   ]
+  },
+  {
+   "q": "dùng nước có bọ gậy để rửa hay uống",
+   "rules": [
+    "bu-pc62"
+   ]
+  },
+  {
+   "q": "giấu dép, giấu bát của bạn cho vui",
+   "rules": [
+    "bu-pc60"
+   ]
+  },
+  {
+   "q": "cho tỳ khưu ni cái y được không",
+   "rules": [
+    "bu-pc25"
+   ]
+  }
+ ],
+ "outside": [
+  "giá vàng hôm nay bao nhiêu",
+  "thời tiết ngày mai thế nào",
+  "cách nấu phở ngon",
+  "làm sao để hết mất ngủ",
+  "cha mẹ già nên chăm sóc ra sao",
+  "đội bóng nào vô địch",
+  "cách học tiếng Anh nhanh",
+  "lãi suất ngân hàng",
+  "con giận chồng quá phải làm sao",
+  "niệm hơi thở thế nào cho đúng",
+  "nghiệp là gì",
+  "chết rồi đi đâu",
+  "bố thí có phước gì",
+  "sửa máy giặt không quay",
+  "mua vé máy bay ở đâu rẻ"
+ ]
+}
