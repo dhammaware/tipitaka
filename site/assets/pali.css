@@ -1,8 +1,4 @@
-/* Phông chữ bản địa của trang /pali/: Noto Serif Sinhala và Noto Serif Myanmar, giấy phép SIL OFL 1.1 (fonts/NotoSerif*-OFL.txt). Trình duyệt chỉ tải tệp phông khi trang thật sự hiện chữ ấy. */
-@font-face{font-family:"Noto Serif Sinhala";font-weight:400;font-display:swap;src:url(fonts/NotoSerifSinhala-400.woff2) format("woff2");unicode-range:U+0D80-0DFF,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Sinhala";font-weight:600;font-display:swap;src:url(fonts/NotoSerifSinhala-600.woff2) format("woff2");unicode-range:U+0D80-0DFF,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Myanmar";font-weight:400;font-display:swap;src:url(fonts/NotoSerifMyanmar-400.woff2) format("woff2");unicode-range:U+1000-109F,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Myanmar";font-weight:600;font-display:swap;src:url(fonts/NotoSerifMyanmar-600.woff2) format("woff2");unicode-range:U+1000-109F,U+200C-200D,U+25CC}
+/* Phông chữ bản địa của trang /pali/: Noto Serif Sinhala và Noto Serif Myanmar khai ở fonts.css (dùng chung với giao diện tiếng Sinhala, Miến). */
 /* Một dấu nguyên âm Sinhala lạc chỗ trong nguồn, nằm giữa chữ La-tinh: phông riêng chỉ có các dấu ấy (khoảng 1 KB; thêm dấu thì cắt lại phông, tools/test_stray_font.mjs kiểm), để không kéo cả phông Sinhala khi đang xem chữ La-tinh */
 @font-face{font-family:"TK Sinhala Sign";font-display:swap;src:url(fonts/NotoSerifSinhala-signs.woff2) format("woff2");unicode-range:U+0DCF,U+0DD4,U+0DD9,U+25CC}
 :lang(pi-Sinh){font-family:"Source Serif 4","Noto Serif Sinhala",serif}
