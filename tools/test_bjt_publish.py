@@ -96,11 +96,14 @@ def ms_grams(unit):
     return grams(strip_tags(' '.join(segments))) if segments else set()
 
 
-def leaks(text, text_id, is_page, ms=False):
+def leaks(text, text_id, is_page, ms=False, sinhala_ui=False):
     found = [m for m in MARKERS if is_page and m in text]
-    if SINHALA.search(html.unescape(text)):
+    plain = re.sub(r'<[^>]+>', ' ', html.unescape(text))
+    if SINHALA.search(html.unescape(text)) and not sinhala_ui:
         found.append('chữ Sinhala')
-    hit = grams(re.sub(r'<[^>]+>', ' ', html.unescape(text))) & SOURCE
+    hit = grams(plain) & SOURCE
+    if sinhala_ui:      # giao diện tiếng Sinhala được viết chữ Sinhala, nhưng đổi sang La-tinh thì vẫn không được trùng cụm chữ BJT
+        hit |= grams(T.strip_marks(T.transliterate(plain, strict=False))[0]) & SOURCE
     if hit:
         hit -= own_grams(text_id) | (ms_grams(text_id) if ms else set())
         # trang nhiều bài: kể cả chữ Mahāsaṅgīti của các bài có trong trang, theo đúng mã bài ghi trong trang,
@@ -124,6 +127,8 @@ def index_leaks(root, allowed, pitaka='vinaya'):
 
 
 COUNCILS = [os.path.join('site', lang, 'councils.html') for lang in ('vi', 'en')]
+# tệp chữ của giao diện tiếng Sinhala: liệt kê đích danh, không miễn cả thư mục
+SINHALA_UI = [os.path.join('site', 'si', n + '.html') for n in ('index', 'privacy', 'councils')] + [os.path.join('site', 'assets', 'i18n', n) for n in ('si.json', os.path.join('pali', 'si.json'), 'languages.json')]
 
 
 def scan(root):
@@ -156,7 +161,8 @@ def scan(root):
                 raw = read(path)
                 if os.path.relpath(path, root) in COUNCILS:      # câu trích ngắn đã duyệt; test_councils.py buộc đúng danh sách, phần còn lại của trang vẫn soi
                     raw = re.sub(r'<q lang="pi">[^<]{1,200}</q>', '', raw)
-                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) in (MS_PAGES, MS_PAGES[:-len('sutta')] + 'vinaya', MS_PAGES[:-len('sutta')] + 'abhidhamma'))
+                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) in (MS_PAGES, MS_PAGES[:-len('sutta')] + 'vinaya', MS_PAGES[:-len('sutta')] + 'abhidhamma'),
+                              sinhala_ui=os.path.relpath(path, root) in SINHALA_UI)
             if found:
                 out.append((os.path.relpath(path, root), found))
     return out, count
@@ -177,6 +183,8 @@ line = next(b for b in sample if len(b['latin'].split()) > 8)
 assert not leaks(plain, 'bu-vb-4-1', True)
 assert leaks(plain + '<span class="bjt-part">x</span>', 'bu-vb-4-1', True)
 assert leaks(plain + line['native'], 'bu-vb-4-1', True)
+assert leaks(plain + line['native'], 'bu-vb-4-1', True, sinhala_ui=True)      # tệp giao diện Sinhala vẫn không được chép câu BJT
+assert not leaks('<p>සිංහල</p>', 'si', True, sinhala_ui=True)
 assert leaks(plain + '<p>' + line['latin'] + '</p>', 'bu-vb-4-1', True)
 assert leaks(json.dumps([line['latin']], ensure_ascii=False), 'tree', False)
 # lời Mahāsaṅgīti trùng BJT chỉ được miễn ở đúng trang của bài ấy; nơi khác, dù tệp mang cùng tên, vẫn bị bắt
