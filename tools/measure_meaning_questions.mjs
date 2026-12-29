@@ -2,9 +2,12 @@
 // Đo Tìm theo ý nghĩa bằng bộ câu hỏi đời thường. Chạy:
 //   node tools/measure_meaning_questions.mjs [địa-chỉ-trang]   (mặc định: trang chính)
 //   node tools/measure_meaning_questions.mjs --check           (chỉ kiểm tệp, không gọi mạng)
+// Thêm --file=data/meaning/<tên>.json để đo bộ câu khác (mặc định: bộ đời thường tiếng Việt).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
-const data = JSON.parse(readFileSync(new URL('../data/meaning/test-questions-everyday.json', import.meta.url)));
+const args = process.argv.slice(2);
+const file = args.find((a) => a.startsWith('--file='))?.slice(7) ?? 'data/meaning/test-questions-everyday.json';
+const data = JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url)));
 const ids = new Set();
 for (const q of data.questions) {
   const bad = ids.has(q.id) || !data.groups[q.group] || !data.scopes[q.scope]
@@ -14,12 +17,12 @@ for (const q of data.questions) {
   if (bad) throw new Error(`Câu hỏi sai dạng: ${q.id}`);
   ids.add(q.id);
 }
-if (process.argv.includes('--check')) {
+if (args.includes('--check')) {
   console.log(`ĐẠT: ${ids.size} câu`);
   process.exit(0);
 }
 
-const origin = new URL(process.argv[2] ?? 'https://tipitaka.dhammaware.org').origin;
+const origin = new URL(args.find((a) => !a.startsWith('--')) ?? 'https://tipitaka.dhammaware.org').origin;
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
 
 async function ask(question) {
@@ -59,5 +62,5 @@ for (const r of rows.filter((r) => r.scope !== 'outside' && !r.rank)) {
 }
 const dir = process.env.TIPITAKA_REPORT_DIR ?? 'reports-local';
 mkdirSync(dir, { recursive: true });
-writeFileSync(`${dir}/meaning-questions.md`, lines.join('\n') + '\n');
+writeFileSync(`${dir}/meaning-questions-${file.split('/').pop().replace('.json', '')}.md`, lines.join('\n') + '\n');
 console.log(lines.join('\n'));

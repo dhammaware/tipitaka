@@ -1,11 +1,11 @@
 {
- "_note": "Bảng thuật ngữ dùng chung cho mọi ngôn ngữ (Việt, Anh, Hoa Phồn thể, Thái...). Giản thể do tools/zh_hans_build.py sinh từ cột zh-hant. Tên Tam Tạng tiếng Khmer (gồm វិនយបិដក) chờ người Khmer xác nhận; tiếng Lào giữ Pāli La-tinh, chờ người Lào xác nhận. Dịch xong thuật ngữ nào thì ghi vào đây trước; tools/test_zh_pages.py buộc bảng dịch dùng đúng chữ đã chốt.",
+ "_note": "Bảng thuật ngữ dùng chung cho mọi ngôn ngữ (Việt, Anh, Hoa Phồn thể, Thái...). Giản thể do tools/zh_hans_build.py sinh từ cột zh-hant. Tên Tam Tạng tiếng Khmer (gồm វិនយបិដក) chờ người Khmer xác nhận; tiếng Lào giữ Pāli La-tinh, chờ người Lào xác nhận. Ba tên Tạng tiếng Miến viết theo dạng ပိဋကတ် (gồm ဝိနည်းပိဋကတ်), chờ người Miến xác nhận. Dịch xong thuật ngữ nào thì ghi vào đây trước; tools/test_zh_pages.py buộc bảng dịch dùng đúng chữ đã chốt.",
  "terms": [
   {"en": "Tipiṭaka", "vi": "Tam tạng", "zh-hant": "三藏", "th": "พระไตรปิฎก", "si": "ත්‍රිපිටක", "my": "တိပိဋက", "km": "ព្រះត្រៃបិដក", "lo": "Tipiṭaka", "pali": "Tipiṭaka"},
   {"en": "Piṭaka", "vi": "Tạng", "zh-hant": "藏", "th": "ปิฎก", "si": "පිටක", "my": "ပိဋက", "km": "បិដក", "lo": "Piṭaka", "pali": "Piṭaka"},
-  {"en": "Vinaya Piṭaka", "vi": "Luật tạng", "zh-hant": "律藏", "th": "พระวินัยปิฎก", "si": "විනය පිටකය", "my": "ဝိနယပိဋက", "km": "វិនយបិដក", "lo": "Vinaya Piṭaka", "pali": "Vinaya Piṭaka"},
-  {"en": "Sutta Piṭaka", "vi": "Kinh tạng", "zh-hant": "經藏", "th": "พระสุตตันตปิฎก", "si": "සූත්‍ර පිටකය", "my": "သုတ္တန်ပိဋက", "km": "សុត្តន្តបិដក", "lo": "Sutta Piṭaka", "pali": "Sutta Piṭaka"},
-  {"en": "Abhidhamma Piṭaka", "vi": "Thắng pháp tạng", "zh-hant": "論藏", "th": "พระอภิธรรมปิฎก", "si": "අභිධර්ම පිටකය", "my": "အဘိဓမ္မာပိဋက", "km": "អភិធម្មបិដក", "lo": "Abhidhamma Piṭaka", "pali": "Abhidhamma Piṭaka"},
+  {"en": "Vinaya Piṭaka", "vi": "Luật tạng", "zh-hant": "律藏", "th": "พระวินัยปิฎก", "si": "විනය පිටකය", "my": "ဝိနည်းပိဋကတ်", "km": "វិនយបិដក", "lo": "Vinaya Piṭaka", "pali": "Vinaya Piṭaka"},
+  {"en": "Sutta Piṭaka", "vi": "Kinh tạng", "zh-hant": "經藏", "th": "พระสุตตันตปิฎก", "si": "සූත්‍ර පිටකය", "my": "သုတ္တန်ပိဋကတ်", "km": "សុត្តន្តបិដក", "lo": "Sutta Piṭaka", "pali": "Sutta Piṭaka"},
+  {"en": "Abhidhamma Piṭaka", "vi": "Thắng pháp tạng", "zh-hant": "論藏", "th": "พระอภิธรรมปิฎก", "si": "අභිධර්ම පිටකය", "my": "အဘိဓမ္မာပိဋကတ်", "km": "អភិធម្មបិដក", "lo": "Abhidhamma Piṭaka", "pali": "Abhidhamma Piṭaka"},
   {"en": "Nikāya", "vi": "Bộ", "zh-hant": "部", "th": "นิกาย", "si": "නිකාය", "my": "နိကာယ်", "km": "និកាយ", "lo": "Nikāya", "pali": "Nikāya"},
   {"en": "Dīgha Nikāya", "vi": "Trường Bộ", "zh-hant": "長部", "th": "ทีฆนิกาย", "si": "දීඝ නිකාය", "my": "ဒီဃနိကာယ်", "km": "ទីឃនិកាយ", "lo": "Dīgha Nikāya", "pali": "Dīgha Nikāya"},
   {"en": "Majjhima Nikāya", "vi": "Trung Bộ", "zh-hant": "中部", "th": "มัชฌิมนิกาย", "si": "මජ්ඣිම නිකාය", "my": "မဇ္ဈိမနိကာယ်", "km": "មជ្ឈិមនិកាយ", "lo": "Majjhima Nikāya", "pali": "Majjhima Nikāya"},
