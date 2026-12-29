@@ -5,19 +5,21 @@ import { join } from 'node:path';
 const root = new URL('..', import.meta.url);
 // kho không có package.json: chép Worker ra chỗ tạm có khai kiểu module rồi nạp
 const dir = mkdtempSync(join(tmpdir(), 'w-'));
-mkdirSync(join(dir, 'worker')); mkdirSync(join(dir, 'tools'));
+mkdirSync(join(dir, 'worker')); mkdirSync(join(dir, 'tools')); mkdirSync(join(dir, 'data/meaning'), { recursive: true });
 writeFileSync(join(dir, 'package.json'), '{"type":"module"}');
-for (const f of ['worker/index.js', 'worker/corpus.js', 'tools/load_meaning_index.mjs']) writeFileSync(join(dir, f), readFileSync(new URL(f, root)));
+for (const f of ['worker/index.js', 'worker/corpus.js', 'tools/load_meaning_index.mjs', 'data/meaning/mn-sujato.json']) writeFileSync(join(dir, f), readFileSync(new URL(f, root)));
 cpSync(new URL('site', root).pathname + '/assets', join(dir, 'site/assets'), { recursive: true, filter: p => !/\.(woff2|jpg|png)$/.test(p) });
 const worker = (await import('file://' + join(dir, 'worker/index.js'))).default;
-const { topicKey, TOPIC_SPACE } = await import('file://' + join(dir, 'worker/corpus.js'));
+const { topicKey, TOPIC_SPACE, MAJJHIMA_SPACE } = await import('file://' + join(dir, 'worker/corpus.js'));
 const { loadIndex } = await import('file://' + join(dir, 'tools/load_meaning_index.mjs'));
 const corpus = readFileSync(new URL('site/assets/dhp-meaning.json', root), 'utf8');
 const topicsText = readFileSync(new URL('site/assets/dhp-topics.json', root), 'utf8');
 const { topics } = JSON.parse(topicsText);
 const phrases = topics.flatMap(t => [t.name, ...t.vi, ...t.en]).length;
 const store = new Map(), bad = [];
-let limited = false, calls = 0, score = 0.6, topicMatches = [];
+let limited = false, calls = 0, score = 0.6, topicMatches = [], suttaMatches = [];
+const majjhima = JSON.parse(readFileSync(new URL('data/meaning/mn-sujato.json', root), 'utf8')).suttas;
+const chunks = majjhima.flatMap(s => s.chunks).length;
 const sent = [];
 const env = {
   ASSETS: { fetch: async u => new Response(String(u).endsWith('dhp-topics.json') ? topicsText : corpus) },
@@ -25,7 +27,7 @@ const env = {
   VECTORS: {
     getByIds: async ids => ids.filter(i => store.has(i)).map(i => store.get(i)),
     upsert: async list => list.forEach(v => store.set(v.id, v)),
-    query: async (v, { namespace }) => ({ matches: namespace === TOPIC_SPACE ? topicMatches : [{ id: 'vi:5', score }, { id: 'pi:5', score: 0.3 }, { id: 'pi:1', score: 0.2 }] })
+    query: async (v, { namespace }) => ({ matches: namespace === MAJJHIMA_SPACE ? suttaMatches : namespace === TOPIC_SPACE ? topicMatches : [{ id: 'vi:5', score }, { id: 'pi:5', score: 0.3 }, { id: 'pi:1', score: 0.2 }] })
   },
   SEARCH_LIMIT: { limit: async () => ({ success: !limited }) }
 };
@@ -49,8 +51,11 @@ const cloud = async (url, { body }) => {
 };
 const load = () => loadIndex({ account: 'a', token: 't', fetch: cloud, wait: 1 });
 ok(!(await load()).skipped, 'lần đầu phải nạp');
-ok(store.size === 846 + phrases, 'phải nạp đủ 423 kệ hai lớp chữ và mọi cụm chủ đề: ' + store.size);
-ok([...store.values()].every(v => v.namespace === (v.id.startsWith('t:') ? TOPIC_SPACE : 'verse')), 'kệ và chủ đề phải ở hai ngăn riêng');
+ok(majjhima.length === 152 && majjhima.every((s, i) => s.n === i + 1 && s.chunks.length), 'Trung Bộ phải đủ 152 bài');
+ok(sent.length === 846 + chunks + phrases, 'phải nhúng đủ mọi đoạn');
+ok([...store.values()].filter(v => v.namespace === MAJJHIMA_SPACE).length === 152, 'mỗi bài Trung Bộ một vector');
+ok(store.size === 846 + 152 + phrases, 'phải nạp đủ 423 kệ hai lớp chữ và mọi cụm chủ đề: ' + store.size);
+ok([...store.values()].every(v => v.namespace === (v.id.startsWith('t:') ? TOPIC_SPACE : v.id.startsWith('mn:') ? MAJJHIMA_SPACE : 'verse')), 'kệ và chủ đề phải ở hai ngăn riêng');
 const loaded = calls;
 ok((await load()).skipped && calls === loaded, 'chữ không đổi thì không nạp lại');
 ok(new Set(topics.map(t => topicKey(t.name))).size === topics.length, 'mã chủ đề không được trùng');
@@ -75,6 +80,11 @@ ok((await ask('ab'))[0] === 400 && (await ask('a'.repeat(201)))[0] === 400, 'gi�
 ok((await ask('hận thù', 'https://other.test'))[0] === 403, 'chặn tên miền khác');
 limited = true; const before = calls;
 ok((await ask('hận thù'))[0] === 429 && calls === before, 'quá lượt thì không gọi AI');
+limited = false;
+suttaMatches = [10, 20, 30, 40].map((n, i) => ({ id: 'mn:' + n, score: 0.7 - i / 100 }));
+ok((await ask('niệm hơi thở'))[1].suttas.join() === '10,20,30', 'tối đa 3 bài Trung Bộ, gần nhất đứng trước');
+suttaMatches = [{ id: 'mn:10', score: 0.4 }];
+ok(!('suttas' in (await ask('giá vàng'))[1]), 'bài dưới ngưỡng thì không trả');
 ok(!/console\./.test(readFileSync(new URL('worker/index.js', root), 'utf8')), 'Worker không được ghi log');
 console.log(bad.length ? 'LỖI:\n- ' + bad.join('\n- ') : 'ĐẠT');
 process.exit(bad.length ? 1 : 0);

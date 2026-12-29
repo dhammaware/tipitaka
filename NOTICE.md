@@ -5,6 +5,7 @@
 | Phần | Nguồn | Điều khoản | Ghi chú |
 |---|---|---|---|
 | `data/bjt/`, `data/pali/bjt/`, `site/pali/bjt/` | Buddha Jayanti Tripitaka, tipitaka.lk và pitaka.lk, Path Nirvana Foundation | CC BY-ND 4.0, kèm sự cho phép bằng thư của Path Nirvana (chuyển tự máy móc, kéo bản mới định kỳ, ghi công, báo lỗi qua GitHub issues) | Không sửa lời kinh; chữ gốc ở `data/bjt/source/` chép nguyên bản. Điều khoản gốc: `data/bjt/source/LICENSE-tipitaka.lk.md` |
+| `data/meaning/mn-sujato.json` | Bản Anh Trung Bộ của Bhikkhu Sujato, qua SuttaCentral; chỉ để máy so khi tìm theo ý nghĩa, không hiện cho người đọc | CC0 (phạm vi công cộng) | SuttaCentral xin ghi công và xin đừng dùng làm dữ liệu huấn luyện AI |
 | `data/pali/ms/`, `site/pali/ms/` | Mahāsaṅgīti, qua SuttaCentral (bilara-data) | CC0 (phạm vi công cộng); chỉ đổi ṁ thành ṃ | SuttaCentral xin ghi công và xin đừng dùng làm dữ liệu huấn luyện AI |
 | `data/tamtangpaliviet/`, `site/vi/` | Bản dịch Tạng Luật và Tạng Kinh của Tỳ khưu Indacanda, tamtangpaliviet.net | Dùng theo sự đồng ý bằng thư của người dịch: giữ nguyên văn, ghi nguồn; bản quyền bản dịch không thuộc DhammaWare | Xin hỏi người dịch trước khi tái sử dụng ngoài trang này |
 | `data/vi-abhidhamma/` | Cảo bản Tạng Thắng Pháp tiếng Việt, ngài Tịnh Sự dịch; Thư viện Phật Giáo Nguyên Thuỷ ấn tống | Giữ nguyên văn, ghi công, phi thương mại; đã gửi thư xin phép 27/12/2026, chờ hồi âm; bản quyền bản dịch không thuộc DhammaWare | Chi tiết: `LICENSE-NOTE.md` trong từng bản |
