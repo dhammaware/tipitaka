@@ -218,6 +218,31 @@
   // ---- ô tìm Spotlight: lọc tên bài và chương trong danh mục ----
   var cat = null, byId = {}, catLoading = null, spd = null;
   var GR = { pj: 'parajika', ss: 'sanghadisesa', ay: 'aniyata', np: 'nissaggiya', pc: 'pacittiya', pd: 'patidesaniya', sk: 'sekhiya', as: 'adhikaranasamatha', khp: 'khuddakapatha', dhp: 'dhammapada', ud: 'udana', iti: 'itivuttaka', vv: 'vimanavatthu', pv: 'petavatthu', thag: 'theragatha', thig: 'therigatha', dn: 'dighanikaya', mn: 'majjhimanikaya' }, SIDE = { bu: 'bhikkhu', bi: 'bhikkhuni' };
+  // ---- tìm bằng giọng nói: bộ nhận giọng của trình duyệt. Ẩn trên Firefox (chỉ nhận trên máy, phải tải gói lớn) và ngôn ngữ chưa có chữ "voice" ----
+  var Speech = /firefox|fxios/i.test(navigator.userAgent) ? null : window.SpeechRecognition || window.webkitSpeechRecognition, VOICE_LIMIT = 8000;
+  // say(chữ): báo trạng thái; heard(chữ): đưa chữ nghe được vào ô tìm
+  function voiceButton(V, say, heard) {
+    var b = btn('tk-mic', V.start), rec = null, timer = 0;
+    b.appendChild(svg('<rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>'));
+    function mark(on) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? V.stop : V.start); b.title = on ? V.stop : V.start; }
+    function end() { clearTimeout(timer); rec = null; mark(false); }
+    b.cancel = function () { if (rec) { var r = rec; end(); r.abort(); say(''); } };
+    mark(false);
+    b.addEventListener('click', function () {
+      if (rec) { if (timer) rec.stop(); else b.cancel(); return; }
+      var r = new Speech(), got = false, bad = '';
+      r.lang = V.code; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+      if ('processLocally' in r) r.processLocally = false;     // không bắt trình duyệt tải mô hình nhận giọng về máy
+      r.onresult = function (e) { if (rec !== r) return; var t = [].map.call(e.results, function (x) { return x[0].transcript; }).join(' ').replace(/[.,!?…。，！？、\s]+$/, '').trim(); if (t) { got = true; heard(t); } };
+      // 8 giây tính từ lúc máy thật sự nghe (còn phải chờ người dùng cho phép micro)
+      r.onstart = function () { if (rec !== r || timer) return; say(V.wait); timer = setTimeout(function () { if (rec === r) r.stop(); }, VOICE_LIMIT); };
+      r.onerror = function (e) { if (rec !== r) return; bad = e.error === 'not-allowed' ? V.deny : e.error === 'no-speech' ? V.none : V.fail; };
+      r.onend = function () { if (rec !== r) return; end(); say(got ? '' : bad || V.none); };
+      rec = r; timer = 0; mark(true); say(V.prep);
+      try { r.start(); } catch (x) { end(); say(V.fail); }
+    });
+    return b;
+  }
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u00ad\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   // tách thành từ: bỏ dấu câu, tách chữ và số dính nhau (ay2 thành ay 2)
   function words(x) { return fold(x).replace(/[^a-z0-9]+/g, ' ').replace(/([a-z])(?=\d)/g, '$1 ').replace(/(\d)(?=[a-z])/g, '$1 ').trim().split(' ').filter(Boolean); }
@@ -279,9 +304,30 @@
     var ii = info(T.i.find, T.find), x = btn('btn', T.close); x.appendChild(svg('<path d="M6 6l12 12M18 6 6 18"/>')); x.addEventListener('click', function () { d.close(); });
     top.appendChild(inp); top.appendChild(ii.b); top.appendChild(x); d.appendChild(top); var tw = el('div', 'sd-tip'); tw.appendChild(ii.t); d.appendChild(tw);
     }
+    var mic = null, vs = null, more = null, viaButton = false;
+    if (Speech && T.voice && ['vi', 'en', 'zh-hant', 'zh-hans'].indexOf(tk.code) >= 0) {     // ngôn ngữ khác mượn chữ Anh, không đặt nút
+      // lời báo nằm ngay dưới ô, để trên điện thoại vẫn thấy khi danh sách dài
+      vs = el('p', 'rd-note tk-vs'); vs.setAttribute('aria-live', 'polite');
+      mic = voiceButton(T.voice, function (msg) { vs.textContent = msg; if (row) { if (msg) d._open(); else if (!inp.value.trim()) d.close(); } }, function (t) { inp.value = t; retitle(); render(); });
+      if (row) { var bar = inp.parentNode; bar.insertBefore(mic, bar.querySelector('.ao-btn')); var hmTip = document.getElementById('hm-i0'); if (hmTip) hmTip.appendChild(document.createTextNode(' ' + T.voice.tip)); }
+      else { top.insertBefore(mic, ii.b); ii.t.appendChild(document.createTextNode(' ' + T.voice.tip)); }
+    }
     var ex = el('div', 'sd-ex'), list = el('ul', 'sd-list'); list.id = 'sd-list'; list.setAttribute('role', 'listbox'); var st = el('p', 'rd-note'); st.setAttribute('aria-live', 'polite');
     ex.appendChild(el('p', 'rd-lab', T.exHead)); T.ex.forEach(function (e) { var p = el('p', 'sd-exr'); p.appendChild(el('code', null, e[0])); p.appendChild(document.createTextNode(' — ' + e[1])); ex.appendChild(p); });
-    var body = el('div', 'sd-body'); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
+    var body = el('div', 'sd-body'); if (vs) body.appendChild(vs); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
+    // Câu nói đời thường (từ 4 chữ) hoặc không khớp tên bài: mời bấm "Tìm theo ý nghĩa"; bấm mới gửi câu đi
+    if (row && A.meaning[0]) {
+      more = btn('mean-go sd-more', null, A.meaning[0]); more.hidden = true; body.appendChild(more);
+      more.addEventListener('click', function () { more.hidden = true; setMode('meaning'); viaButton = true; askMeaning(); inp.focus({ preventScroll: true }); });
+    }
+    function offerMeaning(noMatch) {
+      if (!more) return;
+      var q = inp.value.trim(), han = q.match(/[\u3400-\u9fff]/g);
+      var sentence = han ? han.length >= 4 : q.split(/\s+/).length >= 4;
+      more.hidden = !(q.length >= 3 && q.length <= 200 && (sentence || noMatch));
+    }
+    // Đã sang "Tìm theo ý nghĩa" bằng nút ấy thì câu mới lại tìm theo tên bài trước
+    function retitle() { if (viaButton && inp.value.trim() !== asked) { viaButton = false; setMode('title'); } }
     var pv = el('div', 'sd-pv'); body.insertBefore(pv, ex);
     // khi chưa gõ gì: hiện bài đã lưu và bài đọc gần đây
     function listSec(k, title, tip, empty) {
@@ -380,6 +426,7 @@
     function setAct(i, still) { items.forEach(function (li, k) { li.setAttribute('aria-selected', String(k === i)); li.classList.toggle('on', k === i); }); act = i; if (items[i]) { if (still) body.scrollTop = 0; else items[i].scrollIntoView({ block: 'nearest' }); inp.setAttribute('aria-activedescendant', items[i].id); } }
     function render() {
       list.textContent = ''; items = []; act = -1; var q = fold(inp.value);
+      if (more) more.hidden = true;
       if (mx) mx.hidden = mode !== 'meaning';
       list.hidden = st.hidden = mode !== 'title';
       if (mode === 'meaning') {
@@ -394,7 +441,7 @@
       if (mode === 'content') { inside(); return; }
       if (!cat) { loadCat().then(function () { if (!d.hidden) render(); }, function () { st.textContent = T.fail; }); return; }
       var toks = words(q), raw = inp.value.toLowerCase().normalize('NFC').trim(), id = q.replace(/\s+/g, ''), hits = [];
-      if (!toks.length) return;
+      if (!toks.length) { offerMeaning(true); return; }
       // cùng hạng thì mục khớp đúng dấu đứng trước, rồi theo thứ tự trong sách
       cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
       // không khớp gì: thử coi khoảng trắng là thừa ("sati patthana" là satipatthana)
@@ -403,13 +450,38 @@
         cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if (joined.test(c.w.join(' '))) hits.push({ c: c, sc: 10, o: ord }); });
       }
       hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
+      // không khớp: thử lại, bỏ chữ dẫn đầu khi đọc hay gõ kèm ("Kinh Pháp Cú", "bài kinh ...")
+      var bare = q.replace(/^((bai )?kinh |bai |sutta )/, '').replace(/^phap cu (ke )?(?=\d+$)/, 'dhp ');     // "Pháp Cú 21" là kệ 21
+      if (!hits.length) {
+        var rest = words(bare), rid = bare.replace(/\s+/g, '');
+        cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, rest, rid); if (k >= 0) hits.push({ c: c, sc: k * 2 + 1, o: ord }); });
+        // tên sách ("Pháp Cú", "Trưởng Lão Kệ") không nằm trong tên chương: khớp cả cụm trong đường dẫn, hiện các chương theo thứ tự sách
+        var book = ' ' + rest.join(' ') + ' ';
+        if (!hits.length && rest.length > 1) cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if ((' ' + words(c.p).join(' ') + ' ').indexOf(book) >= 0) hits.push({ c: c, sc: 9, o: ord }); });
+        hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
+      }
+      // vẫn không khớp: so tên Pāli theo âm đọc ("ca ca cu pa ma" là Kakacūpama)
+      if (!hits.length && !/\d/.test(q)) {
+        if (!window.tkPaliSound) { loadSound().then(function () { if (inp.value.trim() && !d.hidden) render(); }, function () { /* không tải được thì thôi phần này */ }); }
+        else {
+          var pool = cat.filter(function (c) { return !scope || c.h.indexOf('/' + scope + '/') >= 0; });
+          hits = window.tkPaliSound.match(inp.value, pool.map(function (c) { return c.t; })).map(function (k) { return { c: pool[k], sc: 11, o: k }; });
+        }
+      }
+      offerMeaning(!hits.length);
       if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {
         var li = el('li'), a = el('a'); li.id = 'sd-o' + k; li.setAttribute('role', 'option'); a.href = h.c.h + (h.sc < 4 && h.c.code === 'dhp' && /^\d+$/.test(toks[toks.length - 1]) ? '#k' + toks[toks.length - 1] : ''); a.appendChild(el('span', 'sd-t', h.c.t)); var p = el('span', 'sd-p'); if (h.c.a) p.appendChild(el('code', 'sd-a', h.c.a)); p.appendChild(document.createTextNode(h.c.p)); a.appendChild(p); li.appendChild(a); list.appendChild(li); items.push(li);
       });
       st.textContent = Math.min(hits.length, 12) + (hits.length > 12 ? '/' + hits.length : '') + T.n; setAct(0, true); inside();
     }
-    inp.addEventListener('input', render);
+    var sound = null;
+    function loadSound() {
+      if (sound) return Promise.reject();     // chỉ tải một lần; đang tải hoặc đã hỏng thì không gọi lại
+      sound = new Promise(function (ok, no) { var c = document.createElement('script'); c.src = assets + 'pali-sound.js'; c.onload = ok; c.onerror = no; document.head.appendChild(c); });
+      return sound;
+    }
+    inp.addEventListener('input', function () { retitle(); render(); });
     inp.addEventListener('keydown', function (e) {
       if (e.isComposing || e.keyCode === 229) return;     // bộ gõ đang ghép chữ thì chưa nhận phím
       if (mode === 'meaning' && e.key === 'Enter') { e.preventDefault(); askMeaning(); return; }
@@ -450,7 +522,7 @@
         if (!A[m][0]) return;     // để trống: ngôn ngữ này chưa có cách tìm ấy
         var o = btn('ao-opt'), s = el('span'); o._m = m; o.setAttribute('role', 'menuitemradio'); o.setAttribute('aria-checked', String(m === mode)); o.tabIndex = -1;
         s.appendChild(el('b', null, A[m][0])); s.appendChild(el('small', null, A[m][1])); o.appendChild(s);
-        o.addEventListener('click', function () { toggle(false); setMode(m); inp.focus({ preventScroll: true }); if (inp.value.trim() && m !== 'meaning') render(); });
+        o.addEventListener('click', function () { toggle(false); viaButton = false; setMode(m); inp.focus({ preventScroll: true }); if (inp.value.trim() && m !== 'meaning') render(); });
         opts.push(o); group.appendChild(o);
       });
       b.addEventListener('click', function () { toggle(tray.hidden); });
@@ -483,7 +555,7 @@
         d.style.maxHeight = Math.max(120, end - low) / z + 'px';
       }
       d._open = function () { if (!d.hidden) return; d.hidden = false; inp.setAttribute('aria-expanded', 'true'); fit(true); };
-      d.close = function () { d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
+      d.close = function () { if (mic && !inp.value.trim()) mic.cancel(); d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
       var chip = btn('hm-sc'), name = el('span'); chip.hidden = true; chip.appendChild(name); chip.appendChild(svg('<path d="M7 7l10 10M17 7 7 17"/>')); f.insertBefore(chip, inp);
       function setScope(s) { scope = s; chip.hidden = !s; f.classList.toggle('scoped', !!s); name.textContent = s ? T.scope[s] : ''; chip.title = T.unscope; chip.setAttribute('aria-label', s ? T.scope[s] + '. ' + T.unscope : ''); scopeButtons(); out.textContent = ''; if (inp.value.trim()) render(); }
       chip.addEventListener('click', function () { setScope(''); inp.focus(); });
@@ -503,7 +575,7 @@
       document.addEventListener('pointerdown', function (e) { inside = !!e.target.closest('.hm-row,.info-tip'); }, true);
       document.addEventListener('pointerup', function (e) { if (inside || e.target.closest('.hm-row,.info-tip')) return; d._shut(); if (!d.hidden) d.close(); }, true);
     }
-    if (!row) d.addEventListener('close', function () { inp.value = ''; render(); });
+    if (!row) d.addEventListener('close', function () { if (mic) mic.cancel(); inp.value = ''; render(); });
     // sec: 'saved' hoặc 'recent' thì đưa danh sách ấy lên đầu tầm nhìn và không bật bàn phím của điện thoại
     d._focus = function (sec) {
       if (!sec) inp.focus();

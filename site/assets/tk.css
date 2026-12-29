@@ -665,3 +665,12 @@ html:lang(my) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd
 html:lang(km) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Khmer","Khmer UI",serif}
 html:lang(lo) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Lao","Lao UI",serif}
 .mean-list li.mean-group{padding:14px 0 4px;border-top:0;color:var(--muted);font:600 13px/1.4 Inter,system-ui,sans-serif}.mean-list li[hidden]{display:none}
+/* nút micro của ô tìm */
+.tk-mic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
+.tk-mic svg,.hm-find .tk-mic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;color:inherit}
+.tk-mic:hover,.tk-mic:focus-visible{color:var(--brand)}
+.tk-mic.on{color:var(--brand);background:var(--soft)}
+.sd-top .tk-mic{margin-right:4px}
+@media (max-width:400px){.hm-find .tk-mic{width:30px;margin:0 -4px}}
+.tk-vs:empty{display:none}
+.sd-more{margin:10px 14px}
