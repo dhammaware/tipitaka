@@ -671,5 +671,6 @@ html:lang(lo) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd
 .tk-mic:hover,.tk-mic:focus-visible{color:var(--brand)}
 .tk-mic.on{color:var(--brand);background:var(--soft)}
 .sd-top .tk-mic{margin-right:4px}
+@media (max-width:400px){.hm-find .tk-mic{width:30px;margin:0 -4px}}
 .tk-vs:empty{display:none}
 .sd-more{margin:10px 14px}
