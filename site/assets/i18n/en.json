@@ -132,6 +132,7 @@
    "bjt": "Pāli text (BJT)",
    "dpt": "Vietnamese translation by Ven. Thích Minh Châu (dhammaware.org)"
   },
+  "voice": {"code": "en-US", "start": "Search by voice", "stop": "Stop listening", "prep": "Getting ready…", "wait": "Listening…", "none": "Nothing was heard clearly. Please press the microphone and say it again.", "deny": "The browser is not yet allowed to use the microphone. Please allow it and press again.", "fail": "Speech could not be recognised. Please try again later, or type in the box.", "tip": "Microphone: press it and say the name of a text or what you are looking for; it stops after 8 seconds, or press again to stop. Your browser sends the speech to its own recognition service (such as Google or Apple). Pāli names may be misheard; you can correct them in the box."},
   "noneTip": "You can search for this inside the texts below.",
   "n": " entries",
   "noTitle": "No matching title.",
