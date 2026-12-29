@@ -7,7 +7,7 @@ Bản nháp chờ duyệt. Dùng để đối chiếu và đo độ phủ cho "T
 - Không trùng nguyên văn với nhau, với 159 câu đang dùng trên trang, và với 40 câu thử đã có.
 
 ## Trường dữ liệu
-`id`, `audience`, `question`, `rule_group`, `expected_rules`, `source_status`, `review_status`; thêm `anchor` (trang và đoạn câu điều học), `related_anchors` (đoạn liên quan đã đối chiếu), `suggested_chapter` (chương Kiền-độ gợi ý), `note`.
+`id`, `audience`, `question`, `rule_group`, `expected_rules`, `source_status`, `review_status`; thêm `anchor` (trang và đoạn câu điều học), `related_anchors` (đoạn liên quan đã đối chiếu), `sutta_anchors` (đoạn Kinh đối chiếu thêm, dạng `dn2#61.1`, mở ở `dhammaware.org/dpt/dn2/#61.1`), `suggested_chapter` (chương Kiền-độ gợi ý), `note`.
 
 `source_status`:
 - `da-co-ban-viet`: chỗ cần tra đã có bản Việt trên trang.
@@ -16,6 +16,7 @@ Bản nháp chờ duyệt. Dùng để đối chiếu và đo độ phủ cho "T
 - `ngoai-pham-vi`: câu hỏi của cư sĩ hay về pháp hành, không thuộc Luật; đi với mã `ngoai-pham-vi-luat`.
 
 - Mọi mã điều học là **dự kiến** do máy soạn, chờ duyệt: đó là chỗ nên tra, không phải kết luận. Tệp không ghi câu nào "phạm" hay "không phạm".
+- Luật không nêu đích danh thì đối chiếu thêm Kinh. Đoạn Kinh chỉ để đọc thêm, không thay mã điều học.
 - Phần lớn câu `can-khandhaka` mới có chương gợi ý, chưa gắn đoạn.
 - Mã `bu-as1` … `bu-as7` theo thứ tự bảy pháp ở `bu-vb-9#k3`; bảy mã này chưa có trong `site/assets/vinaya-meaning.json`.
 - Điều học chung của hai hội chúng không lặp lại trong Phân Tích Giới Tỳ Khưu Ni, nên câu hỏi của ni về điều chung ghi mã `bu-`.
