@@ -15,7 +15,8 @@
 - Sư đã gửi thư cho 84000.org xin đường dẫn tải và xin phép đăng có ghi nguồn. 84000.org trả lời lúc 21:20 ngày 28/12/2026.
 - Thư trả lời chỉ có hai ý: người trả lời cho biết là cư sĩ, và gửi đường dẫn tải. **Thư không có câu chữ cấp phép đăng công khai hay chuyển chữ**, nên hồ sơ này không ghi là đã được phép.
 - Trang tải không ghi điều khoản nào cho chữ kinh. Câu duy nhất về tải về nói riêng về bốn bộ phông chữ Buddhadham.
-- Lưu ý: trang BUDSIR của Đại học Mahidol ghi "Copyright © 2002 Mahidol University All rights reserved". Chưa kiểm được gói Pāli nói trên có cùng gốc BUDSIR hay không, cũng chưa rõ BUDSIR còn đường tải nào không. Nếu cần chắc về quyền, Sư sẽ cân nhắc viết thư hỏi Đại học Mahidol.
+- Lưu ý: trang BUDSIR của Đại học Mahidol ghi "Copyright © 2002 Mahidol University All rights reserved". Chưa kiểm được gói Pāli nói trên có cùng gốc BUDSIR hay không, cũng chưa rõ BUDSIR còn đường tải nào không. 
+- Ngày 29/12/2026 Sư đã gửi thư hỏi Đại học Mahidol (BUDSIR): còn dữ liệu Pāli Syāmaraṭṭha không, và xin phép dùng, chuyển chữ, đăng có ghi nguồn. **Đang chờ hồi âm.**
 
 ## Sẽ làm gì với chữ (dự kiến, chưa làm)
 - Chuyển chữ máy móc 1-1 từ chữ Thái sang La-tinh, có bảng ghi ở `data/pali/TRANSLITERATION.md`. Không sửa, không viết hoa, không đổi dấu câu, không thêm bớt dấu cách.
