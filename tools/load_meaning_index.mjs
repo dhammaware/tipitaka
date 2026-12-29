@@ -1,7 +1,7 @@
 // Nạp chỉ mục tìm theo ý nghĩa lên Vectorize; chạy trong CI (.github/workflows/meaning-index.yml).
 // Cần biến môi trường CLOUDFLARE_ACCOUNT_ID và CLOUDFLARE_API_TOKEN (quyền Workers AI, Vectorize). Không in khoá.
 import { readFileSync } from 'node:fs';
-import { MODEL, INDEX_NAME, CORPUS_PATH, TOPICS_PATH, MAJJHIMA_FILE, buildCorpus } from '../worker/corpus.js';
+import { MODEL, INDEX_NAME, CORPUS_PATH, TOPICS_PATH, MAJJHIMA_FILE, VINAYA_PATH, VINAYA_QUESTIONS_PATH, buildCorpus } from '../worker/corpus.js';
 
 const BATCH = 100, TEXT_BATCH = 50, TRIES = 4, WAIT_STEP = 10000, WAIT_LIMIT = 600000;
 
@@ -16,7 +16,8 @@ function average(vectors) {
 export async function loadIndex({ account, token, fetch = globalThis.fetch, wait = WAIT_STEP }) {
   const site = new URL('../site', import.meta.url).pathname;
   const majjhima = readFileSync(new URL('../' + MAJJHIMA_FILE, import.meta.url), 'utf8');
-  const { items, hash } = await buildCorpus(readFileSync(site + CORPUS_PATH, 'utf8'), readFileSync(site + TOPICS_PATH, 'utf8'), majjhima);
+  const { items, hash } = await buildCorpus(readFileSync(site + CORPUS_PATH, 'utf8'), readFileSync(site + TOPICS_PATH, 'utf8'), majjhima,
+    readFileSync(site + VINAYA_PATH, 'utf8'), readFileSync(site + VINAYA_QUESTIONS_PATH, 'utf8'));
   const call = async (path, type, body) => {
     let r;
     // dịch vụ quá thời gian chờ hay quá tải thì đợi rồi gọi lại; upsert cùng mã nên gọi lại không sinh trùng

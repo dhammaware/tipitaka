@@ -102,6 +102,15 @@
    ]
   ],
   "adv": {
+   "vinaya": "Vinaya · training rules",
+   "bhikkhu": "Bhikkhu",
+   "bhikkhuni": "Bhikkhunī",
+   "read": "Read this passage in the Vibhaṅga (Vietnamese)",
+   "asked": "A prepared question close to yours: ",
+   "wider": "Search more widely by meaning",
+   "near": "Search by meaning is resting just now. These prepared questions are close to yours:",
+   "caution": "These are training rules close to your question. Finding no suitable rule does not mean something is allowed; please read the explanation and the non-offence cases, and ask a teacher.",
+
    "label": "Advanced options",
    "head": "How to search",
    "go": "Search",
@@ -115,10 +124,10 @@
     "Find the exact words, one Piṭaka at a time.",
     "Words in the texts"
    ],
-   "meaning": ["Search by meaning", "A trial on the Dhammapada and the Majjhima Nikāya; ask in everyday words.", "What you are looking for"],
+   "meaning": ["Search by meaning", "A trial on the Dhammapada, the Majjhima Nikāya and the Vinaya training rules; ask in everyday words.", "What you are looking for"],
    "tip_content": "Type the words, then choose a Piṭaka or a Pāli edition. Each part has its own index file, downloaded only when chosen; your browser searches it on your device. Arrow keys move through the results and Esc closes them.",
-   "tip_meaning": "Write what you are looking for in everyday words, then press Search or Enter. The machine only points to verses and discourses close in meaning; the text shown is the original wording of the Vietnamese translation by Bhikkhu Indacanda and the BJT Pāli; for the Majjhima it links to the Vietnamese translation by Ven. Thích Minh Châu on dhammaware.org. It may not always choose well. Your question is sent to Cloudflare for the search, and Tàng Kinh Các does not keep it.",
-   "note": "A trial on the Dhammapada and the Majjhima Nikāya. Your question is sent only when you press Search or Enter.",
+   "tip_meaning": "Write what you are looking for in everyday words, then press Search or Enter. The machine only points to verses, discourses and training rules close in meaning; the text shown is the original wording of the Vietnamese translation by Bhikkhu Indacanda and the BJT Pāli; for the Majjhima it links to the Vietnamese translation by Ven. Thích Minh Châu on dhammaware.org. It may not always choose well. A Vinaya question matching one already prepared is compared on your device; other questions are sent to Cloudflare for the search, and Tàng Kinh Các does not keep it.",
+   "note": "A trial on the Dhammapada, the Majjhima Nikāya and the Vinaya training rules. Your question is sent only when you press Search or Enter.",
    "limit": "That was quite a few searches. Please wait a minute, or choose another way to search under Advanced.",
    "fail": "Search by meaning is resting just now. Please choose another way to search under Advanced, or come back later.",
    "wait": "Searching…",

@@ -102,6 +102,15 @@
    ]
   ],
   "adv": {
+   "vinaya": "Tạng Luật · điều học",
+   "bhikkhu": "Tỳ khưu",
+   "bhikkhuni": "Tỳ khưu ni",
+   "read": "Đọc đoạn này trong Phân Tích Giới",
+   "asked": "Câu hỏi đã soạn gần với câu đang hỏi: ",
+   "wider": "Tìm rộng hơn theo ý nghĩa",
+   "near": "Phần tìm theo ý nghĩa đang tạm nghỉ. Mấy câu hỏi đã soạn dưới đây gần với câu đang hỏi:",
+   "caution": "Đây là các điều học gần với câu hỏi. Không thấy điều phù hợp không có nghĩa là được phép; xin xem phần giải thích, các trường hợp không phạm và hỏi vị thầy.",
+
    "label": "Tùy chọn nâng cao",
    "head": "Cách tìm",
    "go": "Tìm",
@@ -115,10 +124,10 @@
     "Tìm đúng chữ trong lời kinh, theo từng Tạng.",
     "Chữ trong bài"
    ],
-   "meaning": ["Tìm theo ý nghĩa", "Làm thử trên Kinh Pháp Cú và Trung Bộ, hỏi bằng lời thường.", "Điều muốn tìm"],
+   "meaning": ["Tìm theo ý nghĩa", "Làm thử trên Kinh Pháp Cú, Trung Bộ và điều học Tạng Luật, hỏi bằng lời thường.", "Điều muốn tìm"],
    "tip_content": "Gõ chữ muốn tìm rồi chọn Tạng hoặc ấn bản Pāli. Mỗi phần có tệp chỉ mục riêng, chỉ tải khi được chọn; trình duyệt tìm ngay trên thiết bị. Phím mũi tên đi giữa các kết quả, phím Esc đóng.",
-   "tip_meaning": "Viết điều muốn tìm bằng lời thường, rồi bấm Tìm hoặc Enter. Máy chỉ dẫn đường tới kệ và bài kinh gần nghĩa; chữ hiện ra là nguyên văn bản dịch của Tỳ khưu Indacanda và bản Pāli BJT; Trung Bộ có liên kết sang bản Việt của Hòa thượng Thích Minh Châu ở dhammaware.org. Máy có khi chọn chưa đúng ý. Câu hỏi được gửi tới Cloudflare để tìm, và Tàng Kinh Các không lưu.",
-   "note": "Làm thử trên Kinh Pháp Cú và Trung Bộ. Câu hỏi chỉ được gửi đi khi bấm Tìm hoặc Enter.",
+   "tip_meaning": "Viết điều muốn tìm bằng lời thường, rồi bấm Tìm hoặc Enter. Máy chỉ dẫn đường tới kệ, bài kinh và điều học gần nghĩa; chữ hiện ra là nguyên văn bản dịch của Tỳ khưu Indacanda và bản Pāli BJT; Trung Bộ có liên kết sang bản Việt của Hòa thượng Thích Minh Châu ở dhammaware.org. Máy có khi chọn chưa đúng ý. Câu hỏi về giới luật trùng với câu đã soạn sẵn thì được so ngay trên thiết bị; câu khác được gửi tới Cloudflare để tìm, và Tàng Kinh Các không lưu.",
+   "note": "Làm thử trên Kinh Pháp Cú, Trung Bộ và điều học Tạng Luật. Câu hỏi chỉ được gửi đi khi bấm Tìm hoặc Enter.",
    "limit": "Vừa tìm hơi nhiều lượt. Xin đợi một phút rồi bấm lại, hoặc chọn cách tìm khác trong phần Nâng cao.",
    "fail": "Phần tìm theo ý nghĩa đang tạm nghỉ. Mời chọn cách tìm khác trong phần Nâng cao, hoặc trở lại sau.",
    "wait": "Đang tìm…",
