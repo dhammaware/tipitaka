@@ -11,8 +11,8 @@
 /* Nhãn hai thứ tiếng nằm cùng trang; mặc định hiện tiếng Việt */
 .le{display:none}
 /* Bản Hoa dùng nhãn tiếng Anh của trang tĩnh; chữ do tk.js dựng đã theo i18n tiếng Hoa */
-html[lang=en] .le,html[lang^=zh] .le{display:inline}
-html[lang=en] .lv,html[lang^=zh] .lv{display:none}
+html[lang=en] .le,html[data-ui=translated] .le{display:inline}
+html[lang=en] .lv,html[data-ui=translated] .lv{display:none}
 
 /* Trang đọc */
 .read.pr{max-width:46em}

@@ -1,11 +1,14 @@
 # Kiểm bộ biểu tượng: trang nào cũng khai favicon, apple-touch-icon, og:image; tệp được khai có thật và đúng cỡ.
-import glob, os, re, struct
+import glob, json, os, re, struct
 SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'site')
+with open(os.path.join(SITE, 'assets/i18n/languages.json'), encoding='utf-8') as f:
+    IMAGES = {l['code']: l.get('images', '-en') for l in json.load(f)['languages']}
+IMAGES['vi'] = ''   # trang Việt và trang gốc dùng ảnh bản Việt
 pages = glob.glob(os.path.join(SITE, '**/*.html'), recursive=True)
 for p in pages:
     h = open(p, encoding='utf-8').read().split('</head>')[0]
     lang = os.path.relpath(p, SITE).split(os.sep)[0]
-    suffix = '-en' if lang == 'en' else '-zh' if lang in ('zh-hant', 'zh-hans') else ''   # mỗi ngôn ngữ có ảnh dấu riêng; hai lối chữ Hoa dùng chung
+    suffix = IMAGES.get(lang, '')   # hậu tố ảnh theo ngôn ngữ ghi ở languages.json
     for need in ('href="/favicon.ico?v=1"', 'href="/assets/favicon.svg?v=1"', 'href="/apple-touch-icon%s.png?v=1"' % suffix, '/assets/og-image%s.png?v=1' % suffix):
         assert h.count(need) == 1, (p, need)
 

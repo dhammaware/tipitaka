@@ -9,7 +9,7 @@ assert len(set(codes)) == len(codes), 'mã ngôn ngữ trùng'
 assert len({l['hreflang'].lower() for l in langs}) == len(langs), 'hreflang trùng'
 assert cfg['default'] in codes and cfg['fallback'] in codes
 for l in langs:
-    assert set(l) == {'code', 'hreflang', 'name', 'live', 'badge'}, ('khoá lạ hoặc thiếu', l)
+    assert set(l) - {'images'} == {'code', 'hreflang', 'name', 'live', 'badge'}, ('khoá lạ hoặc thiếu', l)
     assert 1 <= len(l['badge']) <= 2 and '<' not in l['badge'], ('ký hiệu lạ', l['code'])
     assert re.fullmatch(r'[a-z]+(-[a-z]+)?', l['code']) and l['name'].strip() and isinstance(l['live'], bool)
 
@@ -17,13 +17,19 @@ def slots(text):
     """Các chỗ trống {tên} của một mẫu chữ (bỏ phần chọn số ít | số nhiều)."""
     return sorted(set(re.findall(r'\{(\w+)', text)))
 
+def remind(missing, where):
+    # câu mới chưa dịch: tk.js tạm lấy tiếng Anh; chỉ nhắc, không làm hỏng lượt kiểm (Sư chốt 29/12/2026)
+    if missing: print('::warning::%s: chưa dịch %s' % (' '.join(map(str, where)), ', '.join(sorted(missing))))
+
 def same_shape(ref, got, where):
     """Cùng cấu trúc với ngôn ngữ dự phòng: cùng khoá, cùng số phần tử, cùng chỗ trống {tên}; bảng names được phép khác khoá."""
     assert type(ref) is type(got), ('khác kiểu', where)
     if isinstance(ref, dict):
         # khoá <khoá>_one (nhánh số ít) là tuỳ chọn theo ngôn ngữ; bảng names được phép khác khoá
         drop = lambda d: {k for k in d if not k.endswith('_one')}
-        if where[-1] != 'names': assert drop(ref) == drop(got), ('khoá lệch', where, drop(ref) ^ drop(got))
+        if where[-1] != 'names':
+            assert drop(got) <= drop(ref), ('khoá lạ', where, drop(got) - drop(ref))
+            remind(drop(ref) - drop(got), where)
         for k in set(ref) & set(got): same_shape(ref[k], got[k], where + (k,))
     elif isinstance(ref, list):
         assert len(ref) == len(got), ('số phần tử lệch', where)
@@ -41,7 +47,10 @@ for l in langs:
     s = json.load(open(path, encoding='utf-8'))
     keys = set(s) - {'partial'}
     if s.get('partial'): assert keys <= set(fb), ('khoá lạ', l['code'], keys - set(fb))
-    else: assert keys == set(fb), ('khoá lệch với ngôn ngữ dự phòng', l['code'], keys ^ set(fb))
+    else:
+        assert keys <= set(fb), ('khoá lạ', l['code'], keys - set(fb))
+        if l['code'] == cfg['default']: assert keys == set(fb), ('khoá lệch với ngôn ngữ dự phòng', l['code'], keys ^ set(fb))
+        remind(set(fb) - keys, (l['code'],))
     for k in keys: same_shape(fb[k], s[k], (l['code'], k))
 # Tệp tk.js không được mang chữ giao diện của một ngôn ngữ nào.
 js = open(os.path.join(ROOT, 'site', 'assets', 'tk.js'), encoding='utf-8').read()
@@ -50,19 +59,22 @@ assert 'Giao diện' not in js and 'Appearance' not in js, 'chữ giao diện ph
 for f in ('reader.js', 'tree.js', 'search.js'):
     code = open(os.path.join(ROOT, 'site', 'assets', f), encoding='utf-8').read()
     assert "!== 'en'" not in code and 'T = vi ?' not in code, (f, 'còn bảng chữ theo ngôn ngữ hoặc phép so với en')
-# Nhãn tĩnh trang /pali/: hai bản Hoa cùng khoá, cùng chỗ điền; mọi nhãn của hai trang mục lục và một trang đọc đều có bản Hoa
+# Nhãn tĩnh trang /pali/: mỗi ngôn ngữ dịch có một tệp, chỗ điền khớp; nhãn mới chưa dịch thì nhắc (trang tạm hiện tiếng Anh)
 import html, re
-pl = {c: json.load(open(os.path.join(I18N, 'pali', c + '.json'), encoding='utf-8')) for c in ('zh-hant', 'zh-hans')}
-assert set(pl['zh-hant']['text']) == set(pl['zh-hans']['text']) and set(pl['zh-hant']['suffix']) == set(pl['zh-hans']['suffix'])
+pl = {l['code']: json.load(open(os.path.join(I18N, 'pali', l['code'] + '.json'), encoding='utf-8')) for l in langs if l['live'] and l['code'] not in ('vi', 'en')}
 for c, t in pl.items():
     for k, v in t['text'].items():
         assert k.count('{n}') == v.count('{n}'), (c, k)
 for page in ('pali/bjt/index.html', 'pali/ms/index.html', 'pali/bjt/sutta/an-1-1-1.html'):
     src = open(os.path.join(ROOT, 'site', page), encoding='utf-8').read()
     labels = re.findall(r'<span class="le"[^>]*>([^<]*)</span>', src) + re.findall(r'data-en-(?:aria-label|title)="([^"]*)"', src)
-    for label in labels:
-        key = re.sub(r'\d+(?:,\d{3})*', '{n}', ' '.join(html.unescape(label).split()))
-        if ' · ' in key and key.split(' · ')[0] in ('Sutta Piṭaka', 'Vinaya Piṭaka', 'Abhidhamma Piṭaka'):
-            continue   # đường dẫn tên Pāli, giữ nguyên
-        assert key in pl['zh-hant']['text'] or any(key.endswith(x) for x in pl['zh-hant']['suffix']), (page, 'thiếu nhãn tiếng Hoa', key)
+    for c, t in pl.items():
+        missing = set()
+        for label in labels:
+            key = re.sub(r'\d+(?:,\d{3})*', '{n}', ' '.join(html.unescape(label).split()))
+            if ' · ' in key and key.split(' · ')[0] in ('Sutta Piṭaka', 'Vinaya Piṭaka', 'Abhidhamma Piṭaka'):
+                continue   # đường dẫn tên Pāli, giữ nguyên
+            if not (key in t['text'] or any(key.endswith(x) for x in t['suffix'])):
+                missing.add(key)
+        remind(missing, (c, page))
 print('ĐẠT')
