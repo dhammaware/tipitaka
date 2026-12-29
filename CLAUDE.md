@@ -10,3 +10,4 @@ Kho CÔNG KHAI (`dhammaware/tipitaka`). Không ghi tên người hay thông tin 
 - Giấy phép từng phần: xem `NOTICE.md`; mã theo PolyForm Noncommercial 1.0.0 (`LICENSE`).
 - Branch `claude/…` hoặc `tipitaka/<tk>-…`; commit có dòng `Tài-khoản: tkN`; PR gắn `cho-su-duyet`, Sư gộp; không force push.
 - GitHub Actions trên kho công khai này được phép tự chạy và chạy lại (Sư cho phép 25/12/2026: kho công khai dùng máy chuẩn miễn phí, không trừ hạn mức 2.000 phút của kho riêng tư). Vẫn kiểm thử ở máy trước khi đẩy. Kho riêng tư khác giữ kỷ luật cũ: không bấm chạy lại khi chưa được dặn.
+- CI (Sư dặn 29/12/2026): sửa nhỏ (giao diện, CSS, JS, chuỗi dịch, chuyển hướng như `_redirects`, `index.html`) chỉ chạy bộ kiểm nhanh, không chạy bộ nạp và đối chiếu kinh BJT. Chỉ khi PR đụng `data/pali/` hay bộ dựng trong `tools/` mới chạy đủ. Bảng đường dẫn ở `tools/ci_scope.py`; thêm workflow hay phép kiểm mới thì xếp theo nguyên tắc này.
