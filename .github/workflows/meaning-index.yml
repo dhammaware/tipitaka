@@ -9,6 +9,7 @@ on:
     paths:
       - 'site/assets/dhp-meaning.json'
       - 'site/assets/dhp-topics.json'
+      - 'data/meaning/mn-sujato.json'
       - 'worker/corpus.js'
       - 'tools/load_meaning_index.mjs'
       - '.github/workflows/meaning-index.yml'

@@ -48,6 +48,8 @@ on:
       - 'tools/test_external_links.py'
       - 'tools/test_councils.py'
       - 'tools/meaning_corpus.py'
+      - 'data/meaning/mn-sujato.json'
+      - 'site/assets/mn-meaning.json'
       - 'tools/test_meaning_worker.mjs'
       - 'tools/load_meaning_index.mjs'
       - 'site/assets/dhp-topics.json'

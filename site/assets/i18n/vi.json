@@ -115,21 +115,22 @@
     "Tìm đúng chữ trong lời kinh, theo từng Tạng.",
     "Chữ trong bài"
    ],
-   "meaning": [
-    "Tìm theo ý nghĩa",
-    "Làm thử trên Kinh Pháp Cú, hỏi bằng lời thường.",
-    "Điều muốn tìm"
-   ],
+   "meaning": ["Tìm theo ý nghĩa", "Làm thử trên Kinh Pháp Cú và Trung Bộ, hỏi bằng lời thường.", "Điều muốn tìm"],
    "tip_content": "Gõ chữ muốn tìm rồi chọn Tạng hoặc ấn bản Pāli. Mỗi phần có tệp chỉ mục riêng, chỉ tải khi được chọn; trình duyệt tìm ngay trên thiết bị. Phím mũi tên đi giữa các kết quả, phím Esc đóng.",
-   "tip_meaning": "Viết điều muốn tìm bằng lời thường, rồi bấm Tìm hoặc Enter. Máy chỉ dẫn đường tới kệ gần nghĩa; chữ hiện ra là nguyên văn bản dịch của Tỳ khưu Indacanda và bản Pāli BJT. Máy có khi chọn chưa đúng ý. Câu hỏi được gửi tới Cloudflare để tìm, và Tàng Kinh Các không lưu.",
-   "note": "Làm thử trên Kinh Pháp Cú. Câu hỏi chỉ được gửi đi khi bấm Tìm hoặc Enter.",
+   "tip_meaning": "Viết điều muốn tìm bằng lời thường, rồi bấm Tìm hoặc Enter. Máy chỉ dẫn đường tới kệ và bài kinh gần nghĩa; chữ hiện ra là nguyên văn bản dịch của Tỳ khưu Indacanda và bản Pāli BJT; Trung Bộ có liên kết sang bản Việt của Hòa thượng Thích Minh Châu ở dhammaware.org. Máy có khi chọn chưa đúng ý. Câu hỏi được gửi tới Cloudflare để tìm, và Tàng Kinh Các không lưu.",
+   "note": "Làm thử trên Kinh Pháp Cú và Trung Bộ. Câu hỏi chỉ được gửi đi khi bấm Tìm hoặc Enter.",
    "limit": "Vừa tìm hơi nhiều lượt. Xin đợi một phút rồi bấm lại, hoặc chọn cách tìm khác trong phần Nâng cao.",
    "fail": "Phần tìm theo ý nghĩa đang tạm nghỉ. Mời chọn cách tìm khác trong phần Nâng cao, hoặc trở lại sau.",
    "wait": "Đang tìm…",
    "length": "Xin viết câu hỏi từ 3 đến 200 ký tự.",
-   "none": "Chưa thấy kệ nào gần nghĩa.",
-   "found": "Những kệ gần nghĩa nhất",
-   "verse": "Kệ "
+   "none": "Chưa thấy đoạn nào gần nghĩa.",
+   "found": "Những đoạn gần nghĩa nhất",
+   "verse": "Kệ ",
+   "dhp": "Kinh Pháp Cú",
+   "mn": "Trung Bộ",
+   "more": "Xem thêm kệ",
+   "bjt": "Nguyên văn Pāli (BJT)",
+   "dpt": "Bản Việt của Hòa thượng Thích Minh Châu (dhammaware.org)"
   },
   "noneTip": "Quý vị có thể tìm chữ này trong nội dung bài ở bên dưới.",
   "n": " mục",
