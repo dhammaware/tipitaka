@@ -44,6 +44,12 @@ window.addEventListener("resize",place)}
 document.addEventListener("click",function(){document.querySelectorAll(".menu").forEach(function(m){m.hidden=true})});
 // Hộp ghi chú nổi khi rê chuột vào mốc chú thích [n] hoặc tên chương có lời giới thiệu (data-note) (note-tip.js); chỉ nạp khi trang có những chỗ ấy
 if(CS&&CS.src&&document.querySelector("a.fr,[data-note]")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}
+// Biểu tượng Facebook ở chân mọi trang: gắn từ một chỗ để không phải dựng lại trang kinh. Chỉ là liên kết, không nạp mã của Facebook.
+var ft=document.querySelector("footer.foot");
+if(ft){var FB={vi:"DhammaWare trên Facebook",en:"DhammaWare on Facebook","zh-hant":"DhammaWare Facebook 專頁","zh-hans":"DhammaWare Facebook 专页",th:"DhammaWare บน Facebook",si:"Facebook හි DhammaWare",my:"Facebook ပေါ်ရှိ DhammaWare",km:"DhammaWare នៅលើ Facebook",lo:"DhammaWare ໃນ Facebook"};
+var sc=document.createElement("p");sc.className="social";var fa=document.createElement("a");fa.href="https://www.facebook.com/profile.php?id=61598150645360";fa.target="_blank";fa.rel="noopener noreferrer";fa.title=FB[CODE]||FB.en;fa.setAttribute("aria-label",fa.title);
+fa.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 7.8H14a2 2 0 0 0-2 2v10.7M9.3 13h5.4"/></svg>';
+sc.appendChild(fa);ft.insertBefore(sc,ft.querySelector(".c"))}
 // Nút (i), kể cả nút do reader.js và tree.js dựng sau: lời giải thích nằm ở phần tử ẩn có id ghi trong aria-controls
 if(CS&&CS.src){var it=document.createElement("script");it.src=CS.src.replace(/tk\.js.*$/,"info-tip.js");window.infoTips=[[".ibtn",function(b){return document.getElementById(b.getAttribute("aria-controls"))}]];document.head.appendChild(it)}
 // Trang chủ, màn hẹp: danh sách chín tập gập lại; màn rộng thì luôn mở vì không có chỗ bấm
