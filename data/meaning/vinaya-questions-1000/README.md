@@ -2,7 +2,7 @@
 
 Bản nháp chờ duyệt. Dùng để đối chiếu và đo độ phủ cho "Tìm theo ý nghĩa"; **chưa nối vào mã tìm kiếm hay trang web**.
 
-- `batch-01.jsonl` … `batch-07.jsonl`: 998 câu đối chiếu, mỗi lô 113 đến 150 câu, mỗi dòng một câu.
+- `batch-01.jsonl` … `batch-08.jsonl`: 1027 câu đối chiếu, mỗi lô 29 đến 150 câu, mỗi dòng một câu.
 - `eval.jsonl`: 115 câu chấm điểm, viết khác lời, **không đưa vào kho đối chiếu**.
 - Không trùng nguyên văn với nhau, với 159 câu đang dùng trên trang, và với 40 câu thử đã có.
 
@@ -17,7 +17,7 @@ Bản nháp chờ duyệt. Dùng để đối chiếu và đo độ phủ cho "T
 
 - Mọi mã điều học là **dự kiến** do máy soạn, chờ duyệt: đó là chỗ nên tra, không phải kết luận. Tệp không ghi câu nào "phạm" hay "không phạm".
 - Luật không nêu đích danh thì đối chiếu thêm Kinh. Đoạn Kinh chỉ để đọc thêm, không thay mã điều học.
-- Phần lớn câu `can-khandhaka` mới có chương gợi ý, chưa gắn đoạn.
+- Câu `can-khandhaka` đã gắn đoạn nên đọc ở `related_anchors`, trừ `vq-0646` (chưa tìm thấy đoạn nói trực tiếp). Đoạn do máy chọn, chờ duyệt.
 - Mã `bu-as1` … `bu-as7` theo thứ tự bảy pháp ở `bu-vb-9#k3`; bảy mã này chưa có trong `site/assets/vinaya-meaning.json`.
 - Điều học chung của hai hội chúng không lặp lại trong Phân Tích Giới Tỳ Khưu Ni, nên câu hỏi của ni về điều chung ghi mã `bu-`.
 - `bi-pj1` … `bi-pj4` là bốn điều riêng của ni theo số trên trang, tức điều thứ 5 đến thứ 8 khi đếm cả điều chung.
@@ -28,26 +28,26 @@ Bản nháp chờ duyệt. Dùng để đối chiếu và đo độ phủ cho "T
 | Tỳ khưu · Pārājika | 49 | 5 |
 | Tỳ khưu · Saṅghādisesa | 64 | 10 |
 | Tỳ khưu · Aniyata | 7 | 1 |
-| Tỳ khưu · Nissaggiya Pācittiya | 119 | 13 |
-| Tỳ khưu · Pācittiya | 327 | 38 |
+| Tỳ khưu · Nissaggiya Pācittiya | 120 | 13 |
+| Tỳ khưu · Pācittiya | 331 | 38 |
 | Tỳ khưu · Pāṭidesanīya | 8 | 0 |
-| Tỳ khưu · Sekhiya | 119 | 14 |
+| Tỳ khưu · Sekhiya | 137 | 14 |
 | Bảy pháp dàn xếp tranh tụng (Adhikaraṇasamatha) | 21 | 7 |
 | Tỳ khưu ni (điều riêng) · Pārājika | 7 | 0 |
-| Tỳ khưu ni (điều riêng) · Saṅghādisesa | 13 | 1 |
-| Tỳ khưu ni (điều riêng) · Nissaggiya Pācittiya | 13 | 0 |
+| Tỳ khưu ni (điều riêng) · Saṅghādisesa | 14 | 1 |
+| Tỳ khưu ni (điều riêng) · Nissaggiya Pācittiya | 18 | 0 |
 | Tỳ khưu ni (điều riêng) · Pācittiya | 113 | 12 |
 | Tỳ khưu ni (điều riêng) · Pāṭidesanīya | 2 | 0 |
 | Cần Kiền-độ (Khandhaka) | 102 | 10 |
 | Không có điều nói trực tiếp | 14 | 1 |
 | Ngoài phạm vi Luật | 20 | 3 |
-| **Tổng** | **998** | **115** |
+| **Tổng** | **1027** | **115** |
 
 | Người hỏi | Số câu đối chiếu |
 |---|---:|
-| Tỳ khưu (và câu hỏi chung) | 569 |
-| Tỳ khưu ni | 158 |
+| Tỳ khưu (và câu hỏi chung) | 592 |
+| Tỳ khưu ni | 163 |
 | Người mới xuất gia | 66 |
-| Cư sĩ hộ trì | 151 |
+| Cư sĩ hộ trì | 152 |
 | Người lớn tuổi | 26 |
 | Trẻ nhỏ, người trẻ | 28 |
