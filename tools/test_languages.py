@@ -13,6 +13,10 @@ for l in langs:
     assert 1 <= len(l['badge']) <= 2 and '<' not in l['badge'], ('ký hiệu lạ', l['code'])
     assert re.fullmatch(r'[a-z]+(-[a-z]+)?', l['code']) and l['name'].strip() and isinstance(l['live'], bool)
 
+# trang gốc chọn ngôn ngữ theo trình duyệt: danh sách mã phải khớp các ngôn ngữ đang bật
+root_page = open(os.path.join(ROOT, 'site', 'index.html'), encoding='utf-8').read()
+assert json.loads(re.search(r'var codes=(\[[^\]]*\])', root_page).group(1)) == [l['code'] for l in langs if l['live']], 'trang gốc thiếu ngôn ngữ'
+
 def slots(text):
     """Các chỗ trống {tên} của một mẫu chữ (bỏ phần chọn số ít | số nhiều)."""
     return sorted(set(re.findall(r'\{(\w+)', text)))
