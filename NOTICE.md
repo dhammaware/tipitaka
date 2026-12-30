@@ -15,4 +15,4 @@
 | `site/assets/councils/*.jpg` (ảnh trang Các kỳ Kết tập) | Anandajoti Bhikkhu, photodharma.net: `sattapanni-cave`, `kuthodaw-slab`, `wat-chet-yot`; A.Savin, Wikimedia Commons: `thuparama`; Kantabon, Wikimedia Commons: `mahapasana-cave` | CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0); Free Art License (artlibre.org/licence/lal/en); CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), theo thứ tự ấy | Chỉ thu nhỏ, không chỉnh nội dung; bản thu nhỏ giữ cùng giấy phép với ảnh gốc |
 | `site/assets/logo*.svg`, `seal*.svg`, `og-image*.png`, `favicon.*`, `site/apple-touch-icon*.png`, `site/favicon.ico` | DhammaWare | Biểu trưng và hình ảnh đồ hoạ của DhammaWare; bảo lưu mọi quyền, không cấp phép dùng cho sản phẩm khác ngoài hệ sinh thái DhammaWare | Chưa thuộc `LICENSE`. Sư xác nhận 25/12/2026 cho cả nhóm (gồm `hero-s.jpg`, `favicon.*`, `apple-touch-icon*`) |
 
-Dòng bản quyền của trang: "Copyright © 2026 Ujudhammo."
+Dòng bản quyền của trang: "Copyright © 2026 Devamanussānaṃ."

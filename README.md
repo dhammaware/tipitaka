@@ -28,4 +28,4 @@ Báo cáo gửi người dịch không nằm trong kho. Muốn dựng hoặc ki�
 - Mã nguồn: PolyForm Noncommercial 1.0.0, xem `LICENSE`.
 - Văn bản, dữ liệu, phông, ảnh: giữ điều khoản của từng nguồn, xem `NOTICE.md` và `LICENSE-NOTE.md` trong từng thư mục dữ liệu. Dữ liệu BJT là CC BY-ND 4.0 (không được sửa lời kinh), không nằm dưới `LICENSE`.
 
-Copyright © 2026 Ujudhammo.
+Copyright © 2026 Devamanussānaṃ.
