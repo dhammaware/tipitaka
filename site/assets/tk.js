@@ -46,7 +46,7 @@ document.addEventListener("click",function(){document.querySelectorAll(".menu").
 if(CS&&CS.src&&document.querySelector("a.fr,[data-note]")){var nt=document.createElement("script");nt.src=CS.src.replace(/tk\.js.*$/,"note-tip.js");document.head.appendChild(nt)}
 // Biểu tượng Facebook ở chân mọi trang: gắn từ một chỗ để không phải dựng lại trang kinh. Chỉ là liên kết, không nạp mã của Facebook.
 var ft=document.querySelector("footer.foot");
-if(ft){var sc=document.createElement("p");sc.className="social";var fa=document.createElement("a");fa.href="https://www.facebook.com/profile.php?id=61598150645360";fa.target="_blank";fa.rel="noopener noreferrer";var nm=function(t){fa.title=t;fa.setAttribute("aria-label",t)};nm("Facebook");ready.then(function(){if(N.facebook)nm(N.facebook)});
+if(ft){var sc=document.createElement("p");sc.className="social";var fa=document.createElement("a");fa.href="https://www.facebook.com/DhammaWare.org/";fa.target="_blank";fa.rel="noopener noreferrer";var nm=function(t){fa.title=t;fa.setAttribute("aria-label",t)};nm("Facebook");ready.then(function(){if(N.facebook)nm(N.facebook)});
 fa.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13.6 21v-7.5h2.6l.45-3.2H13.6V8.4c0-.95.45-1.65 1.75-1.65h1.45V3.95c-.55-.1-1.4-.2-2.35-.2-2.55 0-4.15 1.55-4.15 4.2v2.35H7.6v3.2h2.7V21z"/></svg>';
 sc.appendChild(fa);ft.insertBefore(sc,ft.querySelector(".c"))}
 // Nút (i), kể cả nút do reader.js và tree.js dựng sau: lời giải thích nằm ở phần tử ẩn có id ghi trong aria-controls

@@ -16,7 +16,7 @@ URL = re.compile(r'''(?:https?:)?//[a-z0-9-]+(?:\.[a-z0-9-]+)+[^\s"'`<>)]*''', r
 NAMESPACE = re.compile(r'http://www\.w3\.org/(?:2000/svg|1999/xlink)$')
 
 # Trang Facebook của DhammaWare ở chân trang (Sư giao 30/12/2026): chỉ đúng địa chỉ này
-OWN_PAGES = {'https://www.facebook.com/profile.php?id=61598150645360'}
+OWN_PAGES = {'https://www.facebook.com/DhammaWare.org/'}
 
 
 def outside(url):
