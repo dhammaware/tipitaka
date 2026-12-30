@@ -98,6 +98,10 @@ footer.foot .fl{display:inline-block;white-space:nowrap}
 footer.foot .fl i{font-style:normal;margin:0 8px;color:var(--line)}
 @media (max-width:600px){footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px}footer.foot .fl i{display:none}}
 footer.foot .c{margin:8px 0 0}
+footer.foot .social{display:flex;justify-content:center;margin:10px 0 0}
+footer.foot .social a{display:grid;place-items:center;width:32px;height:32px}
+footer.foot .social a:hover{color:var(--ink)}
+footer.foot .social svg{width:20px;height:20px;fill:none;stroke:currentColor}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:8px;top:8px;background:var(--bg);padding:8px;z-index:9}
 @media (max-width:400px){.hide-s{display:none}.brand{font-size:16px}header.top .wrap{gap:4px}.btn{padding:0 8px}}
