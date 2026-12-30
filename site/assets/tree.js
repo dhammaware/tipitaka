@@ -71,6 +71,50 @@ tk.ready.then(function () {
     addEventListener('scroll', function () { if (!wait) { wait = true; requestAnimationFrame(show); } }, { passive: true });
     show();
   }
+  // Màn hình từ 641px: mục lục thu vào dải 40px; rê chuột (trễ 200ms) hoặc bấm thì trượt ra đè lên bài, rời chuột 300ms thì thu lại.
+  // Bấm Ghim để giữ mở, trình duyệt nhớ ở khoá tk-toc-pin. Từ 640px trở xuống là ngăn kéo, mở bằng nút ở đầu trang.
+  var panel = document.createElement('div'); panel.className = 'tp';
+  var wide = matchMedia('(min-width:641px)'), PIN = 'tk-toc-pin';
+  var toc = (function () {
+    var ICON = '<svg viewBox="0 0 24 24" aria-hidden="true">', timer = 0;
+    var rail = document.createElement('button'); rail.type = 'button'; rail.className = 'tree-rail'; rail.setAttribute('aria-expanded', 'false'); rail.setAttribute('aria-label', T.toc);
+    rail.innerHTML = '<span class="ri">' + ICON + '<path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span class="rt"></span>'; rail.lastChild.textContent = T.toc;
+    var head = document.createElement('div'); head.className = 'th';
+    var title = document.createElement('b'); title.textContent = T.toc;
+    var pin = document.createElement('button'); pin.type = 'button'; pin.className = 'tpin'; pin.innerHTML = ICON + '<path d="M9 3h6l-1 7 4 3v2H6v-2l4-3z"/><path d="M12 15v6"/></svg>'; pin.appendChild(document.createTextNode(T.pin));
+    head.appendChild(title); head.appendChild(pin);
+    function pinned() { return shell.classList.contains('pinned'); }
+    function peek(o) { clearTimeout(timer); box.classList.toggle('peek', o); rail.setAttribute('aria-expanded', String(o)); }
+    function setPin(o) { shell.classList.toggle('pinned', o); pin.setAttribute('aria-pressed', String(o)); }
+    var saved = false; try { saved = localStorage.getItem(PIN) === '1'; } catch (e) { }
+    setPin(saved);
+    pin.addEventListener('click', function () {
+      var o = !pinned(); setPin(o); peek(!o);   // bỏ ghim thì vẫn để mở tới khi con trỏ rời đi
+      try { if (o) localStorage.setItem(PIN, '1'); else localStorage.removeItem(PIN); } catch (e) { }
+    });
+    rail.addEventListener('mouseenter', function () { if (!wide.matches) return; clearTimeout(timer); timer = setTimeout(function () { peek(true); }, 200); });
+    rail.addEventListener('mouseleave', function () { if (!box.classList.contains('peek')) clearTimeout(timer); });
+    rail.addEventListener('click', function (e) { peek(true); if (e.detail === 0) pin.focus(); });      // mở bằng bàn phím thì đưa con trỏ bàn phím vào trong
+    // Đang gõ dở ở ô lọc hoặc đang mở lời giải (i) thì chưa thu lại
+    function leave() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var a = document.activeElement;
+        if (box.querySelector('.ibtn.on')) return leave();
+        if (a && a.tagName === 'INPUT' && a.value && box.contains(a)) return;
+        peek(false);
+      }, 300);
+    }
+    box.addEventListener('mouseenter', function () { if (box.classList.contains('peek')) clearTimeout(timer); });
+    box.addEventListener('mouseleave', function () { if (wide.matches && !pinned() && box.classList.contains('peek')) leave(); });
+    box.addEventListener('focusout', function (e) { if (e.relatedTarget && !box.contains(e.relatedTarget) && !e.relatedTarget.closest('.info-tip')) peek(false); });
+    document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target) && !e.target.closest('.info-tip')) peek(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !box.classList.contains('peek')) return;
+      var inside = box.contains(document.activeElement); peek(false); if (inside) rail.focus();
+    });
+    return { rail: rail, head: head, close: function () { peek(false); } };
+  })();
   function init(tree) {
     var f = document.createElement('div'); f.className = 'tf';
     var inp = document.createElement('input'); inp.type = 'search'; inp.placeholder = T.ph; inp.setAttribute('aria-label', T.lab); inp.autocomplete = 'off';
@@ -84,12 +128,14 @@ tk.ready.then(function () {
     function setAll(o) { items.forEach(function (r) { if (r.det) r.det.open = o || r.depth === 0; }); }
     // Trạng thái gọn lúc vào trang và sau khi xoá ô lọc: thêm nhánh chứa bài đang đọc
     function rest() { setAll(false); items.forEach(function (r) { if (r.cur) for (var p = r; p; p = p.parent) if (p.det) p.det.open = true; }); }
-    function toCur() { var c = box.querySelector('[aria-current=page]'); if (c && box.scrollTo) { var y = c.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - box.clientHeight / 3; box.scrollTop = Math.max(0, y); } }
+    function toCur() { var c = panel.querySelector('[aria-current=page]'); if (c) { var y = c.getBoundingClientRect().top - panel.getBoundingClientRect().top + panel.scrollTop - panel.clientHeight / 3; panel.scrollTop = Math.max(0, y); } }
     bc.addEventListener('click', function () { setAll(false); });
     be.addEventListener('click', function () { setAll(true); });
     var tip = document.createElement('div'); tip.className = 'itip'; tip.id = 'tree-i'; tip.hidden = true; tip.textContent = T.tip;
-    f.appendChild(row); f.appendChild(tip); f.appendChild(cnt); box.appendChild(f);
-    var top = document.createElement('ul'); box.appendChild(top); build(tree, top, 0);
+    tip.textContent += ' ' + T.pinTip;
+    f.appendChild(toc.head); f.appendChild(row); f.appendChild(tip); f.appendChild(cnt); panel.appendChild(f);
+    box.appendChild(toc.rail); box.appendChild(panel);
+    var top = document.createElement('ul'); panel.appendChild(top); build(tree, top, 0);
     rest();
     function filter() {
       var q = fold(inp.value), hits = 0;
@@ -102,7 +148,7 @@ tk.ready.then(function () {
         r.li.hidden = !(r.m || r.below || up);   // thư mục có tên khớp thì vẫn xem được các bài bên trong
         if (r.det) r.det.open = r.below;         // chỉ mở khi có mục khớp nằm bên trong
       });
-      cnt.textContent = hits ? hits + T.n : T.none; box.scrollTop = 0;
+      cnt.textContent = hits ? hits + T.n : T.none; panel.scrollTop = 0;
     }
     inp.addEventListener('input', filter);
     // Cây về sau khi trang đã cuộn tới #neo hoặc chỗ đang đọc: cột chữ hẹp lại, trang dài thêm. Nhớ đoạn đang nằm đầu màn hình để trả nó về đúng chỗ.
@@ -131,7 +177,7 @@ tk.ready.then(function () {
   function set(o) { box.classList.toggle('open', o); bd.hidden = !o; if (btn) { btn.setAttribute('aria-expanded', String(o)); btn.setAttribute('aria-label', o ? T.close : T.open); } }
   if (btn) { btn.hidden = false; btn.setAttribute('aria-label', T.open); btn.addEventListener('click', function (e) { e.stopPropagation(); set(!box.classList.contains('open')); }); }
   bd.addEventListener('click', function () { set(false); });
-  box.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  box.addEventListener('click', function (e) { if (e.target.closest('a')) { set(false); toc.close(); } });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   // để reader.js (ô Tìm bài) dùng lại, không tải tree.json lần thứ hai; cây riêng của một ấn bản thì không đưa sang, ô Tìm bài cần cây chung
   var tree = fetch(shell.getAttribute('data-tree'), { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
