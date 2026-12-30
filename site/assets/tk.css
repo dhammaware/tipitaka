@@ -84,6 +84,8 @@ body #note-tip .about{margin:0 0 4px;font-style:normal;font-size:12px;color:var(
 @media (max-width:859px){.shell .read{border-bottom:1px solid var(--line)}}
 @media (min-width:860px){.shell .read{margin:16px;border:1px solid var(--frame);border-radius:10px;box-shadow:var(--sh);padding:26px 28px 22px}}
 @media (min-width:1360px){.shell .read{margin:20px auto}}
+/* Mục lục thu vào dải thì cột chữ rộng ra: canh giữa khung đọc (90px = hai lề 16px, đệm và viền của khung) */
+@media (min-width:860px) and (max-width:1359px){.shell.has-tree .read{margin-left:auto;margin-right:auto;width:calc(100% - 90px)}}
 .read .src{font:400 14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 16px}
 .read .dpl{margin:-8px 0 16px}.bk-b .dpl{margin:10px 0 4px}
 .read p.pali{margin:0 0 1.1em}
@@ -154,6 +156,8 @@ footer.foot .c{margin:8px 0 0}
 .tree{display:none}
 .tree.on{display:block}
 .tree{background:var(--treebg);color:var(--ink);font:400 14px/1.45 Inter,system-ui,sans-serif}
+.tp{height:100%;overflow:auto;overscroll-behavior:contain}
+.tree-rail,.tree .th{display:none}
 .tree .tf{padding:10px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--treebg);z-index:2}
 .tree .tf input{width:100%;height:40px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit;padding:0 10px}
 .tree .tf input:focus{outline:2px solid var(--brand);outline-offset:1px}
@@ -205,16 +209,33 @@ footer.foot .c{margin:8px 0 0}
 @media (max-width:700px){.rbar .rx{display:none}}
 /* Điện thoại: chỉ còn mục ngay trên và bài đang đọc */
 @media (max-width:480px){.rbar .rf,.rbar .ry{display:none}.rbar .rp{max-width:34%}}
-@media (max-width:859px){
-.tree{position:fixed;z-index:30;top:0;bottom:0;left:0;width:min(86vw,340px);overflow:auto;border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;display:block;visibility:hidden}
+@media (max-width:640px){
+.tree{position:fixed;z-index:30;top:0;bottom:0;left:0;width:min(86vw,340px);border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;display:block;visibility:hidden}
 .tree.on{visibility:visible}
 .tree.open{transform:none}
 .tree-bd{position:fixed;inset:0;z-index:29;background:rgba(0,0,0,.45)}
 .tree-bd[hidden]{display:none}
 }
-@media (min-width:860px){
-.shell.has-tree{display:grid;grid-template-columns:300px minmax(0,1fr);align-items:start}
-.has-tree .tree.on{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line)}
+/* Từ 641px: dải 40px sát mép trái, khung mục lục trượt ra đè lên bài (không đẩy chữ). Lớp pinned: giữ mở, chiếm một cột 300px */
+@media (min-width:641px){
+.shell.has-tree{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:start}
+.shell.has-tree.pinned{grid-template-columns:300px minmax(0,1fr)}
+.has-tree .tree.on{position:sticky;top:0;z-index:30;height:100vh;height:100dvh;border-right:1px solid var(--line)}
+.tp{position:absolute;top:0;left:0;width:300px;background:var(--treebg);border-right:1px solid var(--line);box-shadow:6px 0 18px rgba(0,0,0,.18);transform:translateX(-102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
+.tree.peek .tp{transform:none;visibility:visible;transition:transform .22s ease}
+.pinned .tp{position:static;width:auto;border-right:0;box-shadow:none;transform:none;visibility:visible;transition:none}
+.tree-rail{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;height:100%;padding:12px 0;border:0;background:none;color:var(--muted);font:600 12px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.tree-rail .ri{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.tree-rail .rt{writing-mode:vertical-rl;transform:rotate(180deg)}
+.tree-rail svg,.tpin svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tree-rail:hover .ri,.tree-rail:focus-visible .ri{border-color:var(--brand);color:var(--brand)}
+.tree-rail:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.pinned .tree-rail{display:none}
+.tree .th{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.tpin{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--muted);font:600 12px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.tpin:hover{background:var(--soft);color:var(--ink)}
+.tpin:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.tpin[aria-pressed=true]{border-color:var(--brand);background:var(--soft);color:var(--brand)}
 #tree-btn{display:none}
 }
 

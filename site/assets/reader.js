@@ -205,7 +205,7 @@
     var armed = 0;
     br.addEventListener('click', function () {
       if (!armed) { armed = 1; br.textContent = T.rst2; msg.textContent = T.rstN; msg.scrollIntoView({ block: 'nearest' }); setTimeout(function () { if (!armed) return; armed = 0; br.textContent = T.rst; msg.textContent = ''; }, 6000); return; }
-      armed = 0; br.textContent = T.rst; ['skin', 'zoom', 'font', 'layout'].forEach(function (k) { drop(k); cur[k] = DEF[k]; }); lput('saved', []); setRon(false); putScript('latn'); svSync(); pane = 'vn'; applyAll(); groups.forEach(function (g) { g(); }); msg.textContent = T.okRst;
+      armed = 0; br.textContent = T.rst; ['skin', 'zoom', 'font', 'layout'].forEach(function (k) { drop(k); cur[k] = DEF[k]; }); lput('saved', []); setRon(false); putScript('latn'); try { localStorage.removeItem('tk-toc-pin'); } catch (e) { } var sh = document.querySelector('.shell'); if (sh) sh.classList.remove('pinned'); svSync(); pane = 'vn'; applyAll(); groups.forEach(function (g) { g(); }); msg.textContent = T.okRst;
     });
     row.appendChild(be); row.appendChild(bm); row.appendChild(br); s4.appendChild(row); s4.appendChild(fi); s4.appendChild(msg); body.appendChild(s4);
     var ft = el('div', 'rd-ft'), note = el('span', 'rd-note', okStore ? T.saved : T.nosave); note.id = 'rd-save'; var dn = btn('rd-done', null, T.done); dn.addEventListener('click', function () { d.close(); });

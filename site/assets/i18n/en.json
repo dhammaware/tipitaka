@@ -222,6 +222,9 @@
   "ex": "Expand all",
   "tip": "Type part of a book or chapter name to filter the tree; with or without diacritics; with several words, an entry must have all of them. Folders with a match open by themselves; clearing the box folds the tree again. The two buttons beside it fold the tree back to the book names or expand every folder; they do not change the page you are reading.",
   "two": "",
+  "toc": "Contents",
+  "pin": "Pin",
+  "pinTip": "On a wide screen the contents fold into a strip on the left: hover over or click the strip to open them; they close when you move away. Press Pin to keep them open (remembered in this browser).",
   "names": {}
  },
  "search": {
