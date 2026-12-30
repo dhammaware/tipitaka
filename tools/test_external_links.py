@@ -15,10 +15,15 @@ URL = re.compile(r'''(?:https?:)?//[a-z0-9-]+(?:\.[a-z0-9-]+)+[^\s"'`<>)]*''', r
 # Tên không gian của SVG, không phải liên kết
 NAMESPACE = re.compile(r'http://www\.w3\.org/(?:2000/svg|1999/xlink)$')
 
+# Trang Facebook của DhammaWare ở chân trang (Sư giao 30/12/2026): chỉ đúng địa chỉ này
+OWN_PAGES = {'https://www.facebook.com/profile.php?id=61598150645360'}
+
 
 def outside(url):
     """Đúng khi địa chỉ là liên kết web hoặc thư, và không thuộc dhammaware.org hay tên miền con."""
     url = re.sub(r'[\x00-\x20]', '', html.unescape(url)).replace('\\', '/')
+    if url in OWN_PAGES:
+        return False
     if url.lower().startswith('mailto:'):
         return not url.lower().split('?')[0].endswith('@dhammaware.org')
     if not re.match(r'(?:https?:)?//', url, re.I):
@@ -38,7 +43,8 @@ def links(name, text):
 # Phép thử của chính bộ quét
 for bad in ('<a href="https://tipitaka.lk">x</a>', "<a class=k\n href='http://suttacentral.net/dn1'>x</a>", '<A HREF=https://a.b/c>x</A>', '<a href="//tipitaka.lk">x</a>',
             '<a href="https://dhammaware.org.evil.com/">x</a>', '<a href="https://xdhammaware.org/">x</a>', '<a href="https://dhammaware.org@evil.com/">x</a>',
-            '<a href="vi/" data-en-href="https://a.b/">x</a>', '<a href="&#104;ttps://a.b/">x</a>', '<a href="mailto:a@b.c">x</a>'):
+            '<a href="vi/" data-en-href="https://a.b/">x</a>', '<a href="&#104;ttps://a.b/">x</a>', '<a href="mailto:a@b.c">x</a>',
+            '<a href="https://www.facebook.com/profile.php?id=1">x</a>'):
     assert any(map(outside, links('x.html', bad))), bad
 for good in ('<a href="https://dhammaware.org/dpt/kp1/">x</a>', '<a href="https://tipitaka.dhammaware.org/">x</a>', '<a href="../privacy.html#k1">x</a>', '(tipitaka.lk, pitaka.lk · CC BY-ND 4.0)'):
     assert not any(map(outside, links('x.html', good))), good
