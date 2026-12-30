@@ -17,7 +17,7 @@ for u, v in zip(d['units'], vn):
 for u, v in zip(d['units'], vn):
     ok([html.unescape(x) for x in re.findall(r'<i>(.*?)</i>', v)] == (u.get('italic') or []), 'chữ nghiêng khối %d' % u['n'])
 # 3. không lộ người duyệt, không chữ ṁ
-ok('Ujudhammo' not in re.sub(r'Copyright © 2026 Ujudhammo\.', '', page), 'lộ tên người duyệt')
+ok('Ujudhammo' not in page, 'lộ tên người duyệt')
 for k in ('reviewer', 'checked', 'pali_ids'): ok(k not in page, 'lộ trường ' + k)
 ok(not any('ṁ' in x for x in re.findall(r'<div class="pl" lang="pi">(.*?)</div>', page, flags=re.S)), 'còn ṁ trong cột Pāli')
 # 4. noindex, nguồn có đủ
