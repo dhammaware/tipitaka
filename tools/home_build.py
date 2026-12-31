@@ -130,8 +130,8 @@ class Page:
                            t('Mỗi hàng cho biết phần ấy đọc được ở đâu. “Bản Việt” là lời dịch, “Pāli” là nguyên văn. BJT là ấn bản Buddha Jayanti (Tích Lan); Mahāsaṅgīti theo Kết tập lần thứ sáu (Miến Điện). Mỗi ấn bản chia và đếm bài một cách, nên các con số không bằng nhau. Dấu mũi tên chéo là đường sang dhammaware.org.',
                              'Each row shows where that part can be read. BJT is the Buddha Jayanti edition (Sri Lanka); Mahāsaṅgīti follows the Sixth Council text (Myanmar). Each edition divides and counts its texts in its own way, so the numbers differ. A slanted arrow leads to dhammaware.org.'))
         pi, pb = self.info('i-dpt', t('Giải thích: bản Việt ở DhammaPāṭha', 'About: the Vietnamese at DhammaPāṭha'),
-                           t('DhammaPāṭha đặt bản Pāli cạnh bản dịch của Hòa thượng Thích Minh Châu. Máy đã ghép đoạn, phần rà chữ đang làm và chưa có bài nào rà xong. Mời đọc các bài ấy tại DhammaPāṭha.',
-                             'DhammaPāṭha sets the Pāli beside the Vietnamese translation of Venerable Thích Minh Châu. Paragraphs were aligned by machine; the spelling review is under way and no text is finished yet. Those texts can be read at DhammaPāṭha.'))
+                           t('DhammaPāṭha đặt bản Pāli cạnh bản dịch của Hòa thượng Thích Minh Châu. Đã ghép đoạn; đang rà chữ. Mời đọc các bài ấy tại DhammaPāṭha.',
+                             'DhammaPāṭha sets the Pāli beside the Vietnamese translation of Venerable Thích Minh Châu. Paragraphs aligned; proofreading in progress. Those texts can be read at DhammaPāṭha.'))
         ki, kb = self.info('i-kn', t('Giải thích: Tiểu Bộ', 'About: Khuddaka Nikāya'),
                            t('%s sách dưới đây do Tỳ khưu Indacanda dịch. %s sách còn lại mới có Pāli. Vài bài Tiểu Tụng và Kinh Tập cũng có ở DhammaPāṭha, theo bản dịch của Hòa thượng Thích Minh Châu. Số %d sách là theo ấn bản BJT.' % (self.word(done).capitalize(), self.word(len(rest)).capitalize(), total),
                              'The %s books below were translated by Bhikkhu Indacanda. The other %s are in Pāli only for now. A few texts of the Khuddakapāṭha and the Suttanipāta are also at DhammaPāṭha, in the translation of Venerable Thích Minh Châu. The count of %d books follows the BJT edition.' % (self.word(done), self.word(len(rest)), total)))
@@ -143,7 +143,7 @@ class Page:
                t('BJT %d sách · Mahāsaṅgīti %d sách', 'BJT %d books · Mahāsaṅgīti %d books') % (total, d['ms_books'])) if ms else ('', '%d %s%s' % (total, t('sách', 'books'), self.not_loaded()))
         kn, vi_sutta = self.contents('bjt', d['first']['Khuddaka Nikāya']), self.vi_root + 'sutta/index.html'
         rows = ''.join(self.nikaya_row(*n) for n in NIKAYAS)
-        return ('<section class="door"><div class="door-h"><h2>%s</h2>%s</div>%s<p class="door-s">%s</p>\n' % (t('Đọc theo Tạng', 'Read by Piṭaka'), di, db, t('Mỗi phần ghi rõ dịch giả và phần đã có, phần chưa có', 'Each part names its translator, and what is and is not here yet'))
+        return ('<section class="door"><div class="door-h"><h2>%s</h2>%s</div>%s\n' % (t('Đọc theo Tạng', 'Read by Piṭaka'), di, db)
                 + '<div class="pits"><section class="trad pit"><h3><a href="%svinaya/index.html" style="--c:var(--c-vin)">%s%s</a></h3><p>%s<br>%s</p>\n' % (self.vi_root, icon('vinaya'), t('Tạng Luật', 'Vinaya Piṭaka'), t('Đủ bản Việt, %s tập' % self.word(len(VOLUMES)), 'Vietnamese complete, %s volumes' % self.word(len(VOLUMES))), t('Tỳ khưu Indacanda dịch', 'Translated by Bhikkhu Indacanda'))
                 + '<details class="more vol" open><summary>%s</summary><ul class="bks">%s</ul></details></section>\n' % (t('%s tập' % self.word(len(VOLUMES)).capitalize(), '%s volumes' % self.word(len(VOLUMES)).capitalize()), volumes)
                 + '<section class="trad pit"><h3><a href="../pali/bjt/index.html%s#sutta" style="--c:var(--c-sut)">%s%s</a></h3><p>%s</p>\n' % (self.query, icon('sutta'), t('Tạng Kinh', 'Sutta Piṭaka'), t('Năm bộ Nikāya', 'The five Nikāyas'))
@@ -161,9 +161,6 @@ class Page:
         if href:
             head = '<a class="card-a" href="%s">%s</a>%s' % (href, title, icon('open', 'card-go'))
             find = '<a class="card-f" href="%s" data-spot="" data-scope="%s">%s%s</a>' % (href, key, icon('find'), find)
-        else:
-            button, tip = self.info('i-com', self.t('Giải thích: Chú giải', 'About: Aṭṭhakathā'), self.t('Kho chưa nạp Chú giải nên ô này chưa bấm được.', 'The commentaries are not in the library yet, so this box does not open anything.'))
-            head += ' ' + button
         items = ''.join('<li class="c%d">%s%s</li>' % (state, '<span>%s:</span> ' % name if name else '', text) for state, name, text in lines)
         return '<div class="card" style="--c:var(%s)">%s<h3>%s</h3>%s<p class="pl"%s>%s</p><p>%s</p><ul class="cv">%s</ul>%s</div>' % (color, icon(key), head, tip, self.pi(), subtitle, about, items, find)
 
@@ -195,7 +192,7 @@ class Page:
                           [(0, vietnamese, t('chưa có', 'none yet')), full('abhidhamma'), ms('abhidhamma')], t('Tìm trong Thắng pháp', 'Search the Abhidhamma'))
         grid += self.card('commentary', '', t('Chú giải', 'Aṭṭhakathā'), t('Aṭṭhakathā', 'Commentaries'),
                           t('Lời giải thích Kinh, Luật và Thắng pháp của các bậc cổ đức, đi kèm từng tạng.', 'Explanations of the Sutta, Vinaya and Abhidhamma by the ancient teachers, alongside each basket.'),
-                          [(0, '', t('Chưa có trong kho', 'Not in the library yet'))])
+                          [(0, '', t('Đang chuẩn bị', 'In preparation'))])
         return ('<section class="sec"><div class="wrap"><h2 class="sec-h">%s %s</h2>%s<p>%s</p><div class="grid rv">%s</div></div></section>'
                 % (t('Cách chia của Tam tạng', 'How the Canon is divided'), info, body, t('Ba tạng và phần Chú giải đi kèm.', 'The three baskets and the commentaries that accompany them.'), grid))
 
