@@ -4,6 +4,7 @@ Kho CÔNG KHAI (`dhammaware/tipitaka`). Không ghi tên người hay thông tin 
 
 - Kho này thay `dhammaware/tipitaka-source` (riêng tư, ĐÓNG BĂNG và đã Archive từ 26/12/2026: không đẩy, không tạo nhánh, không chạy Actions). Lịch sử bắt đầu từ một commit đầu sạch; việc cũ (PR #167, #168, #172) làm tiếp thì mở lại từ `main` của kho này.
 - Trao đổi tiếng Việt, gọi "Sư", xưng "con". Tên các vị trong kinh điển viết với chữ "ngài" (không tự thêm vào lời kinh hay lời dịch của ngài Indacanda).
+- Tên trong Tam Tạng ở mọi ngôn ngữ giao diện (ba Tạng, 5 Nikāya, các bộ Luật và Thắng Pháp, chương, phẩm, điều, tên ấn bản): KHÔNG dịch máy từ tiếng Anh. Dùng đúng danh xưng truyền thống mà Giáo hội Theravāda nước ấy đang dùng, có nguồn; chưa chắc thì giữ tên Pāli La-tinh kèm ghi chú, không tự chế. Trang dịch giữ noindex tới khi rà xong phần tên gọi (Sư dặn 29/12/2026).
 - Mã mới đặt tên tiếng Anh (thư mục, tệp, hàm, biến, khoá dữ liệu); chú thích tiếng Việt.
 - Không có HTML gốc và `pdf-text.json` của bản dịch ngài Indacanda trong kho (thư cho phép chỉ nói dùng cho website); các phép kiểm cần chúng tự bỏ qua khi thiếu.
 - Báo cáo do công cụ sinh ra ghi ở `TIPITAKA_REPORT_DIR` (mặc định `reports-local/`, không commit).
