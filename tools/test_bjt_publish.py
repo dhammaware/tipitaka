@@ -16,6 +16,7 @@ import bjt_page
 import bjt_translit as T
 import pali_build_pages
 import meaning_corpus
+import patimokkha_data
 import search_index
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -126,6 +127,18 @@ def index_leaks(root, allowed, pitaka='vinaya'):
     return out
 
 
+PATIMOKKHA = os.path.join('site', 'patimokkha', 'rules.json')
+PATIMOKKHA_MS = {r['id']: patimokkha_data.pali_lines(r) for r in patimokkha_data.read_json(patimokkha_data.RULES)['rules']}
+
+
+def patimokkha_rest(raw):
+    bundle = json.loads(raw)
+    for rule in bundle['rules']:
+        if rule['pali'] == PATIMOKKHA_MS.get(rule['id']):
+            rule['pali'] = []
+    return json.dumps(bundle, ensure_ascii=False)
+
+
 COUNCILS = [os.path.join('site', lang, 'councils.html') for lang in ('vi', 'en')]
 # tệp chữ của giao diện tiếng Sinhala: liệt kê đích danh, không miễn cả thư mục
 SINHALA_UI = [os.path.join('site', 'si', n + '.html') for n in ('index', 'privacy', 'councils')] + [os.path.join('site', 'assets', 'i18n', n) for n in ('si.json', os.path.join('pali', 'si.json'), 'languages.json')]
@@ -154,6 +167,12 @@ def scan(root):
             # chỉ đúng trang đọc của bài được phép mới miễn soi
             if text_id in allowed and os.path.relpath(path, root) == os.path.join('site', 'vi', 'vinaya', text_id + '.html'):
                 continue
+            # gói của trang học Pātimokkha: bỏ lời Pāli trùng từng chữ với nguồn Mahāsaṅgīti, phần còn lại vẫn soi
+            if os.path.relpath(path, root) == PATIMOKKHA:
+                found = leaks(patimokkha_rest(read(path)), 'rules', False)
+                if found:
+                    out.append((PATIMOKKHA, found))
+                continue
             pitaka = next((p for p in search_index.PARTS if os.path.relpath(path, root) == search_index.index_file(p)), None)
             if pitaka:
                 found = index_leaks(root, allowed, pitaka)
@@ -175,6 +194,12 @@ assert not found, found
 assert count > 300, 'soi thiếu tệp: %d' % count
 for text_id in bjt_page.published(ROOT):
     assert 'bjt-part' in read(os.path.join(ROOT, 'site/vi/vinaya/%s.html' % text_id)), 'bài trong danh sách nhưng trang chưa có BJT: ' + text_id
+
+# gói học Pātimokkha chỉ được miễn lời Mahāsaṅgīti đúng giới: đổi lời một giới, hay thêm câu BJT vào chỗ khác, vẫn bị bắt
+for field in ('pali', 'vi'):
+    study = json.loads(read(os.path.join(ROOT, PATIMOKKHA)))
+    study['rules'][0][field].append(next(b['latin'] for b in json.loads(read(os.path.join(ROOT, 'data/bjt/sample/bu-vb-1.bjt.json')))['blocks'] if len(b['latin'].split()) > 8))
+    assert leaks(patimokkha_rest(json.dumps(study, ensure_ascii=False)), 'rules', False), field
 
 # 2. phép soi phải bắt được: dấu hiệu, chữ Sinhala, và chữ BJT trần không có dấu hiệu nào
 plain = read(os.path.join(ROOT, 'site/vi/vinaya/bu-vb-4-1.html'))
