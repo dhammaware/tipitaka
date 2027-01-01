@@ -186,6 +186,8 @@ jobs:
         run: python3 -I tools/test_bjt_concordance.py
       - name: Kiểm nối Pāli BJT với bản Việt của Tạng Luật
         run: python3 -I tools/test_vinaya_links.py
+      - name: Kiểm dữ liệu học thuộc Pātimokkha (đủ 227 giới, chữ đúng nguồn)
+        run: python3 -I tools/test_patimokkha_data.py
       - name: Kiểm trang và mục lục Tạng Kinh
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare
