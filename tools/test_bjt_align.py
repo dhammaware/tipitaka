@@ -38,7 +38,12 @@ EXPECTED = {'nissaggiya-1': (259, 6457), 'nissaggiya-2': (166, 4257), 'nissaggiy
             'sanghadisesa-1-3': (400, 7604),
             'sanghadisesa-4-5': (260, 4910),
             'sanghadisesa-6-7': (157, 4995),
-            'sanghadisesa-8-13': (246, 7591)}
+            'sanghadisesa-8-13': (246, 7591),
+            'aniyata-1': (37, 922), 'pacittiya-1': (360, 9648),
+            'pacittiya-2': (188, 3624), 'pacittiya-3': (265, 4464),
+            'pacittiya-4': (221, 4728), 'pacittiya-5': (199, 4008),
+            'pacittiya-6': (203, 3241), 'pacittiya-7': (179, 4155),
+            'pacittiya-8': (195, 3423), 'pacittiya-9': (185, 3902)}
 assert set(EXPECTED) == set(A.BATCHES), 'lô mới phải ghi số hàng và số chữ ở đây'
 
 

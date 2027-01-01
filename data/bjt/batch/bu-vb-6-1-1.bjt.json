@@ -1,0 +1,668 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-6-1-1",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "0032ff06638e75328dbd9680085799c2265c305fa631a9411192f02a1f7ac352",
+  "pages": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p2-1",
+   "marker": "1",
+   "page": 2,
+   "native": "සන්තුට්ඨා ලජ්ජිනො කුක්කුච්චකා සික්ඛා කාමා – මඡසං නත්ථි.",
+   "latin": "santuṭṭhā lajjino kukkuccakā sikkhā kāmā – machasaṃ natthi."
+  },
+  {
+   "id": "p4-1",
+   "marker": "1",
+   "page": 4,
+   "native": "“හත්ථකං සක්යපුත්තං අනෙකපරියායෙන විගරහිත්වා” ඉති පාඨො සීහළ මුදදිත පොත්ථකෙ න දීස්සතෙ.",
+   "latin": "“hatthakaṃ sakyaputtaṃ anekapariyāyena vigarahitvā” iti pāṭho sīhaḷa mudadita potthake na dīssate."
+  },
+  {
+   "id": "p12-1",
+   "marker": "1",
+   "page": 12,
+   "native": "පමමුට්ඨො – සීමු",
+   "latin": "pamamuṭṭho – sīmu"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 2,
+   "para_no": null,
+   "native": "මුසාවාදවග්ගො",
+   "latin": "musāvādavaggo",
+   "content_hash": "2dc64ded44a93f0b204773aabf3e92f79ccb64bba785946326fef813b493cf92",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 7
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "6. 1. 1.",
+   "latin": "6. 1. 1.",
+   "content_hash": "e07e1b77685912fd5a53aa1111d0e2216767d150b4df9085bcd84ec2121197e0",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 8
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "මුසාවාදසික්ඛාපදං",
+   "latin": "musāvādasikkhāpadaṃ",
+   "content_hash": "95725feb68f5858345fec6aaf05b6a05057194926dd90a3fd90a06de00cdcfa9",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන හත්ථකො සක්යපුත්තො වාදක්ඛිත්තො හොති. සො තිත්ථියෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානාති. පටිජානිත්වා අවජානාති, අඤ්ඤෙනඤ්ඤං පටිචරති. සම්පජානමුසා භාසති. සඞ්කෙතං කත්වා විසංවාදෙති. තිත්ථියා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: කථං හි නාම හත්ථකො සක්යපුත්තො අම්හෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානිස්සති පටිජානිත්වා අවජානිස්සති, අඤ්ඤෙනඤ්ඤං පටිචරිස්සති, සම්පජානමුසා භාසිස්සති, සඞ්කෙතං කත්වා විසංවාදෙස්සතී”ති.",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena hatthako sakyaputto vādakkhitto hoti. so titthiyehi saddhiṃ sallapanto avajānitvā paṭijānāti. paṭijānitvā avajānāti, aññenaññaṃ paṭicarati. sampajānamusā bhāsati. saṅketaṃ katvā visaṃvādeti. titthiyā ujjhāyanti khīyanti vipācenti: kathaṃ hi nāma hatthako sakyaputto amhehi saddhiṃ sallapanto avajānitvā paṭijānissati paṭijānitvā avajānissati, aññenaññaṃ paṭicarissati, sampajānamusā bhāsissati, saṅketaṃ katvā visaṃvādessatī”ti.",
+   "content_hash": "74e02b7fc3cd2fe052de28d2aec840140a60f352edfca2ab63496fc632a6024f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    },
+    {
+     "native": [
+      87,
+      93
+     ],
+     "latin": [
+      109,
+      117
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 10
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. අස්සොසුං ඛො භික්ඛූ තෙසං තිත්ථියානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං අථ ඛො තෙ භික්ඛූ යෙන හත්ථකො සක්යපුත්තො තෙනුපසඞ්කමිංසු. උපසඞ්කමිත්වා හත්ථකං සක්යපුත්තං එතදවොචුං. “සච්චං කිර ත්වං ආවුසො හත්ථක, තිත්ථියෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානාසි, පටිජානිත්වා අවජානාසි, අඤ්ඤෙනඤ්ඤං පටිචරසි, සම්පජානමුසා භාසසි, සඞ්කෙතං කත්වා විසංවාදෙසී”ති. එතෙ ඛො ආවුසො තිත්ථියා නාම යෙන කෙනචි ජෙතබ්බා, නෙව තෙසං ජයො දාතබ්බොති. යෙ තෙ භික්ඛූ අප්පිච්ඡා සන්තුට්ඨා ලජ්ජිනො කුක්කුච්චකා සික්ඛාකාමා, තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති “කථං හි නාම හත්ථකො සක්යපුත්තො තිත්ථියෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානිස්සති, පටිජානිත්වා අවජානිස්සති, අඤ්ඤෙනඤ්ඤං පටිචරිස්සති, සම්පජානමුසා භාසිස්සති, සඞ්කෙතං කත්වා විසංවාදෙස්සතී”ති.",
+   "latin": "2. assosuṃ kho bhikkhū tesaṃ titthiyānaṃ ujjhāyantānaṃ khīyantānaṃ vipācentānaṃ atha kho te bhikkhū yena hatthako sakyaputto tenupasaṅkamiṃsu. upasaṅkamitvā hatthakaṃ sakyaputtaṃ etadavocuṃ. “saccaṃ kira tvaṃ āvuso hatthaka, titthiyehi saddhiṃ sallapanto avajānitvā paṭijānāsi, paṭijānitvā avajānāsi, aññenaññaṃ paṭicarasi, sampajānamusā bhāsasi, saṅketaṃ katvā visaṃvādesī”ti. ete kho āvuso titthiyā nāma yena kenaci jetabbā, neva tesaṃ jayo dātabboti. ye te bhikkhū appicchā santuṭṭhā lajjino kukkuccakā sikkhākāmā, te ujjhāyanti khīyanti vipācenti “kathaṃ hi nāma hatthako sakyaputto titthiyehi saddhiṃ sallapanto avajānitvā paṭijānissati, paṭijānitvā avajānissati, aññenaññaṃ paṭicarissati, sampajānamusā bhāsissati, saṅketaṃ katvā visaṃvādessatī”ti.",
+   "content_hash": "3bb36c06f63c26d329bc53b1e0380e957799e642a471e77755d85057b4fbf9d5",
+   "note_refs": [
+    {
+     "ref": "p2-1",
+     "native_offset": 471,
+     "latin_offset": 517
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 4,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. අථ ඛො තෙ භික්ඛූ හත්ථකං සක්යපුත්තං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා හත්ථකං සක්යපුත්තං පටිපුච්ඡි. “සච්චං කිර ත්වං හත්ථක, තිත්ථියෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානාසි, පටිජානිත්වා අවජානාසි, අඤ්ඤෙනඤ්ඤං පටිචරසි, සම්පජානමුසා භාසසි, සඞ්කෙතං කත්වා විසංවාදෙසී”ති. සච්චං භගවාති. විගරහි බුද්ධො භගවා අනනුච්ඡවියං මොඝපුරිස, අනනුලොමිකං අප්පතිරූපං අස්සාමණකං අකප්පියං අකරණීයං කථං හි නාම ත්වං මොඝපුරිස, තිත්ථියෙහි සද්ධිං සල්ලපන්තො අවජානිත්වා පටිජානිස්සසි, පටිජානිත්වා අවජානිස්සසි, අඤ්ඤෙනඤ්ඤං පටිචරිස්සසි, සම්පජානමුසා භාසිස්සසි, සඞ්කෙතං කත්වා විසංවාදෙස්සසි. නෙතං මොඝපුරිස අප්පසන්නානං වා පසාදාය පසන්නානං වා භිය්යොභාවාය අථඛ්වෙතං මොඝපුරිස, අප්පසන්නානං චෙව අප්පසාදාය පසන්නානං ච එකච්චානං අඤ්ඤථත්තායාති.",
+   "latin": "3. atha kho te bhikkhū hatthakaṃ sakyaputtaṃ anekapariyāyena vigarahitvā bhagavato etamatthaṃ ārocesuṃ. atha kho bhagavā etasmiṃ nidāne etasmiṃ pakaraṇe bhikkhusaṅghaṃ sannipātāpetvā hatthakaṃ sakyaputtaṃ paṭipucchi. “saccaṃ kira tvaṃ hatthaka, titthiyehi saddhiṃ sallapanto avajānitvā paṭijānāsi, paṭijānitvā avajānāsi, aññenaññaṃ paṭicarasi, sampajānamusā bhāsasi, saṅketaṃ katvā visaṃvādesī”ti. saccaṃ bhagavāti. vigarahi buddho bhagavā ananucchaviyaṃ moghapurisa, ananulomikaṃ appatirūpaṃ assāmaṇakaṃ akappiyaṃ akaraṇīyaṃ kathaṃ hi nāma tvaṃ moghapurisa, titthiyehi saddhiṃ sallapanto avajānitvā paṭijānissasi, paṭijānitvā avajānissasi, aññenaññaṃ paṭicarissasi, sampajānamusā bhāsissasi, saṅketaṃ katvā visaṃvādessasi. netaṃ moghapurisa appasannānaṃ vā pasādāya pasannānaṃ vā bhiyyobhāvāya athakhvetaṃ moghapurisa, appasannānaṃ ceva appasādāya pasannānaṃ ca ekaccānaṃ aññathattāyāti.",
+   "content_hash": "027d46a559e7a8a09440c5b0766691105aebd6bf675239fa19ebd3bf36df7af2",
+   "note_refs": [
+    {
+     "ref": "p4-1",
+     "native_offset": 60,
+     "latin_offset": 72
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 4,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අථ ඛො භගවා තං භික්ඛුං අනෙකපරියායෙන විගරහිත්වා දුභරතාය දුප්පොසතාය මහිච්ඡතාය අසන්තුට්ඨියා සඞ්ගණිකාය කොසජ්ජස්ස අවණ්ණං භාසිත්වා අනෙකපරියායෙන සුභරතාය සුප්පොසතාය අප්පිච්ඡස්ස සන්තුට්ඨස්ස සල්ලෙඛස්ස ධුතස්ස පාසාදිකස්ස අපචයස්ස විරියා රම්භස්ස වණ්ණං භාසිත්වා භික්ඛූනං තදනුච්ඡවිකං තදනුලොමිකං ධම්මිං කථං කත්වා භික්ඛූ ආමන්තෙසි, තෙන හි භික්ඛවෙ භික්ඛූනං සික්ඛාපදං පඤ්ඤාපෙස්සාමි දස අත්ථවසෙ පටිච්ච: සඞ්ඝසුට්ඨුතාය සඞ්ඝඵාසුතාය, දුම්මඞ්කූනං පුග්ගලානං නිග්ගහාය, පෙසලානං භික්ඛූනං ඵාසුවිහාරාය, දිට්ඨධම්මිකානං ආසවානං සංවරාය, සම්පරායිකානං ආසවානං පටිඝාතාය, අප්පසන්නානං පසාදාය පසන්නානං භිය්යොභාවාය, සද්ධම්මට්ඨිතියා, විනයානුග්ගහාය. එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "4. atha kho bhagavā taṃ bhikkhuṃ anekapariyāyena vigarahitvā dubharatāya dupposatāya mahicchatāya asantuṭṭhiyā saṅgaṇikāya kosajjassa avaṇṇaṃ bhāsitvā anekapariyāyena subharatāya supposatāya appicchassa santuṭṭhassa sallekhassa dhutassa pāsādikassa apacayassa viriyā rambhassa vaṇṇaṃ bhāsitvā bhikkhūnaṃ tadanucchavikaṃ tadanulomikaṃ dhammiṃ kathaṃ katvā bhikkhū āmantesi, tena hi bhikkhave bhikkhūnaṃ sikkhāpadaṃ paññāpessāmi dasa atthavase paṭicca: saṅghasuṭṭhutāya saṅghaphāsutāya, dummaṅkūnaṃ puggalānaṃ niggahāya, pesalānaṃ bhikkhūnaṃ phāsuvihārāya, diṭṭhadhammikānaṃ āsavānaṃ saṃvarāya, samparāyikānaṃ āsavānaṃ paṭighātāya, appasannānaṃ pasādāya pasannānaṃ bhiyyobhāvāya, saddhammaṭṭhitiyā, vinayānuggahāya. evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "0b8b012cefb945f1e75204aece39f8b9a1738b520c51138af69c2f1e356754da",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 4,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "“සම්පජාන මුසාවාදෙ පාචිත්තිය”න්ති.",
+   "latin": "“sampajāna musāvāde pācittiya”nti.",
+   "content_hash": "98dc8f898524fc771a754c0e26de9270e208153118cfa8dd8465b23525c0f662",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 4,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. සම්පජාන මුසාවාදො නාම: විසංවාදනපුරෙක්ඛාරස්ස වාචා ගිරා, ව්යප්පථො, වචීභෙදො, වාචසිකා විඤ්ඤත්ති, අට්ඨ අනරියවොහාරා: අදිට්ඨං දිට්ඨං මෙති, අසුතං සුතං මෙති, අමුතං මුතං මෙති, අවිඤ්ඤාතං විඤ්ඤාතං මෙති, දිට්ඨං අදිට්ඨං මෙති, සුතං අසුතං මෙති , මුතං අමුතං මෙති, විඤ්ඤාතං අවිඤ්ඤාතං මෙති.",
+   "latin": "5. sampajāna musāvādo nāma: visaṃvādanapurekkhārassa vācā girā, vyappatho, vacībhedo, vācasikā viññatti, aṭṭha anariyavohārā: adiṭṭhaṃ diṭṭhaṃ meti, asutaṃ sutaṃ meti, amutaṃ mutaṃ meti, aviññātaṃ viññātaṃ meti, diṭṭhaṃ adiṭṭhaṃ meti, sutaṃ asutaṃ meti , mutaṃ amutaṃ meti, viññātaṃ aviññātaṃ meti.",
+   "content_hash": "bbca4b9e10b4b3c6049d0f492e4a2ec8cc5b7fdfd0168646793843adf8c7a6fa",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      19
+     ],
+     "latin": [
+      3,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අදිට්ඨං නාම: න චක්ඛුනා දිට්ඨං. අස්සුතං නාම: න සොතෙන සුතං. අමුතං නාම: න ඝානෙන ඝායිතං, න ජිව්හාය සායිතං, න කායෙන ඵුට්ඨං. අවිඤ්ඤාතං නාම: න මනසා විඤ්ඤාතං. දිට්ඨං නාම: චක්ඛුනා දිට්ඨං. සුතං නාම: සොතෙන සුතං. මුතං නාම: ඝානෙන ඝායිතං, ජිව්හාය සායිතං, කායෙන ඵුට්ඨං. විඤ්ඤාතං නාම: මනසා විඤ්ඤාතං.",
+   "latin": "adiṭṭhaṃ nāma: na cakkhunā diṭṭhaṃ. assutaṃ nāma: na sotena sutaṃ. amutaṃ nāma: na ghānena ghāyitaṃ, na jivhāya sāyitaṃ, na kāyena phuṭṭhaṃ. aviññātaṃ nāma: na manasā viññātaṃ. diṭṭhaṃ nāma: cakkhunā diṭṭhaṃ. sutaṃ nāma: sotena sutaṃ. mutaṃ nāma: ghānena ghāyitaṃ, jivhāya sāyitaṃ, kāyena phuṭṭhaṃ. viññātaṃ nāma: manasā viññātaṃ.",
+   "content_hash": "2a54b71334d4cb2f75f781d91fc9f81a87c7f3515d4db98ad9f2bb21886f5a5a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      7
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    },
+    {
+     "native": [
+      31,
+      38
+     ],
+     "latin": [
+      36,
+      43
+     ]
+    },
+    {
+     "native": [
+      58,
+      63
+     ],
+     "latin": [
+      67,
+      73
+     ]
+    },
+    {
+     "native": [
+      119,
+      129
+     ],
+     "latin": [
+      141,
+      151
+     ]
+    },
+    {
+     "native": [
+      151,
+      157
+     ],
+     "latin": [
+      177,
+      184
+     ]
+    },
+    {
+     "native": [
+      179,
+      183
+     ],
+     "latin": [
+      209,
+      214
+     ]
+    },
+    {
+     "native": [
+      201,
+      205
+     ],
+     "latin": [
+      235,
+      240
+     ]
+    },
+    {
+     "native": [
+      255,
+      263
+     ],
+     "latin": [
+      299,
+      307
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අදිට්ඨං දිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති.",
+   "latin": "tīhākārehi adiṭṭhaṃ diṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti.",
+   "content_hash": "081626b12d53157e15e32fc0d955e5d73c3e6239531c52cb689c1843b983a90b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "චතූහාකාරෙහි අදිට්ඨං දිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං.",
+   "latin": "catūhākārehi adiṭṭhaṃ diṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ.",
+   "content_hash": "0d4482779e824332c36c744e54cdb53c1d2f19236549621f23e1f95e6a236117",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "පඤ්චහාකාරෙහි අදිට්ඨං දිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස, පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං.",
+   "latin": "pañcahākārehi adiṭṭhaṃ diṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa, pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ.",
+   "content_hash": "762a97297c889873fbfd4ef37955434d47cfcc7c52468e074ac324ea4e8581c2",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඡහාකාරෙහි අදිට්ඨං දිට්ඨං මෙති සම්පජාන මුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං, විනිධාය රුචිං.",
+   "latin": "chahākārehi adiṭṭhaṃ diṭṭhaṃ meti sampajāna musā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya ruciṃ.",
+   "content_hash": "a22169974c5745724c278285e4267a5b8a020472967a040951414b01ee6b9073",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සත්තහාකාරෙහි අදිට්ඨං දිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං, විනිධාය රුචිං, විනිධාය භාවං.",
+   "latin": "sattahākārehi adiṭṭhaṃ diṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya ruciṃ, vinidhāya bhāvaṃ.",
+   "content_hash": "c1244f1c586077c80a83abc7659368ec2666c26c1c9fb3b40b7e6aa8a5617e89",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 6,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අස්සුතං සුතං මෙති -පෙ- අමුතං මුතං මෙති -පෙ- අවිඤ්ඤාතං විඤ්ඤාතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස, පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති.",
+   "latin": "tīhākārehi assutaṃ sutaṃ meti -pe- amutaṃ mutaṃ meti -pe- aviññātaṃ viññātaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa, pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti.",
+   "content_hash": "4832dd9ad4698f7724547d7d2233f5a98d178928bded294f16ae173c6e1bca05",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 8,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "චතූහාකාරෙහි -පෙ- පඤ්චහාකාරෙහි -පෙ- ඡහාකාරෙහි -පෙ- සත්තහාකාරෙහි අසුතං සුතං මෙති -පෙ- අමුතං මුතං මෙති -පෙ- අවිඤ්ඤාතං විඤ්ඤාතං මෙති සම්පජාන මුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං, විනිධාය රුචිං, විනිධාය භාවං.",
+   "latin": "catūhākārehi -pe- pañcahākārehi -pe- chahākārehi -pe- sattahākārehi asutaṃ sutaṃ meti -pe- amutaṃ mutaṃ meti -pe- aviññātaṃ viññātaṃ meti sampajāna musā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya ruciṃ, vinidhāya bhāvaṃ.",
+   "content_hash": "409752d8d9a63a49815ea6662d8f82e011fb469da506c6ea48d3583eb3a1cf52",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 8,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ සුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ විඤ්ඤාතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: -පෙ- තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ සුතඤ්ච මුතඤ්චාති -පෙ- තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ සුතඤ්ච විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි අදිට්ඨං දිට්ඨඤ්ච මෙ සුතඤ්ච මුතඤ්ච විඤ්ඤාතඤ්චාති සම්පජාන මුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-",
+   "latin": "tīhākārehi adiṭṭhaṃ diṭṭhañca me sutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi adiṭṭhaṃ diṭṭhañca me mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi adiṭṭhaṃ diṭṭhañca me viññātañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa: -pe- tīhākārehi adiṭṭhaṃ diṭṭhañca me sutañca mutañcāti -pe- tīhākārehi adiṭṭhaṃ diṭṭhañca me sutañca viññātañcāti -pe- tīhākārehi adiṭṭhaṃ diṭṭhañca me sutañca mutañca viññātañcāti sampajāna musā bhaṇantassa āpatti pācittiyassa -pe-",
+   "content_hash": "c2c69d440e0831498300c81f1cbee218154a59866a2ff1c9bca1a4b3bdd7e5af",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 8,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අස්සුතං සුතඤ්ච මෙ මුතඤ්චාති -පෙ- තීහාකාරෙහි අසුතං සුතඤ්ච මෙ විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි අසුතං සුතඤ්ච මෙ දිට්ඨඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස. -පෙ- තීහාකාරෙහි අසුතං සුතඤ්ච මෙ මුතඤ්ච විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි අසුතං සුතඤ්ච මෙ මුතඤ්ච දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි අසුතං සුතඤ්ච මෙ මුතඤ්ච විඤ්ඤාතඤ්ච දිට්ඨඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-",
+   "latin": "tīhākārehi assutaṃ sutañca me mutañcāti -pe- tīhākārehi asutaṃ sutañca me viññātañcāti -pe- tīhākārehi asutaṃ sutañca me diṭṭhañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa. -pe- tīhākārehi asutaṃ sutañca me mutañca viññātañcāti -pe- tīhākārehi asutaṃ sutañca me mutañca diṭṭhañcāti -pe- tīhākārehi asutaṃ sutañca me mutañca viññātañca diṭṭhañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe-",
+   "content_hash": "83467a25cf21c388d5a211586958b3ebdbc72e3f679220d88f468c205a409aa7",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 8,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අමුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි අමුතං මුතඤ්ච මෙ දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි අමුතං මුතඤ්ච මෙ සුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි අමුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්ච දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි අමුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්ච සුතඤ්චාති -පෙ- තීහාකාරෙහි අමුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්ච දිට්ඨඤ්ච සුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-",
+   "latin": "tīhākārehi amutaṃ mutañca me viññātañcāti -pe- tīhākārehi amutaṃ mutañca me diṭṭhañcāti -pe- tīhākārehi amutaṃ mutañca me sutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi amutaṃ mutañca me viññātañca diṭṭhañcāti -pe- tīhākārehi amutaṃ mutañca me viññātañca sutañcāti -pe- tīhākārehi amutaṃ mutañca me viññātañca diṭṭhañca sutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe-",
+   "content_hash": "669ea3aec41e9a02f974f9a0f923e9a60cbec3d02b40af388307760433a5e5f1",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 8,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ සුතඤ්චාති -පෙ- තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්චාති -පෙ- තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච මුතඤ්චාති -පෙ- තීහාකාරෙහි අවිඤ්ඤාතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්ච මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: -පෙ-",
+   "latin": "tīhākārehi aviññātaṃ viññātañca me diṭṭhañcāti -pe- tīhākārehi aviññātaṃ viññātañca me sutañcāti -pe- tīhākārehi aviññātaṃ viññātañca me mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi aviññātaṃ viññātañca me diṭṭhañca sutañcāti -pe- tīhākārehi aviññātaṃ viññātañca me diṭṭhañca mutañcāti -pe- tīhākārehi aviññātaṃ viññātañca me diṭṭhañca sutañca mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa: -pe-",
+   "content_hash": "e2677fc8a0856335eb8f3120a5523d557a938c3ca870a77f8823d04d0fe4a4dd",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 10,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි දිට්ඨං අදිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති. චතූහාකාරෙහි -පෙ- පඤ්චහාකාරෙහි -පෙ- ඡහාකාරෙහි -පෙ- සත්තහාකාරෙහි දිට්ඨං අදිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං විනිධාය ඛන්තිං, විනිධාය රුචිං, විනිධාය භාවං.",
+   "latin": "tīhākārehi diṭṭhaṃ adiṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti. catūhākārehi -pe- pañcahākārehi -pe- chahākārehi -pe- sattahākārehi diṭṭhaṃ adiṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ vinidhāya khantiṃ, vinidhāya ruciṃ, vinidhāya bhāvaṃ.",
+   "content_hash": "1cd7362e44064f5cf0937a36baea0510d5b2ec9b2c0e73c766fe547e48f4b18e",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 10,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි සුතං අසුතං මෙති -පෙ- මුතං අමුතං මෙති -පෙ- විඤ්ඤාතං අවිඤ්ඤාතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති. චතූහාකාරෙහි -පෙ- පඤ්චහාකාරෙහි -පෙ- ඡහාකාරෙහි -පෙ- සත්තහාකාරෙහි සුතං අසුතං මෙති -පෙ- මුතං අමුතං මෙති -පෙ- විඤ්ඤාතං අවිඤ්ඤාතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං, විනිධාය රුචිං, විනිධාය භාවං.",
+   "latin": "tīhākārehi sutaṃ asutaṃ meti -pe- mutaṃ amutaṃ meti -pe- viññātaṃ aviññātaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti. catūhākārehi -pe- pañcahākārehi -pe- chahākārehi -pe- sattahākārehi sutaṃ asutaṃ meti -pe- mutaṃ amutaṃ meti -pe- viññātaṃ aviññātaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya ruciṃ, vinidhāya bhāvaṃ.",
+   "content_hash": "09629007311be9ea371d3dbba09708d73ed9139fbf595230da7a7c8a7b2f841b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 10,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි දිට්ඨං සුතං මෙති -පෙ- තීහාකාරෙහි දිට්ඨං මුතං මෙති -පෙ- තීහාකාරෙහි දිට්ඨං විඤ්ඤාතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: -පෙ- තීහාකාරෙහි දිට්ඨං සුතඤ්ච මෙ මුතඤ්චාති -පෙ- තීහාකාරෙහි දිට්ඨං සුතඤ්ච මෙ විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි දිට්ඨං සුතඤ්ච මෙ මුතඤ්ච විඤ්ඤාතඤ්චාති සම්පජාන මුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: -පෙ-",
+   "latin": "tīhākārehi diṭṭhaṃ sutaṃ meti -pe- tīhākārehi diṭṭhaṃ mutaṃ meti -pe- tīhākārehi diṭṭhaṃ viññātaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: -pe- tīhākārehi diṭṭhaṃ sutañca me mutañcāti -pe- tīhākārehi diṭṭhaṃ sutañca me viññātañcāti -pe- tīhākārehi diṭṭhaṃ sutañca me mutañca viññātañcāti sampajāna musā bhaṇantassa āpatti pācittiyassa: -pe-",
+   "content_hash": "13df951322dede523bcfcf6b897e167efb2cd32c016e150fd2007862a79efedc",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 10,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි සුතං මුතං මෙති -පෙ- තීහාකාරෙහි සුතං විඤ්ඤාතං මෙති -පෙ- තීහාකාරෙහි සුතං දිට්ඨං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස: -පෙ- තීහාකාරෙහි සුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්චාති -පෙ- තීහාකාරෙහි සුතං මුතඤ්ච මෙ දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි සුතං මුතඤ්ච මෙ විඤ්ඤාතඤ්ච දිට්ඨඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-.",
+   "latin": "tīhākārehi sutaṃ mutaṃ meti -pe- tīhākārehi sutaṃ viññātaṃ meti -pe- tīhākārehi sutaṃ diṭṭhaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa: -pe- tīhākārehi sutaṃ mutañca me viññātañcāti -pe- tīhākārehi sutaṃ mutañca me diṭṭhañcāti -pe- tīhākārehi sutaṃ mutañca me viññātañca diṭṭhañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe-.",
+   "content_hash": "495230a109d43a858b11f8cab9154f4999de8efb51ba2bf73566a6501408d941",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 10,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි මුතං විඤ්ඤාතං මෙති -පෙ- තීහාකාරෙහි මුතං දිට්ඨං මෙති -පෙ- තීහාකාරෙහි මුතං සුතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි මුතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්චාති -පෙ- තීහාකාරෙහි මුතං විඤ්ඤාතඤ්ච මෙ සුතඤ්චාති -පෙ- තීහාකාරෙහි මුතං විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-.",
+   "latin": "tīhākārehi mutaṃ viññātaṃ meti -pe- tīhākārehi mutaṃ diṭṭhaṃ meti -pe- tīhākārehi mutaṃ sutaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi mutaṃ viññātañca me diṭṭhañcāti -pe- tīhākārehi mutaṃ viññātañca me sutañcāti -pe- tīhākārehi mutaṃ viññātañca me diṭṭhañca sutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe-.",
+   "content_hash": "2efc64865f3f32036a7f490a291e5153e9f584a62e3afd560d9b455b15885700",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 12,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි විඤ්ඤාතං දිට්ඨං මෙති -පෙ- තීහාකාරෙහි විඤ්ඤාතං සුතං මෙති -පෙ- තීහාකාරෙහි විඤ්ඤාතං මුතං මෙති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- තීහාකාරෙහි විඤ්ඤාතං දිට්ඨඤ්ච මෙ සුතඤ්චාති -පෙ- තීහාකාරෙහි විඤ්ඤාතං දිට්ඨඤ්ච මෙ මුතඤ්චාති -පෙ- තීහාකාරෙහි විඤ්ඤාතං දිට්ඨඤ්ච මෙ සුතඤ්ච මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ-",
+   "latin": "tīhākārehi viññātaṃ diṭṭhaṃ meti -pe- tīhākārehi viññātaṃ sutaṃ meti -pe- tīhākārehi viññātaṃ mutaṃ meti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- tīhākārehi viññātaṃ diṭṭhañca me sutañcāti -pe- tīhākārehi viññātaṃ diṭṭhañca me mutañcāti -pe- tīhākārehi viññātaṃ diṭṭhañca me sutañca mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe-",
+   "content_hash": "40a9125e19a5be3154a02f29fb2f9bbf2f206ae777fb6f5da09a24e33c712b9b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 12,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "තීහාකාරෙහි දිට්ඨෙ වෙමතිකො දිට්ඨං නො කප්පෙති, දිට්ඨං නස්සරති, දිට්ඨං පමුට්ඨො හොති දිට්ඨං මෙ සුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- දිට්ඨං මෙ සුතඤ්ච මුතඤ්ච විඤ්ඤාතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස -පෙ- සුතෙ වෙමතිකො සුතං නො කප්පෙති සුතං නස්සරති සුතං පමුට්ඨො හොති -පෙ- මුතෙ වෙමතිකො මුතං නො කප්පෙති මුතං නස්සරති මුතං පමුට්ඨො හොති -පෙ- තීහාකාරෙහි විඤ්ඤාතෙ වෙමතිකො විඤ්ඤාතං නො කප්පෙති විඤ්ඤාතං නස්සරති විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්චාති -පෙ- විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ සුතඤ්චාති -පෙ- විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ මුතඤ්චාති -පෙ- විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්චාති -පෙ- විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්ච මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස, පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති.",
+   "latin": "tīhākārehi diṭṭhe vematiko diṭṭhaṃ no kappeti, diṭṭhaṃ nassarati, diṭṭhaṃ pamuṭṭho hoti diṭṭhaṃ me sutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- diṭṭhaṃ me sutañca mutañca viññātañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa -pe- sute vematiko sutaṃ no kappeti sutaṃ nassarati sutaṃ pamuṭṭho hoti -pe- mute vematiko mutaṃ no kappeti mutaṃ nassarati mutaṃ pamuṭṭho hoti -pe- tīhākārehi viññāte vematiko viññātaṃ no kappeti viññātaṃ nassarati viññātaṃ pamuṭṭho hoti viññātañca me diṭṭhañcāti -pe- viññātaṃ pamuṭṭho hoti viññātañca me sutañcāti -pe- viññātaṃ pamuṭṭho hoti viññātañca me mutañcāti -pe- viññātaṃ pamuṭṭho hoti viññātañca me diṭṭhañca sutañcāti -pe- viññātaṃ pamuṭṭho hoti viññātañca me diṭṭhañca sutañca mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa, pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti.",
+   "content_hash": "10835c3a73d8a1e548f24725fc4af1b37d95a8be9c38f3c72fa22f51ca15a20a",
+   "note_refs": [
+    {
+     "ref": "p12-1",
+     "native_offset": 75,
+     "latin_offset": 82
+    },
+    {
+     "ref": "p12-1",
+     "native_offset": 350,
+     "latin_offset": 384
+    },
+    {
+     "ref": "p12-1",
+     "native_offset": 657,
+     "latin_offset": 699
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 12,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "චතූහාකාරෙහි -පෙ- පඤ්චහාකාරෙහි -පෙ- ඡහාකාරෙහි -පෙ- සත්තහාකාරෙහි -පෙ- විඤ්ඤාතං පමුට්ඨො හොති විඤ්ඤාතඤ්ච මෙ දිට්ඨඤ්ච සුතඤ්ච මුතඤ්චාති සම්පජානමුසා භණන්තස්ස ආපත්ති පාචිත්තියස්ස, පුබ්බෙවස්ස හොති මුසා භණිස්සන්ති, භණන්තස්ස හොති මුසා භණාමීති, භණිතස්ස හොති මුසා මයා භණිතන්ති, විනිධාය දිට්ඨිං, විනිධාය ඛන්තිං, විනිධාය රුචිං, විනිධාය භාවං.",
+   "latin": "catūhākārehi -pe- pañcahākārehi -pe- chahākārehi -pe- sattahākārehi -pe- viññātaṃ pamuṭṭho hoti viññātañca me diṭṭhañca sutañca mutañcāti sampajānamusā bhaṇantassa āpatti pācittiyassa, pubbevassa hoti musā bhaṇissanti, bhaṇantassa hoti musā bhaṇāmīti, bhaṇitassa hoti musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya ruciṃ, vinidhāya bhāvaṃ.",
+   "content_hash": "1013f729dd33caa1ba705dfb7870497413667738d46d68fe0b3255efe03a3961",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 12,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: දවා භණති, රවා භණති. දවා භණති නාම: සහසා භණති. රවා භණති නාම: අඤ්ඤං භණිස්සාමීති අඤ්ඤං භණති, උම්මත්තකස්ස, ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: davā bhaṇati, ravā bhaṇati. davā bhaṇati nāma: sahasā bhaṇati. ravā bhaṇati nāma: aññaṃ bhaṇissāmīti aññaṃ bhaṇati, ummattakassa, ādikammikassāti.",
+   "content_hash": "6bceb5f73d3f2cf2055583c70028adfb14bced9226a4dbbe465336fe2856a2b3",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    },
+    {
+     "native": [
+      30,
+      38
+     ],
+     "latin": [
+      38,
+      50
+     ]
+    },
+    {
+     "native": [
+      55,
+      63
+     ],
+     "latin": [
+      73,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 12,
+    "entry": 4
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "මුසාවාදසික්ඛාපදං පඨමං.",
+   "latin": "musāvādasikkhāpadaṃ paṭhamaṃ.",
+   "content_hash": "c1659349b99a1c6a5dad2be17e2510418f4b75090916a516b718766b3947f420",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

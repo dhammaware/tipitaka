@@ -1,0 +1,65 @@
+{
+ "text_id": "bu-vb-6-5-10",
+ "bjt": "data/bjt/batch/bu-vb-6-5-10.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 5: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k3": [
+    "nghi lỗi nguồn BJT: uyodhikaṃ (nơi khác là uyyodhikaṃ); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "4af757ec86c708fd"],
+   [1, 1, "8656718a5cf78521"]
+  ],
+  "k2": [
+   [2, 52, "a7d9e93a1f685351"]
+  ],
+  "k3": [
+   [3, 84, "cc921aa7a695e566"]
+  ],
+  "k4": [
+   [4, 15, "3ace8cd54a9a2029"]
+  ],
+  "k5": [
+   [5, 10, "cb20026b912712ef"]
+  ],
+  "k6": [
+   [6, 5, "e5e7bef44756e345"]
+  ],
+  "k7": [
+   [7, 10, "20dfe1345673c202"]
+  ],
+  "k8": [
+   [8, 14, "e69bd8ef2f859f28"]
+  ],
+  "k9": [
+   [9, 23, "98113997b45eb2c3"]
+  ],
+  "k10": [
+   [10, 15, "62146f75b2cd5610"]
+  ],
+  "k11": [
+   [11, 17, "07d58ce648b14b7a"]
+  ],
+  "k12": [
+   [12, 25, "ba04881e36130d92"]
+  ],
+  "k13": [
+   [13, 3, "dfe57a057ac65a04"]
+  ],
+  "k14": [
+   [14, 2, "1964b66f695b997f"]
+  ],
+  "k16": [
+   [15, 1, "3c9461182ad8147d"]
+  ],
+  "k17": [
+   [16, 9, "6c5136013e2988dd"]
+  ]
+ }
+}

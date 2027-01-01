@@ -1,0 +1,611 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-6-3-8",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "0032ff06638e75328dbd9680085799c2265c305fa631a9411192f02a1f7ac352",
+  "pages": [
+   184,
+   186,
+   188
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p184-1",
+   "marker": "1",
+   "page": 184,
+   "native": "දස්සෙත්වා – මඡසං; දස්සිත්වා –",
+   "latin": "dassetvā – machasaṃ; dassitvā –"
+  },
+  {
+   "id": "p184-2",
+   "marker": "2",
+   "page": 184,
+   "native": "ගච්ඡති – මඡසං",
+   "latin": "gacchati – machasaṃ"
+  },
+  {
+   "id": "p184-3",
+   "marker": "3",
+   "page": 184,
+   "native": "එකනාවං – ස්යා",
+   "latin": "ekanāvaṃ – syā"
+  },
+  {
+   "id": "p184-4",
+   "marker": "4",
+   "page": 184,
+   "native": "එකනාවාස – ස්යා",
+   "latin": "ekanāvāsa – syā"
+  },
+  {
+   "id": "p186-1",
+   "marker": "1",
+   "page": 186,
+   "native": "උත්තරිතබ්බා – ස්යා",
+   "latin": "uttaritabbā – syā"
+  },
+  {
+   "id": "p186-2",
+   "marker": "2",
+   "page": 186,
+   "native": "උද්ධංගාමිනිං – මඡසං",
+   "latin": "uddhaṃgāminiṃ – machasaṃ"
+  },
+  {
+   "id": "p188-1",
+   "marker": "1",
+   "page": 188,
+   "native": "භික්ඛුම්හි – මඡසං, සීමු",
+   "latin": "bhikkhumhi – machasaṃ, sīmu"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 184,
+    "entry": 5
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "6. 3. 8.",
+   "latin": "6. 3. 8.",
+   "content_hash": "e0ad5474dd4aaee4d8c720bf3e8372472995db4c51e4b4de4013942d9bc238de",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 184,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "නාවාභිරූහන සික්ඛාපදං",
+   "latin": "nāvābhirūhana sikkhāpadaṃ",
+   "content_hash": "415a1cfadafe9e6e007d1c113bd4293b18e79f1bbafaa84d266e5f0da572cfb6",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 184,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ භික්ඛුනීහි සද්ධිං සංවිධාය එකං නාවං අභිරුහන්ති. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති යථෙව මයං සපජාපතිකා නාවාය කීළාම එවමෙවිමෙ සමණා සක්යපුත්තියා භික්ඛුනීහි සද්ධිං සංවිධාය නාවාය කීළන්තී ති.",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena chabbaggiyā bhikkhū bhikkhunīhi saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhiruhanti. manussā ujjhāyanti khīyanti vipācenti yatheva mayaṃ sapajāpatikā nāvāya kīḷāma evamevime samaṇā sakyaputtiyā bhikkhunīhi saddhiṃ saṃvidhāya nāvāya kīḷantī ti.",
+   "content_hash": "388d2206f224a426b4c8c0841b141dfb40daef2d404a45be54eea9c819b148e2",
+   "note_refs": [
+    {
+     "ref": "p184-3",
+     "native_offset": 139,
+     "latin_offset": 170
+    },
+    {
+     "ref": "p184-4",
+     "native_offset": 214,
+     "latin_offset": 255
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 184,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. අස්සොසුං ඛො භික්ඛූ තෙසං මනුස්සානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං. යෙ තෙ භික්ඛූ අප්පිච්ඡා -පෙ- තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම ඡබ්බග්ගියා භික්ඛූ භික්ඛුනීහි සද්ධිං සංවිධාය එකං නාවං අභිරූහිස්සන්තී”ති -පෙ-",
+   "latin": "2. assosuṃ kho bhikkhū tesaṃ manussānaṃ ujjhāyantānaṃ khīyantānaṃ vipācentānaṃ. ye te bhikkhū appicchā -pe- te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma chabbaggiyā bhikkhū bhikkhunīhi saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūhissantī”ti -pe-",
+   "content_hash": "82576290e268df7776d690f88de6dced6b7d3acf1885bcda63d573842c4bd707",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සච්චං කිර තුම්හෙ භික්ඛවෙ භික්ඛුනීහි සද්ධිං සංවිධාය එකං නාවං අභිරූහථාති.",
+   "latin": "saccaṃ kira tumhe bhikkhave bhikkhunīhi saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūhathāti.",
+   "content_hash": "52f5ca9a7bfeb6956504792281e475b712820b77f8219b7b03d643dc07f07b4c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සච්චං භගවා.",
+   "latin": "saccaṃ bhagavā.",
+   "content_hash": "ea6620a71c956699028ea59d87149e71093e274a2f9155e7f62b46310f8bd942",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම තුම්හෙ මොඝපුරිසා භික්ඛුනීහි සද්ධිං සංවිධාය එකං නාවං අභිරූහිස්සථ. නෙතං මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "vigarahi buddho bhagavā -pe- kathaṃ hi nāma tumhe moghapurisā bhikkhunīhi saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūhissatha. netaṃ moghapurisā appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "a0389c4929323e6747b81b54a629f539b7c36df109ac089bfccc708c81959050",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“යො පන භික්ඛු භික්ඛුනියා සද්ධිං සංවිධාය එකං නාවං අභිරූහෙය්ය උද්ධංගාමිනිං වා අධොගාමිනිං වා පාචිත්තිය”න්ති.",
+   "latin": "“yo pana bhikkhu bhikkhuniyā saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūheyya uddhaṃgāminiṃ vā adhogāminiṃ vā pācittiya”nti.",
+   "content_hash": "4da94665bb93c51266e121e89b0c19f8eccd030ea465b1a116a7a899c9f4a902",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      105
+     ],
+     "latin": [
+      0,
+      117
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "එවඤ්චිදං භගවතා භික්ඛූනං සික්ඛාපදං පඤ්ඤත්තං හොති.",
+   "latin": "evañcidaṃ bhagavatā bhikkhūnaṃ sikkhāpadaṃ paññattaṃ hoti.",
+   "content_hash": "0d1dcf726c22807cb37531613fc56c45bb99d41682bb774ec17fc296f0e92821",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛූ ච භික්ඛුනියො ච සාකෙතා සාවත්ථිං අද්ධානමග්ගං පටිපන්නා හොන්ති, අන්තරාමග්ගෙ නදී තරිතබ්බා හොති. අථ ඛො තා භික්ඛුනියො තෙ භික්ඛූ එතදවොචුං: “මයම්පි අය්යෙහි සද්ධිං උත්තරිස්සාමාති. න භගිනි කප්පති භික්ඛුනියා සද්ධිං සංවිධාය එකං නාවං අභිරූහිතුං. තුම්හෙ වා පඨමං උත්තරථ මයං වා උත්තරිස්සාමාති. අය්යා භන්තෙ අග්ගපුරිසා අය්යාව පඨමං උත්තරන්තූති.",
+   "latin": "3. tena kho pana samayena sambahulā bhikkhū ca bhikkhuniyo ca sāketā sāvatthiṃ addhānamaggaṃ paṭipannā honti, antarāmagge nadī taritabbā hoti. atha kho tā bhikkhuniyo te bhikkhū etadavocuṃ: “mayampi ayyehi saddhiṃ uttarissāmāti. na bhagini kappati bhikkhuniyā saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūhituṃ. tumhe vā paṭhamaṃ uttaratha mayaṃ vā uttarissāmāti. ayyā bhante aggapurisā ayyāva paṭhamaṃ uttarantūti.",
+   "content_hash": "2f26a7d6f86c8a88243800b07fba425d59a86ddb7569e4da635ff714172ec31b",
+   "note_refs": [
+    {
+     "ref": "p186-1",
+     "native_offset": 119,
+     "latin_offset": 136
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      50,
+      56
+     ],
+     "latin": [
+      62,
+      68
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. අථ ඛො තාසං භික්ඛුනීනං පච්ඡා උත්තරන්තීනං චොරා අච්ඡින්දිංසු ච දූසෙසුඤ්ච. අථ ඛො තා භික්ඛුනියො සාවත්ථිං ගන්ත්වා භික්ඛුනීනං එතමත්ථං ආරොචෙසුං. භික්ඛුනියො භික්ඛූනං එතමත්ථං ආරොචෙසුං. භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ ධම්මිං කථං කත්වා භික්ඛූ ආමන්තෙසි. අනුජානාමි භික්ඛවෙ තිරියං තරණාය භික්ඛුනියා සද්ධිං සංවිධාය එකං නාවං අභිරූහිතුං” එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "4. atha kho tāsaṃ bhikkhunīnaṃ pacchā uttarantīnaṃ corā acchindiṃsu ca dūsesuñca. atha kho tā bhikkhuniyo sāvatthiṃ gantvā bhikkhunīnaṃ etamatthaṃ ārocesuṃ. bhikkhuniyo bhikkhūnaṃ etamatthaṃ ārocesuṃ. bhikkhū bhagavato etamatthaṃ ārocesuṃ. atha kho bhagavā etasmiṃ nidāne etasmiṃ pakaraṇe dhammiṃ kathaṃ katvā bhikkhū āmantesi. anujānāmi bhikkhave tiriyaṃ taraṇāya bhikkhuniyā saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūhituṃ” evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "4c4d0f6a4b2f5f4afd713392fc05df5625f11bacc5a89da83922ee31dcbbf1a9",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      94,
+      102
+     ],
+     "latin": [
+      106,
+      115
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 186,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“යො පන භික්ඛු භික්ඛුනියා සද්ධිං සංවිධාය එකං නාවං අභිරූහෙය්ය උද්ධංගාමිනිං වා අධොගාමිනිං වා අඤ්ඤත්ර තිරියං තරණාය පාචිත්තිය”න්ති.",
+   "latin": "“yo pana bhikkhu bhikkhuniyā saddhiṃ saṃvidhāya ekaṃ nāvaṃ abhirūheyya uddhaṃgāminiṃ vā adhogāminiṃ vā aññatra tiriyaṃ taraṇāya pācittiya”nti.",
+   "content_hash": "1a4d3ebf0f7613f78002907798099aa9f876e6b479318d891a6ab2d5e0a85fbf",
+   "note_refs": [
+    {
+     "ref": "p186-2",
+     "native_offset": 72,
+     "latin_offset": 84
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      126
+     ],
+     "latin": [
+      0,
+      142
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. යො පනාති: යො යාදිසො -පෙ- භික්ඛූති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතො භික්ඛූති.",
+   "latin": "5. yo panāti: yo yādiso -pe- bhikkhūti -pe- ayaṃ imasmiṃ atthe adhippeto bhikkhūti.",
+   "content_hash": "69effd70380e551ae83910092b8b99508bb4f327fa8c93202c39512fa8451e9a",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      11
+     ],
+     "latin": [
+      3,
+      12
+     ]
+    },
+    {
+     "native": [
+      28,
+      34
+     ],
+     "latin": [
+      29,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛුනී නාම: උභතො සඞ්ඝෙ උපසම්පන්නා.",
+   "latin": "bhikkhunī nāma: ubhato saṅghe upasampannā.",
+   "content_hash": "c453b531f5f52e65b174c976e73ee85b54399b997e2b385b286ce8bae4982a8f",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සද්ධින්ති: එකතො.",
+   "latin": "saddhinti: ekato.",
+   "content_hash": "06083fc2e8be838b8ad97180e056ffe0f2f0e316be04ae269af889b11a772fad",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      5
+     ],
+     "latin": [
+      0,
+      6
+     ]
+    },
+    {
+     "native": [
+      7,
+      9
+     ],
+     "latin": [
+      7,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සංවිධායාති: අභිරූහාම භගිනි අභිරූහාමය්ය, අභිරූහාමය්ය, අභිරූහාම භගිනි, අජ්ජ වා හියො වා පරෙ වා අභිරූහාමාති සංවිදහති ආපත්ති දුක්කටස්ස. භික්ඛුනියා අභිරූළ්හෙ භික්ඛු අභිරූහති ආපත්ති පාචිත්තියස්ස. භික්ඛූ අභිරූළ්හෙ භික්ඛුනී අභිරූහති ආපත්ති පාචිත්තියස්ස. උභො වා අභිරූහන්ති ආපත්ති පාචිත්තියස්ස.",
+   "latin": "saṃvidhāyāti: abhirūhāma bhagini abhirūhāmayya, abhirūhāmayya, abhirūhāma bhagini, ajja vā hiyo vā pare vā abhirūhāmāti saṃvidahati āpatti dukkaṭassa. bhikkhuniyā abhirūḷhe bhikkhu abhirūhati āpatti pācittiyassa. bhikkhū abhirūḷhe bhikkhunī abhirūhati āpatti pācittiyassa. ubho vā abhirūhanti āpatti pācittiyassa.",
+   "content_hash": "66a5f2511a026baeb15bd77f574d8384362865338e433e52422a7f9d3c4cfc50",
+   "note_refs": [
+    {
+     "ref": "p188-1",
+     "native_offset": 195,
+     "latin_offset": 220
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "උද්ධගාමිනින්ති: උජ්ජවනිකාය.",
+   "latin": "uddhagāmininti: ujjavanikāya.",
+   "content_hash": "7efa43cd79b6bc97902d7f12acf1e6b5283384714001c69c1ef29ffe6d5ab5fc",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      11
+     ]
+    },
+    {
+     "native": [
+      12,
+      14
+     ],
+     "latin": [
+      12,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අධොගාමිනින්ති: ඔජවනිකාය.",
+   "latin": "adhogāmininti: ojavanikāya.",
+   "content_hash": "0603bda83418493684079fdc52ec90982368ee61091745287468d1931d148311",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      13
+     ],
+     "latin": [
+      0,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අඤ්ඤත්ර තිරියං තරණායාති: ඨපෙත්වා තිරියං තරණං.",
+   "latin": "aññatra tiriyaṃ taraṇāyāti: ṭhapetvā tiriyaṃ taraṇaṃ.",
+   "content_hash": "4c3907dc7f3d6e1463aeb35ba14e55fa1fc79e9d3ad12ff095638f9a5cf306be",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      23
+     ],
+     "latin": [
+      0,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "කුක්කුටසම්පාතෙ ගාමෙ, ගාමන්තරෙ ගාමන්තරෙ ආපත්ති පාචිත්තියස්ස. අගාමකෙ අරඤ්ඤෙ අද්ධයොජනෙ අද්ධයොජනෙ ආපත්ති පාචිත්තියස්ස. සංවිදහිතෙ සංවිදහිතසඤ්ඤී එකං නාවං අභිරූහති උද්ධංගාමිනිං වා අධොගාමිනිං වා, අඤ්ඤත්ර තිරියං තරණාය ආපත්ති පාචිත්තියස්ස. සංවිදහිතෙ වෙමතිකො එකං නාවං අභිරූහති උද්ධංගාමිනිං වා අධොගාමිනිං වා, අඤ්ඤත්ර තිරියං තරණාය ආපත්ති පාචිත්තියස්ස. සංවිදහිතෙ අසංවිදහිතසඤ්ඤී එකං නාවං අභිරූහති උද්ධංගාමිනිං වා අධොගාමිනිං වා අඤ්ඤත්ර තිරියං තරණාය ආපත්ති පාචිත්තියස්ස.",
+   "latin": "kukkuṭasampāte gāme, gāmantare gāmantare āpatti pācittiyassa. agāmake araññe addhayojane addhayojane āpatti pācittiyassa. saṃvidahite saṃvidahitasaññī ekaṃ nāvaṃ abhirūhati uddhaṃgāminiṃ vā adhogāminiṃ vā, aññatra tiriyaṃ taraṇāya āpatti pācittiyassa. saṃvidahite vematiko ekaṃ nāvaṃ abhirūhati uddhaṃgāminiṃ vā adhogāminiṃ vā, aññatra tiriyaṃ taraṇāya āpatti pācittiyassa. saṃvidahite asaṃvidahitasaññī ekaṃ nāvaṃ abhirūhati uddhaṃgāminiṃ vā adhogāminiṃ vā aññatra tiriyaṃ taraṇāya āpatti pācittiyassa.",
+   "content_hash": "99f08c99f480e2f0a3f2352efcf3055eaeb96477142afcb4a6e6544e73dc556f",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "භික්ඛු සංවිදහති භික්ඛුනී න සංවිදහති ආපත්ති දුක්කටස්ස. අසංවිදහිතෙ සංවිදහිතසඤ්ඤී ආපත්ති දුක්කටස්ස. අසංවිදහිතෙ වෙමතිකො ආපත්ති දුක්කටස්ස. අසංවිදහිතෙ අසංවිදහිතසඤ්ඤී අනාපත්ති.",
+   "latin": "bhikkhu saṃvidahati bhikkhunī na saṃvidahati āpatti dukkaṭassa. asaṃvidahite saṃvidahitasaññī āpatti dukkaṭassa. asaṃvidahite vematiko āpatti dukkaṭassa. asaṃvidahite asaṃvidahitasaññī anāpatti.",
+   "content_hash": "7b6df4d8cf74994438ec611e869074080815e5e6313d999d1e91120ea4e329fa",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: තිරියං තරණාය අසංවිදහිත්වා අභිරූහන්ති භික්ඛුනී සංවිදහති භික්ඛු න සංවිදහති විසංකෙතෙන අභිරූහන්ති ආපදාසු උම්මත්තකස්ස ආදිකම්මිස්සාති.",
+   "latin": "anāpatti: tiriyaṃ taraṇāya asaṃvidahitvā abhirūhanti bhikkhunī saṃvidahati bhikkhu na saṃvidahati visaṃketena abhirūhanti āpadāsu ummattakassa ādikammissāti.",
+   "content_hash": "fc36a0841086d8301bbf7ea5d8f25fae0e75198d72cf5d86df9ec0a4184829d9",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      9
+     ],
+     "latin": [
+      0,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 188,
+    "entry": 10
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "නාවාභිරූහනසික්ඛාපදං අට්ඨමං.",
+   "latin": "nāvābhirūhanasikkhāpadaṃ aṭṭhamaṃ.",
+   "content_hash": "02be5638769d167943179713de55752ac2957caab7bc71cfffbfc87826f414b3",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

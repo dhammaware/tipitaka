@@ -1,0 +1,106 @@
+{
+ "text_id": "bu-vb-6-2-2",
+ "bjt": "data/bjt/batch/bu-vb-6-2-2.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 2: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k4": [
+    "khối chia 2 hàng"
+   ],
+   "k5": [
+    "khối chia 2 hàng"
+   ],
+   "k11": [
+    "khối chia 2 hàng",
+    "nghi lỗi nguồn BJT: yassāyasmāto (nơi khác là yassāyasmato); giữ nguyên"
+   ],
+   "k12": [
+    "khối chia 2 hàng"
+   ],
+   "k22": [
+    "số đoạn: Việt không, BJT 16",
+    "hai bản khác nhau: câu cuối BJT dukkaṭa, bản Việt vô tội"
+   ],
+   "k23": [
+    "số đoạn: Việt không, BJT 17"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "5a5df7f2127be86a"],
+   [1, 1, "f4f53e6b840c52d4"]
+  ],
+  "k2": [
+   [2, 143, "1c38f7251083c5a3"]
+  ],
+  "k3": [
+   [3, 23, "8203bb5007c22c56"]
+  ],
+  "k4": [
+   [4, 30, "e56d79e204318248"]
+  ],
+  "k5": [
+   [4, 11, "e56d79e204318248"]
+  ],
+  "k6": [
+   [5, 16, "576b7d875d78bf3f"]
+  ],
+  "k7": [
+   [6, 2, "d793798b8d5aa8c3"]
+  ],
+  "k8": [
+   [7, 6, "0d1dcf726c22807c"]
+  ],
+  "k9": [
+   [8, 95, "b91fe7b1cbe116f7"]
+  ],
+  "k10": [
+   [9, 24, "779f3a1743a26cf4"]
+  ],
+  "k11": [
+   [10, 31, "c0adee24595c91d8"]
+  ],
+  "k12": [
+   [10, 11, "c0adee24595c91d8"]
+  ],
+  "k13": [
+   [11, 16, "e44f862dc3419481"]
+  ],
+  "k14": [
+   [12, 3, "739ed296c301d2c0"]
+  ],
+  "k15": [
+   [13, 32, "8bdac005887361b8"]
+  ],
+  "k16": [
+   [14, 20, "af0e4357ccb6c7ed"]
+  ],
+  "k17": [
+   [15, 30, "b8b9e3d4940092a6"]
+  ],
+  "k18": [
+   [16, 19, "60a1811b8e3abc85"]
+  ],
+  "k19": [
+   [17, 30, "37f92465d1ce2b5f"]
+  ],
+  "k20": [
+   [18, 19, "e68b3df8f16f6873"]
+  ],
+  "k21": [
+   [19, 18, "5cc6d0278b3d221e"]
+  ],
+  "k22": [
+   [20, 13, "a50ab9e708af0ccd"]
+  ],
+  "k23": [
+   [21, 40, "71780cf31236eb19"]
+  ],
+  "k24": [
+   [22, 2, "dc3a7cc05f2aaea7"]
+  ]
+ }
+}

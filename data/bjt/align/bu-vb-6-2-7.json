@@ -1,0 +1,99 @@
+{
+ "text_id": "bu-vb-6-2-7",
+ "bjt": "data/bjt/batch/bu-vb-6-2-7.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 2: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k5": [
+    "khối chia 4 hàng",
+    "xếp tay"
+   ],
+   "k6": [
+    "khối chia 4 hàng",
+    "xếp tay"
+   ],
+   "k7": [
+    "khối chia 4 hàng",
+    "xếp tay"
+   ],
+   "k8": [
+    "khối chia 4 hàng",
+    "xếp tay"
+   ],
+   "k9": [
+    "xếp tay"
+   ],
+   "k10": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k11": [
+    "khối chia 2 hàng",
+    "xếp tay",
+    "hai bản khác nhau: ra lệnh thì BJT dukkaṭa, bản Việt pācittiya"
+   ],
+   "k12": [
+    "xếp tay"
+   ],
+   "k13": [
+    "BJT lặp lại câu tassa parikkhāraṃ ở cuối, bản Việt không có"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "22c6c7e062a397e6"],
+   [1, 1, "fa74971341fac913"]
+  ],
+  "k2": [
+   [2, 114, "a2a8b9549b737dcf"]
+  ],
+  "k3": [
+   [3, 56, "63395525b6e65293"]
+  ],
+  "k4": [
+   [4, 13, "0331606480fc9614"]
+  ],
+  "k5": [
+   [5, 5, "8b4be08e9472070a"]
+  ],
+  "k6": [
+   [5, 6, "8b4be08e9472070a"]
+  ],
+  "k7": [
+   [5, 3, "8b4be08e9472070a"]
+  ],
+  "k8": [
+   [5, 5, "8b4be08e9472070a"]
+  ],
+  "k9": [
+   [6, 7, "adfc2da93e7bc888"]
+  ],
+  "k10": [
+   [7, 20, "e02863fcdd6ec0f9"]
+  ],
+  "k11": [
+   [7, 12, "e02863fcdd6ec0f9"]
+  ],
+  "k12": [
+   [8, 30, "958e1f43c68c6ca9"]
+  ],
+  "k13": [
+   [9, 33, "5a9b2b92f2f82cff"]
+  ],
+  "k14": [
+   [10, 28, "ef1212c0da06478c"]
+  ],
+  "k15": [
+   [11, 17, "08360e7f192cc33c"]
+  ],
+  "k16": [
+   [12, 61, "fb099f74954cfb60"]
+  ],
+  "k17": [
+   [13, 2, "6f8c4d0195a28509"]
+  ]
+ }
+}
