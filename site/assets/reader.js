@@ -402,7 +402,15 @@
       gb.querySelectorAll('.ft-b').forEach(function (b) { if (b._k) b.hidden = !inScope(b._k); });
       gb.querySelectorAll('.ft-ed').forEach(function (g) { g.hidden = ![].some.call(g.querySelectorAll('.ft-b'), function (b) { return b._k && !b.hidden; }); });
     }
-    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT && mode === 'title') st.textContent = T.noTitle; }
+    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT && mode === 'title') st.textContent = T.noTitle; offerDpt((noT || mode === 'content') && !out.querySelector('.ft-a')); }
+    // Không có kết quả cho một cụm tiếng Việt: gợi ý tìm bên DhammaPāṭha (đủ bốn bộ Kinh bản Việt); chỉ gửi từ khoá khi người đọc bấm liên kết
+    var dpt = el('p', 'rd-note'), dl = el('a', null, T.dptHint); dpt.appendChild(dl); dpt.hidden = true; body.insertBefore(dpt, fx);
+    function offerDpt(empty) {
+      var q = inp.value.trim();
+      dpt.hidden = !(empty && (!scope || scope === 'sutta') && ['vi', 'en', 'zh-hant', 'zh-hans'].indexOf(tk.code) >= 0 && q.split(/\s+/).length > 1 &&
+        /[àáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]/.test(q.toLowerCase().normalize('NFC')));
+      if (!dpt.hidden) dl.href = 'https://dhammaware.org/dpt/?tim=' + encodeURIComponent(q);
+    }
     function inside() { if (!on.length) return; clearTimeout(timer); timer = setTimeout(show, 120); }
     // Nút của từng phần đã có chỉ mục, phần đang đọc đứng đầu. Ấn bản Pāli có hai bước: bấm ấn bản để hiện các bộ, rồi chọn bộ. Không tự tải phần nào.
     function pitakaButtons() {
@@ -454,7 +462,7 @@
     var act = -1, items = [];
     function setAct(i, still) { items.forEach(function (li, k) { li.setAttribute('aria-selected', String(k === i)); li.classList.toggle('on', k === i); }); act = i; if (items[i]) { if (still) body.scrollTop = 0; else items[i].scrollIntoView({ block: 'nearest' }); inp.setAttribute('aria-activedescendant', items[i].id); } }
     function render() {
-      list.textContent = ''; items = []; act = -1; var q = fold(inp.value);
+      list.textContent = ''; items = []; act = -1; var q = fold(inp.value); offerDpt(false);
       if (more) more.hidden = true;
       if (mx) mx.hidden = mode !== 'meaning';
       list.hidden = st.hidden = mode !== 'title';
@@ -500,7 +508,7 @@
         }
       }
       offerMeaning(!hits.length);
-      if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
+      if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; offerDpt(!on.length); inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {
         var li = el('li'), a = el('a'); li.id = 'sd-o' + k; li.setAttribute('role', 'option'); a.href = h.c.h + (h.sc < 4 && h.c.code === 'dhp' && /^\d+$/.test(toks[toks.length - 1]) ? '#k' + toks[toks.length - 1] : ''); a.appendChild(el('span', 'sd-t', h.c.t)); var p = el('span', 'sd-p'); if (h.c.a) p.appendChild(el('code', 'sd-a', h.c.a)); if (h.near) p.appendChild(el('code', 'sd-a', T.near)); p.appendChild(document.createTextNode(h.c.p)); a.appendChild(p); li.appendChild(a); list.appendChild(li); items.push(li);
       });
