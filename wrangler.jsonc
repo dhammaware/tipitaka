@@ -4,7 +4,7 @@
   "compatibility_date": "2026-12-01",
   // Chỉ phục vụ ở tipitaka.dhammaware.org. Cần xem thử PR thì bật tạm "preview_urls", xong tắt lại.
   "workers_dev": false,
-  "preview_urls": true,
+  "preview_urls": false,
   // Tìm theo ý nghĩa (làm thử): Worker chỉ chạy ở /api/*, trang tĩnh vẫn phục vụ thẳng. Không bật ghi log.
   "main": "worker/index.js",
   "observability": { "enabled": false },
