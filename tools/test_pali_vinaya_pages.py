@@ -95,11 +95,11 @@ assert [x for x in leaves if '#' not in x] == [p['id'] for p in vinaya] and all(
 # Mahāsaṅgīti đã có Tạng Luật riêng (160 trang ở ms/vinaya/, mã pli-tv-…); kiểm ở test_pali_build_pages.py
 assert 'Tạng Luật' in P.read(os.path.join(P.OUT, 'ms/tree.json')) and len(os.listdir(os.path.join(P.OUT, 'ms/vinaya'))) == 160
 
-# 6. mục lục: phần Tạng Luật đứng trước Tạng Kinh, có liên kết tới trang; trang đọc nêu Tạng một lần, không lặp tên; vẫn noindex
+# 6. mục lục: phần Tạng Luật đứng trước Tạng Kinh, có liên kết tới trang; trang đọc nêu Tạng một lần, không lặp tên; mở lập chỉ mục
 index = P.read(os.path.join(P.OUT, 'bjt/index.html'))
 assert index.index('id="vinaya"') < index.index('id="sutta"') and 'href="vinaya/vp-prj-1.html"' in index and 'href="vinaya/vp-mv-1--2.html"' in index
 assert '<p class="kick ui"><span class="lv">Tạng Luật · Pārājikapāḷi' in built['vp-prj-1'] and 'Tạng Luật · Tạng Luật' not in built['vp-prj-1']
-assert all('<meta name="robots" content="noindex, nofollow">' in text for text in built.values())
+assert all('<meta name="robots" content="index, follow">' in text for text in built.values())
 
 # 7. chỉ mục tìm: cả Tạng Luật nằm ở bjt/vp, mã bài đúng, không có chữ Sinhala, vạch ngăn hay $$
 texts = search_index.load(P.ROOT, 'bjt/vp')

@@ -15,7 +15,7 @@ Source and data for the Theravāda Pāli Tipiṭaka reader at tipitaka.dhammawar
 | `tools/` | Công cụ nạp dữ liệu, dựng trang và kiểm thử (Python 3, Node) |
 | `.github/workflows/` | Đồng bộ BJT hằng tuần và kiểm thử |
 
-Trang web hiện còn `noindex`, đang xây dựng.
+Trang đã mở cho máy tìm kiếm (`site/sitemap.xml`, dựng bằng `tools/sitemap_build.py`); bản giao diện máy dịch (th, si, my, km, lo) còn `noindex`. Đang xây dựng.
 
 ## Kiểm thử / Tests
 

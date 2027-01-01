@@ -22,7 +22,7 @@ except ImportError:
 # 3. Cùng bộ khoá ở hai bảng dịch
 hant, hans = [json.load(open(os.path.join(DATA, c, 'memory.json'), encoding='utf-8')) for c in ('zh-hant', 'zh-hans')]
 assert set(hant['t']) == set(hans['t']) and hant['keep'] == hans['keep']
-# 4. Cấu trúc: bản dựng từ trang Anh hiện tại trùng thẻ HTML với trang Anh (chỉ chữ khác); trang đã commit đúng lang, noindex, không sót chữ Việt
+# 4. Cấu trúc: bản dựng từ trang Anh hiện tại trùng thẻ HTML với trang Anh (chỉ chữ khác); trang đã commit đúng lang, đúng thẻ robots, không sót chữ Việt
 def tags(h):
     return [re.sub(r'\s(aria-label|title|alt|placeholder|data-l|content|href|hreflang|lang|aria-current)="[^"]*"', '', t) for t in re.findall(r'<[^>]+>', h)]
 for code, lang in B.LANGS.items():
@@ -30,7 +30,7 @@ for code, lang in B.LANGS.items():
         en = open(os.path.join(SITE, 'en', page), encoding='utf-8').read()
         zh = open(os.path.join(SITE, code, page), encoding='utf-8').read()
         assert '<html lang="%s">' % lang in zh, (code, page)
-        assert 'noindex' in zh, (code, page, 'trang dịch phải noindex như các trang khác')
+        assert ('noindex' in zh) == (code in B.MACHINE_TRANSLATED), (code, page, 'chỉ bản máy dịch mang noindex')
         assert not re.search(r'[ăâđêôơưĂÂĐÊÔƠƯ]', re.sub(r'<[^>]+>', ' ', zh).replace('Tàng Kinh Các', '').replace('Thích Minh Châu', '')), (code, page, 'còn chữ Việt')
         built = B.build_one(code, page, None)[0]
         if page == 'index.html':   # bỏ câu ghi rõ chỉ dịch giao diện (đoạn lead thứ hai do công cụ chèn) trước khi so cấu trúc

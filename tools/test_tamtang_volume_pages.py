@@ -48,7 +48,7 @@ for d in texts:
             noted += 1
     assert (STATE in page) == pending and page.count('chưa đọc lại hết từng hàng') == int(pending), 'đầu bài không ghi đúng tình trạng: ' + i
     assert [re.sub(r'^\[\d+\] ', '', plain(x)) for x in re.findall(r'<p class="fn"[^>]*>(.*?)</p>', page, re.S)] == [f['vi'] for f in d.get('footnotes', [])], 'chú thích: ' + i
-    assert 'content="noindex, nofollow"' in page and bjt_page.CREDIT[0] in page and V.source_line() in page, i
+    assert 'content="index, follow"' in page and bjt_page.CREDIT[0] in page and V.source_line() in page, i
     rows += len(got)
 assert rows == 11407, rows
 

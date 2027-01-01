@@ -20,6 +20,8 @@ LANGS = {l['code']: l['hreflang'] for l in CONFIG if l['code'] not in SOURCE}  #
 GROUP_LABELS = {l['code']: l['badge'] for l in CONFIG}
 HREFLANGS = {l['code']: l['hreflang'] for l in CONFIG}
 IMAGES = {l['code']: l.get('images', '-en') for l in CONFIG}  # hậu tố ảnh dấu và ảnh chia sẻ
+# Bản máy dịch chưa có người bản ngữ rà: không cho máy tìm kiếm lập chỉ mục
+MACHINE_TRANSLATED = ('th', 'si', 'my', 'km', 'lo')
 ATTRS = ('aria-label', 'title', 'alt', 'placeholder', 'data-l')
 NUM = re.compile(r'\d+(?:,\d{3})*')
 SKIP_TAGS = ('script', 'style')
@@ -112,6 +114,8 @@ def build_one(code, page, memory_note):
     src = re.sub(r'(<span class="langs"[^>]*>).*?</span>', r'\1</span>', src, count=1, flags=re.S)
     out = set_group(translate_page(retarget_links(src, code), tr, code, page), code, page)
     out = out.replace('<html lang="en">', '<html lang="%s">' % LANGS[code], 1)
+    if code in MACHINE_TRANSLATED:
+        out = out.replace('content="index, follow"', 'content="noindex, nofollow"', 1)
     if page == 'index.html':
         # Ghi rõ trang này chỉ dịch giao diện; lời kinh vẫn là Pāli và tiếng Việt
         note = '<p class="lead">%s</p>' % html.escape(tr.t.get('__lang_note__', ''), quote=False)

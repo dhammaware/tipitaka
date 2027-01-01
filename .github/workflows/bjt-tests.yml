@@ -216,6 +216,8 @@ jobs:
           python3 -I tools/test_search_index.py
           python3 -I tools/search_index.py --check
           node tools/test_search.mjs
+      - name: Kiểm sơ đồ trang khớp các trang mở
+        run: python3 tools/sitemap_build.py --check
       - name: Kiểm dấu Sinhala lạc đều có trong phông
         run: node tools/test_stray_font.mjs
   # Gộp kết quả: chỉ xanh khi mọi việc ở trên xanh hoặc được bỏ qua theo phạm vi

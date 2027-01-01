@@ -15,7 +15,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.rows, self.notes, self.titles, self.ids, self.links, self.controls = [], [], [], [], [], []
         self.into = None
-        self.noindex = False
+        self.indexed = False
         with open(path, encoding='utf-8') as f:
             self.raw = f.read()
         self.feed(self.raw)
@@ -30,7 +30,7 @@ class Page(HTMLParser):
         if tag == 'a' and a.get('href'):
             self.links.append(a['href'])
         if tag == 'meta' and a.get('name') == 'robots':
-            self.noindex = 'noindex' in a['content']
+            self.indexed = a['content'] == 'index, follow'
         if tag == 'div' and 'rw' in classes:
             self.row = a['id']
         if tag == 'div' and 'vn' in classes:
@@ -91,7 +91,7 @@ have = {n[:-5] for n in os.listdir(S.DATA) if n.split('-')[1] in S.BOOKS}
 assert used == have, have ^ used
 
 for name, got in built.items():
-    assert got.noindex and len(got.ids) == len(set(got.ids)), ('trùng neo', name)
+    assert got.indexed and len(got.ids) == len(set(got.ids)), ('trùng neo', name)
     assert set(got.controls) - {'tree'} <= set(got.ids), ('nút (i) không có lời', name)
     for href in got.links:
         if href.startswith(('http', '../')):
