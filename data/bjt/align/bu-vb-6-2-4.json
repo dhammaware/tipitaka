@@ -1,0 +1,113 @@
+{
+ "text_id": "bu-vb-6-2-4",
+ "bjt": "data/bjt/batch/bu-vb-6-2-4.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 2: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k7": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k13": [
+    "khối chia 2 hàng"
+   ],
+   "k14": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k15": [
+    "khối chia 3 hàng",
+    "xếp tay"
+   ],
+   "k16": [
+    "khối chia 3 hàng",
+    "xếp tay"
+   ],
+   "k17": [
+    "khối chia 3 hàng",
+    "xếp tay"
+   ],
+   "k18": [
+    "số đoạn: Việt không, BJT 4"
+   ],
+   "k11": [
+    "nghi lỗi nguồn BJT: coḷabhiti (nơi khác là coḷabhisi); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "af735a2ddc0e0f92"],
+   [1, 1, "4835ad70ead512b8"]
+  ],
+  "k2": [
+   [2, 81, "9b62fc8c8fe5236c"]
+  ],
+  "k3": [
+   [3, 27, "e0aa482a3b5fb0ff"]
+  ],
+  "k4": [
+   [4, 6, "0d1dcf726c22807c"]
+  ],
+  "k5": [
+   [5, 47, "aff30c28745a16fb"]
+  ],
+  "k6": [
+   [6, 5, "3e5da41ed25211b3"]
+  ],
+  "k7": [
+   [6, 6, "3e5da41ed25211b3"]
+  ],
+  "k8": [
+   [7, 6, "be473cc9b3302c5f"]
+  ],
+  "k9": [
+   [8, 8, "3480ea80d58cd71e"]
+  ],
+  "k10": [
+   [9, 8, "fe6beb4597a623ec"]
+  ],
+  "k11": [
+   [10, 8, "dc2b4132dfecae4b"]
+  ],
+  "k12": [
+   [11, 14, "ed8f20f078344597"]
+  ],
+  "k13": [
+   [12, 3, "869bade5ea3f8e7c"]
+  ],
+  "k14": [
+   [12, 11, "869bade5ea3f8e7c"]
+  ],
+  "k15": [
+   [13, 7, "ae8728fc44c4a833"]
+  ],
+  "k16": [
+   [13, 5, "ae8728fc44c4a833"]
+  ],
+  "k17": [
+   [13, 16, "ae8728fc44c4a833"]
+  ],
+  "k18": [
+   [14, 40, "d4bcb80dc283dae3"]
+  ],
+  "k19": [
+   [15, 30, "76aecd55bbfa42dc"]
+  ],
+  "k20": [
+   [16, 17, "08360e7f192cc33c"]
+  ],
+  "k21": [
+   [17, 15, "055d8f4023549608"]
+  ],
+  "k22": [
+   [18, 2, "fbb80b4d1b69cd1d"]
+  ]
+ }
+}

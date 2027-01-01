@@ -1,0 +1,64 @@
+{
+ "text_id": "bu-vb-6-9-4",
+ "bjt": "data/bjt/batch/bu-vb-6-9-4.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 9: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k5": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "d5410c8c0e15c6f8"],
+   [1, 1, "616f48d1da25cd9f"]
+  ],
+  "k2": [
+   [2, 96, "282bfcf329a9c271"]
+  ],
+  "k3": [
+   [3, 69, "a2be0b1f5b1183fa"]
+  ],
+  "k4": [
+   [4, 13, "428dcdce5334cea4"]
+  ],
+  "k5": [
+   [5, 6, "8f6b183eb357e8d4"]
+  ],
+  "k6": [
+   [5, 7, "8f6b183eb357e8d4"]
+  ],
+  "k7": [
+   [6, 5, "c4bdadb28d52df49"]
+  ],
+  "k8": [
+   [7, 4, "c65a56ea67d581eb"]
+  ],
+  "k9": [
+   [8, 5, "4f621e066f01c9e2"]
+  ],
+  "k10": [
+   [9, 11, "f60364c4f889336b"]
+  ],
+  "k11": [
+   [10, 24, "f5faa8745d246104"]
+  ],
+  "k12": [
+   [11, 13, "fa66c7ce97a75e49"]
+  ],
+  "k13": [
+   [12, 10, "2ad450fac2930294"]
+  ],
+  "k14": [
+   [13, 2, "0704cee5c5cc8d2e"]
+  ]
+ }
+}

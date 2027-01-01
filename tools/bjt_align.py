@@ -24,6 +24,8 @@ Batch = collections.namedtuple('Batch', 'title file start end sections review no
 REVIEW_1223 = {'status': 'đã duyệt', 'by': 'Sư và Gemini', 'date': '2026-12-23', 'scope': 'bảng đối chiếu của lô'}
 NOTE_1223 = ('máy xếp, TK1 đọc đầu và cuối mọi hàng và đọc trọn hàng có cờ, '
              'Sư và Gemini nghiệm thu bảng đối chiếu (23/12/2026).')
+# Lô chưa nghiệm thu: review None, tệp xếp ghi "chờ duyệt", không thêm vào PUBLISH.txt
+NOTE_PENDING = 'máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt.'
 BATCHES = {
     'nissaggiya-1': Batch(
         'lô Nissaggiya phẩm 1 (Cīvaravagga)', 'vp-prj-4', (498, 0), (554, 0),
@@ -123,6 +125,46 @@ BATCHES = {
         'lô chương 3 (Saṅghādisesa), điều 8 đến 13 và kết chương', 'vp-prj-3-4', (416, 0), (483, 0),
         dict([('bu-vb-3-8', (416, 0))] + [('bu-vb-3-%d' % n, '3. %d.' % n) for n in range(9, 14)]), REVIEW_1223,
         'Lô Saṅghādisesa 8 đến 13: ' + NOTE_1223),
+    'aniyata-1': Batch(
+        'lô chương 4 (Aniyata), phần mở đầu và điều thứ nhất', 'vp-prj-4', (484, 0), (490, 6),
+        {'bu-vb-4': (484, 0), 'bu-vb-4-1': '4. 1.'}, None, 'Lô Aniyata 1: ' + NOTE_PENDING),
+    'pacittiya-1': Batch(
+        'lô Pācittiya phẩm 1 (Musāvādavagga)', 'vp-pct', (2, 0), (106, 0),
+        dict([('bu-vb-6', (2, 0))] + [('bu-vb-6-1-%d' % n, '6. 1. %d.' % n) for n in range(1, 11)]), None,
+        'Lô Pācittiya phẩm 1: ' + NOTE_PENDING),
+    'pacittiya-2': Batch(
+        'lô Pācittiya phẩm 2 (Bhūtagāmavagga)', 'vp-pct', (106, 0), (146, 0),
+        {'bu-vb-6-2-%d' % n: '6. 2. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 2: ' + NOTE_PENDING),
+    'pacittiya-3': Batch(
+        'lô Pācittiya phẩm 3 (Bhikkhunovādavagga)', 'vp-pct', (146, 0), (200, 0),
+        {'bu-vb-6-3-%d' % n: '6. 3. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 3: ' + NOTE_PENDING),
+    'pacittiya-4': Batch(
+        'lô Pācittiya phẩm 4 (Bhojanavagga)', 'vp-pct', (200, 0), (252, 0),
+        # bản Việt ghi số 6. 4. 4. hai lần; bài thứ nhì là 6. 4. 5. của BJT
+        {'bu-vb-6-4-%s' % ('4-b' if n == 5 else n): '6. 4. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 4: ' + NOTE_PENDING),
+    'pacittiya-5': Batch(
+        'lô Pācittiya phẩm 5 (Acelakavagga)', 'vp-pct-1-1-5', (252, 0), (296, 0),
+        {'bu-vb-6-5-%d' % n: '6. 5. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 5: ' + NOTE_PENDING),
+    'pacittiya-6': Batch(
+        'lô Pācittiya phẩm 6 (Surāpānavagga)', 'vp-pct-1-1-5', (296, 0), (336, 0),
+        {'bu-vb-6-6-%d' % n: '6. 6. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 6: ' + NOTE_PENDING),
+    'pacittiya-7': Batch(
+        'lô Pācittiya phẩm 7 (Sappāṇakavagga)', 'vp-pct-1-1-5', (336, 0), (380, 0),
+        {'bu-vb-6-7-%d' % n: '6. 7. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 7: ' + NOTE_PENDING),
+    'pacittiya-8': Batch(
+        'lô Pācittiya phẩm 8 (Sahadhammikavagga)', 'vp-pct-1-1-5', (380, 0), (422, 0),
+        {'bu-vb-6-8-%d' % n: '6. 8. %d.' % n for n in range(1, 13)}, None,
+        'Lô Pācittiya phẩm 8: ' + NOTE_PENDING),
+    'pacittiya-9': Batch(
+        'lô Pācittiya phẩm 9 (Rājavagga)', 'vp-pct-1-1-5', (422, 0), (464, 0),
+        {'bu-vb-6-9-%d' % n: '6. 9. %d.' % n for n in range(1, 11)}, None,
+        'Lô Pācittiya phẩm 9: ' + NOTE_PENDING),
 }
 CLOSING = 'සික්ඛාපදං.'     # dòng kết điều; ở Sekhiya nguồn cũng ghi kiểu heading như tên phẩm
 

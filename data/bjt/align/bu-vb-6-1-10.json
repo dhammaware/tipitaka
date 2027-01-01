@@ -1,0 +1,70 @@
+{
+ "text_id": "bu-vb-6-1-10",
+ "bjt": "data/bjt/batch/bu-vb-6-1-10.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 1: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k5": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k9": [
+    "hai bản khác nhau: BJT có sự hoài nghi thì dukkaṭa, bản Việt pācittiya"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "31b7c6866fe8eed7"],
+   [1, 1, "8ade47cacd4b7fb5"]
+  ],
+  "k2": [
+   [2, 45, "a922cc49c4c2d8cd"]
+  ],
+  "k3": [
+   [3, 57, "07053e9ac296b302"]
+  ],
+  "k4": [
+   [4, 9, "132bbe8ba26f4203"]
+  ],
+  "k5": [
+   [5, 6, "0e3938a852d170bc"]
+  ],
+  "k6": [
+   [5, 7, "0e3938a852d170bc"]
+  ],
+  "k7": [
+   [6, 75, "b2c83db9ec1aedb5"]
+  ],
+  "k8": [
+   [7, 16, "0f8c9b4ed4499891"]
+  ],
+  "k9": [
+   [8, 47, "2b68fedc41adb669"]
+  ],
+  "k10": [
+   [9, 11, "09173d439af64974"]
+  ],
+  "k11": [
+   [10, 18, "be245e89e2d1904b"]
+  ],
+  "k12": [
+   [11, 1, "8ade47cacd4b7fb5"]
+  ],
+  "k13": [
+   [12, 2, "02ab3ff34d280aba"]
+  ],
+  "k15": [
+   [13, 1, "3c9461182ad8147d"]
+  ],
+  "k16": [
+   [14, 10, "e0fd9d727bf59f98"]
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "text_id": "bu-vb-6-8-8",
+ "bjt": "data/bjt/batch/bu-vb-6-8-8.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 8: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k5": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k7": [
+    "câu bhaṇḍanajātānaṃ … của BJT không có trong bản Việt"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "a2ead78d90ac0747"],
+   [1, 1, "56c7615e24e09060"]
+  ],
+  "k2": [
+   [2, 53, "eea80db255f2525e"]
+  ],
+  "k3": [
+   [3, 61, "f4b5f5be9fb7e5f6"]
+  ],
+  "k4": [
+   [4, 19, "3050ad4fb202f30a"]
+  ],
+  "k5": [
+   [5, 6, "5c00a169ebc3677c"]
+  ],
+  "k6": [
+   [5, 7, "5c00a169ebc3677c"]
+  ],
+  "k7": [
+   [6, 3, "5b43513b760735c4"],
+   [7, 4, "302a49f75de2f1b2"]
+  ],
+  "k8": [
+   [8, 59, "9a2ee655910b6cb3"]
+  ],
+  "k9": [
+   [9, 11, "b30db71625099817"]
+  ],
+  "k10": [
+   [10, 18, "2055c0f5169c8f37"]
+  ],
+  "k11": [
+   [11, 17, "9733191aa9ca0822"]
+  ],
+  "k12": [
+   [12, 11, "86cfb4d391c372bd"]
+  ],
+  "k13": [
+   [13, 2, "cca668cfdb3afc1a"]
+  ]
+ }
+}

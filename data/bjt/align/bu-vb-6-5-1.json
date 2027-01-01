@@ -1,0 +1,122 @@
+{
+ "text_id": "bu-vb-6-5-1",
+ "bjt": "data/bjt/batch/bu-vb-6-5-1.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 5: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k3": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k4": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k5": [
+    "khối chia 2 hàng"
+   ],
+   "k6": [
+    "khối chia 2 hàng"
+   ],
+   "k9": [
+    "khối chia 6 hàng",
+    "xếp tay"
+   ],
+   "k10": [
+    "khối chia 6 hàng",
+    "xếp tay"
+   ],
+   "k11": [
+    "khối chia 6 hàng"
+   ],
+   "k12": [
+    "khối chia 6 hàng",
+    "xếp tay"
+   ],
+   "k13": [
+    "khối chia 6 hàng",
+    "xếp tay"
+   ],
+   "k14": [
+    "khối chia 6 hàng",
+    "xếp tay"
+   ],
+   "k15": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k16": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k17": [
+    "xếp tay"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 1, "245bbc7ba457e428"]
+  ],
+  "k2": [
+   [1, 3, "d0e4d1119b55a87b"],
+   [2, 1, "b0bbf06972458cd5"]
+  ],
+  "k3": [
+   [3, 67, "f153f97e82a07080"]
+  ],
+  "k4": [
+   [3, 39, "f153f97e82a07080"]
+  ],
+  "k5": [
+   [4, 47, "d79a6d1fd5eba084"]
+  ],
+  "k6": [
+   [4, 63, "d79a6d1fd5eba084"]
+  ],
+  "k7": [
+   [5, 32, "65309e717e49805d"]
+  ],
+  "k8": [
+   [6, 16, "b83356341cca601f"]
+  ],
+  "k9": [
+   [7, 6, "92482c927b4110fe"]
+  ],
+  "k10": [
+   [7, 7, "92482c927b4110fe"]
+  ],
+  "k11": [
+   [7, 7, "92482c927b4110fe"]
+  ],
+  "k12": [
+   [7, 8, "92482c927b4110fe"]
+  ],
+  "k13": [
+   [7, 9, "92482c927b4110fe"]
+  ],
+  "k14": [
+   [7, 8, "92482c927b4110fe"]
+  ],
+  "k15": [
+   [8, 8, "2c2b704f9c692195"]
+  ],
+  "k16": [
+   [8, 10, "2c2b704f9c692195"]
+  ],
+  "k17": [
+   [9, 30, "2e6b69d1d133bdfc"]
+  ],
+  "k18": [
+   [10, 15, "abbf9a51ee5b776a"]
+  ],
+  "k19": [
+   [11, 10, "cb4ea418bbeb86b2"]
+  ],
+  "k20": [
+   [12, 3, "46c0de70246e960a"]
+  ]
+ }
+}
