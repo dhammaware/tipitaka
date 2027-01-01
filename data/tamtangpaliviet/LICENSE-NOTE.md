@@ -31,7 +31,7 @@ Cách kho này giữ điều kiện ấy:
    - **Đối chiếu bản PDF song ngữ** khi nghi ngờ chỗ nào ở bản HTML; chỗ hai bản khác nhau thì ghi sổ, không tự chọn.
    - Báo cáo từng đợt cho ngài bằng `BAO-CAO-INDACANDA-2026-12-21.md` (lưu ở kho docs) (do `tools/tamtang_indacanda_report.py` dựng từ `SOURCE-ERRORS.md`).
 8. **Bản PDF là văn bản chính (thư 24/12/2026, 09:02).** Ngài Indacanda cho biết PDF là văn bản cuối cùng, bản HTML trên mạng là văn bản đầu tiên, không cần tìm lỗi ở trang web nữa. Sư dặn 10:02: lấy PDF làm nguồn chuẩn cho dữ liệu; nạp HTML cho tiện nhưng phải đối chiếu với PDF, chỗ lệch thì theo PDF; báo ngài chỉ báo lỗi còn trong bản PDF (`PDF-ERRORS.md` (lưu ở kho docs)). Không tự sửa lời dịch. Quy ước và sổ lệch nội bộ: `PDF-DIFF.md` (lưu ở kho docs).
-6. Không nạp hàng loạt trước khi Sư duyệt đặc tả và trang Chính sách. Kho công khai từ 26/12/2026; trang vẫn `noindex`.
+6. Không nạp hàng loạt trước khi Sư duyệt đặc tả và trang Chính sách. Kho công khai từ 26/12/2026; trang mở cho máy tìm kiếm từ 01/01/2027 (Sư quyết).
 
 ## Điều khoản trên trang nguồn
 Các trang đã xem (trang chủ, `TTPV/TTPV_Home.htm`, `TTPV/TTPV_LuocDo.htm`, `VHoc/VHoc_CBDM.htm`, ngày 19/12/2026) không có thông báo bản quyền hay điều khoản sử dụng. Sự chấp thuận bằng thư ở trên là căn cứ duy nhất. Bản chụp thư do Sư giữ ngoài kho.

@@ -415,7 +415,7 @@ assert collections.Counter(P.key_of(f) for f, _ in loose) == {'sn': 18, 'an': 10
 strays = {}      # dấu Sinhala lạc chỗ trong nguồn: đúng năm dấu Sư đã chốt giữ nguyên (ba ở bộ đầu, hai ở Tiểu Bộ đợt 3: bjt-114, bjt-115)
 for name, page in parsed.items():
     assert len(page.ids) == len(set(page.ids)), ('neo trùng', name)
-    assert '<meta name="robots" content="noindex, nofollow">' in page.raw and page.raw.count('<h1') == 1, name
+    assert '<meta name="robots" content="index, follow">' in page.raw and page.raw.count('<h1') == 1, name
     # Puggalakathā là một bài liền mạch, Sư chốt 25/12/2026 giữ một trang
     # mục lục BJT liệt kê đủ Tam Tạng, 8.355 bài (nén còn khoảng 27 KB khi tải)
     assert len(page.raw.encode('utf-8')) <= {'bjt/abhidhamma/ap-kvu-1-1.html': 270, 'bjt/index.html': 280, 'ms/index.html': 310}.get(name, 250) * 1024, ('trang quá mức cho phép', name)

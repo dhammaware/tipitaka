@@ -1,5 +1,5 @@
 # Kiểm trang Các kỳ Kết tập (site/vi/councils.html, site/en/councils.html). Chạy: python3 -I tools/test_councils.py
-# Câu Pāli phải đúng từng chữ như đã duyệt; câu dẫn BJT phải có thật ở đoạn được liên kết; bảng ấn bản khớp mục lục đang mở; còn noindex.
+# Câu Pāli phải đúng từng chữ như đã duyệt; câu dẫn BJT phải có thật ở đoạn được liên kết; bảng ấn bản khớp mục lục đang mở; mở lập chỉ mục.
 import html
 import json
 import os
@@ -59,7 +59,7 @@ outline = {}
 for lang in ('vi', 'en'):
     raw = read(lang + '/councils.html')
     main = raw.split('<main')[1].split('</main>')[0]
-    assert '<meta name="robots" content="noindex, nofollow">' in raw and raw.count('<h1') == 1, lang
+    assert '<meta name="robots" content="index, follow">' in raw and raw.count('<h1') == 1, lang
     assert '!' not in text(main), 'không dùng dấu chấm than'
 
     quotes = re.findall(r'<li><b>.*?</b><q lang="pi">(.*?)</q><span>(.*?)</span></li>', main)

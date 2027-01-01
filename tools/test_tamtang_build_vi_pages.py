@@ -1,4 +1,4 @@
-# Kiểm trang cột Việt: chữ trên trang trùng từng khối trong dữ liệu (không thêm gì), chú thích đủ, noindex, liên kết nội bộ có đích.
+# Kiểm trang cột Việt: chữ trên trang trùng từng khối trong dữ liệu (không thêm gì), chú thích đủ, mở lập chỉ mục, liên kết nội bộ có đích.
 import html, os, re, sys, json
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -10,7 +10,7 @@ class Q(HTMLParser):
         super().__init__(convert_charrefs=True); s.vn = []; s.fn = []; s.h1 = ''; s.mode = None; s.buf = ''; s.links = []; s.pl = 0; s.robots = False; s.depth = 0
     def handle_starttag(s, tag, a):
         a = dict(a)
-        if tag == 'meta' and a.get('name') == 'robots' and 'noindex' in a.get('content', ''): s.robots = True
+        if tag == 'meta' and a.get('name') == 'robots' and a.get('content') == 'index, follow': s.robots = True
         if tag == 'a' and a.get('href'): s.links.append(a['href'])
         c = a.get('class', '')
         if tag == 'div' and 'vn' in c.split(): s.mode = 'vn'; s.buf = ''
@@ -98,4 +98,4 @@ for i, c in codes.items():
         k = i[:2] + ' ' + m[1]; assert int(m[2]) == last.get(k, 0) + 1, i; last[k] = int(m[3] or m[2])
 assert last == {'bu pj': 4, 'bu ss': 13, 'bu ay': 2, 'bu np': 30, 'bu pc': 92, 'bu pd': 4, 'bu sk': 75, 'bi pj': 4, 'bi ss': 10, 'bi np': 12, 'bi pc': 96, 'bi pd': 8}, last
 assert codes['bu-vb-ay2'] == 'ay2' and codes['bu-vb-5-2-1'] == 'np11'
-print('ĐẠT: %d trang khớp từng khối; chú thích đủ; noindex; không có cột Pāli; liên kết nội bộ có đích' % n)
+print('ĐẠT: %d trang khớp từng khối; chú thích đủ; mở lập chỉ mục; không có cột Pāli; liên kết nội bộ có đích' % n)
