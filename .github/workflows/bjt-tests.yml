@@ -188,6 +188,8 @@ jobs:
         run: python3 -I tools/test_vinaya_links.py
       - name: Kiểm dữ liệu học thuộc Pātimokkha (đủ 227 giới, chữ đúng nguồn)
         run: python3 -I tools/test_patimokkha_data.py
+      - name: Kiểm trang học Pātimokkha (khớp nguồn, noindex, đủ tệp để học khi không có mạng)
+        run: python3 -I tools/test_patimokkha_page.py
       - name: Kiểm trang và mục lục Tạng Kinh
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare

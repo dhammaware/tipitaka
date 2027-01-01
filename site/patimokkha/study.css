@@ -1,0 +1,83 @@
+/* Trang học thuộc Pātimokkha. Màu, phông, đầu và chân trang lấy từ ../assets/tk.css; ở đây chỉ có phần riêng, tên lớp mở đầu bằng pm-. */
+[hidden]{display:none!important}
+body{padding-bottom:62px}
+.pm{max-width:852px;margin:0 auto;padding:20px 16px 24px;--pm-size:20px}
+.pm button,.pm select,.pm-bar button{font-family:Inter,"Noto Serif Myanmar",system-ui,sans-serif}
+.pm .btn,.pm-bar .btn{min-width:44px;height:auto;min-height:44px;line-height:1.25;white-space:normal}
+.pm .btn[aria-pressed=true],.pm-bar .btn[aria-pressed=true]{background:var(--soft);border-color:var(--brand);font-weight:600}
+.pm .btn:disabled,.pm-bar .btn:disabled{opacity:.45;cursor:default}
+.pm :focus-visible,.pm-bar :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.pm .ibtn{flex:none}
+.pm .ibtn::after{inset:-11px}
+.pm h1{font:600 25px/1.25 "Source Serif 4",serif;color:var(--head);margin:0 0 2px;text-wrap:balance}
+.pm-progress{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin:6px 0 14px}
+.pm-progress i{flex:1;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
+.pm-progress s{display:block;width:0;height:100%;background:var(--brand)}
+.pm-pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:10px}
+.pm-pick select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);padding:0 8px;font-size:16px}
+.pm-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}
+.pm-seg{display:flex;flex:1;min-width:0;max-width:520px}
+.pm-seg .btn{flex:1;min-width:0;padding:0 4px;border-radius:0;margin-left:-1px}
+.pm-seg .btn:first-child{border-radius:6px 0 0 6px;margin:0}
+.pm-seg .btn:last-child{border-radius:0 6px 6px 0}
+#speeds{min-width:200px}
+
+/* Thẻ lời giới */
+.pm-card{background:var(--paper);border:1px solid var(--frame);border-radius:10px;padding:16px 16px 14px;margin:4px 0 12px}
+.pm-card h2{font:600 18px/1.35 "Source Serif 4",serif;color:var(--h2);margin:0 0 10px}
+.pm-card h2 small{font-weight:400;color:var(--muted);font-size:16px}
+.pm-hint{font-size:14px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.pm-line{margin:0 0 9px -12px;padding-left:9px;border-left:3px solid transparent;font-size:var(--pm-size);line-height:1.75}
+.pm-line.on{border-color:var(--brand)}
+.pm .pm-word{display:inline;border:0;background:none;color:inherit;font:inherit;line-height:inherit;cursor:pointer;padding:2px 1px;margin:0 .14em 0 0;border-radius:4px;text-align:left;overflow-wrap:anywhere}
+.pm-myanmar .pm-line{line-height:2.1}
+.pm .pm-myanmar .pm-word{font-family:"Noto Serif Myanmar",serif}
+.pm .pm-word.past{color:var(--muted)}
+.pm .pm-word.hid{border-bottom:1px dashed var(--hint);border-radius:0;color:var(--muted)}
+.pm-word.hid span{visibility:hidden}
+.pm .pm-word.peek{color:var(--brand)}
+.pm .pm-word.range{background:var(--soft)}
+.pm .pm-word.fresh{box-shadow:0 2px 0 var(--brand)}
+/* Bước gộp nhiều dòng: chỉ vạch ở lề, không tô nền từng chữ */
+.pm-joined .pm-word.range{background:none}
+.pm .pm-word.now{background:var(--soft);color:var(--brand);font-weight:600;box-shadow:0 2px 0 var(--brand)}
+
+/* Thanh điều khiển Luyện nối chữ, đứng ngay trên thanh dưới cùng */
+.pm-chain{position:sticky;bottom:71px;z-index:4;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.pm-chain p{margin:0 0 8px;font-size:14px;line-height:1.4;color:var(--muted)}
+.pm-chain-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px;font-size:14px;line-height:1.4;color:var(--muted)}
+.pm-chain-head>span{flex:1 1 76px}
+.pm-chain-head .pm-seg{flex:none;width:150px}
+.pm-chain-head .btn{min-height:36px}
+.pm-chain-keys{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px}
+.pm #chain-tap{background:var(--brand);border-color:var(--brand);color:var(--surface);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* Các mục gập */
+.pm details{border:1px solid var(--line);border-radius:8px;background:var(--surface);margin:0 0 10px}
+.pm summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:6px 12px;font:500 15px/1.35 Inter,system-ui,sans-serif;cursor:pointer;list-style:none}
+.pm summary::-webkit-details-marker{display:none}
+.pm summary::before{content:"";width:7px;height:7px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(-45deg);flex:none;margin:0 4px}
+.pm details[open]>summary::before{transform:rotate(45deg)}
+.pm summary .ibtn{margin-left:auto}
+.pm-in{padding:2px 14px 14px}
+.pm-in p{margin:0 0 9px}
+.pm-in .pm-source{font:400 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
+.pm-in .pm-note{font-size:15px;border-top:1px solid var(--rule);padding-top:8px}
+.pm-in .pm-state{font-size:14px;color:var(--muted);margin:0 0 6px;line-height:1.5}
+.pm-in audio{width:100%;margin-top:6px}
+.pm-marks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pm-record::before{content:"";width:10px;height:10px;border-radius:50%;background:#B3261E}
+
+.pm-bar{position:fixed;left:0;right:0;bottom:0;background:var(--canvas);border-top:1px solid var(--line);padding:8px 0;z-index:5}
+.pm-bar>div{max-width:852px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:auto 1fr auto;gap:8px}
+
+@media (max-width:480px){
+  #modes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  #modes .btn{margin:0;border-radius:6px}
+  .pm-chain p{font-size:13px}
+}
+@media (min-width:700px){
+  .pm{padding-top:26px}
+  .pm h1{font-size:30px}
+  .pm-card{padding:22px 26px 18px}
+}
