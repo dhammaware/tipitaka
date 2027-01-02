@@ -40,7 +40,11 @@ def vri(repo):
                 continue
             for p, q in zip(xs, ys):
                 st['words'] += 1
-                if M.to_myanmar(p) == q:
+                got = M.to_myanmar(p)
+                for c in M.DA_CLUSTERS:  # chỗ cố ý khác bản số VRI (xem pali_myanmar.py)
+                    for e in ('', '\u1031'):
+                        got = got.replace(c + e + M.TALL_AA, c + e + M.AA)
+                if got == q:
                     st['same'] += 1
                 else:
                     diff[(p.lower(), M.to_myanmar(p), q)] += 1

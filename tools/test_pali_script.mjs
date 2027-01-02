@@ -14,7 +14,7 @@ for (const [latin, native] of S) assert.equal(toSinhala(latin), native, latin);
 
 // Các ca biên của tools/test_pali_myanmar.py
 assert.equal(toMyanmar('Atha kho sambahulānaṁ bhikkhūnaṁ rattiyā paccūsasamayaṁ paccuṭṭhitānaṁ maṇḍalamāḷe'), 'အထ ခေါ သမ္ဗဟုလာနံ ဘိက္ခူနံ ရတ္တိယာ ပစ္စူသသမယံ ပစ္စုဋ္ဌိတာနံ မဏ္ဍလမာဠေ');
-for (const [a, b] of [['saṅghaṃ', 'သင်္ဃံ'], ['aññamaññassa', 'အညမညဿ'], ['ayañhi', 'အယဉှိ'], ['vādā', 'ဝါဒာ'], ['naupanissaye', 'နဥပနိဿယေ'], ['dukkhan”ti', 'ဒုက္ခန်”တိ'],
+for (const [a, b] of [['saṅghaṃ', 'သင်္ဃံ'], ['aññamaññassa', 'အညမညဿ'], ['ayañhi', 'အယဉှိ'], ['vādā', 'ဝါဒါ'], ['dānaṃ saddā dvārā', 'ဒါနံ သဒ္ဒါ ဒွါရာ'], ['vandā', 'ဝန္ဒာ'], ['naupanissaye', 'နဥပနိဿယေ'], ['dukkhan”ti', 'ဒုက္ခန်”တိ'],
   ['of buddho', 'of ဗုဒ္ဓေါ'], ['12. …pe…', '12. …ပေ…'], ['evaṃ, me.', 'ဧဝံ, မေ.']]) assert.equal(toMyanmar(a), b, a);
 assert.equal(toMyanmar('ñāṇaṃ'.normalize('NFD')), toMyanmar('ñāṇaṃ'));
 assert.equal(myanmar('Evaṃ, me sutaṃ.'), 'ဧဝံ၊ မေ သုတံ။');

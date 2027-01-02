@@ -9,7 +9,7 @@
   // y, r, v, h đứng sau phụ âm khác thì viết bằng dấu kèm, không chồng chữ
   var MEDIAL = { y: '\u103B', r: '\u103C', v: '\u103D', h: '\u103E' }, STACK = '\u1039', ASAT = '\u103A', KINZI = '\u1004\u103A\u1039';
   // Cụm phụ âm đi với dấu aa cao
-  var TALL = ['က္ခ', 'ခ', 'ဂ', 'ဂ္ဂ', 'င်္ခ', 'င်္ဂ', 'ဒ္ဓ', 'ပ', 'ပ္ပ', 'မ္ပ', 'ဝ'];
+  var TALL = ['က္ခ', 'ခ', 'ဂ', 'ဂ္ဂ', 'င်္ခ', 'င်္ဂ', 'ဒ', 'ဒ္ဒ', 'ဒ္ဓ', 'ဒွ', 'ပ', 'ပ္ပ', 'မ္ပ', 'ဝ'];
   var WORD = /[a-zāīūṅñṭḍṇḷṃṁ]+/gi, TOKEN = /kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[kgṅcjñṭḍṇtdnpbmyrlvshḷ]|[aāiīuūeo]|ṃ/g;
   function cluster(c, vowel) {
     var out, rest;
