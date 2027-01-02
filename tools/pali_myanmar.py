@@ -25,8 +25,10 @@ KINZI = '\u1004\u103A\u1039'
 NNYA = '\u100A'       # ññ
 GREAT_SA = '\u103F'   # ss
 AA, TALL_AA = '\u102C', '\u102B'
-# Cụm phụ âm đi với dấu aa cao. Học từ bản VRI: trong mọi cụm có mang dấu aa, đúng 11 cụm này dùng kiểu cao, không cụm nào lẫn hai kiểu.
-TALL_CLUSTERS = ('က္ခ', 'ခ', 'ဂ', 'ဂ္ဂ', 'င်္ခ', 'င်္ဂ', 'ဒ္ဓ', 'ပ', 'ပ္ပ', 'မ္ပ', 'ဝ')
+# Cụm phụ âm đi với dấu aa cao. Học từ bản VRI: trong mọi cụm có mang dấu aa, đúng 11 cụm đầu dùng kiểu cao, không cụm nào lẫn hai kiểu.
+# Ba cụm DA_CLUSTERS thì khác bản số VRI (bản ấy viết ဒာ): theo lối viết Myanmar thông thường là ဒါ, ဒ္ဒါ, ဒွါ.
+DA_CLUSTERS = ('ဒ', 'ဒ္ဒ', 'ဒွ')
+TALL_CLUSTERS = ('က္ခ', 'ခ', 'ဂ', 'ဂ္ဂ', 'င်္ခ', 'င်္ဂ', 'ဒ္ဓ', 'ပ', 'ပ္ပ', 'မ္ပ', 'ဝ') + DA_CLUSTERS
 
 _LETTER = 'a-zāīūṅñṭḍṇḷṃṁ'
 _WORD = re.compile('[%s]+' % _LETTER, re.I)
