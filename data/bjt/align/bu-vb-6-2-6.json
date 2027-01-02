@@ -1,0 +1,81 @@
+{
+ "text_id": "bu-vb-6-2-6",
+ "bjt": "data/bjt/batch/bu-vb-6-2-6.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 2: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {
+   "k5": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k6": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k9": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k10": [
+    "khối chia 2 hàng",
+    "xếp tay"
+   ],
+   "k13": [
+    "nghi lỗi nguồn BJT: abhinippajjati (nơi khác là abhinipajjati); giữ nguyên"
+   ]
+  }
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "bb9d23085f640c68"],
+   [1, 1, "323ba4fb1ac8d9e5"]
+  ],
+  "k2": [
+   [2, 48, "6fc7093a0596ca04"]
+  ],
+  "k3": [
+   [3, 58, "01ec8e71f225b9ed"]
+  ],
+  "k4": [
+   [4, 21, "9675a6f7856fcf24"]
+  ],
+  "k5": [
+   [5, 6, "7b1100f480add2aa"]
+  ],
+  "k6": [
+   [5, 7, "7b1100f480add2aa"]
+  ],
+  "k7": [
+   [6, 7, "adfc2da93e7bc888"]
+  ],
+  "k8": [
+   [7, 9, "c563acac88da5853"]
+  ],
+  "k9": [
+   [8, 2, "9a9ea9c400eab4ee"]
+  ],
+  "k10": [
+   [8, 24, "9a9ea9c400eab4ee"]
+  ],
+  "k11": [
+   [9, 12, "9b8743424c786840"]
+  ],
+  "k12": [
+   [10, 21, "7a589f894b0e81cc"]
+  ],
+  "k13": [
+   [11, 47, "6c05b2478808d8a1"]
+  ],
+  "k14": [
+   [12, 17, "d572b2ea83342bc5"]
+  ],
+  "k15": [
+   [13, 12, "b3e3fb31869250e0"]
+  ],
+  "k16": [
+   [14, 2, "3550e1c6466c58f9"]
+  ]
+ }
+}

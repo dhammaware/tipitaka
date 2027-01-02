@@ -1,0 +1,259 @@
+{
+ "facebook": "DhammaWare trên Facebook",
+ "lang": "Ngôn ngữ",
+ "skin": "Giao diện",
+ "skins": [
+  "Tự động (theo máy)",
+  "Sáng",
+  "Tối",
+  "OLED",
+  "Chạng vạng",
+  "Măng cụt",
+  "Cổ điển"
+ ],
+ "read": "Cỡ chữ và phông",
+ "sizes": [
+  "Nhỏ",
+  "Vừa",
+  "Lớn",
+  "Rất lớn"
+ ],
+ "fonts": [
+  "Có chân",
+  "Không chân",
+  "Phông của máy"
+ ],
+ "decimal": ",",
+ "reader": {
+  "set": "Cài đặt đọc",
+  "setBtn": "Mở cài đặt đọc",
+  "find": "Tìm bài",
+  "findBtn": "Tìm bài (phím / hoặc Ctrl + K)",
+  "close": "Đóng",
+  "done": "Xong",
+  "saved": "Lựa chọn tự lưu trong trình duyệt của quý vị.",
+  "nosave": "Trình duyệt không cho lưu; lựa chọn chỉ dùng trong lần xem này.",
+  "skin": "Giao diện",
+  "text": "Chữ",
+  "size": "Cỡ chữ",
+  "font": "Kiểu chữ",
+  "lay": "Bố cục",
+  "backup": "Sao lưu",
+  "lays": [
+   "Cột",
+   "Thẻ",
+   "Đơn"
+  ],
+  "auto": "Tự động",
+  "layNar": "Màn hình này hẹp nên kiểu Cột hiện như kiểu Đơn.",
+  "layNoBi": "Bố cục áp dụng cho bài có cả Pāli và tiếng Việt.",
+  "layVo": "Trang này chỉ có tiếng Việt nên dùng kiểu Đơn.",
+  "exp": "Xuất cài đặt",
+  "imp": "Nhập cài đặt",
+  "rst": "Khôi phục mặc định",
+  "rst2": "Bấm lần nữa để xác nhận",
+  "okExp": "Đã tạo tệp cài đặt.",
+  "okImp": "Đã nhập cài đặt.",
+  "badImp": "Tệp không đúng dạng; không có gì thay đổi.",
+  "bigImp": "Tệp quá lớn (tối đa 256 KB); không có gì thay đổi.",
+  "okRst": "Đã khôi phục mặc định.",
+  "tabs": [
+   "Pāli",
+   "Việt"
+  ],
+  "tabsLab": "Chọn thứ tiếng để đọc",
+  "scope": {
+   "vinaya": "Luật tạng",
+   "sutta": "Kinh tạng",
+   "abhidhamma": "Thắng pháp"
+  },
+  "unscope": "Bỏ giới hạn, tìm trong mọi tạng",
+  "ph": "Tên bài, chương",
+  "fLab": "Tìm trong danh mục bài",
+  "fail": "Chưa tải được danh mục; xin thử lại sau.",
+  "exHead": "Cách gõ",
+  "ex": [
+   [
+    "parajika",
+    "có dấu hay không dấu đều được"
+   ],
+   [
+    "uong ru",
+    "nhiều từ, chỉ cần gõ đầu mỗi từ"
+   ],
+   [
+    "aniyata 2",
+    "tên nhóm và số điều học"
+   ],
+   [
+    "bu np 11",
+    "tên tắt; bu là Tỳ khưu, bi là Tỳ khưu ni"
+   ],
+   [
+    "5.2.1",
+    "số mục in trong sách"
+   ],
+   [
+    "dhp 21",
+    "kệ 21 của Pháp Cú; iti 3, ud 1.4 cũng được"
+   ],
+   [
+    "dn 16",
+    "bài số 16 của Trường Bộ, chữ Pāli; mn 10 là bài số 10 của Trung Bộ"
+   ]
+  ],
+  "adv": {
+   "vinaya": "Tạng Luật · điều học",
+   "bhikkhu": "Tỳ khưu",
+   "bhikkhuni": "Tỳ khưu ni",
+   "read": "Đọc đoạn này trong Phân Tích Giới",
+   "asked": "Câu hỏi đã soạn gần với câu đang hỏi: ",
+   "wider": "Tìm rộng hơn theo ý nghĩa",
+   "near": "Phần tìm theo ý nghĩa đang tạm nghỉ. Mấy câu hỏi đã soạn dưới đây gần với câu đang hỏi:",
+   "caution": "Đây là các điều học gần với câu hỏi. Không thấy điều phù hợp không có nghĩa là được phép; xin xem phần giải thích, các trường hợp không phạm và hỏi vị thầy.",
+
+   "label": "Tùy chọn nâng cao",
+   "head": "Cách tìm",
+   "go": "Tìm",
+   "title": [
+    "Tên bài, chương",
+    "Mặc định. Gõ tên bài, hoặc tên tắt như np 11.",
+    "Tên bài, chương"
+   ],
+   "content": [
+    "Trong nội dung bài",
+    "Tìm đúng chữ trong lời kinh, theo từng Tạng.",
+    "Chữ trong bài"
+   ],
+   "meaning": ["Tìm theo ý nghĩa", "Hiện có: Pháp Cú, Trung Bộ, điều học Tạng Luật, hỏi bằng lời thường.", "Điều muốn tìm"],
+   "tip_content": "Gõ chữ muốn tìm rồi chọn Tạng hoặc ấn bản Pāli. Mỗi phần có tệp chỉ mục riêng, chỉ tải khi được chọn; trình duyệt tìm ngay trên thiết bị. Phím mũi tên đi giữa các kết quả, phím Esc đóng.",
+   "tip_meaning": "Viết điều muốn tìm bằng lời thường, rồi bấm Tìm hoặc Enter. Máy chỉ dẫn đường tới kệ, bài kinh và điều học gần nghĩa; chữ hiện ra là nguyên văn bản dịch của Tỳ khưu Indacanda và bản Pāli BJT; Trung Bộ có liên kết sang bản Việt của Hòa thượng Thích Minh Châu ở dhammaware.org. Máy có khi chọn chưa đúng ý. Câu hỏi về giới luật trùng với câu đã soạn sẵn thì được so ngay trên thiết bị; câu khác được gửi tới Cloudflare để tìm, và Tàng Kinh Các không lưu.",
+   "note": "Hiện có: Pháp Cú, Trung Bộ, điều học Tạng Luật. Câu hỏi chỉ được gửi đi khi bấm Tìm hoặc Enter.",
+   "limit": "Vừa tìm hơi nhiều lượt. Xin đợi một phút rồi bấm lại, hoặc chọn cách tìm khác trong phần Nâng cao.",
+   "fail": "Phần tìm theo ý nghĩa đang tạm nghỉ. Mời chọn cách tìm khác trong phần Nâng cao, hoặc trở lại sau.",
+   "wait": "Đang tìm…",
+   "length": "Xin viết câu hỏi từ 3 đến 200 ký tự.",
+   "none": "Chưa thấy đoạn nào gần nghĩa.",
+   "found": "Những đoạn gần nghĩa nhất",
+   "verse": "Kệ ",
+   "dhp": "Kinh Pháp Cú",
+   "mn": "Trung Bộ",
+   "more": "Xem thêm kệ",
+   "bjt": "Nguyên văn Pāli (BJT)",
+   "dpt": "Bản Việt của Hòa thượng Thích Minh Châu (dhammaware.org)"
+  },
+  "voice": {"code": "vi-VN", "start": "Tìm bằng giọng nói", "stop": "Dừng nghe", "prep": "Đang chuẩn bị…", "wait": "Đang nghe…", "none": "Chưa nghe rõ. Xin bấm nút micro và đọc lại.", "deny": "Trình duyệt chưa được phép dùng micro. Xin mở quyền micro rồi bấm lại.", "fail": "Chưa nhận được giọng nói. Xin thử lại sau, hoặc gõ vào ô.", "tip": "Nút micro: bấm rồi đọc tên bài hoặc câu muốn tìm; máy tự dừng sau 8 giây, hoặc bấm lần nữa để dừng. Trình duyệt gửi giọng nói tới dịch vụ nhận giọng của trình duyệt (như Google hoặc Apple). Tên Pāli có khi nghe chưa đúng; xin sửa lại trong ô."},
+  "noneTip": "Xin mời tìm chữ này trong nội dung bài ở bên dưới.",
+  "n": " mục",
+  "noTitle": "Không có tên bài khớp.",
+  "dptHint": "Tìm cụm này trong bản Việt Kinh tạng ở DhammaPāṭha ›",
+  "near": "Gần âm",
+  "inBtn": "Tìm trong nội dung bài",
+  "pitaka": {
+   "vinaya": "Tạng Luật",
+   "sutta": "Tạng Kinh",
+   "abhidhamma": "Tạng Thắng pháp",
+   "bjt": "Pāli Tích Lan (BJT)",
+   "ms": "Pāli Miến Điện (Mahāsaṅgīti)"
+  },
+  "nikaya": {
+   "dn": "Trường Bộ",
+   "mn": "Trung Bộ",
+   "sn": "Tương Ưng Bộ",
+   "an": "Tăng Chi Bộ",
+   "kn": "Tiểu Bộ",
+   "vp": "Tạng Luật",
+   "ap": "Tạng Thắng Pháp"
+  },
+  "pickNk": "chọn bộ",
+  "inLoad": "Đang tải chỉ mục…",
+  "inFail": "Chưa tải được chỉ mục; xin thử lại sau.",
+  "hit": "Chữ khớp từ ô tìm",
+  "hitOff": "Bỏ tô",
+  "hitPane": [
+   "Tạm hiện thẻ Pāli",
+   "Tạm hiện thẻ Việt"
+  ],
+  "hitI": "Trang tới đúng đoạn quý vị vừa chọn và tô chữ khớp. Khi đoạn ấy thuộc bản Pāli hoặc thẻ đang ẩn, trang tạm chuyển sang cho lần xem này; lựa chọn đã lưu của quý vị giữ nguyên. Bấm “Bỏ tô” để trở lại như cũ. Chữ khớp đã được xoá khỏi bộ nhớ tạm ngay khi trang mở.",
+  "sv": "Lưu bài này",
+  "svP": "Lưu trang này",
+  "svd": "Đã lưu",
+  "svl": "Xem danh sách",
+  "saved_h": "Bài đã lưu",
+  "rec_h": "Đọc gần đây",
+  "sv0": "Chưa có bài nào. Mở một bài rồi bấm “Lưu bài này” hoặc “Lưu trang này”.",
+  "rec_on": "Nhớ bài đọc gần đây",
+  "rec0": "Chưa có bài nào. Từ nay, bài quý vị mở sẽ hiện ở đây.",
+  "all": "Hiện tất cả",
+  "less": "Thu gọn",
+  "rmS": "Bỏ lưu: ",
+  "rmR": "Bỏ khỏi danh sách: ",
+  "full": "Đã đủ 200 bài; xin bỏ bớt một bài trước khi lưu thêm.",
+  "noL": "Trình duyệt không cho lưu nên danh sách chỉ giữ tới khi rời trang này.",
+  "rstN": "Việc này xoá cả bài đã lưu và bài đọc gần đây.",
+  "i": {
+   "saved": "Danh sách này được lưu trong trình duyệt này. Bấm dấu nhân để bỏ một bài. Tệp “Xuất cài đặt” có kèm danh sách này.",
+   "rec": "Khi bật, trình duyệt nhớ 20 bài mở gần nhất, không ghi ngày giờ. Danh sách được lưu trên máy này và không có trong tệp xuất. Tắt thì danh sách được xoá.",
+   "sv": "Đánh dấu bài để tìm lại nhanh: danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang). Bấm lần nữa để bỏ lưu.",
+   "svP": "Nút này lưu cả trang. Danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang), ghi tên đầu trang. Bấm lần nữa để bỏ lưu.",
+   "skin": "Chọn màu nền cho trang. “Tự động” theo chế độ sáng hoặc tối của thiết bị.",
+   "text": "Chỉnh cỡ chữ và kiểu chữ của phần đọc. Có chân hợp với đọc lâu; Không chân gọn hơn; Phông của máy dùng chữ sẵn có trên thiết bị.",
+   "lay": "Cột: Pāli và Việt đặt cạnh nhau (màn hình rộng). Thẻ: xem một thứ tiếng mỗi lần, chuyển bằng hai thẻ. Đơn: một cột, Pāli rồi đến Việt ở từng đoạn.",
+   "backup": "Xuất ghi các lựa chọn trên và bộ chữ Pāli thành một tệp ngay trên máy của quý vị. Nhập đọc lại tệp ấy và thay các lựa chọn hiện có; bài đã lưu thì gộp thêm, không mất bài nào. Không có gì được tải lên. Khôi phục mặc định xoá các lựa chọn đã nhớ, bài đã lưu và bài đọc gần đây.",
+   "inside": "Tìm trong chữ Việt và chữ Pāli của các bài đã đăng. Chưa tìm trong chú thích cuối bài. Với hai bản Pāli, xin bấm tên ấn bản rồi chọn bộ kinh. Mỗi Tạng và mỗi bộ có một tệp chỉ mục riêng, chỉ tải khi quý vị chọn tìm phần ấy; dung lượng ghi trên nút. Trình duyệt tìm ngay trên thiết bị của quý vị. Gõ có dấu thì tìm đúng dấu, gõ không dấu cũng được. Tiếng Việt khớp trọn từng tiếng; chữ Pāli dài khớp cả khi đuôi từ đổi. Gõ nhiều tiếng thì chỉ hiện chỗ có đúng cụm ấy; các chỗ khớp ít hơn nằm sau nút ghi sẵn số lượng, bấm để mở.",
+   "find": "Ô này lọc tên bài và chương trong danh mục. Tên tắt của tám nhóm điều học: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Số điều đếm liền trong cả nhóm. Muốn tìm chữ trong bài, xin chọn Tạng hoặc ấn bản Pāli ở mục “Tìm trong nội dung bài” bên dưới."
+  },
+  "il": "Giải thích: ",
+  "inPk": "Tìm trong {t}",
+  "inMb": "khoảng {n} MB"
+ },
+ "tree": {
+  "ph": "Lọc theo tên",
+  "lab": "Lọc cây thư mục",
+  "all": "Tất cả",
+  "none": "Không có mục khớp",
+  "n": " mục khớp",
+  "open": "Mở cây thư mục",
+  "close": "Đóng cây thư mục",
+  "nav": "Cây thư mục Tam tạng",
+  "lang": "Tiếng Việt",
+  "texts": " bài",
+  "textsL": "Mở danh sách bài của trang này",
+  "two": "Pāli – Việt",
+  "pos": "Vị trí của trang đang đọc",
+  "ilab": "Về ô lọc và hai nút bên cạnh",
+  "cl": "Thu gọn tất cả",
+  "ex": "Mở rộng tất cả",
+  "tip": "Gõ một phần tên bài hoặc chương để lọc cây; có dấu hay không dấu đều được, nhiều từ thì mục phải có đủ các từ. Thư mục có bài khớp tự mở; xoá chữ thì cây thu gọn lại. Hai nút bên cạnh thu gọn về tên các bộ hoặc mở rộng mọi thư mục; không đổi trang đang đọc.",
+  "toc": "Mục lục",
+  "pin": "Ghim",
+  "pinTip": "Trên màn hình rộng, mục lục thu vào dải bên trái: rê chuột hoặc bấm vào dải để mở, rời ra thì tự thu lại. Bấm Ghim để giữ mục lục luôn mở (trình duyệt này ghi nhớ).",
+  "names": {}
+ },
+ "search": {
+  "head": "Trong nội dung bài",
+  "langs": [
+   "Tất cả",
+   "Việt",
+   "Pāli"
+  ],
+  "filter": "Chọn lớp chữ",
+  "layer": {
+   "vi": "Việt",
+   "bjt": "Pāli · BJT",
+   "ms": "Pāli · Mahāsaṅgīti"
+  },
+  "tier": [
+   "",
+   "Chỉ khớp khi bỏ dấu",
+   "Có đủ các từ, không liền nhau",
+   "Khớp một phần của từ"
+  ],
+  "again": "Câu này lặp lại trong bài: ",
+  "none": "Không thấy đúng {many:chữ|cụm} “{q}” trong các sách {p} đang có.",
+  "count": "{p} đoạn trong {t} bài",
+  "place": "chỗ {n}",
+  "more": "Thêm {n} đoạn trong bài này",
+  "texts": "Hiện thêm bài (còn {n})"
+ }
+}

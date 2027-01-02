@@ -227,7 +227,7 @@ def build_page(d, prev, nxt, titles, kids=None, phams=None, docs=None):
     src = source_line()
     pn = render_pager(prev, nxt)
     main = ('<main id="main"><article class="read vo">%s<h1>%s</h1>'
-            '<p class="src ui">Tập %d · bản đọc thử, chỉ có tiếng Việt <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-vo" aria-label="Về trang này">i</button></p>'
+            '<p class="src ui">Tập %d · bản Việt <button class="ibtn" type="button" aria-expanded="false" aria-controls="i-vo" aria-label="Về trang này">i</button></p>'
             '<div class="itip" id="i-vo" hidden>%s</div>%s\n%s\n%s<aside class="note srcn">%s</aside>%s</article></main>') % (
             kick, E(h1), t['volume'], E(tip), pali_link(d['id']), unique_refs('\n'.join(rows)) + kidlist, fns, src, pn)
     return PAGE.replace('{{TITLE}}', E(h1)).replace('{{MAIN}}', main)

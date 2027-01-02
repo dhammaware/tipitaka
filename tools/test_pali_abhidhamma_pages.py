@@ -80,13 +80,14 @@ def walk(nodes):
 
 walk(tree[2]['c'])
 assert [x for x in leaves if '#' not in x] == [p['id'] for p in ap] and all(x.startswith('ap-') for x in leaves)
-assert 'Tạng Thắng Pháp' not in P.read(os.path.join(P.OUT, 'ms/tree.json')) and not os.path.exists(os.path.join(P.OUT, 'ms/abhidhamma'))
+# Mahāsaṅgīti đã có Tạng Thắng Pháp riêng (278 trang ở ms/abhidhamma/, mã ds…patthana); kiểm ở test_pali_build_pages.py
+assert 'Tạng Thắng Pháp' in P.read(os.path.join(P.OUT, 'ms/tree.json')) and len(os.listdir(os.path.join(P.OUT, 'ms/abhidhamma'))) == 278
 
-# 6. mục lục: phần Tạng Thắng Pháp đứng sau Tạng Kinh, liên kết tới trang; trang đọc nêu Tạng một lần, không lặp tên; vẫn noindex; mỗi trang không quá 250 KB
+# 6. mục lục: phần Tạng Thắng Pháp đứng sau Tạng Kinh, liên kết tới trang; trang đọc nêu Tạng một lần, không lặp tên; mở lập chỉ mục; mỗi trang không quá 250 KB
 index = P.read(os.path.join(P.OUT, 'bjt/index.html'))
 assert index.index('id="sutta"') < index.index('id="abhidhamma"') and 'href="abhidhamma/ap-dhs-1-1.html"' in index and all('href="abhidhamma/%s.html"' % p['id'] in index for p in ap)
 assert '<p class="kick ui"><span class="lv">Tạng Thắng Pháp · Dhammasaṅgaṇippakaraṇa' in built['ap-dhs-1-1'] and 'Tạng Thắng Pháp · Tạng Thắng Pháp' not in built['ap-dhs-1-1']
-assert all('<meta name="robots" content="noindex, nofollow">' in text for text in built.values())
+assert all('<meta name="robots" content="index, follow">' in text for text in built.values())
 # Puggalakathā (ap-kvu-1-1) là một bài liền mạch, Sư chốt 25/12/2026 giữ một trang dù quá mức chung
 assert [i for i, t in built.items() if len(t.encode('utf-8')) >= 250 * 1024] == ['ap-kvu-1-1'] and len(built['ap-kvu-1-1'].encode('utf-8')) < 270 * 1024
 
@@ -99,7 +100,7 @@ for ident, words in (('ap-kvu-1-6', 'vadāmī”tia'), ('ap-kvu-3-3', 'vimuccati
 # 7. chỉ mục tìm: bjt/ap chia tệp con, mỗi tệp dưới 4 MiB, mã bài đúng, không có chữ Sinhala, vạch ngăn hay $$
 texts = search_index.load(P.ROOT, 'bjt/ap')
 assert {i.split('#')[0] for i in texts} == {'bjt/' + p['id'] for p in ap} and search_index.index_file('bjt/ap') == 'site/pali/bjt/search/ap.json'
-assert search_index.pages_dir('bjt/ap') == 'site/pali/bjt/abhidhamma' and 'ms/ap' not in search_index.PARTS
+assert search_index.pages_dir('bjt/ap') == 'site/pali/bjt/abhidhamma' and 'ms/ap' in search_index.PARTS
 assert search_index.part_files(P.ROOT, 'bjt/ap') and all(os.path.getsize(os.path.join(P.ROOT, f)) < 4 * 2 ** 20 for f in search_index.part_files(P.ROOT, 'bjt/ap'))
 assert not [r for rows in texts.values() for r in rows if re.search('[\u0d80-\u0dff]|------------|<hr|\\$\\$', r[2])]
 print('ĐẠT: %d trang Tạng Thắng Pháp BJT, %d bài, chỉ mục %d đoạn' % (len(ap), 916, sum(len(r) for r in texts.values())))

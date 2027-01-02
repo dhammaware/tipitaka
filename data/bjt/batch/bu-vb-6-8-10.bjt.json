@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-6-8-10",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct-1-1-5.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "122d6f0dd0a11448ae7eca914525f26c4435fc2f54b164ce91bfb59972995e07",
+  "pages": [
+   410,
+   412
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p410-1",
+   "marker": "1",
+   "page": 410,
+   "native": "විප්පකතා හොති – මඡසං",
+   "latin": "vippakatā hoti – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "6. 8. 10.",
+   "latin": "6. 8. 10.",
+   "content_hash": "8967aafd1157fe7792b3464a60d29059d7e86ac87b8e946eb669a8c8d46b7f9d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "ඡන්දංඅදත්වාගමනසික්ඛාපදං",
+   "latin": "chandaṃadatvāgamanasikkhāpadaṃ",
+   "content_hash": "f1a3c6364c88feda81163eaa6593acb22b655f85162c33c853144af62e0aa128",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන සඞ්ඝො සන්නිපතිතො හොති කෙනචිදෙව කරණීයෙන. ඡබ්බග්ගියා භික්ඛූ චීවරකම්මං කරොන්තා එකස්ස ඡන්දං අදංසු. අථ ඛො සඞ්ඝො යස්සත්ථාය සන්නිපතිතො තං කම්මං කරිස්සාමීති ඤත්තිං ඨපෙසි. අථ ඛො සො භික්ඛු එවමෙවිමෙ එකමෙකස්ස කම්මං කරොන්ති. කස්ස තුම්හෙ කම්මං කරිස්සථාති ඡන්දං අදත්වා උට්ඨායාසනා පක්කාමි.",
+   "latin": "1. tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena saṅgho sannipatito hoti kenacideva karaṇīyena. chabbaggiyā bhikkhū cīvarakammaṃ karontā ekassa chandaṃ adaṃsu. atha kho saṅgho yassatthāya sannipatito taṃ kammaṃ karissāmīti ñattiṃ ṭhapesi. atha kho so bhikkhu evamevime ekamekassa kammaṃ karonti. kassa tumhe kammaṃ karissathāti chandaṃ adatvā uṭṭhāyāsanā pakkāmi.",
+   "content_hash": "3cf15b0e895b88bdff82eacd2fd0df5119488bb6c19586f940ff95a3fa52e0b6",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      34
+     ],
+     "latin": [
+      32,
+      43
+     ]
+    },
+    {
+     "native": [
+      42,
+      48
+     ],
+     "latin": [
+      53,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. යෙ තෙ භික්ඛූ අප්පිච්ඡා -පෙ- තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති “කථං හි නාම භික්ඛු සඞ්ඝෙ විනිච්ඡයකථාය වත්තමානාය ඡන්දං අදත්වා උට්ඨායාසනා පක්කමිස්සතී”ති -පෙ- සච්චං කිර භික්ඛු සඞ්ඝෙ විනිච්ඡයකථාය වත්තමානාය ඡන්දං අදත්වා උට්ඨායාසනා පක්කමසීති, සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම ත්වං මොඝපුරිස සඞ්ඝෙ විනිච්ඡයකථාය වත්තමානාය ඡන්දං අදත්වා උට්ඨායාසනා පක්කමිස්සසි. නෙතං මොඝපුරිස අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "2. ye te bhikkhū appicchā -pe- te ujjhāyanti khīyanti vipācenti “kathaṃ hi nāma bhikkhu saṅghe vinicchayakathāya vattamānāya chandaṃ adatvā uṭṭhāyāsanā pakkamissatī”ti -pe- saccaṃ kira bhikkhu saṅghe vinicchayakathāya vattamānāya chandaṃ adatvā uṭṭhāyāsanā pakkamasīti, saccaṃ bhagavā. vigarahi buddho bhagavā -pe- kathaṃ hi nāma tvaṃ moghapurisa saṅghe vinicchayakathāya vattamānāya chandaṃ adatvā uṭṭhāyāsanā pakkamissasi. netaṃ moghapurisa appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "23bafa4351c36b8219ea3063998f67569247fa452cb4cf1dd7eb63667b4d3949",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“යො පන භික්ඛු සඞ්ඝෙ විනිච්ඡයකථාය වත්තමානාය ඡන්දං අදත්වා උට්ඨායාසනා පක්කමෙය්ය පාචිත්තිය”න්ති.",
+   "latin": "“yo pana bhikkhu saṅghe vinicchayakathāya vattamānāya chandaṃ adatvā uṭṭhāyāsanā pakkameyya pācittiya”nti.",
+   "content_hash": "b1ea4744bae0792245ea242997ef6f66efd1eae3010a8e6a3751b4c3022a90ee",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      91
+     ],
+     "latin": [
+      0,
+      105
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. යො පනාති: යො යාදිසො -පෙ- භික්ඛූති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතො භික්ඛූති.",
+   "latin": "3. yo panāti: yo yādiso -pe- bhikkhūti -pe- ayaṃ imasmiṃ atthe adhippeto bhikkhūti.",
+   "content_hash": "5c00a169ebc3677c5dec42e3a5be87306b3c623c3fe4a11f1bffea134b2ac348",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      11
+     ],
+     "latin": [
+      3,
+      12
+     ]
+    },
+    {
+     "native": [
+      28,
+      36
+     ],
+     "latin": [
+      29,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 6
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සඞ්ඝෙ විනිච්ඡයකථා නාම: වත්ථු වා ආරොචිතං හොති අවිනිච්ඡිතං, ඤත්ති වා ඨපිතා හොති කම්මවාචා වා විප්පකතා.",
+   "latin": "saṅghe vinicchayakathā nāma: vatthu vā ārocitaṃ hoti avinicchitaṃ, ñatti vā ṭhapitā hoti kammavācā vā vippakatā.",
+   "content_hash": "5e13bc689b25fb78c2b7deb19e9ab3cdce5a4e00025cdc124f10c6fcba9af9f0",
+   "note_refs": [
+    {
+     "ref": "p410-1",
+     "native_offset": 99,
+     "latin_offset": 112
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      17
+     ],
+     "latin": [
+      0,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ඡන්දං අදත්වා උට්ඨායාසනා පක්කමෙය්යාති: කථං ඉදං කම්මං කුප්පං අස්ස වග්ගං අස්ස න කරෙය්යාති ගච්ඡති ආපත්ති දුක්කටස්ස. පරිසාය හත්ථපාසං විජහන්තස්ස ආපත්ති දුක්කටස්ස. විජහිතෙ ආපත්ති පාචිත්තියස්ස.",
+   "latin": "chandaṃ adatvā uṭṭhāyāsanā pakkameyyāti: kathaṃ idaṃ kammaṃ kuppaṃ assa vaggaṃ assa na kareyyāti gacchati āpatti dukkaṭassa. parisāya hatthapāsaṃ vijahantassa āpatti dukkaṭassa. vijahite āpatti pācittiyassa.",
+   "content_hash": "8515ec878b0f2f6610f439222149e89bf515eaad148962a989a7736263409955",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      34
+     ],
+     "latin": [
+      0,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 410,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 4,
+   "native": "4. ධම්මකම්මෙ ධම්මකම්මසඤ්ඤී ඡන්දං අදත්වා උට්ඨායාසනා පක්කමති ආපත්ති පාචිත්තියස්ස. ධම්මකම්මෙ වෙමතිකො ඡන්දං අදත්වා උට්ඨායාසනා පක්කමති ආපත්ති දුක්කටස්ස. ධම්මකම්මෙ අධම්මකම්මසඤ්ඤී ඡන්දං අදත්වා උට්ඨායාසනා පක්කමති අනාපත්ති.",
+   "latin": "4. dhammakamme dhammakammasaññī chandaṃ adatvā uṭṭhāyāsanā pakkamati āpatti pācittiyassa. dhammakamme vematiko chandaṃ adatvā uṭṭhāyāsanā pakkamati āpatti dukkaṭassa. dhammakamme adhammakammasaññī chandaṃ adatvā uṭṭhāyāsanā pakkamati anāpatti.",
+   "content_hash": "8078c052038267e2c6cd8eae51a211c0e56c7548ea4510c3032fd16b62f3ff67",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 412,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 5,
+   "native": "5. අධම්මකම්මෙ ධම්මකම්මසඤ්ඤී ආපත්ති දුක්කටස්ස. අධම්මකම්මෙ වෙමතිකො ආපත්ති දුක්කටස්ස. අධම්මකම්මෙ අධම්මකම්මසඤ්ඤී අනාපත්ති.",
+   "latin": "5. adhammakamme dhammakammasaññī āpatti dukkaṭassa. adhammakamme vematiko āpatti dukkaṭassa. adhammakamme adhammakammasaññī anāpatti.",
+   "content_hash": "144f3e98613aeb8599350fcaf9b7cb89c45ff48939fd2a6659bdd22a519db5c0",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 412,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 6,
+   "native": "6. අනාපත්ති: සඞ්ඝස්ස භණ්ඩනං වා කලහො වා විග්ගහො වා විවාදො වා භවිස්සතීති ගච්ඡති. සඞ්ඝභෙදො වා සඞ්ඝරාජි වා භවිස්සතීති ගච්ඡති අධම්මෙන වා වග්ගෙන වා න කම්මාරහස්ස වා කම්මං කරිස්සතීති ගච්ඡති, ගිලානො වා ගච්ඡති, ගිලානස්ස කරණීයෙන වා ගච්ඡති උච්චාරෙන වා පස්සාවෙන වා පීළිතො ගච්ඡති, න කම්මං කොපෙතුකාමො පුන පච්චාගමිස්සාමීති ගච්ඡති, උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "6. anāpatti: saṅghassa bhaṇḍanaṃ vā kalaho vā viggaho vā vivādo vā bhavissatīti gacchati. saṅghabhedo vā saṅgharāji vā bhavissatīti gacchati adhammena vā vaggena vā na kammārahassa vā kammaṃ karissatīti gacchati, gilāno vā gacchati, gilānassa karaṇīyena vā gacchati uccārena vā passāvena vā pīḷito gacchati, na kammaṃ kopetukāmo puna paccāgamissāmīti gacchati, ummattakassa ādikammikassāti.",
+   "content_hash": "9bc5baa13f79f9c253b21a35ad6ace64caa55bf0657515ba7d76ed2b7885453b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 412,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "ඡන්දංඅදත්වාගමනසික්ඛාපදං දසමං.",
+   "latin": "chandaṃadatvāgamanasikkhāpadaṃ dasamaṃ.",
+   "content_hash": "e63eea921a08cfc63ccab97043e79e3deeb5b6f371e3bae271e0028ef2ed039b",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

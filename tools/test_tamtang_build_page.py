@@ -17,11 +17,11 @@ for u, v in zip(d['units'], vn):
 for u, v in zip(d['units'], vn):
     ok([html.unescape(x) for x in re.findall(r'<i>(.*?)</i>', v)] == (u.get('italic') or []), 'chữ nghiêng khối %d' % u['n'])
 # 3. không lộ người duyệt, không chữ ṁ
-ok('Ujudhammo' not in re.sub(r'Copyright © 2026 Ujudhammo\.', '', page), 'lộ tên người duyệt')
+ok('Ujudhammo' not in page, 'lộ tên người duyệt')
 for k in ('reviewer', 'checked', 'pali_ids'): ok(k not in page, 'lộ trường ' + k)
 ok(not any('ṁ' in x for x in re.findall(r'<div class="pl" lang="pi">(.*?)</div>', page, flags=re.S)), 'còn ṁ trong cột Pāli')
-# 4. noindex, nguồn có đủ
-ok('noindex' in page, 'thiếu noindex')
+# 4. mở lập chỉ mục, nguồn có đủ
+ok('content="index, follow"' in page, 'thiếu thẻ mở lập chỉ mục')
 CREDIT = '<p>Đây là bản dịch của Tỳ khưu Indacanda (tamtangpaliviet.net).</p><p>Pāli: Buddha Jayanti Tripitaka (Path Nirvana Foundation · tipitaka.lk, pitaka.lk · CC BY-ND 4.0). Chuyển tự từ chữ Sinhala.</p>'
 ok('<aside class="note srcn">' + CREDIT + '</aside>' in page, 'khung ghi nguồn khác câu đã chốt')
 # dòng ghi dịch giả ở mọi trang đọc: đúng câu Sư chốt 24/12/2026, chữ thuần
@@ -121,7 +121,7 @@ if p:
     got = bjt_words(p)
     ok(got == [w for x in b['blocks'] for w in x['latin'].split()], 'trang hai lớp: chữ BJT khác tệp bài')
     ok(all(s not in p for s in ('data-pali', 'ed-ms', 'ed-bjt', 'SuttaCentral')), 'trang hai lớp không được có dấu của bản Mahāsaṅgīti')
-    ok('Pāli (BJT) – Việt' in p and CREDIT in p and 'noindex' in p, 'trang hai lớp thiếu nhãn, nguồn hoặc noindex')
+    ok('Pāli (BJT) – Việt' in p and CREDIT in p and 'content="index, follow"' in p, 'trang hai lớp thiếu nhãn, nguồn hoặc thẻ lập chỉ mục')
     ok('id="fr1" href="#fn1"' in p and 'id="fn1"' in p and p.count('class="fn"') == len(dv['footnotes']), 'trang hai lớp thiếu chú thích')
     ok(kept, 'dựng trang tiếng Việt đã đè lên trang hai lớp')
 # 9. trang mở đầu chương có Pāli vẫn giữ mô tả chương và danh sách bài

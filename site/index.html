@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<!-- Địa chỉ gốc chọn ngôn ngữ: lựa chọn đã lưu, rồi ngôn ngữ trình duyệt, rồi tiếng Anh. Nền theo giao diện đã chọn, không chớp trắng -->
+<style>html{background:#F1E9D9;color-scheme:light}@media (prefers-color-scheme:dark){html{background:#0B0A09;color-scheme:dark}}html[data-skin=light]{background:#F1E9D9;color-scheme:light}html[data-skin=classic]{background:#EFE4C9;color-scheme:light}html[data-skin=dark]{background:#0B0A09;color-scheme:dark}html[data-skin=oled]{background:#000;color-scheme:dark}html[data-skin=mangosteen]{background:#2A0F24;color-scheme:dark}html[data-skin=dusk]{background:#1A1C30;color-scheme:dark}</style>
+<script>try{var s=localStorage.getItem("dw-skin");if(s&&s!=="auto")document.documentElement.setAttribute("data-skin",s)}catch(e){}</script>
 <title>Tàng kinh các Trưởng lão bộ — Theravāda Pāli Tipiṭaka</title>
 <link rel="icon" href="/favicon.ico?v=1" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg?v=1" type="image/svg+xml">
@@ -7,6 +11,21 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tipiṭaka">
 <meta property="og:image" content="https://tipitaka.dhammaware.org/assets/og-image.png?v=1">
-<meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=vi/index.html">
-</head><body><p><a href="vi/index.html">Tiếng Việt</a> · <a href="en/index.html">English</a></p></body></html>
+<meta name="robots" content="index, follow">
+<script>
+(function(){
+var codes=["vi","en","zh-hant","zh-hans","th","si","my","km","lo"],code="";
+try{code=localStorage.getItem("dw-lang")||""}catch(e){}
+if(codes.indexOf(code)<0){code="";
+var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<list.length&&!code;i++){var t=String(list[i]).toLowerCase().replace(/_/g,"-"),p=t.split("-")[0];
+if(p==="zh")p=/-hans\b/.test(t)?"zh-hans":/-(hant|tw|hk|mo)\b/.test(t)?"zh-hant":"zh-hans";
+// Người Việt hay để trình duyệt tiếng Anh: múi giờ Việt Nam thì mở tiếng Việt (nhận biết trên máy, không dùng IP)
+if(p==="en"&&/^Asia\/(Ho_Chi_Minh|Saigon)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone))p="vi";
+if(codes.indexOf(p)>=0)code=p}
+if(!code)code="en"}
+location.replace("/"+code+"/"+location.search+location.hash)
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/index.html"></noscript>
+</head><body><noscript><p><a href="vi/index.html">Tiếng Việt</a> · <a href="en/index.html">English</a></p></noscript></body></html>

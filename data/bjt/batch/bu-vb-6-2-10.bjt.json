@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-6-2-10",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "0032ff06638e75328dbd9680085799c2265c305fa631a9411192f02a1f7ac352",
+  "pages": [
+   142,
+   144
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p142-1",
+   "marker": "1",
+   "page": 142,
+   "native": "ඉට්ඨකිට්ඨකාය – මඡසං",
+   "latin": "iṭṭhakiṭṭhakāya – machasaṃ"
+  },
+  {
+   "id": "p142-2",
+   "marker": "2",
+   "page": 142,
+   "native": "ඌනකපරියායෙ  – __සී1__, සීමු2",
+   "latin": "ūnakapariyāye  – __sī1__, sīmu2"
+  },
+  {
+   "id": "p144-1",
+   "marker": "1",
+   "page": 144,
+   "native": "ජානං නාම – ස්යා",
+   "latin": "jānaṃ nāma – syā"
+  },
+  {
+   "id": "p144-2",
+   "marker": "2",
+   "page": 144,
+   "native": "සෙනාසනවග්ගො – සීමු2",
+   "latin": "senāsanavaggo – sīmu2"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 142,
+    "entry": 5
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "6. 2. 10.",
+   "latin": "6. 2. 10.",
+   "content_hash": "2dc847a0e8ea4cbd12da7e2383b6996b8f0245dc4b0cf17d08e623663d3b2f9c",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 142,
+    "entry": 6
+   },
+   "type": "heading",
+   "level": 1,
+   "para_no": null,
+   "native": "සප්පාණකසික්ඛාපදං",
+   "latin": "sappāṇakasikkhāpadaṃ",
+   "content_hash": "690bc0b77b9af482325d13b8f64481d6f2647798db871475233a59a667b351c5",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 142,
+    "entry": 7
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 1,
+   "native": "1. තෙන සමයෙන බුද්ධො භගවා ආළවියං විහරති අග්ගාළවෙ චෙතියෙ. තෙන ඛො පන සමයෙන ආළවකා භික්ඛූ නවකම්මං කරොන්තා ජානං සප්පාණකං උදකං තිණම්පි මත්තිකම්පි සිඤ්චන්තිපි සිඤ්චාපෙන්තිපි.",
+   "latin": "1. tena samayena buddho bhagavā āḷaviyaṃ viharati aggāḷave cetiye. tena kho pana samayena āḷavakā bhikkhū navakammaṃ karontā jānaṃ sappāṇakaṃ udakaṃ tiṇampi mattikampi siñcantipi siñcāpentipi.",
+   "content_hash": "822fe9ea17e5482b4279214650c2678f88cd4538b6638659df39a78ccb2c4625",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      25,
+      31
+     ],
+     "latin": [
+      32,
+      40
+     ]
+    },
+    {
+     "native": [
+      39,
+      47
+     ],
+     "latin": [
+      50,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 142,
+    "entry": 8
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 2,
+   "native": "2. යෙ තෙ භික්ඛූ අප්පිච්ඡා -පෙ- තෙ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම ආළවකා භික්ඛූ ජානං සප්පාණකං උදකං තිණම්පි මත්තිකම්පි සිඤ්චිස්සන්තිපි සිඤ්චාපෙස්සන්තිපී”ති -පෙ- සච්චං කිර තුම්හෙ භික්ඛවෙ ජානං සප්පාණකං උදකං තිණම්පි මත්තිකම්පි සිඤ්චථා’පි සිඤ්චාපෙථාපීති. සච්චං භගවා, විගරහි බුද්ධො භගවා -පෙ- “කථං හි නාම තුම්හෙ මොඝපුරිසා ජානං සප්පාණකං උදකං තිණම්පි මත්තිකම්පි සිඤ්චිස්සථාපි සිඤ්චාපෙස්සථාපි. නෙතං මොඝපුරිසා අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ ඉමං සික්ඛාපදං උද්දිසෙය්යාථ:",
+   "latin": "2. ye te bhikkhū appicchā -pe- te ujjhāyanti khīyanti vipācenti: “kathaṃ hi nāma āḷavakā bhikkhū jānaṃ sappāṇakaṃ udakaṃ tiṇampi mattikampi siñcissantipi siñcāpessantipī”ti -pe- saccaṃ kira tumhe bhikkhave jānaṃ sappāṇakaṃ udakaṃ tiṇampi mattikampi siñcathā’pi siñcāpethāpīti. saccaṃ bhagavā, vigarahi buddho bhagavā -pe- “kathaṃ hi nāma tumhe moghapurisā jānaṃ sappāṇakaṃ udakaṃ tiṇampi mattikampi siñcissathāpi siñcāpessathāpi. netaṃ moghapurisā appasannānaṃ vā pasādāya -pe- evañca pana bhikkhave imaṃ sikkhāpadaṃ uddiseyyātha:",
+   "content_hash": "9cbd27a19e399b513b6d6d6da3ec0a0b1f2dc4f87a76ecfab58b22e1f7970e15",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 142,
+    "entry": 9
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "“යො පන භික්ඛු ජානං සප්පාණකං උදකං තිණං වා මත්තිකං වා සිඤ්චෙය්ය වා සිඤ්චාපෙය්ය වා පාචිත්තිය”න්ති.",
+   "latin": "“yo pana bhikkhu jānaṃ sappāṇakaṃ udakaṃ tiṇaṃ vā mattikaṃ vā siñceyya vā siñcāpeyya vā pācittiya”nti.",
+   "content_hash": "b3bb6d61e659655813d7333e7c605c948d6be29fd8c35868b55c08e547622c03",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      95
+     ],
+     "latin": [
+      0,
+      102
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 0
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": 3,
+   "native": "3. යො පනාති: යො යාදිසො -පෙ- භික්ඛූති: -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතො භික්ඛූති.",
+   "latin": "3. yo panāti: yo yādiso -pe- bhikkhūti: -pe- ayaṃ imasmiṃ atthe adhippeto bhikkhūti.",
+   "content_hash": "7b1100f480add2aabf7120ccd69c8e5150e466c62de9a1f4117bda80a53645b2",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      3,
+      9
+     ],
+     "latin": [
+      3,
+      10
+     ]
+    },
+    {
+     "native": [
+      28,
+      34
+     ],
+     "latin": [
+      29,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 1
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "ජානාති නාම: සාමං වා ජානාති අඤ්ඤෙ වා තස්ස ආරොචෙන්ති.",
+   "latin": "jānāti nāma: sāmaṃ vā jānāti aññe vā tassa ārocenti.",
+   "content_hash": "0963ece0731e624932366bbe249356e4e7ca40a0ed569807b3420af6ea063601",
+   "note_refs": [
+    {
+     "ref": "p144-1",
+     "native_offset": 10,
+     "latin_offset": 11
+    }
+   ],
+   "bold": [
+    {
+     "native": [
+      0,
+      6
+     ],
+     "latin": [
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 2
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සිඤ්චෙය්යාති: සයං සිඤ්චති, ආපත්ති පාචිත්තියස්ස. සිඤ්චාපෙය්යාති: අඤ්ඤං ආණාපෙති ආපත්ති පාචිත්තියස්ස. සකිං ආණත්තො බහුකම්පි සිඤ්චති ආපත්ති පාචිත්තියස්ස.",
+   "latin": "siñceyyāti: sayaṃ siñcati, āpatti pācittiyassa. siñcāpeyyāti: aññaṃ āṇāpeti āpatti pācittiyassa. sakiṃ āṇatto bahukampi siñcati āpatti pācittiyassa.",
+   "content_hash": "510a134f177e8fa01b1b1ab8e9f4dc87af258c3e17236cbb5bba3475fa2652fc",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      10
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    },
+    {
+     "native": [
+      48,
+      63
+     ],
+     "latin": [
+      48,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 3
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "සප්පාණකෙ සප්පාණකසඤ්ඤී තිණං වා මත්තිකං වා සිඤ්චති වා සිඤ්චාපෙති වා, ආපත්ති පාචිත්තියස්ස. සප්පාණකෙ වෙමතිකො තිණං වා මත්තිකං වා සිඤ්චති වා සිඤ්චාපෙති වා ආපත්ති දුක්කටස්ස. සප්පාණකෙ අප්පාණකසඤ්ඤී තිණං වා මත්තිකං වා සිඤ්චති වා සිඤ්චාපෙති වා අනාපත්ති.",
+   "latin": "sappāṇake sappāṇakasaññī tiṇaṃ vā mattikaṃ vā siñcati vā siñcāpeti vā, āpatti pācittiyassa. sappāṇake vematiko tiṇaṃ vā mattikaṃ vā siñcati vā siñcāpeti vā āpatti dukkaṭassa. sappāṇake appāṇakasaññī tiṇaṃ vā mattikaṃ vā siñcati vā siñcāpeti vā anāpatti.",
+   "content_hash": "dd0b24b06da68f563599f8a3077b45ac19a7e6184294f877b5b802543854e73a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 4
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අප්පාණකෙ සප්පාණකසඤ්ඤී ආපත්ති දුක්කටස්ස. අප්පාණකෙ වෙමතිකො ආපත්ති දුක්කටස්ස. අප්පාණකෙ අප්පාණකසඤ්ඤී අනාපත්ති.",
+   "latin": "appāṇake sappāṇakasaññī āpatti dukkaṭassa. appāṇake vematiko āpatti dukkaṭassa. appāṇake appāṇakasaññī anāpatti.",
+   "content_hash": "9c4b408305177c2239c47b06e760c0dd4d941796ec7b4e5b4f4375825e407bd2",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 5
+   },
+   "type": "paragraph",
+   "level": null,
+   "para_no": null,
+   "native": "අනාපත්ති: අසඤ්චිච්ච අසතියා අජානන්තස්ස. උම්මත්තකස්ස ආදිකම්මිකස්සාති.",
+   "latin": "anāpatti: asañcicca asatiyā ajānantassa. ummattakassa ādikammikassāti.",
+   "content_hash": "daa9fb013904ced73a693123d88352d68497bab3dfab9c5f4d73859cbaeece55",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      8
+     ],
+     "latin": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 6
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "සප්පාණකසික්ඛාපදං දසමං.",
+   "latin": "sappāṇakasikkhāpadaṃ dasamaṃ.",
+   "content_hash": "2781c68f1ee7d7ba8993a2513fdadba4d14e73c53d5a9334fb7db26edbf23c83",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 7
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "භූතගාමවග්ගො දුතියො.",
+   "latin": "bhūtagāmavaggo dutiyo.",
+   "content_hash": "c8b60c8f3b0389b0a7cc122e56a7c7876c5f9244655f55584a7e5152f8a6581f",
+   "note_refs": [
+    {
+     "ref": "p144-2",
+     "native_offset": 11,
+     "latin_offset": 14
+    }
+   ],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 8
+   },
+   "type": "unindented",
+   "level": null,
+   "para_no": null,
+   "native": "තස්සුද්දානං:",
+   "latin": "tassuddānaṃ:",
+   "content_hash": "3c9461182ad8147d1014fd88e4e7afbecd7a0d1b4235e5f3ccf9c41c4cc98735",
+   "note_refs": [],
+   "bold": [
+    {
+     "native": [
+      0,
+      12
+     ],
+     "latin": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "source_pos": {
+    "page": 144,
+    "entry": 9
+   },
+   "type": "gatha",
+   "level": 1,
+   "para_no": null,
+   "native": "භූතං අඤ්ඤාය උජ්ඣායං, පක්කමන්තෙන තෙ දුවෙ\nපුබ්බෙ නික්කඩ්ඪනා’හච්චද්වාරං සප්පාණකෙන’චාති.",
+   "latin": "bhūtaṃ aññāya ujjhāyaṃ, pakkamantena te duve\npubbe nikkaḍḍhanā’haccadvāraṃ sappāṇakena’cāti.",
+   "content_hash": "1ad9b14894cfeeaa2121fef8453590920d1ea145f7e5353aca1720806601707d",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

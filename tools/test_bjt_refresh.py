@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bjt_page
@@ -70,18 +71,23 @@ def same(s):
 
 before, kept = pages(ROOT), data(ROOT)
 
+# Mỗi ca chạy trên một bản chép tạm riêng nên chạy song song được
 # 1. nguồn không đổi: không ghi gì
-code, out, now, files = run(None)
-assert code == 0 and now == before and files == kept, out
+def unchanged():
+    code, out, now, files = run(None)
+    assert code == 0 and now == before and files == kept, out
+
 
 # 2. chỉ đổi commit: dữ liệu của mọi bài mang commit mới, trang giữ nguyên (trang không ghi mã commit), các bộ kiểm thử khác vẫn đạt
-code, out, now, files = run(same, then=('test_bjt_align.py', 'test_bjt_concordance.py', 'test_bjt_publish.py'))
-assert code == 0 and 'Đã dựng lại %d bài' % len(IDS) in out, out
-for t in IDS:
-    assert NEW in files['data/bjt/align/%s.json' % t] and now[t] == before[t], t
+def commit_only():
+    code, out, now, files = run(same, then=('test_bjt_align.py', 'test_bjt_concordance.py', 'test_bjt_publish.py'))
+    assert code == 0 and 'Đã dựng lại %d bài' % len(IDS) in out, out
+    for t in IDS:
+        assert NEW in files['data/bjt/align/%s.json' % t] and now[t] == before[t], t
+
 
 # 3. đổi chữ බුද්ධො thành බුද්ධා (cùng số chữ): chỉ đúng bài đó đổi chữ, bảng rà theo kịp
-for text_id, at in (('bu-vb-ay2', (490, 8)), ('bu-vb-5-2-1', (554, 3))):
+def one_word(text_id, at):
     code, out, now, _ = run(lambda s: s.replace('බුද්ධො', 'බුද්ධා', 1), at, then=('test_bjt_align.py', 'test_bjt_concordance.py'))
     assert code == 0 and text_id + ': chữ đổi ở 1 khối' in out, out
     assert 'buddhā bhagavā' in now[text_id] and 'buddhā bhagavā' not in before[text_id], text_id
@@ -98,15 +104,26 @@ def move_word(s):
     return s.rsplit(' ', 1)[0].replace(' ', ' බුද්ධො ', 1)   # thêm một chữ, bớt một chữ
 
 
-for change, at, text_id, reason in (
+STOPS = (
         (lambda s: s + ' බුද්ධො', (490, 8), 'bu-vb-ay2', 'đổi cấu trúc'),
         (lambda s: s + ' බුද්ධො', (562, 2), 'bu-vb-5-2-4', 'đổi cấu trúc'),
         (move_word, (490, 8), 'bu-vb-ay2', 'thêm hoặc xoá'),
         (move_word, (554, 3), 'bu-vb-5-2-1', 'thêm hoặc xoá'),
         (swap_word, (492, 5), 'bu-vb-ay2', 'được chia 2 hàng'),
         (lambda s: s.replace('පරිබ්බාජකො', 'බුද්ධො', 1), (590, 0), 'bu-vb-5-2-10', 'được chia 2 hàng'),
-        (lambda s: s.replace('5. 2. 4.', '5. 2. 5.'), (562, 0), '5. 2. 4.', 'có 0 lần')):
+        (lambda s: s.replace('5. 2. 4.', '5. 2. 5.'), (562, 0), '5. 2. 4.', 'có 0 lần'))
+
+
+def must_stop(change, at, text_id, reason):
     code, out, now, files = run(change, at)
     assert code == 2 and text_id in out and reason in out, (text_id, reason, out)
     assert now == before and files == kept, text_id
+
+
+with ThreadPoolExecutor(os.cpu_count() or 2) as pool:
+    jobs = [pool.submit(unchanged), pool.submit(commit_only)]
+    jobs += [pool.submit(one_word, *c) for c in (('bu-vb-ay2', (490, 8)), ('bu-vb-5-2-1', (554, 3)))]
+    jobs += [pool.submit(must_stop, *c) for c in STOPS]
+    for job in jobs:
+        job.result()   # lỗi của ca nào cũng được ném ra ở đây
 print('ĐẠT (%d bài)' % len(IDS))

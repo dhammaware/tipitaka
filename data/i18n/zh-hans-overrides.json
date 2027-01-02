@@ -1,0 +1,9 @@
+{
+ "_note": "Cụm Phồn thể -> cụm Giản thể khi bảng chuyển chuẩn của OpenCC (tw2sp) cho kết quả không đúng ý; áp dụng trước OpenCC, cụm dài được ưu tiên. Thêm dòng khi người rà tiếng Hoa chỉ ra chỗ cần đổi. tw2sp đổi 介面 thành 接口 (sai nghĩa \"giao diện\"), 預設 thành 缺省, 文字 thành 文本; ba cụm này chỉnh lại cho đúng cách dùng ở đại lục.",
+ "phrases": {
+  "介面": "界面",
+  "預設": "默认",
+  "文字": "文字",
+  "進階": "高级"
+ }
+}

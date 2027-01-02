@@ -1,8 +1,4 @@
-/* Phông chữ bản địa của trang /pali/: Noto Serif Sinhala và Noto Serif Myanmar, giấy phép SIL OFL 1.1 (fonts/NotoSerif*-OFL.txt). Trình duyệt chỉ tải tệp phông khi trang thật sự hiện chữ ấy. */
-@font-face{font-family:"Noto Serif Sinhala";font-weight:400;font-display:swap;src:url(fonts/NotoSerifSinhala-400.woff2) format("woff2");unicode-range:U+0D80-0DFF,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Sinhala";font-weight:600;font-display:swap;src:url(fonts/NotoSerifSinhala-600.woff2) format("woff2");unicode-range:U+0D80-0DFF,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Myanmar";font-weight:400;font-display:swap;src:url(fonts/NotoSerifMyanmar-400.woff2) format("woff2");unicode-range:U+1000-109F,U+200C-200D,U+25CC}
-@font-face{font-family:"Noto Serif Myanmar";font-weight:600;font-display:swap;src:url(fonts/NotoSerifMyanmar-600.woff2) format("woff2");unicode-range:U+1000-109F,U+200C-200D,U+25CC}
+/* Phông chữ bản địa của trang /pali/: Noto Serif Sinhala và Noto Serif Myanmar khai ở fonts.css (dùng chung với giao diện tiếng Sinhala, Miến). */
 /* Một dấu nguyên âm Sinhala lạc chỗ trong nguồn, nằm giữa chữ La-tinh: phông riêng chỉ có các dấu ấy (khoảng 1 KB; thêm dấu thì cắt lại phông, tools/test_stray_font.mjs kiểm), để không kéo cả phông Sinhala khi đang xem chữ La-tinh */
 @font-face{font-family:"TK Sinhala Sign";font-display:swap;src:url(fonts/NotoSerifSinhala-signs.woff2) format("woff2");unicode-range:U+0DCF,U+0DD4,U+0DD9,U+25CC}
 :lang(pi-Sinh){font-family:"Source Serif 4","Noto Serif Sinhala",serif}
@@ -10,8 +6,9 @@
 
 /* Nhãn hai thứ tiếng nằm cùng trang; mặc định hiện tiếng Việt */
 .le{display:none}
-html[lang=en] .le{display:inline}
-html[lang=en] .lv{display:none}
+/* Bản Hoa dùng nhãn tiếng Anh của trang tĩnh; chữ do tk.js dựng đã theo i18n tiếng Hoa */
+html[lang=en] .le,html[data-ui=translated] .le{display:inline}
+html[lang=en] .lv,html[data-ui=translated] .lv{display:none}
 
 /* Trang đọc */
 .read.pr{max-width:46em}
@@ -64,7 +61,7 @@ html:not([data-script]) .pr .nt{display:none}
 .pr .fn{margin:0 0 4px}
 .pr .fn a{padding:4px}
 .pr .srcn{margin-top:26px}.pr .srcn p{margin:0}
-.pr .kpn{flex-wrap:wrap}.pr .kpn a{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.pr .kpn{flex-wrap:wrap}.pr .kpn a{display:inline-flex;align-items:center;gap:6px;min-height:44px;max-width:100%;overflow-wrap:anywhere}
 .pr .stray:lang(pi-Sinh){font-family:"TK Sinhala Sign",serif;color:var(--muted)}
 .pr .stray .ibtn{margin:0 2px 0 6px;vertical-align:middle}
 /* Trang chứa vài bài ngắn: dòng kê đầu trang, và tựa riêng của từng bài từ bài thứ hai */

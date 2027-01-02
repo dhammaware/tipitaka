@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "description": "Câu đọc thử cho Tìm bằng giọng nói (nhịp 1). mode: title là tìm tên bài, meaning là bấm Tìm theo ý nghĩa.",
+ "phrases": [
+  {
+   "id": 1,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Kinh Pháp Cú",
+   "expect": "Các phẩm Pháp Cú"
+  },
+  {
+   "id": 2,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Phẩm Song Đối",
+   "expect": "Pháp Cú, phẩm 1"
+  },
+  {
+   "id": 3,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Trưởng Lão Ni Kệ",
+   "expect": "Các chương Trưởng Lão Ni Kệ"
+  },
+  {
+   "id": 4,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Phật Tự Thuyết",
+   "expect": "Các chương Phật Tự Thuyết"
+  },
+  {
+   "id": 5,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Chuyện Ngạ Quỷ",
+   "expect": "Các chương Chuyện Ngạ Quỷ"
+  },
+  {
+   "id": 6,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Chương Pārājika",
+   "expect": "Tạng Luật, chương Pārājika"
+  },
+  {
+   "id": 7,
+   "group": "Tên bài tiếng Việt",
+   "mode": "title",
+   "say": "Kinh Pháp Cú 21",
+   "expect": "Phẩm có kệ 21"
+  },
+  {
+   "id": 8,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Satipaṭṭhāna",
+   "expect": "Satipaṭṭhānasutta"
+  },
+  {
+   "id": 9,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Ānāpānassati",
+   "expect": "Ānāpānassatisutta"
+  },
+  {
+   "id": 10,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Kakacūpama",
+   "expect": "Kakacūpamasutta"
+  },
+  {
+   "id": 11,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Mūlapariyāya",
+   "expect": "Mūlapariyāyasutta"
+  },
+  {
+   "id": 12,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Sabbāsava",
+   "expect": "Sabbāsavasutta"
+  },
+  {
+   "id": 13,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Mahārāhulovāda",
+   "expect": "Mahārāhulovādasutta"
+  },
+  {
+   "id": 14,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Vitakkasaṇṭhāna",
+   "expect": "Vitakkasaṇṭhānasutta"
+  },
+  {
+   "id": 15,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Brahmajāla",
+   "expect": "Brahmajālasutta"
+  },
+  {
+   "id": 16,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Mahāparinibbāna",
+   "expect": "Mahāparinibbānasutta"
+  },
+  {
+   "id": 17,
+   "group": "Tên bài Pāli",
+   "mode": "title",
+   "say": "Sāmaññaphala",
+   "expect": "Sāmaññaphalasutta"
+  },
+  {
+   "id": 18,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Làm sao bớt giận",
+   "expect": "Kệ Pháp Cú, bài Trung Bộ về sân"
+  },
+  {
+   "id": 19,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Người ta chửi mình thì nên làm gì",
+   "expect": "Nhẫn nhịn"
+  },
+  {
+   "id": 20,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Tâm cứ suy nghĩ lung tung",
+   "expect": "Điều phục tâm"
+  },
+  {
+   "id": 21,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Cách theo dõi hơi thở khi ngồi thiền",
+   "expect": "Niệm hơi thở"
+  },
+  {
+   "id": 22,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Sợ chết thì phải làm sao",
+   "expect": "Sự chết, vô thường"
+  },
+  {
+   "id": 23,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Làm ác rồi sẽ bị gì",
+   "expect": "Quả của ác nghiệp"
+  },
+  {
+   "id": 24,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Nên chơi với người bạn thế nào",
+   "expect": "Bạn lành, bạn ác"
+  },
+  {
+   "id": 25,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Làm sao bớt tham tiền bạc",
+   "expect": "Tham ái"
+  },
+  {
+   "id": 26,
+   "group": "Câu hỏi đời thường",
+   "mode": "meaning",
+   "say": "Cha mẹ già nên chăm sóc ra sao",
+   "expect": "Hiếu dưỡng"
+  },
+  {
+   "id": 27,
+   "group": "Tiếng Hoa (trang 中文)",
+   "mode": "meaning",
+   "say": "怎樣才能不再生氣",
+   "expect": "Làm sao hết giận"
+  },
+  {
+   "id": 28,
+   "group": "Tiếng Hoa (trang 中文)",
+   "mode": "meaning",
+   "say": "打坐時怎麼觀察呼吸",
+   "expect": "Theo dõi hơi thở khi ngồi thiền"
+  },
+  {
+   "id": 29,
+   "group": "Tiếng Hoa (trang 中文)",
+   "mode": "meaning",
+   "say": "心一直胡思亂想怎麼辦",
+   "expect": "Tâm suy nghĩ lung tung"
+  },
+  {
+   "id": 30,
+   "group": "Tiếng Hoa (trang 中文)",
+   "mode": "meaning",
+   "say": "怎样面对死亡的恐惧",
+   "expect": "Sợ chết (trang Giản thể)"
+  }
+ ]
+}

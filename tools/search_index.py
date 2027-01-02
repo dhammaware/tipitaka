@@ -23,7 +23,7 @@ PITAKAS = ('vinaya', 'sutta', 'abhidhamma')      # khoá Tạng, đúng tên th�
 EDITIONS = ('bjt', 'ms')                         # hai ấn bản Pāli
 NIKAYAS = ('dn', 'mn', 'sn', 'an', 'kn', 'vp', 'ap')    # các bộ của ấn bản Pāli: chữ đầu mã bài (dn-1-1, dn16); vp là Tạng Luật, ap là Tạng Thắng Pháp (chỉ ấn bản bjt), trang ở thư mục vinaya, abhidhamma
 FOLDERS = {'vp': 'vinaya', 'ap': 'abhidhamma'}   # bộ không chia nikāya: thư mục trang của Tạng; các bộ khác ở sutta
-PARTS = PITAKAS + tuple('%s/%s' % (e, n) for e in EDITIONS for n in NIKAYAS if (e, n) not in (('ms', 'vp'), ('ms', 'ap')))
+PARTS = PITAKAS + tuple('%s/%s' % (e, n) for e in EDITIONS for n in NIKAYAS)
 PAGES = 'site/vi/vinaya'
 INDEX = PAGES + '/search.json'
 MANIFEST = 'site/assets/search-index.json'
@@ -133,10 +133,15 @@ def stale_parts(root, pitaka):
 
 
 # Sách Tiểu Bộ ở Mahāsaṅgīti: mã bài bắt đầu bằng tên sách (ja547, tha-ap12, dhp1-20), khác mã BJT (kn-ja-…); cùng danh sách MS_KN_BOOKS ở pali_build_pages.py
+MS_AP = re.compile(r'(?:ds|vb|dt|pp|kv|ya|patthana)(?=\d)')      # Tạng Thắng Pháp Mahāsaṅgīti (ds1.1, patthana24.3); mã BJT là ap-…
 MS_KN = re.compile(r'(?:kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil)(?=\d)')
 
 
 def nikaya_of(page_id):
+    if MS_AP.match(page_id):
+        return 'ap'
+    if page_id.startswith('pli-tv-'):      # Tạng Luật Mahāsaṅgīti
+        return 'vp'
     return 'kn' if MS_KN.match(page_id) else re.match('[a-z]*', page_id).group()
 
 

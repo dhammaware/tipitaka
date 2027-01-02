@@ -44,18 +44,123 @@ on:
       - 'tools/test_search.mjs'
       - 'tools/test_stray_font.mjs'
       - 'tools/test_asset_cache.py'
+      - 'tools/test_languages.py'
+      - 'tools/zh_*.py'
+      - 'tools/test_zh_pages.py'
+      - 'data/i18n/**'
       - 'tools/test_external_links.py'
       - 'tools/test_councils.py'
+      - 'tools/meaning_corpus.py'
+      - 'data/meaning/mn-sujato.json'
+      - 'site/assets/mn-meaning.json'
+      - 'tools/test_meaning_worker.mjs'
+      - 'tools/vinaya_meaning.py'
+      - 'tools/test_vinaya_bank.mjs'
+      - 'data/meaning/test-questions-vinaya.json'
+      - 'tools/load_meaning_index.mjs'
+      - 'site/assets/dhp-topics.json'
+      - 'worker/**'
       - 'tools/test_search_spacing.js'
+      - 'tools/test_pali_sound.js'
       - 'tools/home_build.py'
       - 'tools/test_home_build.py'
       - 'site/**'
       - '.github/workflows/bjt-*.yml'
+  # Sau khi gộp vào main luôn kiểm đủ
+  push:
+    branches: [main]
   workflow_dispatch:
+# Đẩy commit mới lên PR thì hủy lượt đang chạy của PR ấy; lượt trên main không bị hủy
+concurrency:
+  group: bjt-tests-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
-  test:
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      heavy: ${{ steps.scope.outputs.heavy }}
+      leak: ${{ steps.scope.outputs.leak }}
+      search: ${{ steps.scope.outputs.search }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Chọn phạm vi kiểm theo tệp thay đổi
+        id: scope
+        run: |
+          python3 tools/test_ci_scope.py
+          python3 -I tools/ci_scope.py ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }} | tee -a "$GITHUB_OUTPUT"
+  # Bốn việc chạy song song; mỗi việc một máy, không dùng kết quả của nhau
+  refresh:
+    needs: scope
+    if: needs.scope.outputs.heavy == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kiểm dựng lại các bài đang mở khi nguồn đổi
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_bjt_refresh.py
+  pages:
+    needs: scope
+    if: needs.scope.outputs.heavy == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kiểm trang đọc và mục lục /pali/
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_pali_build_pages.py
+      - name: Kiểm trang Tạng Luật BJT (bài cắt giữa chừng, tựa cuối bài, cây, chỉ mục)
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_pali_vinaya_pages.py
+      - name: "Kiểm trang Tạng Thắng Pháp BJT (đợt 1: tên bài, số in, cây, chỉ mục)"
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_pali_abhidhamma_pages.py
+      - name: Kiểm phần Mahāsaṅgīti đã nạp (đổi ngược ra đúng bản gốc)
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_pali_load_ms.py
+  bjt:
+    needs: scope
+    if: needs.scope.outputs.heavy == 'true' || needs.scope.outputs.leak == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kiểm bảng nối số Tương Ưng, Tăng Chi
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_sutta_concordance.py
+      - name: Kiểm phần BJT đã nạp cho /pali/ (dựng ngược ra đúng chữ Sinhala)
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_pali_load_bjt.py
+      - name: Kiểm danh sách trắng, không lọt chữ BJT ra ngoài
+        if: needs.scope.outputs.leak == 'true'
+        run: python3 -I tools/test_bjt_publish.py
+      - name: Kiểm xếp hàng các lô BJT
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_bjt_align.py
+      - name: Kiểm xếp hàng Đại Phẩm, Tiểu Phẩm, Tập Yếu (tập 4 đến 9), đủ chữ BJT, đúng thứ tự
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_bjt_align_volumes.py
+      - name: Kiểm trang song ngữ và trang hai lớp
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_tamtang_build_page.py
+      - name: Kiểm trang Tạng Luật tập 4 đến 9 (chữ hai bên đúng dữ liệu, nhãn chờ duyệt, thứ tự bài)
+        if: needs.scope.outputs.heavy == 'true'
+        run: python3 -I tools/test_tamtang_volume_pages.py
+  checks:
+    needs: scope
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -77,55 +182,63 @@ jobs:
         run: node tools/test_pali_script.mjs
       - name: Kiểm tệp kê trang /pali/
         run: python3 -I tools/test_pali_page_manifest.py
-      - name: Kiểm trang đọc và mục lục /pali/
-        run: python3 -I tools/test_pali_build_pages.py
-      - name: Kiểm trang Tạng Luật BJT (bài cắt giữa chừng, tựa cuối bài, cây, chỉ mục)
-        run: python3 -I tools/test_pali_vinaya_pages.py
-      - name: "Kiểm trang Tạng Thắng Pháp BJT (đợt 1: tên bài, số in, cây, chỉ mục)"
-        run: python3 -I tools/test_pali_abhidhamma_pages.py
-      - name: Kiểm phần Mahāsaṅgīti đã nạp (đổi ngược ra đúng bản gốc)
-        run: python3 -I tools/test_pali_load_ms.py
-      - name: Kiểm bảng nối số Tương Ưng, Tăng Chi
-        run: python3 -I tools/test_sutta_concordance.py
-      - name: Kiểm phần BJT đã nạp cho /pali/ (dựng ngược ra đúng chữ Sinhala)
-        run: python3 -I tools/test_pali_load_bjt.py
       - name: Kiểm chép nguyên bản và MANIFEST
         run: |
           python3 -I tools/test_bjt_sync.py
           python3 -I tools/test_bjt_sync_branch.py
       - name: Kiểm dựng khối, khối trùng hash, bài mẫu
         run: python3 -I tools/test_bjt_extract.py
-      - name: Kiểm dựng lại các bài đang mở khi nguồn đổi
-        run: python3 -I tools/test_bjt_refresh.py
       - name: Kiểm bảng đối chiếu ba lớp
         run: python3 -I tools/test_bjt_concordance.py
-      - name: Kiểm danh sách trắng, không lọt chữ BJT ra ngoài
-        run: python3 -I tools/test_bjt_publish.py
-      - name: Kiểm xếp hàng các lô BJT
-        run: python3 -I tools/test_bjt_align.py
       - name: Kiểm nối Pāli BJT với bản Việt của Tạng Luật
         run: python3 -I tools/test_vinaya_links.py
-      - name: Kiểm xếp hàng Đại Phẩm, Tiểu Phẩm, Tập Yếu (tập 4 đến 9), đủ chữ BJT, đúng thứ tự
-        run: python3 -I tools/test_bjt_align_volumes.py
-      - name: Kiểm trang song ngữ và trang hai lớp
-        run: python3 -I tools/test_tamtang_build_page.py
-      - name: Kiểm trang Tạng Luật tập 4 đến 9 (chữ hai bên đúng dữ liệu, nhãn chờ duyệt, thứ tự bài)
-        run: python3 -I tools/test_tamtang_volume_pages.py
+      - name: Kiểm dữ liệu học thuộc Pātimokkha (đủ 227 giới, chữ đúng nguồn)
+        run: python3 -I tools/test_patimokkha_data.py
+      - name: Kiểm trang học Pātimokkha (khớp nguồn, noindex, đủ tệp để học khi không có mạng)
+        run: python3 -I tools/test_patimokkha_page.py
       - name: Kiểm trang và mục lục Tạng Kinh
         run: python3 -I tools/test_tamtang_build_sutta_pages.py
       - name: Kiểm không có liên kết trỏ ra ngoài DhammaWare
         run: python3 -I tools/test_external_links.py
       - name: Kiểm trang Các kỳ Kết tập (câu Pāli đúng bản duyệt, liên kết trúng đoạn, noindex)
         run: python3 -I tools/test_councils.py
+      - name: Kiểm kho câu kệ Pháp Cú khớp chỉ mục
+        run: python3 -I tools/meaning_corpus.py --check
+      - name: Kiểm điều học Tạng Luật khớp trang và phần dò kho câu hỏi
+        run: python3 -I tools/vinaya_meaning.py --check && node tools/test_vinaya_bank.mjs
+      - name: Kiểm Worker tìm theo ý nghĩa
+        run: node tools/test_meaning_worker.mjs
       - name: Kiểm tìm chữ Pāli bị tách rời
-        run: node tools/test_search_spacing.js
+        run: node tools/test_search_spacing.js && node tools/test_pali_sound.js
       - name: Kiểm Trang chủ (số độ phủ khớp cây, liên kết trúng bài, nút giải thích)
         run: python3 -I tools/test_home_build.py
       - name: Kiểm tệp mã và kiểu không mang số bản, có quy tắc hỏi lại
         run: python3 -I tools/test_asset_cache.py
+      - name: Kiểm bảng ngôn ngữ giao diện và tệp chữ theo ngôn ngữ
+        run: python3 -I tools/test_languages.py
+      - name: Kiểm trang các ngôn ngữ dịch (cấu trúc, Giản thể khớp Phồn thể, thuật ngữ chung; câu chưa dịch chỉ nhắc)
+        run: |
+          pip install opencc-python-reimplemented
+          python3 -I tools/test_zh_pages.py
       - name: Kiểm chỉ mục tìm trong nội dung bài
+        if: needs.scope.outputs.search == 'true'
         run: |
           python3 -I tools/test_search_index.py
           python3 -I tools/search_index.py --check
           node tools/test_search.mjs
-          node tools/test_stray_font.mjs
+      - name: Kiểm sơ đồ trang khớp các trang mở
+        run: python3 tools/sitemap_build.py --check
+      - name: Kiểm dấu Sinhala lạc đều có trong phông
+        run: node tools/test_stray_font.mjs
+  # Gộp kết quả: chỉ xanh khi mọi việc ở trên xanh hoặc được bỏ qua theo phạm vi
+  test:
+    needs: [scope, refresh, pages, bjt, checks]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kết quả các việc
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "$RESULTS"
+          case "$RESULTS" in *failure*|*cancelled*) exit 1;; esac

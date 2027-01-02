@@ -1,0 +1,260 @@
+{
+ "facebook": "DhammaWare on Facebook",
+ "lang": "Language",
+ "skin": "Appearance",
+ "skins": [
+  "Auto (match device)",
+  "Light",
+  "Dark",
+  "OLED",
+  "Dusk",
+  "Mangosteen",
+  "Classic"
+ ],
+ "read": "Text size and font",
+ "sizes": [
+  "Small",
+  "Medium",
+  "Large",
+  "Extra large"
+ ],
+ "fonts": [
+  "Serif",
+  "Sans",
+  "Device font"
+ ],
+ "decimal": ".",
+ "reader": {
+  "set": "Reading settings",
+  "setBtn": "Open reading settings",
+  "find": "Find a text",
+  "findBtn": "Find a text (/ or Ctrl + K)",
+  "close": "Close",
+  "done": "Done",
+  "saved": "Choices are saved automatically in your browser.",
+  "nosave": "Your browser does not allow saving; choices last only for this visit.",
+  "skin": "Appearance",
+  "text": "Text",
+  "size": "Text size",
+  "font": "Typeface",
+  "lay": "Layout",
+  "backup": "Backup",
+  "lays": [
+   "Columns",
+   "Tabs",
+   "Single"
+  ],
+  "auto": "Auto",
+  "layNar": "On this narrow screen, Columns looks the same as Single.",
+  "layNoBi": "Layout applies to texts that have both Pāli and Vietnamese.",
+  "layVo": "This page has Vietnamese only, so it uses the Single layout.",
+  "exp": "Export settings",
+  "imp": "Import settings",
+  "rst": "Restore defaults",
+  "rst2": "Press again to confirm",
+  "okExp": "The settings file was created.",
+  "okImp": "Settings imported.",
+  "badImp": "The file is not in the right form; nothing was changed.",
+  "bigImp": "The file is too large (256 KB at most); nothing was changed.",
+  "okRst": "Defaults restored.",
+  "tabs": [
+   "Pāli",
+   "Vietnamese"
+  ],
+  "tabsLab": "Choose the language to read",
+  "scope": {
+   "vinaya": "Vinaya",
+   "sutta": "Suttas",
+   "abhidhamma": "Abhidhamma"
+  },
+  "unscope": "Search every Piṭaka again",
+  "ph": "Text or chapter",
+  "fLab": "Search the catalogue",
+  "fail": "The catalogue could not be loaded; please try again later.",
+  "exHead": "How to type",
+  "ex": [
+   [
+    "parajika",
+    "with or without diacritics"
+   ],
+   [
+    "uong ru",
+    "several words; the first letters of each are enough"
+   ],
+   [
+    "aniyata 2",
+    "the group and the number of the rule"
+   ],
+   [
+    "bu np 11",
+    "short name; bu is for monks, bi is for nuns"
+   ],
+   [
+    "5.2.1",
+    "the section number printed in the book"
+   ],
+   [
+    "dhp 21",
+    "verse 21 of the Dhammapada; iti 3 and ud 1.4 also work"
+   ],
+   [
+    "dn 16",
+    "text 16 of the Dīgha Nikāya, in Pāli; mn 10 is text 10 of the Majjhima"
+   ]
+  ],
+  "adv": {
+   "vinaya": "Vinaya · training rules",
+   "bhikkhu": "Bhikkhu",
+   "bhikkhuni": "Bhikkhunī",
+   "read": "Read this passage in the Vibhaṅga (Vietnamese)",
+   "asked": "A prepared question close to yours: ",
+   "wider": "Search more widely by meaning",
+   "near": "Search by meaning is resting just now. These prepared questions are close to yours:",
+   "caution": "These are training rules close to your question. Finding no suitable rule does not mean something is allowed; please read the explanation and the non-offence cases, and ask a teacher.",
+
+   "label": "Advanced options",
+   "head": "How to search",
+   "go": "Search",
+   "title": [
+    "Text or chapter",
+    "Default. Type a name, or a short name such as np 11.",
+    "Text or chapter"
+   ],
+   "content": [
+    "Inside the texts",
+    "Find the exact words, one Piṭaka at a time.",
+    "Words in the texts"
+   ],
+   "meaning": ["Search by meaning", "Covers the Dhammapada, the Majjhima Nikāya and the Vinaya rules; ask in everyday words.", "What you are looking for"],
+   "tip_content": "Type the words, then choose a Piṭaka or a Pāli edition. Each part has its own index file, downloaded only when chosen; your browser searches it on your device. Arrow keys move through the results and Esc closes them.",
+   "tip_meaning": "Write what you are looking for in everyday words, then press Search or Enter. The machine only points to verses, discourses and training rules close in meaning; the text shown is the original wording of the Vietnamese translation by Bhikkhu Indacanda and the BJT Pāli; for the Majjhima it links to the Vietnamese translation by Ven. Thích Minh Châu on dhammaware.org. It may not always choose well. A Vinaya question matching one already prepared is compared on your device; other questions are sent to Cloudflare for the search, and Tàng Kinh Các does not keep it.",
+   "note": "Covers the Dhammapada, the Majjhima Nikāya and the Vinaya rules. Your question is sent only when you press Search or Enter.",
+   "limit": "That was quite a few searches. Please wait a minute, or choose another way to search under Advanced.",
+   "fail": "Search by meaning is resting just now. Please choose another way to search under Advanced, or come back later.",
+   "wait": "Searching…",
+   "length": "Please write a question of 3 to 200 characters.",
+   "none": "No passage close in meaning was found.",
+   "found": "Passages closest in meaning",
+   "verse": "Verse ",
+   "dhp": "Dhammapada",
+   "mn": "Majjhima Nikāya",
+   "more": "More verses",
+   "bjt": "Pāli text (BJT)",
+   "dpt": "Vietnamese translation by Ven. Thích Minh Châu (dhammaware.org)"
+  },
+  "voice": {"code": "en-US", "start": "Search by voice", "stop": "Stop listening", "prep": "Getting ready…", "wait": "Listening…", "none": "Nothing was heard clearly. Please press the microphone and say it again.", "deny": "The browser is not yet allowed to use the microphone. Please allow it and press again.", "fail": "Speech could not be recognised. Please try again later, or type in the box.", "tip": "Microphone: press it and say the name of a text or what you are looking for; it stops after 8 seconds, or press again to stop. Your browser sends the speech to its own recognition service (such as Google or Apple). Pāli names may be misheard; you can correct them in the box."},
+  "noneTip": "You can search for this inside the texts below.",
+  "n": " entries",
+  "noTitle": "No matching title.",
+  "dptHint": "Search for this in the Vietnamese suttas on DhammaPāṭha ›",
+  "near": "Similar sound",
+  "inBtn": "Search inside the texts",
+  "pitaka": {
+   "vinaya": "Vinaya Piṭaka",
+   "sutta": "Sutta Piṭaka",
+   "abhidhamma": "Abhidhamma Piṭaka",
+   "bjt": "Pāli of Sri Lanka (BJT)",
+   "ms": "Pāli of Myanmar (Mahāsaṅgīti)"
+  },
+  "nikaya": {
+   "dn": "Dīgha Nikāya",
+   "mn": "Majjhima Nikāya",
+   "sn": "Saṃyutta Nikāya",
+   "an": "Aṅguttara Nikāya",
+   "kn": "Khuddaka Nikāya",
+   "vp": "Vinaya Piṭaka",
+   "ap": "Abhidhamma Piṭaka"
+  },
+  "pickNk": "books",
+  "inLoad": "Loading the index…",
+  "inFail": "The index could not be loaded; please try again later.",
+  "hit": "Match from the Find box",
+  "hitOff": "Clear",
+  "hitPane": [
+   "For now: Pāli tab",
+   "For now: Vietnamese tab"
+  ],
+  "hitI": "The page opens at the passage you chose and highlights the matching words. If the passage is in a Pāli edition or tab that is hidden, the page switches to it for this visit only; your saved choice stays as it was. Press “Clear” to go back. The matching words were removed from temporary storage as soon as the page opened.",
+  "sv": "Save this text",
+  "svP": "Save this page",
+  "svd": "Saved",
+  "svl": "View list",
+  "saved_h": "Saved texts",
+  "rec_h": "Recently read",
+  "sv0": "Nothing here yet. Open a text and press “Save this text” or “Save this page”.",
+  "rec_on": "Remember recently read texts",
+  "rec0": "Nothing here yet. From now on, texts you open will appear here.",
+  "all": "Show all",
+  "less": "Show fewer",
+  "rmS": "Remove from saved: ",
+  "rmR": "Remove from the list: ",
+  "full": "The list has 200 texts; please remove one before saving another.",
+  "noL": "Your browser does not allow saving, so the list lasts only until you leave this page.",
+  "rstN": "This also clears your saved and recently read texts.",
+  "i": {
+   "saved": "This list stays in this browser. Press the cross to remove a text. The “Export settings” file includes this list.",
+   "rec": "When on, your browser remembers the last 20 texts opened, without dates or times. The list stays on this device and is not in the export file. Turning this off clears the list.",
+   "sv": "Mark a text to find it again quickly: the list is in the Find box (the magnifier at the top of the page). Press again to remove it.",
+   "svP": "This saves the whole page. The list is in the Find box (the magnifier at the top of the page), under the name at the top of this page. Press again to remove it.",
+   "skin": "Choose the page colours. “Auto” follows the light or dark mode of your device.",
+   "text": "Adjust the size and typeface of the reading text. Serif suits long reading; Sans is plainer; Device font uses the font already on your device.",
+   "lay": "Columns: Pāli and Vietnamese side by side (wide screens). Tabs: one language at a time, switched with two tabs. Single: one column, Pāli then Vietnamese for each passage.",
+   "backup": "Export writes the choices above and your Pāli script choice to a file on your own device. Import reads that file back and replaces your current choices; saved texts are added to yours, none are lost. Nothing is uploaded. Restore defaults clears the remembered choices, your saved texts and recently read texts.",
+   "inside": "Searches the Vietnamese and Pāli of the texts posted here. The notes at the end of each text are not searched yet. For the two Pāli editions, press the edition and then choose a book. Each Piṭaka and each book has its own index file, downloaded only when you choose to search that part; the size is on the button. Your browser searches it on your device. If you type diacritics, they must match; you may also type without them. Vietnamese is matched by whole words; longer Pāli words also match when their ending changes. For several words, only the exact phrase is shown; looser matches sit behind a button that gives their number.",
+   "find": "This box filters the names of texts and chapters in the catalogue. Short names of the eight groups of rules: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Rules are counted through the whole group. The texts of the Pāli editions are in Pāli; the others are in Vietnamese. To find words inside the texts, choose a Piṭaka or a Pāli edition under “Search inside the texts” below."
+  },
+  "il": "About: ",
+  "inPk": "Search the {t}",
+  "inMb": "about {n} MB"
+ },
+ "tree": {
+  "ph": "Filter by name",
+  "lab": "Filter the tree",
+  "all": "All",
+  "none": "No match",
+  "n": " matches",
+  "open": "Open the tree",
+  "close": "Close the tree",
+  "nav": "Tipiṭaka tree",
+  "lang": "Vietnamese",
+  "texts": " texts",
+  "textsL": "Open the list of texts on this page",
+  "pos": "Where this page sits",
+  "ilab": "About the filter and the two buttons beside it",
+  "cl": "Collapse all",
+  "ex": "Expand all",
+  "tip": "Type part of a book or chapter name to filter the tree; with or without diacritics; with several words, an entry must have all of them. Folders with a match open by themselves; clearing the box folds the tree again. The two buttons beside it fold the tree back to the book names or expand every folder; they do not change the page you are reading.",
+  "two": "",
+  "toc": "Contents",
+  "pin": "Pin",
+  "pinTip": "On a wide screen the contents fold into a strip on the left: hover over or click the strip to open them; they close when you move away. Press Pin to keep them open (remembered in this browser).",
+  "names": {}
+ },
+ "search": {
+  "head": "Inside the texts",
+  "langs": [
+   "All",
+   "Vietnamese",
+   "Pāli"
+  ],
+  "filter": "Choose the text layer",
+  "layer": {
+   "vi": "Vietnamese",
+   "bjt": "Pāli · BJT",
+   "ms": "Pāli · Mahāsaṅgīti"
+  },
+  "tier": [
+   "",
+   "Matches only without diacritics",
+   "All the words, not side by side",
+   "Matches part of a word"
+  ],
+  "again": "Repeated in this text: ",
+  "none": "The exact {many:word|phrase} “{q}” was not found in the books available here: {p}.",
+  "count": "{p} {p:passage|passages} in {t} {t:text|texts}",
+  "place": "place {n}",
+  "more": "{n} more in this text",
+  "texts": "Show more texts ({n} left)",
+  "texts_one": "Show 1 more text"
+ }
+}

@@ -32,6 +32,15 @@ header.top .wrap{display:flex;align-items:center;gap:8px;min-height:56px;padding
 .langs i{color:var(--line);font-style:normal}
 .menu{position:absolute;right:16px;top:58px;width:230px;max-width:calc(100vw - 32px);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font:400 14px/1.4 Inter,system-ui,sans-serif}
 .menu[hidden]{display:none}
+/* Hộp xổ xuống có chiều cao tối đa và cuộn dọc, để 6 đến 8 ngôn ngữ vẫn vừa khi xoay ngang điện thoại */
+.menu{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain}
+/* Điện thoại xoay ngang: danh sách ngôn ngữ chia hai cột cho khỏi phải cuộn nhiều */
+@media (max-height:500px) and (orientation:landscape){#lang-menu{width:390px;display:grid;grid-template-columns:1fr 1fr;column-gap:6px;align-content:start}#lang-menu[hidden]{display:none}#lang-menu b{grid-column:1/-1;margin:0 6px 2px}}
+.menu a{display:flex;gap:8px;align-items:center;min-height:40px;padding:6px 8px;border-radius:6px;color:inherit;text-decoration:none}
+/* ký hiệu chữ trong khung viền mảnh, cùng màu chữ */
+.lg-badge{display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:22px;border:1px solid currentColor;border-radius:5px;font-size:11px;font-weight:600;line-height:1}
+.menu a:hover{background:var(--soft)}
+.menu a[aria-current=true]{background:var(--soft);font-weight:600}
 .menu button{display:flex;gap:8px;align-items:center;width:100%;min-height:40px;border:0;background:none;color:inherit;font:inherit;padding:6px 8px;border-radius:6px;cursor:pointer;text-align:left}
 .menu button[aria-pressed=true]{background:var(--soft);font-weight:600}
 .menu b{display:block;margin:2px 6px 6px;font-weight:600}
@@ -75,6 +84,8 @@ body #note-tip .about{margin:0 0 4px;font-style:normal;font-size:12px;color:var(
 @media (max-width:859px){.shell .read{border-bottom:1px solid var(--line)}}
 @media (min-width:860px){.shell .read{margin:16px;border:1px solid var(--frame);border-radius:10px;box-shadow:var(--sh);padding:26px 28px 22px}}
 @media (min-width:1360px){.shell .read{margin:20px auto}}
+/* Mục lục thu vào dải thì cột chữ rộng ra: canh giữa khung đọc (90px = hai lề 16px, đệm và viền của khung) */
+@media (min-width:860px) and (max-width:1359px){.shell.has-tree .read{margin-left:auto;margin-right:auto;width:calc(100% - 90px)}}
 .read .src{font:400 14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 16px}
 .read .dpl{margin:-8px 0 16px}.bk-b .dpl{margin:10px 0 4px}
 .read p.pali{margin:0 0 1.1em}
@@ -87,6 +98,11 @@ footer.foot .fl{display:inline-block;white-space:nowrap}
 footer.foot .fl i{font-style:normal;margin:0 8px;color:var(--line)}
 @media (max-width:600px){footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px}footer.foot .fl i{display:none}}
 footer.foot .c{margin:8px 0 0}
+footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 0}
+footer.foot nav span{white-space:nowrap}
+footer.foot nav i{font-style:normal;margin:0 7px;color:var(--muted)}
+/* Màn rất hẹp: DhammaWare · Facebook chung một hàng, mục bảo mật xuống hàng riêng, không để một chữ đứng lẻ */
+@media (max-width:369px){footer.foot nav span:nth-child(2){order:1;flex-basis:100%}footer.foot nav span:nth-child(2) i{display:none}}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:8px;top:8px;background:var(--bg);padding:8px;z-index:9}
 @media (max-width:400px){.hide-s{display:none}.brand{font-size:16px}header.top .wrap{gap:4px}.btn{padding:0 8px}}
@@ -145,6 +161,8 @@ footer.foot .c{margin:8px 0 0}
 .tree{display:none}
 .tree.on{display:block}
 .tree{background:var(--treebg);color:var(--ink);font:400 14px/1.45 Inter,system-ui,sans-serif}
+.tp{height:100%;overflow:auto;overscroll-behavior:contain}
+.tree-rail,.tree .th{display:none}
 .tree .tf{padding:10px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--treebg);z-index:2}
 .tree .tf input{width:100%;height:40px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit;padding:0 10px}
 .tree .tf input:focus{outline:2px solid var(--brand);outline-offset:1px}
@@ -196,16 +214,33 @@ footer.foot .c{margin:8px 0 0}
 @media (max-width:700px){.rbar .rx{display:none}}
 /* Điện thoại: chỉ còn mục ngay trên và bài đang đọc */
 @media (max-width:480px){.rbar .rf,.rbar .ry{display:none}.rbar .rp{max-width:34%}}
-@media (max-width:859px){
-.tree{position:fixed;z-index:30;top:0;bottom:0;left:0;width:min(86vw,340px);overflow:auto;border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;display:block;visibility:hidden}
+@media (max-width:640px){
+.tree{position:fixed;z-index:30;top:0;bottom:0;left:0;width:min(86vw,340px);border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;display:block;visibility:hidden}
 .tree.on{visibility:visible}
 .tree.open{transform:none}
 .tree-bd{position:fixed;inset:0;z-index:29;background:rgba(0,0,0,.45)}
 .tree-bd[hidden]{display:none}
 }
-@media (min-width:860px){
-.shell.has-tree{display:grid;grid-template-columns:300px minmax(0,1fr);align-items:start}
-.has-tree .tree.on{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line)}
+/* Từ 641px: dải 40px sát mép trái, khung mục lục trượt ra đè lên bài (không đẩy chữ). Lớp pinned: giữ mở, chiếm một cột 300px */
+@media (min-width:641px){
+.shell.has-tree{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:start}
+.shell.has-tree.pinned{grid-template-columns:300px minmax(0,1fr)}
+.has-tree .tree.on{position:sticky;top:0;z-index:30;height:100vh;height:100dvh;border-right:1px solid var(--line)}
+.tp{position:absolute;top:0;left:0;width:300px;background:var(--treebg);border-right:1px solid var(--line);box-shadow:6px 0 18px rgba(0,0,0,.18);transform:translateX(-102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
+.tree.peek .tp{transform:none;visibility:visible;transition:transform .22s ease}
+.pinned .tp{position:static;width:auto;border-right:0;box-shadow:none;transform:none;visibility:visible;transition:none}
+.tree-rail{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;height:100%;padding:12px 0;border:0;background:none;color:var(--muted);font:600 12px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.tree-rail .ri{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.tree-rail .rt{writing-mode:vertical-rl;transform:rotate(180deg)}
+.tree-rail svg,.tpin svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tree-rail:hover .ri,.tree-rail:focus-visible .ri{border-color:var(--brand);color:var(--brand)}
+.tree-rail:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.pinned .tree-rail{display:none}
+.tree .th{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.tpin{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--muted);font:600 12px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.tpin:hover{background:var(--soft);color:var(--ink)}
+.tpin:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.tpin[aria-pressed=true]{border-color:var(--brand);background:var(--soft);color:var(--brand)}
 #tree-btn{display:none}
 }
 
@@ -486,6 +521,26 @@ a.hm-find:active{border-color:var(--brand);background:var(--soft)}
 .hc{padding-top:22px}.hc .lead{font-size:16px}
 .hm-row{margin-top:24px}.hm-find{height:56px;padding-left:20px}.hm-row>.ibtn{top:17px}
 }
+/* Ô tìm Trang chủ: nút và khay "Tùy chọn nâng cao" (reader.js dựng; không có JavaScript thì ô giữ như cũ) */
+.hm-row.ao .hm-find{padding-right:96px}.hm-row.ao>.ibtn{right:62px}
+.ao-btn{position:absolute;right:8px;top:9px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--ink);cursor:pointer}
+.ao-btn svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ao-btn[aria-expanded=true],.ao-btn.on{border-color:var(--brand);color:var(--brand)}
+.ao-tray{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 10px);padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 12px 32px rgba(0,0,0,.24);font:400 15px/1.45 Inter,system-ui,sans-serif}
+.ao-tray[hidden]{display:none}.ao-head{margin:0 0 6px;color:var(--muted);font-size:13px}
+.ao-opt{display:flex;gap:12px;align-items:flex-start;width:100%;min-height:44px;padding:9px 10px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.ao-opt::before{content:"";flex:none;box-sizing:border-box;width:17px;height:17px;margin-top:2px;border:1.5px solid var(--muted);border-radius:50%}
+.ao-opt[aria-checked=true]{background:var(--soft)}.ao-opt[aria-checked=true]::before{border:5px solid var(--brand)}
+.ao-btn:focus-visible,.ao-opt:focus-visible,.sd-mean .mean-go:focus-visible,.sd-mean a:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.ao-opt b{display:block;font-weight:600}.ao-opt small{display:block;color:var(--muted);font-size:13px}
+.sd-pop.m-content .ft{margin-top:0;padding-top:0;border-top:0}
+.sd-mean .mean-go[hidden]{display:none}.sd-mean .mean-list p{font:400 15px/1.55 "Source Serif 4",Georgia,serif}.sd-mean .mean-list p:lang(pi){color:var(--muted);font-style:italic}
+.sd-mean .mean-list h2{border:0;margin:0 0 6px;padding:0;font:600 15px/1.4 Inter,system-ui,sans-serif;color:var(--ink)}
+@media (max-width:560px){
+.hm-row.ao .hm-find{gap:8px;padding:0 88px 0 16px}.hm-row.ao>.ibtn{right:54px}
+.ao-btn{top:8px;width:38px;height:40px}
+.ao-tray{padding:10px 8px}
+}
 @media (prefers-reduced-motion:reduce){.hm-find,.bks a,.rv>*::after,.rv .trad+.trad::after,.toc .bk::after,.bk-c{transition:none}}
 
 /* Tìm trong nội dung bài */
@@ -583,9 +638,66 @@ mark{background:#FFF1B8;color:#1F2328;border-radius:2px;padding:0 1px}@media (pr
 .pol h2{margin:32px 0 12px;padding-top:28px;border-top:1px solid var(--line);font:600 1.24em/1.35 "Source Serif 4",Georgia,serif;color:var(--h2)}
 .pol p{margin:0 0 1em}.pol p:last-child{margin-bottom:0}
 @media (max-width:700px){.read.pol{margin:10px 8px 4px;padding:22px 16px 24px}.pol h2{margin-top:26px;padding-top:22px}}
+/* Tìm theo ý nghĩa (thử) */
+.mean-go{display:inline-block;padding:9px 18px;border:1px solid var(--line);border-radius:22px;background:var(--soft);color:var(--ink);font:500 14px/1.4 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.mean{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.mean label{flex:1 0 100%;font:500 14px/1.4 Inter,system-ui,sans-serif}
+.mean input{flex:1;min-width:200px;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:0 12px}
+.mean-list{list-style:none;margin:0;padding:0}
+.mean-list li{padding:12px 0;border-top:1px solid var(--line)}
+.mean-list h2{font-size:15px;margin:0 0 6px}
+.mean-list p{margin:6px 0}
+.mean-list a{color:inherit;text-decoration:none}
+.mean-list a:hover,.mean-list a:focus-visible{text-decoration:underline}
+.mean-list .mean-caution{color:var(--muted);font-size:14px;font-style:italic}
+.read .mean-list h2{border:0;margin:0 0 6px;padding:0}
 /* Lối sang bản kia của cùng một bài (Pāli BJT ↔ bản dịch Việt của Tạng Luật): nhãn đứng trước, nút viền mảnh bọc dòng */
 .xlink{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 16px;font:400 14px/1.4 Inter,system-ui,sans-serif;color:var(--muted)}
 .xlink ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
 .xlink a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);color:var(--ink);text-decoration:none}
 .xlink a:hover{border-color:var(--brand);color:var(--brand);background:var(--soft)}
 .xlink a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Chữ không dùng khoảng trắng giữa từ và có dấu chồng tầng (tiếng Hoa, tiếng Thái, tiếng Miến, tiếng Khmer, tiếng Lào): giãn dòng thoáng, ngắt dòng gọn. Dùng phông của máy theo đúng thuộc tính lang; không tải phông chữ nào. */
+:lang(zh-Hant),:lang(zh-Hans){line-height:1.8;line-break:strict;word-break:normal;overflow-wrap:anywhere}
+:lang(th),:lang(my),:lang(km),:lang(lo){line-height:1.95;line-break:strict;word-break:normal;overflow-wrap:break-word}
+/* Tiếng Sinhala: có khoảng trắng giữa từ, chỉ cần giãn dòng cho dấu trên dưới; phông Noto tự chứa (fonts.css) */
+:lang(si){line-height:1.85;overflow-wrap:break-word}
+#lang-menu a[lang=si],.langs a[lang=si]{font-family:"Noto Serif Sinhala","Iskoola Pota","Nirmala UI",serif}
+/* Chữ Thái nghiêng giả khó đọc; khi tắt JavaScript, hàng liên kết ngôn ngữ xuống dòng thay vì tràn ngang */
+html:lang(th) ::placeholder,html:lang(si) ::placeholder,html:lang(my) ::placeholder,html:lang(km) ::placeholder,html:lang(lo) ::placeholder{font-style:normal}
+#lang-menu a[lang=my],.langs a[lang=my]{font-family:"Noto Serif Myanmar","Myanmar Text",serif}
+#lang-menu a[lang=km],.langs a[lang=km]{font-family:"Noto Serif Khmer","Khmer UI",serif}
+#lang-menu a[lang=lo],.langs a[lang=lo]{font-family:"Noto Serif Lao","Lao UI",serif}
+.mt-note{margin:0 0 8px;font-size:14px;color:var(--muted)}.mt-note a{color:inherit}
+.langs{flex-wrap:wrap}
+html:lang(zh-Hant) body{font-family:"Source Serif 4",Georgia,"PingFang TC","Microsoft JhengHei","Noto Serif CJK TC","Noto Sans CJK TC",serif}
+html:lang(zh-Hans) body{font-family:"Source Serif 4",Georgia,"PingFang SC","Microsoft YaHei","Noto Serif CJK SC","Noto Sans CJK SC",serif}
+html:lang(th) body{font-family:"Source Serif 4",Georgia,"Thonburi","Leelawadee UI","Noto Sans Thai",Tahoma,serif}
+html:lang(si) body{font-family:"Source Serif 4",Georgia,"Noto Serif Sinhala","Iskoola Pota","Nirmala UI",serif}
+html:lang(my) body{font-family:"Source Serif 4",Georgia,"Noto Serif Myanmar","Myanmar Sangam MN","Myanmar Text","Noto Sans Myanmar",Padauk,serif}
+html:lang(km) body{font-family:"Source Serif 4",Georgia,"Noto Serif Khmer","Khmer Sangam MN","Khmer UI",serif}
+html:lang(lo) body{font-family:"Source Serif 4",Georgia,"Noto Serif Lao","Lao Sangam MN","Lao UI",serif}
+html:lang(km)[data-font=sans] body{font-family:Inter,system-ui,"Noto Serif Khmer",sans-serif}
+html:lang(lo)[data-font=sans] body{font-family:Inter,system-ui,"Noto Serif Lao",sans-serif}
+html:lang(km)[data-font=system] body{font-family:system-ui,"Noto Serif Khmer",sans-serif}
+html:lang(lo)[data-font=system] body{font-family:system-ui,"Noto Serif Lao",sans-serif}
+html:lang(zh-Hant)[data-font=sans] body,html:lang(zh-Hans)[data-font=sans] body,html:lang(th)[data-font=sans] body,html:lang(my)[data-font=sans] body{font-family:Inter,system-ui,"Noto Serif Myanmar",sans-serif}
+html:lang(si)[data-font=sans] body{font-family:Inter,system-ui,"Noto Serif Sinhala",sans-serif}
+html:lang(zh-Hant)[data-font=system] body,html:lang(zh-Hans)[data-font=system] body,html:lang(th)[data-font=system] body,html:lang(my)[data-font=system] body{font-family:system-ui,"Noto Serif Myanmar",sans-serif}
+html:lang(si)[data-font=system] body{font-family:system-ui,"Noto Serif Sinhala",sans-serif}
+/* Tiêu đề khai phông riêng: chèn Noto Serif Sinhala để không rơi về phông của máy */
+html:lang(si) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Sinhala","Iskoola Pota","Nirmala UI",serif}
+html:lang(my) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Myanmar","Myanmar Sangam MN","Myanmar Text",serif}
+html:lang(km) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Khmer","Khmer UI",serif}
+html:lang(lo) :is(.brand,.list .pl,.read h1,.bi .rw.hd .vn,.vo .rw.hd,.vgrp,.chd-x,.hc h1,.door h2,.sec h2,.card .pl,.sd-mean .mean-list p,.ft-pk,.ft-s,.tx h2,.bk-n,.bk-p,.bk-g0,.pol h2,.cn h1,.cn h2,.cn h3){font-family:"Source Serif 4",Georgia,"Noto Serif Lao","Lao UI",serif}
+.mean-list li.mean-group{padding:14px 0 4px;border-top:0;color:var(--muted);font:600 13px/1.4 Inter,system-ui,sans-serif}.mean-list li[hidden]{display:none}
+/* nút micro của ô tìm */
+.tk-mic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
+.tk-mic svg,.hm-find .tk-mic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;color:inherit}
+.tk-mic:hover,.tk-mic:focus-visible{color:var(--brand)}
+.tk-mic.on{color:var(--brand);background:var(--soft)}
+.sd-top .tk-mic{margin-right:4px}
+@media (max-width:400px){.hm-find .tk-mic{width:30px;margin:0 -4px}}
+.tk-vs:empty{display:none}
+.sd-more{margin:10px 14px}

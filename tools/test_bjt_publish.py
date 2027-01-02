@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bjt_page
 import bjt_translit as T
 import pali_build_pages
+import meaning_corpus
+import patimokkha_data
 import search_index
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,7 +77,7 @@ SOURCE = source_grams()
 
 # Bài Mahāsaṅgīti đã nạp, mọi bộ: {'dn16': chữ của bài, 'sn35.33': …}. Một tệp của Tương Ưng, Tăng Chi mang nhiều bài nên gom theo mã câu.
 MS_UNITS = {}
-for path in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True):
+for path in glob.glob(os.path.join(ROOT, 'data/pali/ms/sutta/**/*.json'), recursive=True) + glob.glob(os.path.join(ROOT, 'data/pali/ms/vinaya/**/*.json'), recursive=True) + glob.glob(os.path.join(ROOT, 'data/pali/ms/abhidhamma/**/*.json'), recursive=True):
     with open(path, encoding='utf-8') as f:
         for key, segment in json.load(f).items():
             MS_UNITS.setdefault(key.split(':')[0], []).append(segment)
@@ -95,16 +97,19 @@ def ms_grams(unit):
     return grams(strip_tags(' '.join(segments))) if segments else set()
 
 
-def leaks(text, text_id, is_page, ms=False):
+def leaks(text, text_id, is_page, ms=False, sinhala_ui=False):
     found = [m for m in MARKERS if is_page and m in text]
-    if SINHALA.search(html.unescape(text)):
+    plain = re.sub(r'<[^>]+>', ' ', html.unescape(text))
+    if SINHALA.search(html.unescape(text)) and not sinhala_ui:
         found.append('chữ Sinhala')
-    hit = grams(re.sub(r'<[^>]+>', ' ', html.unescape(text))) & SOURCE
+    hit = grams(plain) & SOURCE
+    if sinhala_ui:      # giao diện tiếng Sinhala được viết chữ Sinhala, nhưng đổi sang La-tinh thì vẫn không được trùng cụm chữ BJT
+        hit |= grams(T.strip_marks(T.transliterate(plain, strict=False))[0]) & SOURCE
     if hit:
         hit -= own_grams(text_id) | (ms_grams(text_id) if ms else set())
         # trang nhiều bài: kể cả chữ Mahāsaṅgīti của các bài có trong trang, theo đúng mã bài ghi trong trang,
         # và chỗ giáp giữa hai bài liền nhau (bỏ thẻ đi thì câu cuối bài này nối vào câu đầu bài sau)
-        units = re.findall(r'<(?:div|section) class="ut(?: cp)?" id="((?:mn|sn|an|kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil)\d[\d.\-]*)">', text) if ms and is_page else []
+        units = re.findall(r'<(?:div|section) class="ut(?: cp)?" id="((?:mn|sn|an|kp|dhp|ud|iti|snp|vv|pv|thag|thig|tha-ap|thi-ap|bv|cp|ja|mnd|cnd|ps|ne|pe|mil|pli-tv-[a-z\-]+?|ds|vb|dt|pp|kv|ya|patthana)\d[\d.\-]*)">', text) if ms and is_page else []
         if units:
             page = list(dict.fromkeys([text_id.split('--')[0]] + units))
             hit -= set().union(*(ms_grams(u) for u in page))
@@ -122,7 +127,21 @@ def index_leaks(root, allowed, pitaka='vinaya'):
     return out
 
 
+PATIMOKKHA = os.path.join('site', 'patimokkha', 'rules.json')
+PATIMOKKHA_MS = {r['id']: patimokkha_data.pali_lines(r) for r in patimokkha_data.read_json(patimokkha_data.RULES)['rules']}
+
+
+def patimokkha_rest(raw):
+    bundle = json.loads(raw)
+    for rule in bundle['rules']:
+        if rule['pali'] == PATIMOKKHA_MS.get(rule['id']):
+            rule['pali'] = []
+    return json.dumps(bundle, ensure_ascii=False)
+
+
 COUNCILS = [os.path.join('site', lang, 'councils.html') for lang in ('vi', 'en')]
+# tệp chữ của giao diện tiếng Sinhala: liệt kê đích danh, không miễn cả thư mục
+SINHALA_UI = [os.path.join('site', 'si', n + '.html') for n in ('index', 'privacy', 'councils')] + [os.path.join('site', 'assets', 'i18n', n) for n in ('si.json', os.path.join('pali', 'si.json'), 'languages.json')]
 
 
 def scan(root):
@@ -141,9 +160,18 @@ def scan(root):
             count += 1
             if os.path.relpath(path, root) in pali or os.path.relpath(path, root) in children:
                 continue
+            # kho kệ Pháp Cú của "Tìm theo ý nghĩa": chỉ miễn soi khi trùng từng byte với bản dựng từ chỉ mục các trang đã đăng
+            if os.path.relpath(path, root) == meaning_corpus.OUT and read(path) == meaning_corpus.build(root):
+                continue
             text_id = os.path.splitext(name)[0]
             # chỉ đúng trang đọc của bài được phép mới miễn soi
             if text_id in allowed and os.path.relpath(path, root) == os.path.join('site', 'vi', 'vinaya', text_id + '.html'):
+                continue
+            # gói của trang học Pātimokkha: bỏ lời Pāli trùng từng chữ với nguồn Mahāsaṅgīti, phần còn lại vẫn soi
+            if os.path.relpath(path, root) == PATIMOKKHA:
+                found = leaks(patimokkha_rest(read(path)), 'rules', False)
+                if found:
+                    out.append((PATIMOKKHA, found))
                 continue
             pitaka = next((p for p in search_index.PARTS if os.path.relpath(path, root) == search_index.index_file(p)), None)
             if pitaka:
@@ -152,7 +180,8 @@ def scan(root):
                 raw = read(path)
                 if os.path.relpath(path, root) in COUNCILS:      # câu trích ngắn đã duyệt; test_councils.py buộc đúng danh sách, phần còn lại của trang vẫn soi
                     raw = re.sub(r'<q lang="pi">[^<]{1,200}</q>', '', raw)
-                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) == MS_PAGES)
+                found = leaks(raw, text_id, name.endswith('.html'), os.path.relpath(folder, root) in (MS_PAGES, MS_PAGES[:-len('sutta')] + 'vinaya', MS_PAGES[:-len('sutta')] + 'abhidhamma'),
+                              sinhala_ui=os.path.relpath(path, root) in SINHALA_UI)
             if found:
                 out.append((os.path.relpath(path, root), found))
     return out, count
@@ -166,6 +195,12 @@ assert count > 300, 'soi thiếu tệp: %d' % count
 for text_id in bjt_page.published(ROOT):
     assert 'bjt-part' in read(os.path.join(ROOT, 'site/vi/vinaya/%s.html' % text_id)), 'bài trong danh sách nhưng trang chưa có BJT: ' + text_id
 
+# gói học Pātimokkha chỉ được miễn lời Mahāsaṅgīti đúng giới: đổi lời một giới, hay thêm câu BJT vào chỗ khác, vẫn bị bắt
+for field in ('pali', 'vi'):
+    study = json.loads(read(os.path.join(ROOT, PATIMOKKHA)))
+    study['rules'][0][field].append(next(b['latin'] for b in json.loads(read(os.path.join(ROOT, 'data/bjt/sample/bu-vb-1.bjt.json')))['blocks'] if len(b['latin'].split()) > 8))
+    assert leaks(patimokkha_rest(json.dumps(study, ensure_ascii=False)), 'rules', False), field
+
 # 2. phép soi phải bắt được: dấu hiệu, chữ Sinhala, và chữ BJT trần không có dấu hiệu nào
 plain = read(os.path.join(ROOT, 'site/vi/vinaya/bu-vb-4-1.html'))
 sample = json.loads(read(os.path.join(ROOT, 'data/bjt/sample/bu-vb-1.bjt.json')))['blocks']
@@ -173,10 +208,12 @@ line = next(b for b in sample if len(b['latin'].split()) > 8)
 assert not leaks(plain, 'bu-vb-4-1', True)
 assert leaks(plain + '<span class="bjt-part">x</span>', 'bu-vb-4-1', True)
 assert leaks(plain + line['native'], 'bu-vb-4-1', True)
+assert leaks(plain + line['native'], 'bu-vb-4-1', True, sinhala_ui=True)      # tệp giao diện Sinhala vẫn không được chép câu BJT
+assert not leaks('<p>සිංහල</p>', 'si', True, sinhala_ui=True)
 assert leaks(plain + '<p>' + line['latin'] + '</p>', 'bu-vb-4-1', True)
 assert leaks(json.dumps([line['latin']], ensure_ascii=False), 'tree', False)
 # lời Mahāsaṅgīti trùng BJT chỉ được miễn ở đúng trang của bài ấy; nơi khác, dù tệp mang cùng tên, vẫn bị bắt
-assert {'dn16', 'mn1', 'sn1.1', 'an1.1'} <= set(MS_UNITS) and len(MS_UNITS) == 34 + 152 + 1937 + 2033 + 2748, len(MS_UNITS)
+assert {'dn16', 'mn1', 'sn1.1', 'an1.1'} <= set(MS_UNITS) and len(MS_UNITS) == 34 + 152 + 1937 + 2033 + 2748 + 442 + 1102, len(MS_UNITS)
 for unit in ('dn16', 'mn1'):
     segments = ' '.join(MS_UNITS[unit])
     assert leaks(segments, unit, True) and not leaks(segments, unit, True, ms=True), unit

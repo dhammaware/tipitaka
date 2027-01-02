@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-4",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-prj-4.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "5631483b1d7bfbba3eb6c93d4ef1c5e5a3aaa8f64cb102407fe7975fd6ecbe3a",
+  "pages": [
+   484
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p484-1",
+   "marker": "1",
+   "page": 484,
+   "native": "තෙ එවමාහංසු – මඡසං",
+   "latin": "te evamāhaṃsu – machasaṃ"
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 484,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "4.",
+   "latin": "4.",
+   "content_hash": "23f663630e2f28250c09d7a0c370f55eebf635772f9ce27e46797ab8ef297f4b",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 484,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "අනියතකණ්ඩො.",
+   "latin": "aniyatakaṇḍo.",
+   "content_hash": "de5ef04f9491d455d33e302f4bbec87d090b2aa61d57903b14f7feb4522e5a9a",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 484,
+    "entry": 2
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො ද්වෙ අනියතා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto dve aniyatā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "09a5fdb826b3a19b09fd29bf43f9dd6c95f23041b6d7314bdf88c5b08adebd00",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

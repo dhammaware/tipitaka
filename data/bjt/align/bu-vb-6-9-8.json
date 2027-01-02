@@ -1,0 +1,43 @@
+{
+ "text_id": "bu-vb-6-9-8",
+ "bjt": "data/bjt/batch/bu-vb-6-9-8.bjt.json",
+ "source_commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+ "note": "Lô Pācittiya phẩm 9: máy xếp, đã đọc đầu và cuối mọi hàng, đọc trọn phần Pāli của các hàng có cờ; chờ duyệt. Mỗi đoạn: [mục, số chữ, mã băm mục].",
+ "review": {
+  "status": "chờ duyệt",
+  "flags": {}
+ },
+ "rows": {
+  "k1": [
+   [0, 3, "421638f561cd2afd"],
+   [1, 1, "4db9f590b8d1f8b5"]
+  ],
+  "k2": [
+   [2, 40, "93781e0a53b8a68e"]
+  ],
+  "k3": [
+   [3, 42, "e87afd6384e21988"]
+  ],
+  "k4": [
+   [4, 19, "36b7704acaf8c571"]
+  ],
+  "k5": [
+   [5, 17, "eea6cbbe7a74c68f"]
+  ],
+  "k6": [
+   [6, 28, "29ff151850792624"]
+  ],
+  "k7": [
+   [7, 24, "4ba38fcfb05cb527"]
+  ],
+  "k8": [
+   [8, 13, "fa66c7ce97a75e49"]
+  ],
+  "k9": [
+   [9, 24, "7276191bd62730a2"]
+  ],
+  "k10": [
+   [10, 2, "46711dca7d64b771"]
+  ]
+ }
+}

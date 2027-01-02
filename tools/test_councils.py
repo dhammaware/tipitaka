@@ -1,5 +1,5 @@
 # Kiểm trang Các kỳ Kết tập (site/vi/councils.html, site/en/councils.html). Chạy: python3 -I tools/test_councils.py
-# Câu Pāli phải đúng từng chữ như đã duyệt; câu dẫn BJT phải có thật ở đoạn được liên kết; bảng ấn bản khớp mục lục đang mở; còn noindex.
+# Câu Pāli phải đúng từng chữ như đã duyệt; câu dẫn BJT phải có thật ở đoạn được liên kết; bảng ấn bản khớp mục lục đang mở; mở lập chỉ mục.
 import html
 import json
 import os
@@ -59,7 +59,7 @@ outline = {}
 for lang in ('vi', 'en'):
     raw = read(lang + '/councils.html')
     main = raw.split('<main')[1].split('</main>')[0]
-    assert '<meta name="robots" content="noindex, nofollow">' in raw and raw.count('<h1') == 1, lang
+    assert '<meta name="robots" content="index, follow">' in raw and raw.count('<h1') == 1, lang
     assert '!' not in text(main), 'không dùng dấu chấm than'
 
     quotes = re.findall(r'<li><b>.*?</b><q lang="pi">(.*?)</q><span>(.*?)</span></li>', main)
@@ -180,10 +180,15 @@ for lang in ('vi', 'en'):
     # Bản dịch Tạng Luật đã đủ 9 tập; hai chương kể kết tập phải có liên kết ngay trong bảng
     row = re.search(r'<tr><th scope="row"><a href="[^"]*vinaya/index\.html"[^>]*>.*?</tr>', read(lang + '/councils.html'), re.S)[0]
     assert '1–9' in text(row) and all('vinaya/%s.html"' % page in row for page in ('cv-11', 'cv-12-1')), ('bảng ấn bản thiếu hai chương kết tập', lang)
-assert scope['ms'] == {'sutta': ['Trường Bộ', 'Trung Bộ', 'Tương Ưng Bộ', 'Tăng Chi Bộ', 'Tiểu Bộ']}, scope['ms']
+assert scope['ms']['sutta'] == ['Trường Bộ', 'Trung Bộ', 'Tương Ưng Bộ', 'Tăng Chi Bộ', 'Tiểu Bộ'] and set(scope['ms']) == {'vinaya', 'sutta', 'abhidhamma'}, scope['ms']
+assert scope['ms']['abhidhamma'] == ['Dhammasaṅgaṇī', 'Vibhaṅga', 'Dhātukathā', 'Puggalapaññatti', 'Kathāvatthu', 'Yamaka', 'Paṭṭhānapakaraṇa'], scope['ms']['abhidhamma']
+assert scope['ms']['vinaya'] == ['Mahāvibhaṅga', 'Bhikkhunivibhaṅga', 'Mahāvagga', 'Cūḷavagga', 'Parivāra', 'Dvemātikāpāḷi'], scope['ms']['vinaya']
 
 # Lối vào đã mở theo lời duyệt 27/12/2026: đúng Trang chủ, mục lục hai ấn bản Pāli và trang Chính sách; không trang nào khác
-ENTRIES = {os.path.join(*p.split('/')) for p in ('vi/index.html', 'en/index.html', 'pali/bjt/index.html', 'pali/ms/index.html', 'vi/privacy.html', 'en/privacy.html')}
+# trang chủ và trang Chính sách của mỗi ngôn ngữ đang mở (languages.json), cùng hai mục lục Pāli
+with open(os.path.join(SITE, 'assets', 'i18n', 'languages.json'), encoding='utf-8') as f:
+    CODES = [l['code'] for l in json.load(f)['languages'] if l['live']]
+ENTRIES = {os.path.join(*p.split('/')) for p in ['pali/bjt/index.html', 'pali/ms/index.html'] + ['%s/%s' % (c, n) for c in CODES for n in ('index.html', 'privacy.html')]}
 linked = set()
 for folder, _, names in os.walk(SITE):
     for name in names:

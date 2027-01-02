@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "edition": "bjt",
+ "script": "sinhala",
+ "text_id": "bu-vb-6",
+ "source": {
+  "repo": "pathnirvana/tipitaka.lk",
+  "file": "vp-pct.json",
+  "commit": "dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5",
+  "sha256": "0032ff06638e75328dbd9680085799c2265c305fa631a9411192f02a1f7ac352",
+  "pages": [
+   2
+  ]
+ },
+ "transliteration": {
+  "table": "bjt-translit-v1",
+  "table_sha256": "aa0c16835f05149d87ad66a251a3ba2c2ea72a90dfeff45b88078eb878386c2d",
+  "niggahita": "ṃ",
+  "capitalization": "none",
+  "unicode": "NFC, code point"
+ },
+ "footnotes": [
+  {
+   "id": "p2-1",
+   "marker": "1",
+   "page": 2,
+   "native": "සන්තුට්ඨා ලජ්ජිනො කුක්කුච්චකා සික්ඛා කාමා – මඡසං නත්ථි.",
+   "latin": "santuṭṭhā lajjino kukkuccakā sikkhā kāmā – machasaṃ natthi."
+  }
+ ],
+ "blocks": [
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 0
+   },
+   "type": "centered",
+   "level": 2,
+   "para_no": null,
+   "native": "විනයපිටකෙ",
+   "latin": "vinayapiṭake",
+   "content_hash": "c293a657ada3fc4f7ed2a2da0fa934b3a5b9a57e81b67c2935146e67c2f4daab",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 1
+   },
+   "type": "heading",
+   "level": 5,
+   "para_no": null,
+   "native": "පාචිත්තියපාළි",
+   "latin": "pācittiyapāḷi",
+   "content_hash": "69be60f1dc64ac8f2d94cffea7ebbcd9d558c0beb71aec053759ed0b47cf375d",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 2
+   },
+   "type": "heading",
+   "level": 4,
+   "para_no": null,
+   "native": "භික්ඛුවිභඞ්ගො",
+   "latin": "bhikkhuvibhaṅgo",
+   "content_hash": "8b1801f5158ab4fa31907c95e86bf10e999ba85f8dad6150bd55d5d40f722b72",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 3
+   },
+   "type": "centered",
+   "level": 1,
+   "para_no": null,
+   "native": "නමො තස්ස භගවතො අරහතො සම්මාසම්බුද්ධස්ස.",
+   "latin": "namo tassa bhagavato arahato sammāsambuddhassa.",
+   "content_hash": "e9fa9ba3759427425acc50e8d1319dc20f6424f20bd88f54dc926bc5487b08c0",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 4
+   },
+   "type": "heading",
+   "level": 3,
+   "para_no": null,
+   "native": "පාචිත්තියකණ්ඩො",
+   "latin": "pācittiyakaṇḍo",
+   "content_hash": "024490fcc5875639ec64ba85d0921fce8b590d18a77bd6bac5bf7bf1f78e8cfc",
+   "note_refs": [],
+   "bold": []
+  },
+  {
+   "source_pos": {
+    "page": 2,
+    "entry": 5
+   },
+   "type": "centered",
+   "level": null,
+   "para_no": null,
+   "native": "ඉමෙ ඛො පනායස්මන්තො ද්වෙනවුති පාචිත්තියා ධම්මා උද්දෙසං ආගච්ඡන්ති.",
+   "latin": "ime kho panāyasmanto dvenavuti pācittiyā dhammā uddesaṃ āgacchanti.",
+   "content_hash": "b5fde31ecee50cf905dd6daa7b4842e9ea9dc0770a6879140acb05a748b4371a",
+   "note_refs": [],
+   "bold": []
+  }
+ ]
+}

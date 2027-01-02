@@ -3,32 +3,8 @@
 (function () {
   var R = document.documentElement, tk = window.tk, wrap = document.querySelector('header.top .wrap');
   if (!tk || !wrap || typeof HTMLDialogElement !== 'function') return;
-  var vi = R.lang !== 'en';
-  var T = vi ? {
-    set: 'Cài đặt đọc', setBtn: 'Mở cài đặt đọc', find: 'Tìm bài', findBtn: 'Tìm bài (phím / hoặc Ctrl + K)', close: 'Đóng', done: 'Xong', saved: 'Lựa chọn tự lưu trong trình duyệt của quý vị.', nosave: 'Trình duyệt không cho lưu; lựa chọn chỉ dùng trong lần xem này.',
-    skin: 'Giao diện', text: 'Chữ', size: 'Cỡ chữ', font: 'Kiểu chữ', lay: 'Bố cục', backup: 'Sao lưu',
-    lays: ['Cột', 'Thẻ', 'Đơn'], auto: 'Tự động', layNar: 'Màn hình này hẹp nên kiểu Cột hiện như kiểu Đơn.', layNoBi: 'Bố cục áp dụng cho bài có cả Pāli và tiếng Việt.', layVo: 'Trang này chỉ có tiếng Việt nên dùng kiểu Đơn.',
-    exp: 'Xuất cài đặt', imp: 'Nhập cài đặt', rst: 'Khôi phục mặc định', rst2: 'Bấm lần nữa để xác nhận',
-    okExp: 'Đã tạo tệp cài đặt.', okImp: 'Đã nhập cài đặt.', badImp: 'Tệp không đúng dạng; không có gì thay đổi.', bigImp: 'Tệp quá lớn (tối đa 256 KB); không có gì thay đổi.', okRst: 'Đã khôi phục mặc định.',
-    tabs: ['Pāli', 'Việt'], tabsLab: 'Chọn thứ tiếng để đọc',
-    scope: { vinaya: 'Luật tạng', sutta: 'Kinh tạng', abhidhamma: 'Thắng pháp' }, unscope: 'Bỏ giới hạn, tìm trong mọi tạng',
-    ph: 'Tên bài, chương', fLab: 'Tìm trong danh mục bài', fail: 'Chưa tải được danh mục; xin thử lại sau.', exHead: 'Cách gõ', ex: [['parajika', 'có dấu hay không dấu đều được'], ['uong ru', 'nhiều từ, chỉ cần gõ đầu mỗi từ'], ['aniyata 2', 'tên nhóm và số điều học'], ['bu np 11', 'tên tắt; bu là Tỳ khưu, bi là Tỳ khưu ni'], ['5.2.1', 'số mục in trong sách'], ['dhp 21', 'kệ 21 của Pháp Cú; iti 3, ud 1.4 cũng được'], ['dn 16', 'bài số 16 của Trường Bộ, chữ Pāli; mn 10 là bài số 10 của Trung Bộ']], noneTip: 'Quý vị có thể tìm chữ này trong nội dung bài ở bên dưới.', n: ' mục', noTitle: 'Không có tên bài khớp.', inBtn: 'Tìm trong nội dung bài', pitaka: { vinaya: 'Tạng Luật', sutta: 'Tạng Kinh', abhidhamma: 'Tạng Thắng pháp', bjt: 'Pāli Tích Lan (BJT)', ms: 'Pāli Miến Điện (Mahāsaṅgīti)' }, nikaya: { dn: 'Trường Bộ', mn: 'Trung Bộ', sn: 'Tương Ưng Bộ', an: 'Tăng Chi Bộ', kn: 'Tiểu Bộ', vp: 'Tạng Luật', ap: 'Tạng Thắng Pháp' }, pickNk: 'chọn bộ', inPk: function (t) { return 'Tìm trong ' + t; }, inMb: function (n) { return 'khoảng ' + String(n).replace('.', ',') + ' MB'; }, inLoad: 'Đang tải chỉ mục…', inFail: 'Chưa tải được chỉ mục; xin thử lại sau.', hit: 'Chữ khớp từ ô tìm', hitOff: 'Bỏ tô', hitPane: ['Tạm hiện thẻ Pāli', 'Tạm hiện thẻ Việt'], hitI: 'Trang tới đúng đoạn quý vị vừa chọn và tô chữ khớp. Khi đoạn ấy thuộc bản Pāli hoặc thẻ đang ẩn, trang tạm chuyển sang cho lần xem này; lựa chọn đã lưu của quý vị giữ nguyên. Bấm “Bỏ tô” để trở lại như cũ. Chữ khớp đã được xoá khỏi bộ nhớ tạm ngay khi trang mở.',
-    sv: 'Lưu bài này', svP: 'Lưu trang này', svd: 'Đã lưu', svl: 'Xem danh sách', saved_h: 'Bài đã lưu', rec_h: 'Đọc gần đây', sv0: 'Chưa có bài nào. Mở một bài rồi bấm “Lưu bài này” hoặc “Lưu trang này”.', rec_on: 'Nhớ bài đọc gần đây', rec0: 'Chưa có bài nào. Từ nay, bài quý vị mở sẽ hiện ở đây.', all: 'Hiện tất cả', less: 'Thu gọn', rmS: 'Bỏ lưu: ', rmR: 'Bỏ khỏi danh sách: ', full: 'Đã đủ 200 bài; xin bỏ bớt một bài trước khi lưu thêm.', noL: 'Trình duyệt không cho lưu nên danh sách chỉ giữ tới khi rời trang này.', rstN: 'Việc này xoá cả bài đã lưu và bài đọc gần đây.',
-    i: { saved: 'Danh sách này được lưu trong trình duyệt này. Bấm dấu nhân để bỏ một bài. Tệp “Xuất cài đặt” có kèm danh sách này.', rec: 'Khi bật, trình duyệt nhớ 20 bài mở gần nhất, không ghi ngày giờ. Danh sách được lưu trên máy này và không có trong tệp xuất. Tắt thì danh sách được xoá.', sv: 'Đánh dấu bài để tìm lại nhanh: danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang). Bấm lần nữa để bỏ lưu.', svP: 'Nút này lưu cả trang. Danh sách nằm trong ô Tìm bài (nút kính lúp ở đầu trang), ghi tên đầu trang. Bấm lần nữa để bỏ lưu.', skin: 'Chọn màu nền cho trang. “Tự động” theo chế độ sáng hoặc tối của thiết bị.', text: 'Chỉnh cỡ chữ và kiểu chữ của phần đọc. Có chân hợp với đọc lâu; Không chân gọn hơn; Phông của máy dùng chữ sẵn có trên thiết bị.', lay: 'Cột: Pāli và Việt đặt cạnh nhau (màn hình rộng). Thẻ: xem một thứ tiếng mỗi lần, chuyển bằng hai thẻ. Đơn: một cột, Pāli rồi đến Việt ở từng đoạn.', backup: 'Xuất ghi các lựa chọn trên và bộ chữ Pāli thành một tệp ngay trên máy của quý vị. Nhập đọc lại tệp ấy và thay các lựa chọn hiện có; bài đã lưu thì gộp thêm, không mất bài nào. Không có gì được tải lên. Khôi phục mặc định xoá các lựa chọn đã nhớ, bài đã lưu và bài đọc gần đây.', inside: 'Tìm trong chữ Việt và chữ Pāli của các bài đã đăng. Chưa tìm trong chú thích cuối bài. Với hai bản Pāli, xin bấm tên ấn bản rồi chọn bộ kinh. Mỗi Tạng và mỗi bộ có một tệp chỉ mục riêng, chỉ tải khi quý vị chọn tìm phần ấy; dung lượng ghi trên nút. Trình duyệt tìm ngay trên thiết bị của quý vị. Gõ có dấu thì tìm đúng dấu, gõ không dấu cũng được. Tiếng Việt khớp trọn từng tiếng; chữ Pāli dài khớp cả khi đuôi từ đổi. Gõ nhiều tiếng thì chỉ hiện chỗ có đúng cụm ấy; các chỗ khớp ít hơn nằm sau nút ghi sẵn số lượng, bấm để mở.', find: 'Ô này lọc tên bài và chương trong danh mục. Tên tắt của tám nhóm điều học: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Số điều đếm liền trong cả nhóm. Muốn tìm chữ trong bài, xin chọn Tạng hoặc ấn bản Pāli ở mục “Tìm trong nội dung bài” bên dưới.' },
-    il: 'Giải thích: '
-  } : {
-    set: 'Reading settings', setBtn: 'Open reading settings', find: 'Find a text', findBtn: 'Find a text (/ or Ctrl + K)', close: 'Close', done: 'Done', saved: 'Choices are saved automatically in your browser.', nosave: 'Your browser does not allow saving; choices last only for this visit.',
-    skin: 'Appearance', text: 'Text', size: 'Text size', font: 'Typeface', lay: 'Layout', backup: 'Backup',
-    lays: ['Columns', 'Tabs', 'Single'], auto: 'Auto', layNar: 'On this narrow screen, Columns looks the same as Single.', layNoBi: 'Layout applies to texts that have both Pāli and Vietnamese.', layVo: 'This page has Vietnamese only, so it uses the Single layout.',
-    exp: 'Export settings', imp: 'Import settings', rst: 'Restore defaults', rst2: 'Press again to confirm',
-    okExp: 'The settings file was created.', okImp: 'Settings imported.', badImp: 'The file is not in the right form; nothing was changed.', bigImp: 'The file is too large (256 KB at most); nothing was changed.', okRst: 'Defaults restored.',
-    tabs: ['Pāli', 'Vietnamese'], tabsLab: 'Choose the language to read',
-    scope: { vinaya: 'Vinaya', sutta: 'Suttas', abhidhamma: 'Abhidhamma' }, unscope: 'Search every Piṭaka again',
-    ph: 'Text or chapter', fLab: 'Search the catalogue', fail: 'The catalogue could not be loaded; please try again later.', exHead: 'How to type', ex: [['parajika', 'with or without diacritics'], ['uong ru', 'several words; the first letters of each are enough'], ['aniyata 2', 'the group and the number of the rule'], ['bu np 11', 'short name; bu is for monks, bi is for nuns'], ['5.2.1', 'the section number printed in the book'], ['dhp 21', 'verse 21 of the Dhammapada; iti 3 and ud 1.4 also work'], ['dn 16', 'text 16 of the Dīgha Nikāya, in Pāli; mn 10 is text 10 of the Majjhima']], noneTip: 'You can search for this inside the texts below.', n: ' entries', noTitle: 'No matching title.', inBtn: 'Search inside the texts', pitaka: { vinaya: 'Vinaya Piṭaka', sutta: 'Sutta Piṭaka', abhidhamma: 'Abhidhamma Piṭaka', bjt: 'Pāli of Sri Lanka (BJT)', ms: 'Pāli of Myanmar (Mahāsaṅgīti)' }, nikaya: { dn: 'Dīgha Nikāya', mn: 'Majjhima Nikāya', sn: 'Saṃyutta Nikāya', an: 'Aṅguttara Nikāya', kn: 'Khuddaka Nikāya', vp: 'Vinaya Piṭaka', ap: 'Abhidhamma Piṭaka' }, pickNk: 'books', inPk: function (t) { return 'Search the ' + t; }, inMb: function (n) { return 'about ' + n + ' MB'; }, inLoad: 'Loading the index…', inFail: 'The index could not be loaded; please try again later.', hit: 'Match from the Find box', hitOff: 'Clear', hitPane: ['For now: Pāli tab', 'For now: Vietnamese tab'], hitI: 'The page opens at the passage you chose and highlights the matching words. If the passage is in a Pāli edition or tab that is hidden, the page switches to it for this visit only; your saved choice stays as it was. Press “Clear” to go back. The matching words were removed from temporary storage as soon as the page opened.',
-    sv: 'Save this text', svP: 'Save this page', svd: 'Saved', svl: 'View list', saved_h: 'Saved texts', rec_h: 'Recently read', sv0: 'Nothing here yet. Open a text and press “Save this text” or “Save this page”.', rec_on: 'Remember recently read texts', rec0: 'Nothing here yet. From now on, texts you open will appear here.', all: 'Show all', less: 'Show fewer', rmS: 'Remove from saved: ', rmR: 'Remove from the list: ', full: 'The list has 200 texts; please remove one before saving another.', noL: 'Your browser does not allow saving, so the list lasts only until you leave this page.', rstN: 'This also clears your saved and recently read texts.',
-    i: { saved: 'This list stays in this browser. Press the cross to remove a text. The “Export settings” file includes this list.', rec: 'When on, your browser remembers the last 20 texts opened, without dates or times. The list stays on this device and is not in the export file. Turning this off clears the list.', sv: 'Mark a text to find it again quickly: the list is in the Find box (the magnifier at the top of the page). Press again to remove it.', svP: 'This saves the whole page. The list is in the Find box (the magnifier at the top of the page), under the name at the top of this page. Press again to remove it.', skin: 'Choose the page colours. “Auto” follows the light or dark mode of your device.', text: 'Adjust the size and typeface of the reading text. Serif suits long reading; Sans is plainer; Device font uses the font already on your device.', lay: 'Columns: Pāli and Vietnamese side by side (wide screens). Tabs: one language at a time, switched with two tabs. Single: one column, Pāli then Vietnamese for each passage.', backup: 'Export writes the choices above and your Pāli script choice to a file on your own device. Import reads that file back and replaces your current choices; saved texts are added to yours, none are lost. Nothing is uploaded. Restore defaults clears the remembered choices, your saved texts and recently read texts.', inside: 'Searches the Vietnamese and Pāli of the texts posted here. The notes at the end of each text are not searched yet. For the two Pāli editions, press the edition and then choose a book. Each Piṭaka and each book has its own index file, downloaded only when you choose to search that part; the size is on the button. Your browser searches it on your device. If you type diacritics, they must match; you may also type without them. Vietnamese is matched by whole words; longer Pāli words also match when their ending changes. For several words, only the exact phrase is shown; looser matches sit behind a button that gives their number.', find: 'This box filters the names of texts and chapters in the catalogue. Short names of the eight groups of rules: pj pārājika, ss saṅghādisesa, ay aniyata, np nissaggiya, pc pācittiya, pd pāṭidesanīya, sk sekhiya, as adhikaraṇasamatha. Rules are counted through the whole group. The texts of the Pāli editions are in Pāli; the others are in Vietnamese. To find words inside the texts, choose a Piṭaka or a Pāli edition under “Search inside the texts” below.' },
-    il: 'About: '
-  };
+  // Chữ giao diện nằm ở i18n/<mã>.json, nhóm "reader"; vi chỉ là cờ cho phần đường dẫn và tiêu đề (trang đang đọc bằng tiếng Việt)
+  var vi = tk.code === 'vi', T = tk.N.reader;
   var KEYS = { skin: 'dw-skin', zoom: 'dw-zoom', font: 'dw-font', layout: 'tk-layout' };
   var SK = tk.S, FO = ['serif', 'sans', 'system'], LY = ['cols', 'tabs', 'single'], DEF = { skin: 'auto', zoom: '0', font: 'serif', layout: 'cols' };
   var okStore = true, cur = {};
@@ -229,7 +205,7 @@
     var armed = 0;
     br.addEventListener('click', function () {
       if (!armed) { armed = 1; br.textContent = T.rst2; msg.textContent = T.rstN; msg.scrollIntoView({ block: 'nearest' }); setTimeout(function () { if (!armed) return; armed = 0; br.textContent = T.rst; msg.textContent = ''; }, 6000); return; }
-      armed = 0; br.textContent = T.rst; ['skin', 'zoom', 'font', 'layout'].forEach(function (k) { drop(k); cur[k] = DEF[k]; }); lput('saved', []); setRon(false); putScript('latn'); svSync(); pane = 'vn'; applyAll(); groups.forEach(function (g) { g(); }); msg.textContent = T.okRst;
+      armed = 0; br.textContent = T.rst; ['skin', 'zoom', 'font', 'layout'].forEach(function (k) { drop(k); cur[k] = DEF[k]; }); lput('saved', []); setRon(false); putScript('latn'); try { localStorage.removeItem('tk-toc-pin'); } catch (e) { } var sh = document.querySelector('.shell'); if (sh) sh.classList.remove('pinned'); svSync(); pane = 'vn'; applyAll(); groups.forEach(function (g) { g(); }); msg.textContent = T.okRst;
     });
     row.appendChild(be); row.appendChild(bm); row.appendChild(br); s4.appendChild(row); s4.appendChild(fi); s4.appendChild(msg); body.appendChild(s4);
     var ft = el('div', 'rd-ft'), note = el('span', 'rd-note', okStore ? T.saved : T.nosave); note.id = 'rd-save'; var dn = btn('rd-done', null, T.done); dn.addEventListener('click', function () { d.close(); });
@@ -242,9 +218,45 @@
   // ---- ô tìm Spotlight: lọc tên bài và chương trong danh mục ----
   var cat = null, byId = {}, catLoading = null, spd = null;
   var GR = { pj: 'parajika', ss: 'sanghadisesa', ay: 'aniyata', np: 'nissaggiya', pc: 'pacittiya', pd: 'patidesaniya', sk: 'sekhiya', as: 'adhikaranasamatha', khp: 'khuddakapatha', dhp: 'dhammapada', ud: 'udana', iti: 'itivuttaka', vv: 'vimanavatthu', pv: 'petavatthu', thag: 'theragatha', thig: 'therigatha', dn: 'dighanikaya', mn: 'majjhimanikaya' }, SIDE = { bu: 'bhikkhu', bi: 'bhikkhuni' };
+  // ---- tìm bằng giọng nói: bộ nhận giọng của trình duyệt. Ẩn trên Firefox (chỉ nhận trên máy, phải tải gói lớn) và ngôn ngữ chưa có chữ "voice" ----
+  var Speech = /firefox|fxios/i.test(navigator.userAgent) ? null : window.SpeechRecognition || window.webkitSpeechRecognition, VOICE_LIMIT = 8000;
+  // say(chữ): báo trạng thái; heard(mảng phương án): đưa chữ nghe được vào ô tìm
+  function voiceButton(V, say, heard) {
+    var b = btn('tk-mic', V.start), rec = null, timer = 0;
+    b.appendChild(svg('<rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>'));
+    function mark(on) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? V.stop : V.start); b.title = on ? V.stop : V.start; }
+    function end() { clearTimeout(timer); rec = null; mark(false); }
+    b.cancel = function () { if (rec) { var r = rec; end(); r.abort(); say(''); } };
+    mark(false);
+    b.addEventListener('click', function () {
+      if (rec) { if (timer) rec.stop(); else b.cancel(); return; }
+      var r = new Speech(), got = false, bad = '';
+      r.lang = V.code; r.interimResults = true; r.continuous = false; r.maxAlternatives = 5;
+      if ('processLocally' in r) r.processLocally = false;     // không bắt trình duyệt tải mô hình nhận giọng về máy
+      r.onresult = function (e) { if (rec !== r) return; var all = [].slice.call(e.results), done = all.every(function (x) { return x.isFinal; }), alts = [];
+        // phương án thứ j: ghép phương án j của từng đoạn, đoạn thiếu thì lấy phương án đầu
+        for (var j = 0; j < 5; j++) { var t = all.map(function (x) { return (x[j] || x[0]).transcript; }).join(' ').replace(/[.,!?…。，！？、\s]+$/, '').trim(); if (t && alts.indexOf(t) < 0) alts.push(t); }
+        if (alts.length) { got = true; heard(done ? alts : [alts[0]]); } };
+      // 8 giây tính từ lúc máy thật sự nghe (còn phải chờ người dùng cho phép micro)
+      r.onstart = function () { if (rec !== r || timer) return; say(V.wait); timer = setTimeout(function () { if (rec === r) r.stop(); }, VOICE_LIMIT); };
+      r.onerror = function (e) { if (rec !== r) return; bad = e.error === 'not-allowed' ? V.deny : e.error === 'no-speech' ? V.none : V.fail; };
+      r.onend = function () { if (rec !== r) return; end(); say(got ? '' : bad || V.none); };
+      rec = r; timer = 0; mark(true); say(V.prep);
+      try { r.start(); } catch (x) { end(); say(V.fail); }
+    });
+    return b;
+  }
   function fold(x) { return x.toLowerCase().normalize('NFD').replace(/[\u00ad\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
   // tách thành từ: bỏ dấu câu, tách chữ và số dính nhau (ay2 thành ay 2)
   function words(x) { return fold(x).replace(/[^a-z0-9]+/g, ' ').replace(/([a-z])(?=\d)/g, '$1 ').replace(/(\d)(?=[a-z])/g, '$1 ').trim().split(' ').filter(Boolean); }
+  // bỏ chữ dẫn đầu ("Kinh Pháp Cú"); "Pháp Cú 21" là kệ 21
+  function stripLead(q) { return q.replace(/^((bai )?kinh |bai |sutta )/, '').replace(/^phap cu (ke )?(?=\d+$)/, 'dhp '); }
+  // Khoá âm vùng miền cho tên bài tiếng Việt: bỏ thanh, giữ â ă ê ô ơ ư, gộp các âm dễ lẫn (chỉ dùng khi không khớp tên nào)
+  function soundKeys(x) {
+    return (x.toLowerCase().normalize('NFD').replace(/[\u0300\u0301\u0303\u0309\u0323\u00ad]/g, '').normalize('NFC').match(/[a-zà-ỹđ]+/g) || []).map(function (w) {
+      return w.replace(/(iêu|yêu|ươu|ưu)$/, 'iu').replace(/^tr/, 'ch').replace(/^s/, 'x').replace(/^(gi|v|d)(?=.)/, 'z').replace(/^n(?![gh])/, 'l').replace(/ng$/, 'n').replace(/c$/, 't');
+    });
+  }
   function entry(n, path, dir) {
     var full = (n.g ? n.g + ' ' : '') + n.t, m = /^([a-z]+)(?:(\d+)(?:-(\d+)|\.(\d+))?)?$/.exec(n.a || ''), id = n.i || n.p + '#' + n.s, side = id.slice(0, 2);
     return { i: id, t: n.t, raw: full.toLowerCase().normalize('NFC'), w: words(n.t), gw: words(n.g || ''), side: SIDE[side] ? side : '', code: m ? m[1] : '', lo: m && m[2] ? +m[2] : 0, hi: m && m[2] ? +(m[3] || m[2]) : 0,
@@ -273,8 +285,8 @@
   // Bài của một ấn bản Pāli: mã có tên ấn bản đứng trước (bjt/dn-1-1), tên tắt như dn 16, mn 10 theo số bài; Tương Ưng, Tăng Chi, Tiểu Bộ đánh số lại từ 1 ở mỗi phẩm nên không có tên tắt; bài không đứng đầu trang thì có p (mã trang) và s (neo)
   function paliEntries(out, tree, e, root) {
     (function walk(ns, path, k) { ns.forEach(function (n) {
-      var t = !vi && n.e || n.t, m = /^(\d+)\. /.exec(t);
-      var g = n.i || n.p, pre = g && /^[a-z]+/.exec(g)[0]; if (g) { var c = entry({ i: n.i, p: n.p, s: n.s, t: t, a: m && GR[pre] ? pre + m[1] : '' }, path, ''); c.i = e + '/' + c.i; c.side = ''; c.h = root + 'pali/' + e + '/' + k + '/' + g + '.html' + (vi ? '' : '?lang=en') + (n.s ? '#' + n.s : ''); out.push(c); }
+      var t = !vi && n.e ? (tk.N.tree.names[n.e] || n.e) : n.t, m = /^(\d+)\. /.exec(t);
+      var g = n.i || n.p, pre = g && /^[a-z]+/.exec(g)[0]; if (g) { var c = entry({ i: n.i, p: n.p, s: n.s, t: t, a: m && GR[pre] ? pre + m[1] : '' }, path, ''); c.i = e + '/' + c.i; c.side = ''; c.h = root + 'pali/' + e + '/' + k + '/' + g + '.html' + (vi ? '' : '?lang=' + tk.code) + (n.s ? '#' + n.s : ''); out.push(c); }
       if (n.c) walk(n.c, path.concat(t), k || n.k);
     }); })(tree, [T.pitaka[e]]);
   }
@@ -295,15 +307,56 @@
   }
   // Không có row: hộp nổi của các trang bên trong. Có row (ô tìm lớn ở Trang chủ): gõ ngay tại ô ấy, kết quả xổ ngay dưới mép ô.
   function buildSpot(row) {
+    // Ô tìm ở Trang chủ: ba cách tìm trong khay "Tùy chọn nâng cao"; 'title' (mặc định) giữ nguyên lối cũ. Khai báo ở đầu vì inline() dùng ngay.
+    var mode = 'title', A = T.adv, mx = null, mst = null, mlist = null, asked = '', sending = false;
     var d = row ? el('div', 'sd-pop') : dlg('rd-spot'); d.setAttribute('aria-label', T.find);
     var top = el('div', 'sd-top'), inp = el('input'); inp.type = 'search'; inp.placeholder = T.ph; inp.setAttribute('aria-label', T.fLab); inp.autocomplete = 'off'; inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', String(!row)); inp.setAttribute('aria-controls', 'sd-list');
     if (row) inline(); else {
     var ii = info(T.i.find, T.find), x = btn('btn', T.close); x.appendChild(svg('<path d="M6 6l12 12M18 6 6 18"/>')); x.addEventListener('click', function () { d.close(); });
     top.appendChild(inp); top.appendChild(ii.b); top.appendChild(x); d.appendChild(top); var tw = el('div', 'sd-tip'); tw.appendChild(ii.t); d.appendChild(tw);
     }
+    var mic = null, vs = null, more = null, viaButton = false;
+    if (Speech && T.voice && ['vi', 'en', 'zh-hant', 'zh-hans'].indexOf(tk.code) >= 0) {     // ngôn ngữ khác mượn chữ Anh, không đặt nút
+      // lời báo nằm ngay dưới ô, để trên điện thoại vẫn thấy khi danh sách dài
+      vs = el('p', 'rd-note tk-vs'); vs.setAttribute('aria-live', 'polite');
+      mic = voiceButton(T.voice, function (msg) { vs.textContent = msg; if (row) { if (msg) d._open(); else if (!inp.value.trim()) d.close(); } }, function (alts) { inp.value = (mode === 'title' && alts.filter(named)[0]) || alts[0]; retitle(); render(); });
+      mic.addEventListener('click', function () { loadCat().catch(function () { /* chưa có danh mục thì lấy phương án đầu */ }); });
+      if (row) { var bar = inp.parentNode; bar.insertBefore(mic, bar.querySelector('.ao-btn')); var hmTip = document.getElementById('hm-i0'); if (hmTip) hmTip.appendChild(document.createTextNode(' ' + T.voice.tip)); }
+      else { top.insertBefore(mic, ii.b); ii.t.appendChild(document.createTextNode(' ' + T.voice.tip)); }
+    }
     var ex = el('div', 'sd-ex'), list = el('ul', 'sd-list'); list.id = 'sd-list'; list.setAttribute('role', 'listbox'); var st = el('p', 'rd-note'); st.setAttribute('aria-live', 'polite');
     ex.appendChild(el('p', 'rd-lab', T.exHead)); T.ex.forEach(function (e) { var p = el('p', 'sd-exr'); p.appendChild(el('code', null, e[0])); p.appendChild(document.createTextNode(' — ' + e[1])); ex.appendChild(p); });
-    var body = el('div', 'sd-body'); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
+    var body = el('div', 'sd-body'); if (vs) body.appendChild(vs); body.appendChild(ex); body.appendChild(list); body.appendChild(st); d.appendChild(body);
+    // Câu nói đời thường (từ 4 chữ) hoặc không khớp tên bài: mời bấm "Tìm theo ý nghĩa"; bấm mới gửi câu đi
+    if (row && A.meaning[0]) {
+      more = btn('mean-go sd-more', null, A.meaning[0]); more.hidden = true; body.appendChild(more);
+      more.addEventListener('click', function () { more.hidden = true; setMode('meaning'); viaButton = true; askMeaning(); inp.focus({ preventScroll: true }); });
+    }
+    // phương án nghe có khớp tên bài nào (trong phần đang lọc) không
+    function named(text) {
+      var q = fold(text), toks = words(q), id = q.replace(/\s+/g, '');
+      function any(t, i) { return t.length && cat.some(function (c) { return (!scope || c.h.indexOf('/' + scope + '/') >= 0) && rank(c, t, i) >= 0; }); }
+      var bare = stripLead(q);
+      return !!cat && !!(any(toks, id) || (bare !== q && any(words(bare), bare.replace(/\s+/g, ''))));
+    }
+    // Gần âm: mọi chữ gõ vào đều trùng khoá âm với một chữ trong tên bài tiếng Việt
+    function nearHits() {
+      var keys = soundKeys(inp.value), out = [];
+      if (keys.length) cat.forEach(function (c, ord) {
+        if (c.h.indexOf('/vi/') < 0 || (scope && c.h.indexOf('/' + scope + '/') < 0)) return;
+        var own = c.sk || (c.sk = soundKeys(c.raw));
+        if (keys.every(function (k) { return own.indexOf(k) >= 0; })) out.push({ c: c, sc: 10, o: ord, near: true });
+      });
+      return out;
+    }
+    function offerMeaning(noMatch) {
+      if (!more) return;
+      var q = inp.value.trim(), han = q.match(/[\u3400-\u9fff]/g);
+      var sentence = han ? han.length >= 4 : q.split(/\s+/).length >= 4;
+      more.hidden = !(q.length >= 3 && q.length <= 200 && (sentence || noMatch));
+    }
+    // Đã sang "Tìm theo ý nghĩa" bằng nút ấy thì câu mới lại tìm theo tên bài trước
+    function retitle() { if (viaButton && inp.value.trim() !== asked) { viaButton = false; setMode('title'); } }
     var pv = el('div', 'sd-pv'); body.insertBefore(pv, ex);
     // khi chưa gõ gì: hiện bài đã lưu và bài đọc gần đây
     function listSec(k, title, tip, empty) {
@@ -349,7 +402,15 @@
       gb.querySelectorAll('.ft-b').forEach(function (b) { if (b._k) b.hidden = !inScope(b._k); });
       gb.querySelectorAll('.ft-ed').forEach(function (g) { g.hidden = ![].some.call(g.querySelectorAll('.ft-b'), function (b) { return b._k && !b.hidden; }); });
     }
-    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT) st.textContent = T.noTitle; }
+    function show() { if (!on.length || !inp.value.trim()) return; var part = on.filter(function (x) { return inScope(x.k); }); if (part.length) window.tkSearch.draw(out, inp.value, lang, byId, part); else out.textContent = ''; if (noT && mode === 'title') st.textContent = T.noTitle; offerDpt((noT || mode === 'content') && !out.querySelector('.ft-a')); }
+    // Không có kết quả cho một cụm tiếng Việt: gợi ý tìm bên DhammaPāṭha (đủ bốn bộ Kinh bản Việt); chỉ gửi từ khoá khi người đọc bấm liên kết
+    var dpt = el('p', 'rd-note'), dl = el('a', null, T.dptHint); dpt.appendChild(dl); dpt.hidden = true; body.insertBefore(dpt, fx);
+    function offerDpt(empty) {
+      var q = inp.value.trim();
+      dpt.hidden = !(empty && (!scope || scope === 'sutta') && ['vi', 'en', 'zh-hant', 'zh-hans'].indexOf(tk.code) >= 0 && q.split(/\s+/).length > 1 &&
+        /[àáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]/.test(q.toLowerCase().normalize('NFC')));
+      if (!dpt.hidden) dl.href = 'https://dhammaware.org/dpt/?tim=' + encodeURIComponent(q);
+    }
     function inside() { if (!on.length) return; clearTimeout(timer); timer = setTimeout(show, 120); }
     // Nút của từng phần đã có chỉ mục, phần đang đọc đứng đầu. Ấn bản Pāli có hai bước: bấm ấn bản để hiện các bộ, rồi chọn bộ. Không tự tải phần nào.
     function pitakaButtons() {
@@ -357,14 +418,14 @@
         gn.textContent = ''; var all = Object.keys(m.mb), top = function (k) { return k === here ? 0 : ed && k.split('/')[0] === ed ? 1 : 2; }, eds = {};
         var ks = all.slice().sort(function (x, y) { return top(x) - top(y) || all.indexOf(x) - all.indexOf(y); });
         ks.forEach(function (k) {
-          var p = k.split('/'), b = btn('ft-b'); b._k = k; b.appendChild(svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')); b.appendChild(el('span', null, p[1] ? T.nikaya[p[1]] : T.inPk(T.pitaka[k]))); b.appendChild(el('span', 'ft-mb', T.inMb(m.mb[k])));
+          var p = k.split('/'), b = btn('ft-b'); b._k = k; b.appendChild(svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>')); b.appendChild(el('span', null, p[1] ? T.nikaya[p[1]] : tk.fmt(T.inPk, { t: T.pitaka[k] }))); b.appendChild(el('span', 'ft-mb', tk.fmt(T.inMb, { n: String(m.mb[k]).replace('.', tk.N.decimal) })));
           b.addEventListener('click', function () { choose(k, b, ks); }); (p[1] ? eds[p[0]] || (eds[p[0]] = editionGroup(p[0])) : gb).appendChild(b);
         });
         scopeButtons();
       }).catch(function () { kinds = null; gn.textContent = T.inFail; }));
     }
     function editionGroup(e) {
-      var g = el('div', 'ft-ed'), b = btn('ft-b ft-eb'), bs = el('div', 'ft-bs'); b.appendChild(el('span', null, T.inPk(T.pitaka[e]))); b.appendChild(el('span', 'ft-mb', T.pickNk));
+      var g = el('div', 'ft-ed'), b = btn('ft-b ft-eb'), bs = el('div', 'ft-bs'); b.appendChild(el('span', null, tk.fmt(T.inPk, { t: T.pitaka[e] }))); b.appendChild(el('span', 'ft-mb', T.pickNk));
       b.setAttribute('aria-expanded', 'false'); bs.hidden = true; bs.setAttribute('role', 'group'); bs.setAttribute('aria-label', T.pitaka[e]);
       b.addEventListener('click', function () { bs.hidden = !bs.hidden; b.setAttribute('aria-expanded', String(!bs.hidden)); });
       g.appendChild(b); g.appendChild(bs); gb.appendChild(g); return bs;
@@ -384,16 +445,40 @@
       var S = window.tkSearch.T; gh.textContent = S.head; gr.appendChild(fl); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', S.filter);
       ['', 'vi', 'pi'].forEach(function (v, k) { var b = btn('ft-o', null); b.textContent = S.langs[k]; b.setAttribute('aria-pressed', String(v === lang)); b.addEventListener('click', function () { lang = v; [].forEach.call(fl.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); }); show(); }); fl.appendChild(b); });
     }
+    function meaningBox() {
+      mx = el('div', 'sd-mean'); mx.hidden = true; var note = el('p', 'rd-note', A.note), go = btn('mean-go', null, A.go);
+      mx.ready = function (v) { note.hidden = go.hidden = !v; };     // lời dặn và nút Tìm chỉ hiện khi câu chưa gửi
+      mst = el('p', 'rd-note'); mst.setAttribute('aria-live', 'polite'); mlist = el('ul', 'mean-list');
+      go.addEventListener('click', askMeaning); mx.appendChild(note); mx.appendChild(go); mx.appendChild(mst); mx.appendChild(mlist); body.appendChild(mx);
+    }
+    // Chỉ gửi câu hỏi khi người đọc bấm Tìm hoặc Enter; meaning.js chỉ tải lúc ấy
+    function askMeaning() {
+      var q = inp.value.trim(); if (!q || sending) return;
+      sending = true; asked = q; d._open(); mx.ready(false); mlist.textContent = ''; mst.textContent = '';
+      new Promise(function (ok, no) { if (window.tkMeaning) return ok(); var c = document.createElement('script'); c.src = assets + 'meaning.js'; c.onload = ok; c.onerror = function () { c.remove(); no(); }; document.head.appendChild(c); })
+        .then(function () { return window.tkMeaning.ask(q, mst, mlist, A); }, function () { mst.textContent = A.fail; })
+        .then(function () { sending = false; if (inp.value.trim() !== asked) render(); });
+    }
     var act = -1, items = [];
     function setAct(i, still) { items.forEach(function (li, k) { li.setAttribute('aria-selected', String(k === i)); li.classList.toggle('on', k === i); }); act = i; if (items[i]) { if (still) body.scrollTop = 0; else items[i].scrollIntoView({ block: 'nearest' }); inp.setAttribute('aria-activedescendant', items[i].id); } }
     function render() {
-      list.textContent = ''; items = []; act = -1; var q = fold(inp.value); ex.hidden = !!q || !!row; pv.hidden = !!q; st.textContent = ''; noT = false; fx.hidden = !q;
+      list.textContent = ''; items = []; act = -1; var q = fold(inp.value); offerDpt(false);
+      if (more) more.hidden = true;
+      if (mx) mx.hidden = mode !== 'meaning';
+      list.hidden = st.hidden = mode !== 'title';
+      if (mode === 'meaning') {
+        ex.hidden = pv.hidden = fx.hidden = true; inp.removeAttribute('aria-activedescendant');
+        if (inp.value.trim() !== asked && !sending) { mst.textContent = ''; mlist.textContent = ''; mx.ready(true); }
+        if (inp.value.trim()) d._open(); else d.close();
+        return;
+      } ex.hidden = !!q || !!row; pv.hidden = !!q; st.textContent = ''; noT = false; fx.hidden = !q;
       if (row) { if (q) d._open(); else d.close(); }
       if (!q) return;
       pitakaButtons();
+      if (mode === 'content') { inside(); return; }
       if (!cat) { loadCat().then(function () { if (!d.hidden) render(); }, function () { st.textContent = T.fail; }); return; }
       var toks = words(q), raw = inp.value.toLowerCase().normalize('NFC').trim(), id = q.replace(/\s+/g, ''), hits = [];
-      if (!toks.length) return;
+      if (!toks.length) { offerMeaning(true); return; }
       // cùng hạng thì mục khớp đúng dấu đứng trước, rồi theo thứ tự trong sách
       cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, toks, id); if (k >= 0) hits.push({ c: c, sc: k * 2 + (c.raw.indexOf(raw) >= 0 ? 0 : 1), o: ord }); });
       // không khớp gì: thử coi khoảng trắng là thừa ("sati patthana" là satipatthana)
@@ -402,20 +487,100 @@
         cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if (joined.test(c.w.join(' '))) hits.push({ c: c, sc: 10, o: ord }); });
       }
       hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
-      if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; inside(); return; }
+      // không khớp: thử lại, bỏ chữ dẫn đầu khi đọc hay gõ kèm ("Kinh Pháp Cú", "bài kinh ...")
+      var bare = stripLead(q);
+      if (!hits.length) {
+        var rest = words(bare), rid = bare.replace(/\s+/g, '');
+        cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; var k = rank(c, rest, rid); if (k >= 0) hits.push({ c: c, sc: k * 2 + 1, o: ord }); });
+        // tên sách ("Pháp Cú", "Trưởng Lão Kệ") không nằm trong tên chương: khớp cả cụm trong đường dẫn, hiện các chương theo thứ tự sách
+        var book = ' ' + rest.join(' ') + ' ';
+        if (!hits.length && rest.length > 1) cat.forEach(function (c, ord) { if (scope && c.h.indexOf('/' + scope + '/') < 0) return; if ((' ' + words(c.p).join(' ') + ' ').indexOf(book) >= 0) hits.push({ c: c, sc: 9, o: ord }); });
+        hits.sort(function (a, b) { return a.sc - b.sc || a.o - b.o; });
+      }
+      // vẫn không khớp: tên bài tiếng Việt đọc gần âm (giọng Bắc, Trung, Nam)
+      if (!hits.length && !/\d/.test(q)) hits = nearHits();
+      // vẫn không khớp: so tên Pāli theo âm đọc ("ca ca cu pa ma" là Kakacūpama)
+      if (!hits.length && !/\d/.test(q)) {
+        if (!window.tkPaliSound) { loadSound().then(function () { if (inp.value.trim() && !d.hidden) render(); }, function () { /* không tải được thì thôi phần này */ }); }
+        else {
+          var pool = cat.filter(function (c) { return !scope || c.h.indexOf('/' + scope + '/') >= 0; });
+          hits = window.tkPaliSound.match(inp.value, pool.map(function (c) { return c.t; })).map(function (k) { return { c: pool[k], sc: 11, o: k }; });
+        }
+      }
+      offerMeaning(!hits.length);
+      if (!hits.length) { noT = true; st.textContent = on.length ? T.noTitle : T.noTitle + ' ' + T.noneTip; offerDpt(!on.length); inside(); return; }
       hits.slice(0, 12).forEach(function (h, k) {
-        var li = el('li'), a = el('a'); li.id = 'sd-o' + k; li.setAttribute('role', 'option'); a.href = h.c.h + (h.sc < 4 && h.c.code === 'dhp' && /^\d+$/.test(toks[toks.length - 1]) ? '#k' + toks[toks.length - 1] : ''); a.appendChild(el('span', 'sd-t', h.c.t)); var p = el('span', 'sd-p'); if (h.c.a) p.appendChild(el('code', 'sd-a', h.c.a)); p.appendChild(document.createTextNode(h.c.p)); a.appendChild(p); li.appendChild(a); list.appendChild(li); items.push(li);
+        var li = el('li'), a = el('a'); li.id = 'sd-o' + k; li.setAttribute('role', 'option'); a.href = h.c.h + (h.sc < 4 && h.c.code === 'dhp' && /^\d+$/.test(toks[toks.length - 1]) ? '#k' + toks[toks.length - 1] : ''); a.appendChild(el('span', 'sd-t', h.c.t)); var p = el('span', 'sd-p'); if (h.c.a) p.appendChild(el('code', 'sd-a', h.c.a)); if (h.near) p.appendChild(el('code', 'sd-a', T.near)); p.appendChild(document.createTextNode(h.c.p)); a.appendChild(p); li.appendChild(a); list.appendChild(li); items.push(li);
       });
       st.textContent = Math.min(hits.length, 12) + (hits.length > 12 ? '/' + hits.length : '') + T.n; setAct(0, true); inside();
     }
-    inp.addEventListener('input', render);
+    var sound = null;
+    function loadSound() {
+      if (sound) return Promise.reject();     // chỉ tải một lần; đang tải hoặc đã hỏng thì không gọi lại
+      sound = new Promise(function (ok, no) { var c = document.createElement('script'); c.src = assets + 'pali-sound.js'; c.onload = ok; c.onerror = no; document.head.appendChild(c); });
+      return sound;
+    }
+    inp.addEventListener('input', function () { retitle(); render(); });
     inp.addEventListener('keydown', function (e) {
       if (e.isComposing || e.keyCode === 229) return;     // bộ gõ đang ghép chữ thì chưa nhận phím
+      if (mode === 'meaning' && e.key === 'Enter') { e.preventDefault(); askMeaning(); return; }
+      if (mode !== 'title') {     // mũi tên xuống: từ ô gõ vào phần kết quả
+        if (e.key === 'ArrowDown') { e.preventDefault(); if (d.hidden) render(); var f0 = stops()[0]; if (f0) f0.focus(); }
+        return;
+      }
       if (row && d.hidden && inp.value.trim() && (e.key === 'ArrowDown' || e.key === 'Enter')) { e.preventDefault(); render(); return; }   // khung đã đóng bằng Esc: mở lại
       if (e.key === 'ArrowDown') { e.preventDefault(); if (items.length) setAct((act + 1) % items.length); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); if (items.length) setAct((act - 1 + items.length) % items.length); }
       else if (e.key === 'Enter') { e.preventDefault(); var a = items[act] && items[act].querySelector('a'); if (a) location.href = a.href; }
     });
+    // các chỗ dừng bàn phím trong khung kết quả (bỏ chỗ đang ẩn)
+    function stops() { return [].filter.call(body.querySelectorAll('a[href],button:not([disabled])'), function (x) { return x.offsetParent && !x.classList.contains('ibtn'); }); }
+    function setMode(m) {
+      mode = m; asked = '';
+      var tip = document.getElementById('hm-i0'); if (tip) { if (tip._first == null) tip._first = tip.textContent; tip.textContent = m === 'title' ? tip._first : A['tip_' + m]; }
+      inp.placeholder = A[m][2]; inp.setAttribute('aria-label', m === 'title' ? T.fLab : A[m][0]);
+      if (m === 'meaning') { inp.maxLength = 200; if (!mx) meaningBox(); } else inp.removeAttribute('maxlength');
+      row.querySelector('.ao-btn').classList.toggle('on', m !== 'title');
+      d.classList.toggle('m-content', m === 'content');
+      [].forEach.call(row.querySelectorAll('.ao-opt'), function (o) { o.setAttribute('aria-checked', String(o._m === m)); });
+      render();
+    }
+    // Nút và khay "Tùy chọn nâng cao"; ngôn ngữ để trống tên cách tìm theo ý nghĩa thì khay chỉ có hai cách
+    function options(box) {
+      row.classList.add('ao');
+      var b = btn('ao-btn', A.label), tray = el('div', 'ao-tray'), group = el('div'), opts = [];
+      b.title = A.label; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'ao-tray'); b.setAttribute('aria-haspopup', 'menu');
+      b.appendChild(svg('<path d="M3.5 5h17l-6.5 7.5V19l-4 2v-8.5z"/>'));     // phễu lọc; tên nút ở aria-label và title
+      tray.id = 'ao-tray'; tray.hidden = true; group.setAttribute('role', 'menu'); group.setAttribute('aria-label', A.head);
+      var head = el('p', 'ao-head', A.head); head.setAttribute('aria-hidden', 'true'); tray.appendChild(head); tray.appendChild(group);
+      function toggle(v) {
+        tray.hidden = !v; b.setAttribute('aria-expanded', String(v));
+        if (v) { d.close(); (opts.filter(function (o) { return o._m === mode; })[0] || opts[0]).focus({ preventScroll: true }); }
+      }
+      ['title', 'content', 'meaning'].forEach(function (m) {
+        if (!A[m][0]) return;     // để trống: ngôn ngữ này chưa có cách tìm ấy
+        var o = btn('ao-opt'), s = el('span'); o._m = m; o.setAttribute('role', 'menuitemradio'); o.setAttribute('aria-checked', String(m === mode)); o.tabIndex = -1;
+        s.appendChild(el('b', null, A[m][0])); s.appendChild(el('small', null, A[m][1])); o.appendChild(s);
+        o.addEventListener('click', function () { toggle(false); viaButton = false; setMode(m); inp.focus({ preventScroll: true }); if (inp.value.trim() && m !== 'meaning') render(); });
+        opts.push(o); group.appendChild(o);
+      });
+      b.addEventListener('click', function () { toggle(tray.hidden); });
+      b.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { e.preventDefault(); toggle(true); } });
+      tray.addEventListener('keydown', function (e) {
+        var i = opts.indexOf(document.activeElement), n = opts.length, to = { ArrowDown: (i + 1) % n, ArrowUp: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key];
+        if (to !== undefined) { e.preventDefault(); opts[to].focus(); }
+      });
+      row.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tray.hidden) { e.preventDefault(); toggle(false); b.focus({ preventScroll: true }); } });
+      row.addEventListener('focusout', function (e) { if (e.relatedTarget && !row.contains(e.relatedTarget)) toggle(false); });
+      d._shut = function () { toggle(false); };     // bấm ra ngoài: inline() gọi
+      inp.addEventListener('focus', function () { if (!tray.hidden) toggle(false); });
+      d.addEventListener('keydown', function (e) {
+        if (mode === 'title' || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
+        var all = stops(), i = all.indexOf(document.activeElement); if (i < 0) return;
+        e.preventDefault(); if (e.key === 'ArrowUp' && !i) inp.focus(); else (all[i + (e.key === 'ArrowDown' ? 1 : -1)] || all[i]).focus();
+      });
+      row.appendChild(b); row.appendChild(tray);
+    }
     // Trang chủ: thay liên kết bằng ô gõ thật; khung kết quả nằm trong .hm-row, đè lên phần dưới nên không đẩy trang
     function inline() {
       var a = row.querySelector('.hm-find'), f = el('div', 'hm-find'), sp = a.querySelector('span'), vv = window.visualViewport, main = row.closest('main'), inside = false;
@@ -429,11 +594,13 @@
         d.style.maxHeight = Math.max(120, end - low) / z + 'px';
       }
       d._open = function () { if (!d.hidden) return; d.hidden = false; inp.setAttribute('aria-expanded', 'true'); fit(true); };
-      d.close = function () { d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
+      d.close = function () { if (mic && !inp.value.trim()) mic.cancel(); d.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); };
       var chip = btn('hm-sc'), name = el('span'); chip.hidden = true; chip.appendChild(name); chip.appendChild(svg('<path d="M7 7l10 10M17 7 7 17"/>')); f.insertBefore(chip, inp);
       function setScope(s) { scope = s; chip.hidden = !s; f.classList.toggle('scoped', !!s); name.textContent = s ? T.scope[s] : ''; chip.title = T.unscope; chip.setAttribute('aria-label', s ? T.scope[s] + '. ' + T.unscope : ''); scopeButtons(); out.textContent = ''; if (inp.value.trim()) render(); }
       chip.addEventListener('click', function () { setScope(''); inp.focus(); });
+      options(f);
       d._home = function (sec, s) {
+        if (mode !== 'title' && (sec || (s && mode === 'meaning'))) setMode('title');
         if (!sec) { if (s != null) setScope(s); inp.focus(); return; }
         inp.value = ''; render(); d._open();
         drawLists(sec).then(function () { var h = pv.querySelector('[data-k]'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } });
@@ -445,9 +612,9 @@
       row.addEventListener('focusout', function (e) { if (e.relatedTarget && !row.contains(e.relatedTarget)) d.close(); });
       // pointerup vì iPhone không gửi click ở chỗ trống; kéo cuộn trang thì không tính là bấm ra ngoài
       document.addEventListener('pointerdown', function (e) { inside = !!e.target.closest('.hm-row,.info-tip'); }, true);
-      document.addEventListener('pointerup', function (e) { if (!d.hidden && !inside && !e.target.closest('.hm-row,.info-tip')) d.close(); }, true);
+      document.addEventListener('pointerup', function (e) { if (inside || e.target.closest('.hm-row,.info-tip')) return; d._shut(); if (!d.hidden) d.close(); }, true);
     }
-    if (!row) d.addEventListener('close', function () { inp.value = ''; render(); });
+    if (!row) d.addEventListener('close', function () { if (mic) mic.cancel(); inp.value = ''; render(); });
     // sec: 'saved' hoặc 'recent' thì đưa danh sách ấy lên đầu tầm nhìn và không bật bàn phím của điện thoại
     d._focus = function (sec) {
       if (!sec) inp.focus();

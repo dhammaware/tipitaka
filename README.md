@@ -15,7 +15,7 @@ Source and data for the Theravāda Pāli Tipiṭaka reader at tipitaka.dhammawar
 | `tools/` | Công cụ nạp dữ liệu, dựng trang và kiểm thử (Python 3, Node) |
 | `.github/workflows/` | Đồng bộ BJT hằng tuần và kiểm thử |
 
-Trang web hiện còn `noindex`, đang xây dựng.
+Trang đã mở cho máy tìm kiếm (`site/sitemap.xml`, dựng bằng `tools/sitemap_build.py`); bản giao diện máy dịch (th, si, my, km, lo) còn `noindex`. Đang xây dựng.
 
 ## Kiểm thử / Tests
 
@@ -28,4 +28,4 @@ Báo cáo gửi người dịch không nằm trong kho. Muốn dựng hoặc ki�
 - Mã nguồn: PolyForm Noncommercial 1.0.0, xem `LICENSE`.
 - Văn bản, dữ liệu, phông, ảnh: giữ điều khoản của từng nguồn, xem `NOTICE.md` và `LICENSE-NOTE.md` trong từng thư mục dữ liệu. Dữ liệu BJT là CC BY-ND 4.0 (không được sửa lời kinh), không nằm dưới `LICENSE`.
 
-Copyright © 2026 Ujudhammo.
+Copyright © 2026 Devamanussānaṃ.

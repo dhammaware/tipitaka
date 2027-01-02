@@ -25,6 +25,22 @@
   Cache-Control: no-cache
 /assets/reader.js
   Cache-Control: no-cache
+/assets/meaning.js
+  Cache-Control: no-cache
+/assets/pali-sound.js
+  Cache-Control: no-cache
+/assets/vinaya-bank.js
+  Cache-Control: no-cache
+/assets/vinaya-meaning.json
+  Cache-Control: no-cache
+/assets/vinaya-questions.json
+  Cache-Control: no-cache
+/assets/dhp-meaning.json
+  Cache-Control: no-cache
+/assets/mn-meaning.json
+  Cache-Control: no-cache
+/assets/dhp-topics.json
+  Cache-Control: no-cache
 /assets/search-index.json
   Cache-Control: no-cache
 /assets/search.js
@@ -32,4 +48,6 @@
 /assets/tree.js
   Cache-Control: no-cache
 /assets/tree.json
+  Cache-Control: no-cache
+/assets/i18n/*
   Cache-Control: no-cache

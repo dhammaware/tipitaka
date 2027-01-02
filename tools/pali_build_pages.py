@@ -68,11 +68,11 @@ NIKAYAS = {
     'kn': {'name': ('Tiểu Bộ', 'Khuddaka Nikāya'), 'pali': 'Khuddakanikāya', 'last': 2573, 'last_ms': 2748, 'prose': (), 'verse': (), 'fold': 0,
            'books': ('khp', 'dhp', 'ud', 'iti', 'snp', 'vv', 'pv', 'thag', 'thig', 'jat', 'ap', 'bv', 'cp', 'mn', 'nc', 'ps', 'nett', 'petk'), 'plain': ('bv',),
            'own': ('mn', 'nc', 'ps', 'nett', 'petk')},      # plain: sách không chia phẩm, tựa cấp 2 là tên bài
-    'vp': {'name': PITAKAS['vinaya'], 'pali': 'Vinayapiṭaka', 'last': 641, 'only': 'bjt', 'fold': 0, 'pitaka': 'vinaya',
+    'vp': {'name': PITAKAS['vinaya'], 'pali': 'Vinayapiṭaka', 'last': 641, 'last_ms': 442, 'prose': (), 'verse': (), 'fold': 0, 'pitaka': 'vinaya',
            'books': ('prj', 'pct', 'mv', 'cv', 'pv')},
     # Tạng Thắng Pháp, đủ bảy bộ, 916 bài.
     # Thứ tự books là thứ tự truyền thống (Sư chốt 25/12/2026), không theo số tập in: tệp kê xếp kvu thứ ba.
-    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 916, 'only': 'bjt', 'fold': 0, 'pitaka': 'abhidhamma',
+    'ap': {'name': PITAKAS['abhidhamma'], 'pali': 'Abhidhammapiṭaka', 'last': 916, 'last_ms': 1102, 'prose': (), 'verse': (), 'fold': 0, 'pitaka': 'abhidhamma',
            'books': ('dhs', 'vbh', 'dhk', 'pug', 'kvu', 'yam', 'pat')},
 }
 EDITIONS = {
@@ -140,8 +140,17 @@ MS_KN_BOOKS = {
 MS_KN_ID = re.compile('(%s)(?=\\d)' % '|'.join(sorted(MS_KN_BOOKS, key=len, reverse=True)))
 
 
+# Bảy bộ Thắng Pháp ở Mahāsaṅgīti (ds1.1, vb1, kv1.1, ya10.2.1, patthana24.3); tên bộ là dòng tựa đầu của nguồn. Mã BJT bắt đầu bằng ap-.
+MS_AP_BOOKS = {'ds': 'Dhammasaṅgaṇī', 'vb': 'Vibhaṅga', 'dt': 'Dhātukathā', 'pp': 'Puggalapaññatti', 'kv': 'Kathāvatthu', 'ya': 'Yamaka', 'patthana': 'Paṭṭhānapakaraṇa'}
+MS_AP_ID = re.compile('(%s)(?=\\d)' % '|'.join(MS_AP_BOOKS))
+
+
 def key_of(ident):
     """Khoá bộ của một mã bài, mã trang hay mã câu: dn-2-3, dn16--2, dn16:3.33.1 đều là dn; ja547, tha-ap12, dhp1-20 của Mahāsaṅgīti đều là kn."""
+    if ident.startswith('pli-tv-'):      # Tạng Luật ở Mahāsaṅgīti: pli-tv-bu-vb-pj1, pli-tv-kd11, pli-tv-pvr1.1 (BJT dùng vp-…)
+        return 'vp'
+    if MS_AP_ID.match(ident):
+        return 'ap'
     return 'kn' if MS_KN_ID.match(ident) else re.match('[a-z]*', ident).group()
 
 
@@ -619,7 +628,8 @@ def verse_keys(segments):
     return {keys[k] for k in found} | set(keys) & set(NIKAYAS[key_of(keys[0])]['verse'])
 
 
-MS_TIERED = ('sn', 'an', 'kn')      # bộ mà một tệp nguồn có thể mang nhiều bài (mã bài dạng 35.33, dải 12.72-81, hay kệ Pháp Cú dhp1 trong tệp dhp1-20); tên bài lấy ở ms_names
+PITAKA_DIRS = {'vp': 'vinaya', 'ap': 'abhidhamma'}      # thư mục dữ liệu Mahāsaṅgīti của hai Tạng không chia bộ
+MS_TIERED = ('sn', 'an', 'kn', 'vp', 'ap')      # bộ mà một tệp nguồn có thể mang nhiều bài (mã bài dạng 35.33, dải 12.72-81, hay kệ Pháp Cú dhp1 trong tệp dhp1-20); tên bài lấy ở ms_names
 CROSSED = ('sn', 'an')      # bộ có lối nối giữa hai ấn bản; Tiểu Bộ hai ấn bản chia bài khác nhau, chưa nối
 
 
@@ -627,7 +637,8 @@ CROSSED = ('sn', 'an')      # bộ có lối nối giữa hai ấn bản; Tiểu
 def ms_units(key):
     """{mã bài: {mã câu: chữ}} của cả bộ; mã bài là phần đứng trước dấu hai chấm của mã câu."""
     out = {}
-    for path in glob.glob(os.path.join(DATA, 'ms', 'sutta', key, '**', '*.json'), recursive=True):
+    folder = os.path.join(DATA, 'ms', PITAKA_DIRS[key]) if key in PITAKA_DIRS else os.path.join(DATA, 'ms', 'sutta', key)
+    for path in glob.glob(os.path.join(folder, '**', '*.json'), recursive=True):
         for segment, text in load(os.path.relpath(path, DATA)).items():
             out.setdefault(segment.split(':')[0], {})[segment] = text
     return out
@@ -683,6 +694,8 @@ NIPATA_END = re.compile(r'(\w+nipāta)pāḷi niṭṭhitā')
 
 def ms_label(ident):
     """Số bài theo mã bài: ud1.1 là 1.1, ja547 là 547, dhp1-20 không có (kệ nằm trong tệp, mã bài là dhp1), tha-ap12 là 12; sn35.33 là 35.33."""
+    if ident.startswith('pli-tv-'):      # pli-tv-bu-vb-pj1 là 1, pli-tv-bi-vb-pj1-4 là 1–4, pli-tv-pvr1.1 là 1.1; hai bộ giới bổn không có số
+        return (re.search(r'\d[\d.\-]*$', ident) or re.search('$', ident)).group().replace('-', '–')
     return re.sub(r'^[a-z]+(?:-[a-z]+)?', '', ident)
 
 
@@ -696,6 +709,10 @@ def ms_names(key):
     """{mã bài: (các tầng tựa, số bài như nguồn ghi, tên bài)}."""
     if key == 'kn':
         return ms_names_kn()
+    if key == 'vp':
+        return ms_names_vp()
+    if key == 'ap':
+        return ms_names_ap()
     groups = {}
     for ident in ms_order(key):
         groups.setdefault(int(ident[len(key):].split('.')[0]), []).append(ident)
@@ -752,6 +769,41 @@ def ms_names_kn():
         else:
             title = ''
         out[ident] = (above or (MS_KN_BOOKS[book],), ms_label(ident), title)
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def ms_names_vp():
+    """{mã bài: (các tầng tựa, số bài, tên bài)} của Tạng Luật ở Mahāsaṅgīti. Tựa ở các dòng :0.n: "Theravāda Vinaya" (chữ chung, bỏ), sách, kaṇḍa, phẩm, tên điều.
+    Dòng "Ime kho panāyasmanto…" (lời mở đầu phần tụng) không phải tựa. Bài không có tựa (mấy điều cuối Adhikaraṇasamatha, Pāṭidesanīya ni) theo tầng của bài trước, không tên."""
+    out, above = {}, ()
+    for ident in ms_order('vp'):
+        heads = [t.strip() for k, t in load_ms(ident).items() if re.search(r':0\.\d+$', k) and not t.startswith('Ime kho ')]
+        if heads and heads[0].startswith('Theravāda Vinaya'):
+            heads = heads[1:]
+        if heads:
+            title = heads[-1] if len(heads) > 1 else ''
+            above = tuple(heads[:-1]) or (heads[0],)
+            if title == '~':      # điều gộp không có tên (Bhikkhunivibhaṅga, pārājika 1–4)
+                title = ''
+            title = LEADING_NUMBER.sub('', title)
+        else:
+            title = ''
+        out[ident] = (above, ms_label(ident), title)
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def ms_names_ap():
+    """{mã bài: (các tầng tựa, số bài, tên bài)} của Tạng Thắng Pháp ở Mahāsaṅgīti. Mỗi bài mang đủ các dòng tựa :0.n: tên bộ (Yamaka thì không, bắt đầu từ phần), các tầng giữa, tên bài.
+    Tên bộ lấy ở MS_AP_BOOKS cho thống nhất; số đầu tựa ("2.1.1. Kāmāvacarakusala") đã có ở số bài nên bỏ khỏi tên."""
+    out = {}
+    for ident in ms_order('ap'):
+        book = MS_AP_ID.match(ident).group(1)
+        heads = [t.strip() for k, t in load_ms(ident).items() if re.search(r':0\.\d+$', k)]
+        if heads and heads[0] == MS_AP_BOOKS[book]:
+            heads = heads[1:]
+        out[ident] = ((MS_AP_BOOKS[book],) + tuple(heads[:-1]), ms_label(ident), LEADING_NUMBER.sub('', heads[-1]) if heads else '')
     return out
 
 
@@ -836,7 +888,7 @@ def pages(edition):
     tiers = {key: bjt_tiers(units, key) for key in keys_of(edition) if 'vaggas' not in NIKAYAS[key]} if units else {}
     above, named = {}, {}      # bộ: các tầng tựa đang mở; mã bài: tên đã tính (phần sau của bài cắt giữa chừng dùng lại tên của phần đầu)
     listed = [p for p in load('pages-%s.json' % edition)['pages'] if key_of(p['id']) in keys_of(edition) and p['pitaka'] == pitaka_of(key_of(p['id'])) and (edition == 'ms' or is_built(p['id']))]
-    for page in sorted(listed, key=lambda p: book_order(p['id'])) if units else listed:
+    for page in sorted(listed, key=lambda p: book_order(p['id'])) if units else sorted(listed, key=lambda p: list(NIKAYAS).index(key_of(p['id']))):      # Mahāsaṅgīti: giữ thứ tự của tệp kê trong từng bộ
         part, notes, texts = int(page['id'].split('--')[1]) if '--' in page['id'] else 1, {}, []
         key = key_of(page['id'])
         for ident in page['units']:
